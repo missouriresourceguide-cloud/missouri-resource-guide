@@ -1,0 +1,2765 @@
+{
+  "metadata": {
+    "county": "Iron",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 26,
+    "total_programs": 31,
+    "total_service_locations": 32,
+    "programs_physically_in_county": 10,
+    "programs_regional_or_out_of_county": 21,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 31,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "5/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Emergency & Safety Services",
+      "Child Care",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Employment",
+      "Financial",
+      "Education",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "agingmatters2u.com Signer (included)",
+        "eastmoaction locations (included)",
+        "ridesmts.org Iron (included)",
+        "OATS (does not serve Iron; SMTS does)",
+        "ironcountyhealth.org (fetch failed)"
+      ]
+    },
+    "notes": "Phase 4 batch 8 hand-verified file for Iron County (Ironton, Arcadia, Pilot Knob, Viburnum, Belleview). DV shelter addresses intentionally omitted. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 8"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-emaa",
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "official_website": "https://eastmoaa.org/",
+      "telephone_number": "(573) 238-4220",
+      "email_address": null
+    },
+    {
+      "id": "org-ccsomo",
+      "organization_name": "Catholic Charities of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://ccsomo.org/",
+      "telephone_number": "(573) 335-0905",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe9",
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org"
+    },
+    {
+      "id": "org-bb-st-louis-area-foodbank",
+      "organization_name": "St. Louis Area Foodbank",
+      "official_website": "https://stlfoodbank.org/",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-east-missouri-action-agency",
+      "organization_name": "East Missouri Action Agency",
+      "official_website": null,
+      "telephone_number": "(800) 392-8663",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-family-violence-council-semo",
+      "organization_name": "Southeast Missouri Family Violence Council (SEMO)",
+      "official_website": "http://www.semofvc.net",
+      "telephone_number": "(800) 663-9929",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "official_website": "https://missouri.kvc.org/crisis-support-for-women-children/",
+      "telephone_number": "(800) 681-1419",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-dcai-disabled-citizen-alliance-for-independence",
+      "organization_name": "DCAI – Disabled Citizen Alliance for Independence",
+      "official_website": "https://www.dcai.us/web/",
+      "telephone_number": "(573) 244-5402",
+      "email_address": "dcitizen@misn.com"
+    },
+    {
+      "id": "org-bb-big-springs-medical-association-inc",
+      "organization_name": "BIG SPRINGS MEDICAL ASSOCIATION INC.",
+      "official_website": "https://www.mohigh.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-iron-county-health-department",
+      "organization_name": "Iron County Health Department",
+      "official_website": null,
+      "telephone_number": "(573) 546-7121",
+      "email_address": "Kim.Browers@lpha.mo.gov"
+    },
+    {
+      "id": "org-bb-bjc-behavioral-health",
+      "organization_name": "BJC Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-southern-missouri",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "http://www.lsosm.org",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "organization_name": "Missouri SBDC at SEMO — Farmington Regional Chamber (satellite)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "telephone_number": "(573) 756-3615",
+      "email_address": null
+    },
+    {
+      "id": "org-ir-ema",
+      "organization_name": "Iron County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 546-4000",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-farm",
+      "organization_name": "Missouri Vocational Rehabilitation – Farmington District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-218-6100",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-farm",
+      "organization_name": "Missouri Veterans Commission – Farmington Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-218-6130",
+      "email_address": "VSOFarmington@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-smts",
+      "organization_name": "Southeast Missouri Transportation Service (SMTS)",
+      "official_website": "https://ridesmts.org/",
+      "telephone_number": "573-546-2815",
+      "email_address": null
+    },
+    {
+      "id": "org-signer",
+      "organization_name": "Signer Senior Center (Aging Matters / OAKS)",
+      "official_website": "https://www.agingmatters2u.com/signer",
+      "telephone_number": "573-546-7289",
+      "email_address": "oaks113arcadia@hotmail.com"
+    },
+    {
+      "id": "org-unitec-ael",
+      "organization_name": "Unitec Career Center Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "573-431-3300",
+      "email_address": "ssnider@ncsd.k12.mo.us"
+    },
+    {
+      "id": "org-sd-047062",
+      "organization_name": "Arcadia Valley R-II",
+      "official_website": null,
+      "telephone_number": "(573) 546-9700",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-047064",
+      "organization_name": "Belleview R-III",
+      "official_website": null,
+      "telephone_number": "(573) 697-5702",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-047065",
+      "organization_name": "Iron County C-4",
+      "official_website": null,
+      "telephone_number": "(573) 244-5521",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-047060",
+      "organization_name": "South Iron County R-I",
+      "official_website": null,
+      "telephone_number": "(573) 598-4241",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-out",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Bollinger County Outreach Office",
+      "physical_address": "606 MO-34, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": "TDD 1-800-735-2966",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Women's Wellness Center – Cape Girardeau",
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_name": "Catholic Charities – Cape Girardeau",
+      "physical_address": "231 Main Street, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe9",
+      "organization_id": "org-spoe9",
+      "location_name": "First Steps Region 9 SPOE",
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_name": "St. Louis Area Foodbank",
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-east-missouri-action-agency",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_name": "East Missouri Action Agency – LIHEAP office",
+      "physical_address": "403 Parkway Dr., Park Hills, MO 63601-0308",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ir-emaa",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_name": "East Missouri Action Agency – Iron County Office",
+      "physical_address": "321 S. Knob Street, Ironton, MO 63650",
+      "county": "Iron",
+      "hours_of_operation": "Monday, Thursday & Friday 8 AM–5 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-dcai-disabled-citizen-alliance-for-independence",
+      "organization_id": "org-bb-dcai-disabled-citizen-alliance-for-independence",
+      "location_name": "DCAI – Disabled Citizen Alliance for Independence",
+      "physical_address": "8 Missouri Ave, Viburnum, MO 65566",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--iron-1",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Dental - Pilot Knob",
+      "physical_address": "315 W Mulberry, Pilot Knob, MO 63663",
+      "county": "Iron",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--iron-2",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Annapolis",
+      "physical_address": "202 Allen St, Annapolis, MO 63620",
+      "county": "Iron",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--iron-3",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Pilot Knob",
+      "physical_address": "315 W Mulberry, Pilot Knob, MO 63663",
+      "county": "Iron",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--iron-4",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Viburnum",
+      "physical_address": "18 Viburnum Center Rd, Viburnum, MO 65566",
+      "county": "Iron",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-iron-county-health-department",
+      "organization_id": "org-bb-iron-county-health-department",
+      "location_name": "Iron County Health Department",
+      "physical_address": "606 W. Russell, Ironton, MO 63650",
+      "county": "Iron",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-bjc-behavioral-health",
+      "organization_id": "org-bb-bjc-behavioral-health",
+      "location_name": "BJC Behavioral Health – primary address",
+      "physical_address": "1403 Olive Street, Suite 400, Saint Louis, MO 63103",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-ironton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Ironton Resource Center",
+      "physical_address": "202 Park Drive, Ironton, MO 63650",
+      "county": "Iron",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-1",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Springfield",
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-2",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Sikeston Office",
+      "physical_address": "2201 E. Malone Avenue, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-3",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Rolla Office",
+      "physical_address": "1000 N. Pine, Suite B, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-4",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #2, Cape Girardeau, MO 63701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-5",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – West Plains Office",
+      "physical_address": "408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "organization_id": "org-bb-missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "location_name": "Missouri SBDC at SEMO — Farmington Regional Chamber (satellite)",
+      "physical_address": "302 N. Washington St., Farmington, MO 63640",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ir-ema",
+      "organization_id": "org-ir-ema",
+      "location_name": "Iron County Emergency Management",
+      "physical_address": "650 Hammond Street, Ironton, MO 63650",
+      "county": "Iron",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-farm",
+      "organization_id": "org-vr-farm",
+      "location_name": "Missouri Vocational Rehabilitation – Farmington",
+      "physical_address": "901 Progress Drive, Suite 100, Farmington, MO 63640",
+      "county": "St. Francois",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-farm",
+      "organization_id": "org-mvc-farm",
+      "location_name": "Farmington Veteran Service Office",
+      "physical_address": "901 Progress Dr., Farmington, MO 63640",
+      "county": "St. Francois",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ir-signer",
+      "organization_id": "org-signer",
+      "location_name": "Signer Senior Center",
+      "physical_address": "113 West Orchard Street, Arcadia, MO 63621",
+      "county": "Iron",
+      "hours_of_operation": "7 AM–3 PM; lunch 11:00 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-unitec-ael",
+      "location_name": "Unitec Career Center Adult Education & Literacy",
+      "physical_address": "7163 Raider Road, Bonne Terre, MO 63628",
+      "county": "St. Francois",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-047062",
+      "organization_id": "org-sd-047062",
+      "location_name": "Arcadia Valley R-II – liaison office",
+      "physical_address": "750 Park Dr, Ironton, MO 63650",
+      "county": "Iron",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-047064",
+      "organization_id": "org-sd-047064",
+      "location_name": "Belleview R-III – liaison office",
+      "physical_address": "27431 Hwy 32, Belleview, MO 63623",
+      "county": "Iron",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-047065",
+      "organization_id": "org-sd-047065",
+      "location_name": "Iron County C-4 – liaison office",
+      "physical_address": "35 Hwy 49, Viburnum, MO 65566",
+      "county": "Iron",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-047060",
+      "organization_id": "org-sd-047060",
+      "location_name": "South Iron County R-I – liaison office",
+      "physical_address": "210 School St, Annapolis, MO 63620",
+      "county": "Iron",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-cs",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-out"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA serves Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve and Washington counties; Bollinger County Outreach Office in Marble Hill."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Community Services – LIHEAP Energy Assistance & Emergency Help (Marble Hill Outreach Office)",
+      "resource_description": "Family intake, assessment and referral; LIHEAP Energy Assistance and Energy Crisis Intervention (ECIP); privately funded energy programs (Dollar More, Dollar Help, Round-Up, Liberty Utilities); emergency food via local pantries and EFSP rent assistance when funds allow.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Community Resources",
+        "Basic Need > Food",
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "606 MO-34, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA serves Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve and Washington counties; Bollinger County Outreach Office in Marble Hill.",
+      "telephone_number": "573-238-4220 (Bollinger Outreach); energy assistance status (855) 234-2015; toll-free (800) 392-8663",
+      "email_address": null,
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "LIHEAP and ECIP; emergency energy programs; intake and referral; emergency food and rent assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income households in the EMAA service area; LIHEAP requires meeting income guidelines and responsibility for the heating bill; ECIP requires disconnection threat or low propane/wood",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Identification for everyone in the household (photo ID, Social Security card, birth certificate, etc.)",
+      "application_procedures": "Visit the local outreach office; LIHEAP applications accepted from elderly/disabled households Oct 1 and all others Nov 1 through Mar 31; with a disconnection notice visit within 3 days or fax to (573) 431-7377",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "TDD 1-800-735-2966",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/wp-json/wpgmza/v1/markers",
+      "source_urls": [
+        "https://eastmoaa.org/wp-json/wpgmza/v1/markers",
+        "https://eastmoaa.org/services/community-services/",
+        "https://eastmoaa.org/faqs/",
+        "https://eastmoaa.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-ww"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Women's Wellness Center (Family Planning & Show Me Healthy Women)",
+      "resource_description": "Confidential reproductive health care: birth control (including IUD and implant), pregnancy confirmation and preconception care, STD screening and treatment, well-woman exams and breast/cervical cancer screening; telehealth available.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau.",
+      "telephone_number": "573-334-2516 (Cape Girardeau)",
+      "email_address": "womenswellness@eastmoaa.org",
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "services_provided": "Family planning; pregnancy testing; STD screening; well-woman exams",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Low or no cost on a sliding fee scale; files Medicaid, managed care and most private plans; contraception at no cost for uninsured through The Right Time grant",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointments typically 2–3 weeks out for non-urgent concerns; telephone and video visits offered",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/services/womens-wellness/",
+      "source_urls": [
+        "https://eastmoaa.org/services/womens-wellness/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_ids": [
+        "loc-ccsomo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison"
+        ],
+        "description": "Catholic Charities Cape Girardeau office covers Bollinger, Cape Girardeau, Iron and Madison counties for housing services."
+      },
+      "organization_name": "Catholic Charities of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Homeless & Homelessness Prevention Services and HUD-Certified Housing Counseling",
+      "resource_description": "Rapid re-housing, rent and mortgage assistance, housing case management and HUD-certified housing and financial counseling (foreclosure assistance) for people who are homeless or at risk of homelessness.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "231 Main Street, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison counties. Catholic Charities Cape Girardeau office covers Bollinger, Cape Girardeau, Iron and Madison counties for housing services.",
+      "telephone_number": "(573) 335-0905",
+      "email_address": null,
+      "official_website": "https://ccsomo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Rent/mortgage assistance; rapid re-housing; case management; housing and financial counseling",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Homeless or at risk of homelessness per HUD definitions (including fleeing domestic violence); each funding source has its own requirements; assistance not guaranteed",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call the Cape Girardeau office for an initial screening",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ccsomo.org/housing-services/",
+      "source_urls": [
+        "https://ccsomo.org/housing-services/",
+        "https://ccsomo.org/our-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood: education, independence, finances and life skills support.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office.",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; life skills; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe9",
+      "organization_id": "org-spoe9",
+      "location_ids": [
+        "loc-spoe9"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Maries",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties."
+      },
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 9",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties. Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties.",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_ids": [
+        "loc-bb-foodbank-st-louis-area-foodbank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Lincoln",
+          "Montgomery",
+          "Pike",
+          "St. Charles",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington."
+      },
+      "organization_name": "St. Louis Area Foodbank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries in Iron County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington counties. Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington.",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null,
+      "official_website": "https://stlfoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://stlfoodbank.org/find-food/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://stlfoodbank.org/find-food/",
+        "https://stlfoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-east-missouri-action-agency",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_ids": [
+        "loc-bb-liheap-east-missouri-action-agency"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington."
+      },
+      "organization_name": "East Missouri Action Agency",
+      "program_name": "Energy Assistance (LIHEAP)",
+      "resource_description": "Community action agency contracted for LIHEAP energy assistance in Iron County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "403 Parkway Dr., Park Hills, MO 63601-0308",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, Ste. Genevieve, St. Francois, Washington counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington.",
+      "telephone_number": "(800) 392-8663",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP energy assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ir-emaa-office",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_ids": [
+        "loc-ir-emaa"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Iron County."
+      },
+      "organization_name": "East Missouri Action Agency",
+      "program_name": "East Missouri Action Agency – Iron County Outreach Office",
+      "resource_description": "Local community action outreach office in Ironton for community services and program applications.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [],
+      "physical_address": "321 S. Knob Street, Ironton, MO 63650",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Iron County.",
+      "telephone_number": "1-573-546-3191",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday, Thursday & Friday 8 AM–5 PM",
+      "services_provided": "Community services intake and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaction.wordpress.com/programs/community-services/community-services-locations/",
+      "source_urls": [
+        "https://eastmoaction.wordpress.com/programs/community-services/community-services-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-southeast-missouri-family-violence-council-semo",
+      "organization_id": "org-bb-southeast-missouri-family-violence-council-semo",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron",
+          "Madison",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Iron, Madison, St. Francois, Ste. Genevieve, Washington."
+      },
+      "organization_name": "Southeast Missouri Family Violence Council (SEMO)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (800) 663-9929; Shelter: (573) 358-4461; Office: (573) 358-3913.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Iron, Madison, Ste. Genevieve, St. Francois, Washington counties. MOCADSV public directory lists counties served: Iron, Madison, St. Francois, Ste. Genevieve, Washington.",
+      "telephone_number": "(800) 663-9929",
+      "email_address": null,
+      "official_website": "http://www.semofvc.net",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Oregon",
+          "Reynolds",
+          "Ripley",
+          "Shannon",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne."
+      },
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (800) 681-1419; Shelter: (573) 996-2648; Main Office: (573) 996-2648.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne counties. MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne.",
+      "telephone_number": "(800) 681-1419",
+      "email_address": null,
+      "official_website": "https://missouri.kvc.org/crisis-support-for-women-children/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "American Sign Language fluency; Spanish; Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-dcai-disabled-citizen-alliance-for-independence",
+      "organization_id": "org-bb-dcai-disabled-citizen-alliance-for-independence",
+      "location_ids": [
+        "loc-bb-cil-dcai-disabled-citizen-alliance-for-independence"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Iron",
+          "Reynolds",
+          "Washington"
+        ],
+        "description": "MOSILC directory 'Serves': Iron, Crawford, Dent, Reynolds, Washington."
+      },
+      "organization_name": "DCAI – Disabled Citizen Alliance for Independence",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "8 Missouri Ave, Viburnum, MO 65566",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Iron, Reynolds, Washington counties. MOSILC directory 'Serves': Iron, Crawford, Dent, Reynolds, Washington.",
+      "telephone_number": "(573) 244-5402",
+      "email_address": "dcitizen@misn.com",
+      "official_website": "https://www.dcai.us/web/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-big-springs-medical-association-inc--iron",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_ids": [
+        "loc-bb-hrsa-big-springs-medical-association-inc--iron-1",
+        "loc-bb-hrsa-big-springs-medical-association-inc--iron-2",
+        "loc-bb-hrsa-big-springs-medical-association-inc--iron-3",
+        "loc-bb-hrsa-big-springs-medical-association-inc--iron-4"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Site county per HRSA data (Iron). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "BIG SPRINGS MEDICAL ASSOCIATION INC.",
+      "program_name": "Health Center Sites – Iron County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 4 active permanent service delivery site(s) in Iron County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "315 W Mulberry, Pilot Knob, MO 63663; 202 Allen St, Annapolis, MO 63620; 315 W Mulberry, Pilot Knob, MO 63663; 18 Viburnum Center Rd, Viburnum, MO 65566",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Site county per HRSA data (Iron). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.mohigh.org",
+      "hours_of_operation": "Missouri Highlands Dental - Pilot Knob: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Annapolis: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Pilot Knob: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Viburnum: 42 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-iron-county-health-department",
+      "organization_id": "org-bb-iron-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-iron-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Iron County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Iron County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County local public health agency in Ironton.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "606 W. Russell, Ironton, MO 63650",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. DHSS Local Public Health Agency Directory lists this agency for Iron County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 546-7121",
+      "email_address": "Kim.Browers@lpha.mo.gov",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public health services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=4",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=4",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/iron-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-bjc-behavioral-health",
+      "organization_id": "org-bb-bjc-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-bjc-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Washington"
+        ],
+        "description": "Missouri DMH assigned service area(s) 17B, 23, and 25; counties served: Washington, Iron, St. Louis County, St. Louis City, St. Francois."
+      },
+      "organization_name": "BJC Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Iron County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1403 Olive Street, Suite 400, Saint Louis, MO 63103",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Iron, St. Francois, St. Louis County, St. Louis City, Washington counties. Missouri DMH assigned service area(s) 17B, 23, and 25; counties served: Washington, Iron, St. Louis County, St. Louis City, St. Francois.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-ironton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-ironton-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Office located in Iron County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "202 Park Drive, Ironton, MO 63650",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Office located in Iron County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lssm",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lssm-1",
+        "loc-bb-legal-lssm-2",
+        "loc-bb-legal-lssm-3",
+        "loc-bb-legal-lssm-4",
+        "loc-bb-legal-lssm-5"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Civil legal aid program whose service area includes Iron County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-0533",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsmo.org/page/1129/offices",
+      "source_urls": [
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "organization_id": "org-bb-missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "location_ids": [
+        "loc-bb-sbdc-at-semo-farmington-regional-chamber-satellite"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Location page: Serving Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington and Wayne counties."
+      },
+      "organization_name": "Missouri SBDC at SEMO — Farmington Regional Chamber (satellite)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center satellite in Farmington serving Iron County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "302 N. Washington St., Farmington, MO 63640",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Stoddard, Washington, Wayne counties. Location page: Serving Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington and Wayne counties.",
+      "telephone_number": "(573) 756-3615",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-semo-farmington-regional-chamber-satellite",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-ir-ema",
+      "location_ids": [
+        "loc-ir-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Iron County."
+      },
+      "organization_name": "Iron County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Lucas Anderson) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "650 Hammond Street, Ironton, MO 63650",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Iron County.",
+      "telephone_number": "(573) 546-4000",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=093",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=093"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-farm",
+      "location_ids": [
+        "loc-vr-farm"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron",
+          "Madison",
+          "Reynolds",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Farmington district office serving Iron, Madison, Reynolds, St. Francois, Ste. Genevieve, Washington, Wayne counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Farmington District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "901 Progress Drive, Suite 100, Farmington, MO 63640",
+      "county": "St. Francois",
+      "geographic_service_coverage_text": "Physical: St. Francois County. Coverage (regional): Iron, Madison, Reynolds, St. Francois, Ste. Genevieve, Washington, Wayne counties. Farmington district office serving Iron, Madison, Reynolds, St. Francois, Ste. Genevieve, Washington, Wayne counties.",
+      "telephone_number": "573-218-6100",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-farm",
+      "location_ids": [
+        "loc-mvc-farm"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Francois",
+          "Ste. Genevieve",
+          "Madison",
+          "Iron",
+          "Reynolds"
+        ],
+        "description": "Farmington office serving St. Francois, Ste. Genevieve, Madison, Iron, Reynolds counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Farmington Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "901 Progress Dr., Farmington, MO 63640",
+      "county": "St. Francois",
+      "geographic_service_coverage_text": "Physical: St. Francois County. Coverage (regional): St. Francois, Ste. Genevieve, Madison, Iron, Reynolds counties. Farmington office serving St. Francois, Ste. Genevieve, Madison, Iron, Reynolds counties.",
+      "telephone_number": "573-218-6130",
+      "email_address": "VSOFarmington@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Iron%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Iron%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ir-smts",
+      "organization_id": "org-smts",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Iron County (local routes; long-distance routes to St. Francois County and beyond)."
+      },
+      "organization_name": "Southeast Missouri Transportation Service (SMTS)",
+      "program_name": "SMTS Public Transportation – Iron County",
+      "resource_description": "Door-to-door local service routes in Iron County (appointments 8 AM–3 PM; reserve up to one week ahead and by noon the day before) plus long-distance routes (call 573-431-5765).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Iron County. Iron County (local routes; long-distance routes to St. Francois County and beyond).",
+      "telephone_number": "573-546-2815",
+      "email_address": null,
+      "official_website": "https://ridesmts.org/",
+      "hours_of_operation": "Office Monday–Friday 8 AM–4 PM",
+      "services_provided": "Local and long-distance public transit rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Reserve by 12:00 PM the day before",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ridesmts.org/service-iron-county/",
+      "source_urls": [
+        "https://ridesmts.org/service-iron-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ir-signer",
+      "organization_id": "org-signer",
+      "location_ids": [
+        "loc-ir-signer"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Arcadia, Ironton and Pilot Knob."
+      },
+      "organization_name": "Signer Senior Center (Aging Matters / OAKS)",
+      "program_name": "Signer Senior Center",
+      "resource_description": "Aging Matters senior center in Arcadia serving lunch and activities; home-delivered meals to Arcadia, Ironton and Pilot Knob.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "113 West Orchard Street, Arcadia, MO 63621",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Arcadia, Ironton and Pilot Knob.",
+      "telephone_number": "573-546-7289",
+      "email_address": "oaks113arcadia@hotmail.com",
+      "official_website": "https://www.agingmatters2u.com/signer",
+      "hours_of_operation": "Center 7 AM–3 PM; lunch 11:00 AM–12:30 PM",
+      "services_provided": "Congregate lunch; home-delivered meals; activities",
+      "populations_served": "Adults 60+ and spouses",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/signer",
+      "source_urls": [
+        "https://www.agingmatters2u.com/signer"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-unitec-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "DESE-funded AEL program with a Ironton class site."
+      },
+      "organization_name": "Unitec Career Center Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Ironton",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "7163 Raider Road, Bonne Terre, MO 63628",
+      "county": "St. Francois",
+      "geographic_service_coverage_text": "Physical: St. Francois County. Coverage (regional): Iron County. DESE-funded AEL program with a Ironton class site.",
+      "telephone_number": "573-431-3300",
+      "email_address": "ssnider@ncsd.k12.mo.us",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-047062",
+      "organization_id": "org-sd-047062",
+      "location_ids": [
+        "loc-sd-047062"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Arcadia Valley R-II attendance area (Iron County)."
+      },
+      "organization_name": "Arcadia Valley R-II",
+      "program_name": "Arcadia Valley R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "750 Park Dr, Ironton, MO 63650",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Arcadia Valley R-II attendance area (Iron County).",
+      "telephone_number": "(573) 546-9700 (liaison: Rebecca Orrick)",
+      "email_address": "rorrick@avr2.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-047064",
+      "organization_id": "org-sd-047064",
+      "location_ids": [
+        "loc-sd-047064"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Belleview R-III attendance area (Iron County)."
+      },
+      "organization_name": "Belleview R-III",
+      "program_name": "Belleview R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "27431 Hwy 32, Belleview, MO 63623",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Belleview R-III attendance area (Iron County).",
+      "telephone_number": "(573) 697-5702 (liaison: Jessica Hill)",
+      "email_address": "jhill@belleviewbraves.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-047065",
+      "organization_id": "org-sd-047065",
+      "location_ids": [
+        "loc-sd-047065"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "Iron County C-4 attendance area (Iron County)."
+      },
+      "organization_name": "Iron County C-4",
+      "program_name": "Iron County C-4 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "35 Hwy 49, Viburnum, MO 65566",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. Iron County C-4 attendance area (Iron County).",
+      "telephone_number": "(573) 244-5521 (liaison: Mya Houart)",
+      "email_address": "mya.houart@ironc4.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-047060",
+      "organization_id": "org-sd-047060",
+      "location_ids": [
+        "loc-sd-047060"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Iron"
+        ],
+        "description": "South Iron County R-I attendance area (Iron County)."
+      },
+      "organization_name": "South Iron County R-I",
+      "program_name": "South Iron County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "210 School St, Annapolis, MO 63620",
+      "county": "Iron",
+      "geographic_service_coverage_text": "Physical: Iron County. Coverage (county): Iron County. South Iron County R-I attendance area (Iron County).",
+      "telephone_number": "(573) 598-4241 (liaison: Shelly Gayle)",
+      "email_address": "shellygayle@sipanthers.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Arcadia Valley Food Pantry (Pilot Knob)",
+      "program_name": "Pantry details",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Only third-party directories list it (125 W. Wayne St., Pilot Knob); no primary source.",
+      "partial_contact": "(573) 546-0556",
+      "partial_url": null
+    },
+    {
+      "organization_name": "Iron County Health Department",
+      "program_name": "Own website / service details",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "reason": "ironcountyhealth.org failed (SSL error); vital records and WIC details not verified beyond DHSS listing.",
+      "partial_contact": "(573) 546-7121",
+      "partial_url": "https://health.mo.gov/local/find-your-local-public-health-agency/iron-county-health-department"
+    },
+    {
+      "organization_name": "Clothing / youth programs (Iron County)",
+      "program_name": "Clothing closet; youth programs",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "reason": "No primary-source clothing or youth program verified this pass.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

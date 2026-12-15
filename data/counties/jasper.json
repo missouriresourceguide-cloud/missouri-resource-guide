@@ -1,0 +1,3911 @@
+{
+  "metadata": {
+    "county": "Jasper",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 42,
+    "total_programs": 48,
+    "total_service_locations": 45,
+    "programs_physically_in_county": 35,
+    "programs_regional_or_out_of_county": 13,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 33,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "In-Home Care & Caregiver Support"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "8/8",
+      "Family & Community": "5/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "2/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Financial",
+      "Education",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "escswa.org (included)",
+        "aaaregionx.org (included)",
+        "jaspercountymo.gov health (included)",
+        "joplinmo.gov vital records (included)",
+        "accessfamilycare.org (included)",
+        "crosslinesjoplin.org (included)",
+        "soulsharborjoplin.org (included)",
+        "salvationarmyusa.org Joplin (included)",
+        "wateredgardens.org (NMC)",
+        "bgcswmo.org (fetch failed)"
+      ]
+    },
+    "notes": "Phase 4 batch 8 hand-verified file for Jasper County (Joplin, Carthage, Webb City, Carl Junction). Lafayette House address intentionally omitted. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 8"
+  },
+  "organizations": [
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Joplin District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(417) 629-3067",
+      "email_address": null
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null
+    },
+    {
+      "id": "org-ccsomo",
+      "organization_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "official_website": "https://ccsomo.org/",
+      "telephone_number": "(417) 624-3790",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe7",
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org"
+    },
+    {
+      "id": "org-lafayette",
+      "organization_name": "Lafayette House (Family Self Help Center, Inc.)",
+      "official_website": "https://www.lafayettehouse.org/",
+      "telephone_number": "(417) 782-1772",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-escswa-dba-jasper-cty-public-housing-agency",
+      "organization_name": "ESCSWA dba Jasper Cty Public Housing Agency",
+      "official_website": null,
+      "telephone_number": "(417) 627-2022",
+      "email_address": "sbingham@escswa.org"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-joplin-mo",
+      "organization_name": "Housing Authority of the City of Joplin, MO",
+      "official_website": null,
+      "telephone_number": "(417) 624-4514",
+      "email_address": "joplinpha@joplin.com"
+    },
+    {
+      "id": "org-bb-webb-city-housing-authority",
+      "organization_name": "Webb City Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 673-2288",
+      "email_address": "wcmoha@joplin.com"
+    },
+    {
+      "id": "org-bb-economic-security-corporation-of-southwest-area",
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "official_website": null,
+      "telephone_number": "(417) 781-0352",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-tilc-the-independent-living-center-inc",
+      "organization_name": "TILC – The Independent Living Center, Inc",
+      "official_website": "https://www.ilcenter.org",
+      "telephone_number": "(417) 659-8086",
+      "email_address": "jflowers@ilcenter.org"
+    },
+    {
+      "id": "org-bb-jasper-county-health-department",
+      "organization_name": "Jasper County Health Department",
+      "official_website": "https://www.jaspercountymo.gov/health-department",
+      "telephone_number": "(417) 358-3111",
+      "email_address": "Debbie.Darby@lpha.mo.gov"
+    },
+    {
+      "id": "org-joplin-hd",
+      "organization_name": "Joplin Health Department",
+      "official_website": "https://www.joplinmo.gov/resident-services/health-department",
+      "telephone_number": "(417) 623-6122",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozark-tri-county-health-care-consortium",
+      "organization_name": "OZARK TRI-COUNTY HEALTH CARE CONSORTIUM",
+      "official_website": "https://www.accessfamilycare.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-afc",
+      "organization_name": "ACCESS Family Care – Joplin Medical & Dental Clinics and Pharmacy",
+      "official_website": "https://www.accessfamilycare.org/",
+      "telephone_number": "(417) 782.6200",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozark-center",
+      "organization_name": "Ozark Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-joplin",
+      "organization_name": "Missouri Job Center – Joplin",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(417) 629-3000",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "telephone_number": "(417) 625-3128",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-region-x-aaa",
+      "organization_name": "Region X AAA",
+      "official_website": "https://www.aaaregionx.org",
+      "telephone_number": "(417) 781-7562",
+      "email_address": "aaax@aaaregionx.org"
+    },
+    {
+      "id": "org-aaa10-sc",
+      "organization_name": "Area Agency on Aging Region X – Senior Centers",
+      "official_website": "https://aaaregionx.org/",
+      "telephone_number": "417-781-7562",
+      "email_address": null
+    },
+    {
+      "id": "org-ja-ema",
+      "organization_name": "Jasper County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 624-0820",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-joplin",
+      "organization_name": "Missouri Veterans Commission – Joplin Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "417-629-3538",
+      "email_address": "VSOJoplin@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "417-887-9272",
+      "email_address": null
+    },
+    {
+      "id": "org-salv-joplin",
+      "organization_name": "The Salvation Army – Joplin Corps",
+      "official_website": "https://www.salvationarmyusa.org/mo/joplin/east-8th-street-corps/",
+      "telephone_number": "(417) 624-4528",
+      "email_address": null
+    },
+    {
+      "id": "org-crosslines",
+      "organization_name": "Crosslines Ministries of the Joplin Area",
+      "official_website": "https://www.crosslinesjoplin.org/",
+      "telephone_number": "(417) 782-8384",
+      "email_address": null
+    },
+    {
+      "id": "org-souls",
+      "organization_name": "Souls Harbor of Joplin",
+      "official_website": "https://soulsharborjoplin.org/",
+      "telephone_number": "417-623-7927",
+      "email_address": null
+    },
+    {
+      "id": "org-carthage-crisis",
+      "organization_name": "Carthage Crisis Center",
+      "official_website": "https://www.carthagecrisiscenter.org/",
+      "telephone_number": "417.358.3533",
+      "email_address": null
+    },
+    {
+      "id": "org-closet",
+      "organization_name": "Community Closet of Joplin",
+      "official_website": "https://www.communityclosetjoplin.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-joplin-lib",
+      "organization_name": "Joplin Public Library",
+      "official_website": "https://www.joplinpubliclibrary.org/",
+      "telephone_number": "417-623-7953",
+      "email_address": null
+    },
+    {
+      "id": "org-joplin-y",
+      "organization_name": "Joplin Family YMCA",
+      "official_website": "https://www.joplinfamilyy.org/",
+      "telephone_number": "417-781-9622",
+      "email_address": null
+    },
+    {
+      "id": "org-carthage-ael",
+      "organization_name": "Carthage Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "(417) 359-7095",
+      "email_address": "schaefferb@carthagetigers.org"
+    },
+    {
+      "id": "org-joplin-ael",
+      "organization_name": "Joplin AEL Learning Center",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "417-625-5263",
+      "email_address": "kelseylittle@joplinschools.org"
+    },
+    {
+      "id": "org-sd-049135",
+      "organization_name": "Avilla R-XIII",
+      "official_website": null,
+      "telephone_number": "(417) 246-5330",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-049132",
+      "organization_name": "Carl Junction R-I",
+      "official_website": null,
+      "telephone_number": "(417) 649-7026",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-049142",
+      "organization_name": "Carthage R-IX",
+      "official_website": null,
+      "telephone_number": "(417) 758-0899",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-049137",
+      "organization_name": "Jasper County R-V",
+      "official_website": null,
+      "telephone_number": "(417) 394-2511",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-049148",
+      "organization_name": "Joplin Schools",
+      "official_website": null,
+      "telephone_number": "(417) 625-5200",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-049140",
+      "organization_name": "Sarcoxie R-II",
+      "official_website": null,
+      "telephone_number": "(417) 548-2153",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-049144",
+      "organization_name": "Webb City R-VII",
+      "official_website": null,
+      "telephone_number": "(417) 673-3402",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Joplin District Office",
+      "physical_address": "801 East 15th Street, Suite B, Joplin, MO 64804-0922",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Developmental Disabilities – Joplin Satellite Office",
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "physical_address": "2650 E. 32nd St, Suite 200, Joplin, MO 64804",
+      "county": "Newton",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe7",
+      "organization_id": "org-spoe7",
+      "location_name": "First Steps Region 7 SPOE",
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo215",
+      "organization_id": "org-bb-escswa-dba-jasper-cty-public-housing-agency",
+      "location_name": "ESCSWA dba Jasper Cty Public Housing Agency",
+      "physical_address": "302 S. Joplin Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo188",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-joplin-mo",
+      "location_name": "Housing Authority of the City of Joplin, MO",
+      "physical_address": "1834 W 24TH Street, Joplin, MO 64804",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo061",
+      "organization_id": "org-bb-webb-city-housing-authority",
+      "location_name": "Webb City Housing Authority",
+      "physical_address": "415 N WASHINGTON Dr, Webb City, MO 64870",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-esc",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_name": "ESC Central Office",
+      "physical_address": "302 S. Joplin Ave, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-esc-hs",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_name": "Carthage Head Start Early Childhood Center",
+      "physical_address": "1810 Baker Boulevard, Carthage, MO 64836",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-tilc-the-independent-living-center-inc",
+      "organization_id": "org-bb-tilc-the-independent-living-center-inc",
+      "location_name": "TILC – The Independent Living Center, Inc",
+      "physical_address": "2639 E 34th St, Joplin, MO 64804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-jasper-county-health-department",
+      "organization_id": "org-bb-jasper-county-health-department",
+      "location_name": "Jasper County Health Department",
+      "physical_address": "105 Lincoln, Carthage, MO 64836",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-joplin-vital",
+      "organization_id": "org-joplin-hd",
+      "location_name": "Joplin Health Department",
+      "physical_address": "321 E 4th Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": "8 AM–4:30 PM Monday–Friday",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-ozark-tri-county-health-care-consortium--jasper-1",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_name": "ACCESS Family Care Carthage Clinic",
+      "physical_address": "1335 E Fairview Ave, Carthage, MO 64836",
+      "county": "Jasper",
+      "hours_of_operation": "52 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-ozark-tri-county-health-care-consortium--jasper-2",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_name": "Access Family Care Joplin",
+      "physical_address": "530 S Maiden Ln, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": "53.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-afc",
+      "organization_id": "org-afc",
+      "location_name": "ACCESS Family Care – Joplin",
+      "physical_address": "530 S. Maiden Lane, Joplin, Missouri 64801",
+      "county": "Jasper",
+      "hours_of_operation": "Monday–Thursday 7 AM–6 PM; Friday 7 AM–5 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-ozark-center",
+      "organization_id": "org-bb-ozark-center",
+      "location_name": "Ozark Center – primary address",
+      "physical_address": "1105 East 32nd Street, Suite 1, P.O. Box 2526, Joplin, MO 64804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-joplin-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Joplin Resource Center",
+      "physical_address": "601 Commercial, Joplin, MO 64802",
+      "county": "Jasper",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-joplin",
+      "organization_id": "org-bb-missouri-job-center-joplin",
+      "location_name": "Missouri Job Center – Joplin",
+      "physical_address": "730 S. Wall Ave., Joplin, MO 64801-4542",
+      "county": "Jasper",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-missouri-southern-state-university-mssu",
+      "organization_id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "location_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "physical_address": "3950 Newman Road, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-aaa10-carthage",
+      "organization_id": "org-aaa10-sc",
+      "location_name": "Carthage Senior Center",
+      "physical_address": "404 E. 3rd St., Carthage, MO 64836",
+      "county": "Jasper",
+      "hours_of_operation": "Lunch Monday–Friday 11:30 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-aaa10-cj",
+      "organization_id": "org-aaa10-sc",
+      "location_name": "The Center in Carl Junction",
+      "physical_address": "303 N. Main St., Carl Junction, MO 64834",
+      "county": "Jasper",
+      "hours_of_operation": "Lunch Monday–Friday 11:30 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-aaa10-joplin",
+      "organization_id": "org-aaa10-sc",
+      "location_name": "Joplin Senior Center",
+      "physical_address": "2616 S. Picher Ave., Joplin, MO 64804",
+      "county": "Jasper",
+      "hours_of_operation": "Lunch Monday–Friday 11:30 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-ema",
+      "organization_id": "org-ja-ema",
+      "location_name": "Jasper County Emergency Management",
+      "physical_address": "303 East 3rd Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-joplin",
+      "organization_id": "org-mvc-joplin",
+      "location_name": "Joplin Veteran Service Office",
+      "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-salv",
+      "organization_id": "org-salv-joplin",
+      "location_name": "The Salvation Army – Joplin Corps",
+      "physical_address": "320 East 8th Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-crosslines",
+      "organization_id": "org-crosslines",
+      "location_name": "Crosslines Ministries",
+      "physical_address": "320 S School Ave., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": "Tuesday & Thursday 10 AM–2 PM; Wednesdays 10 AM–1:30 PM and 1st Monday 4–6:30 PM (USDA only)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-souls",
+      "organization_id": "org-souls",
+      "location_name": "Souls Harbor",
+      "physical_address": "817 South Main Street, Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ja-library",
+      "organization_id": "org-joplin-lib",
+      "location_name": "Joplin Public Library",
+      "physical_address": "1901 East 20th Street, Joplin, MO 64804",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael-carthage",
+      "organization_id": "org-carthage-ael",
+      "location_name": "Carthage Adult Education & Literacy",
+      "physical_address": "609 S. River Street, Carthage, MO 64836",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael-joplin",
+      "organization_id": "org-joplin-ael",
+      "location_name": "Joplin AEL Learning Center",
+      "physical_address": "123 S. Main Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049135",
+      "organization_id": "org-sd-049135",
+      "location_name": "Avilla R-XIII – liaison office",
+      "physical_address": "400 Sarcoxie St, Avilla, MO 64833",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049132",
+      "organization_id": "org-sd-049132",
+      "location_name": "Carl Junction R-I – liaison office",
+      "physical_address": "206 S Roney, Carl Junction, MO 64834",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049142",
+      "organization_id": "org-sd-049142",
+      "location_name": "Carthage R-IX – liaison office",
+      "physical_address": "709 W Centennial Ave., Carthage, MO 64836",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049137",
+      "organization_id": "org-sd-049137",
+      "location_name": "Jasper County R-V – liaison office",
+      "physical_address": "201 W Mercer, Jasper, MO 64755",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049148",
+      "organization_id": "org-sd-049148",
+      "location_name": "Joplin Schools – liaison office",
+      "physical_address": "825 S Pearl St, Joplin, MO 64804",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049140",
+      "organization_id": "org-sd-049140",
+      "location_name": "Sarcoxie R-II – liaison office",
+      "physical_address": "101 S 17th St, Sarcoxie, MO 64862",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-049144",
+      "organization_id": "org-sd-049144",
+      "location_name": "Webb City R-VII – liaison office",
+      "physical_address": "411 N Madison, Webb City, MO 64870",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Joplin district office serves Barry, Barton, Jasper, Lawrence, McDonald and Newton counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Joplin District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Employment-focused rehabilitation services helping people with disabilities prepare for, find and keep jobs.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "801 East 15th Street, Suite B, Joplin, MO 64804-0922",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Barry, Jasper, Lawrence, McDonald, Newton counties. Joplin district office serves Barry, Barton, Jasper, Lawrence, McDonald and Newton counties.",
+      "telephone_number": "(417) 629-3067; toll-free 1-877-222-8964; Relay 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation; job preparation and placement for people with disabilities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Cedar",
+          "Dade",
+          "Henry",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Joplin Satellite Office covers Barton and 10 other counties."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "program_name": "Division of Developmental Disabilities – Intake & Eligibility (Joplin Satellite Office)",
+      "resource_description": "State regional office for developmental disability services eligibility and service authorization for Barton County residents.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Barry, Cedar, Dade, Henry, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Joplin Satellite Office covers Barton and 10 other counties.",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "hours_of_operation": null,
+      "services_provided": "DD eligibility determination; service authorization",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_ids": [
+        "loc-ccsomo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Joplin office covers Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald and Newton counties."
+      },
+      "organization_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "program_name": "Housing Services: Homelessness Prevention, Rent/Mortgage Assistance & Housing Counseling",
+      "resource_description": "Homeless and homelessness prevention services (including rapid re-housing), rent and mortgage assistance, housing case management, and financial and HUD-certified housing counseling. Assistance cannot be guaranteed due to varying funding eligibility.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "2650 E. 32nd St, Suite 200, Joplin, MO 64804",
+      "county": "Newton",
+      "geographic_service_coverage_text": "Physical: Newton County. Coverage (regional): Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald, Newton counties. Joplin office covers Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald and Newton counties.",
+      "telephone_number": "(417) 624-3790",
+      "email_address": null,
+      "official_website": "https://ccsomo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Homelessness prevention; rapid re-housing; rent and mortgage assistance; housing case management; HUD-certified housing counseling",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Individuals and households experiencing homelessness or at risk of homelessness (HUD definitions); eligibility varies by funding source",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call the nearest office (Joplin) to begin eligibility determination",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ccsomo.org/housing-services/",
+      "source_urls": [
+        "https://ccsomo.org/housing-services/",
+        "https://ccsomo.org/our-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barton County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barton County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe7",
+      "organization_id": "org-spoe7",
+      "location_ids": [
+        "loc-spoe7"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bates",
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties."
+      },
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "program_name": "Missouri First Steps Early Intervention – Region 7",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties.",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lafayette",
+      "organization_id": "org-lafayette",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "DPS victim services directory lists Barton among the counties served."
+      },
+      "organization_name": "Lafayette House (Family Self Help Center, Inc.)",
+      "program_name": "Lafayette House – Shelter, Domestic Violence & Substance Use Services",
+      "resource_description": "Emergency shelter available 24 hours a day and services for survivors of domestic violence and sexual assault and people with substance use disorders: crisis intervention, court/legal, hospital/medical and law-enforcement advocacy, licensed childcare, motel placement, pet protection, primary prevention, professional therapy for children, women and male survivors, Safe at Home application assistance, support groups for women and children, and a thrift shop.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Substance Use Support",
+        "Family & Community > Child Care",
+        "Basic Need > Clothing"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Barry, Dade, Jasper, Lawrence, McDonald, Newton counties. DPS victim services directory lists Barton among the counties served.",
+      "telephone_number": "24/7 hotline (800) 416-1772; shelter (417) 782-1772; Neosho (417) 451-6106",
+      "email_address": null,
+      "official_website": "https://www.lafayettehouse.org/",
+      "hours_of_operation": "Available 24/7/365",
+      "services_provided": "Emergency shelter; crisis intervention; advocacy; therapy; support groups; substance use disorder services; licensed childcare; pet protection; Safe at Home assistance; thrift shop",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barton.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barton.php",
+        "https://www.lafayettehouse.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries in Jasper County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo215",
+      "organization_id": "org-bb-escswa-dba-jasper-cty-public-housing-agency",
+      "location_ids": [
+        "loc-bb-pha-mo215"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "HUD lists the PHA's physical address in Jasper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "ESCSWA dba Jasper Cty Public Housing Agency",
+      "program_name": "Public Housing (Joplin)",
+      "resource_description": "Housing authority (HUD PHA MO215) in Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "302 S. Joplin Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. HUD lists the PHA's physical address in Jasper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 627-2022",
+      "email_address": "sbingham@escswa.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo188",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-joplin-mo",
+      "location_ids": [
+        "loc-bb-pha-mo188"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "HUD lists the PHA's physical address in Jasper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Joplin, MO",
+      "program_name": "Public Housing (Joplin, MO188)",
+      "resource_description": "Housing authority (HUD PHA MO188) in Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "1834 W 24TH Street, Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. HUD lists the PHA's physical address in Jasper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 624-4514",
+      "email_address": "joplinpha@joplin.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo061",
+      "organization_id": "org-bb-webb-city-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo061"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "HUD lists the PHA's physical address in Jasper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Webb City Housing Authority",
+      "program_name": "Public Housing (Webb City)",
+      "resource_description": "Housing authority (HUD PHA MO061) in Webb City.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "415 N WASHINGTON Dr, Webb City, MO 64870",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. HUD lists the PHA's physical address in Jasper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 673-2288",
+      "email_address": "wcmoha@joplin.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-economic-security-corporation-of-southwest-area",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Barton, Jasper, Newton, McDonald."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Utility Assistance (Energy Assistance & ECIP)",
+      "resource_description": "Economic Security Corporation helps Southwest Missouri families with Energy Assistance (October 1–May 31) and the Energy Crisis Intervention Program; one application covers both.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Jasper, McDonald, Newton counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Barton, Jasper, Newton, McDonald.",
+      "telephone_number": "(417) 781-0352",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Energy Assistance; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap",
+        "https://www.escswa.org/utility-assistance/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-esc-homeless",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [
+        "loc-ja-esc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Jasper",
+          "Newton"
+        ],
+        "description": "Lead agency for Jasper and Newton counties."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Homeless Services – Housing Connect (Coordinated Entry)",
+      "resource_description": "Lead agency for the Coordinated Entry system (Housing Connect): housing assessment, referral, placement and financial assistance for people experiencing or at risk of homelessness; after hours call 211.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "302 S. Joplin Ave, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Jasper, Newton counties. Lead agency for Jasper and Newton counties.",
+      "telephone_number": "417.781.0352",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Coordinated entry; housing assessment; financial assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/homeless-services/",
+      "source_urls": [
+        "https://www.escswa.org/homeless-services/",
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-esc-jcpha",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [
+        "loc-ja-esc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Barton, Jasper, McDonald and Newton counties."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Jasper County Public Housing Agency – Housing Vouchers",
+      "resource_description": "ESC (dba Jasper County Public Housing Agency) operates Housing Choice Voucher (Section 8), Mainstream, VASH and Continuum of Care voucher programs for low-income families, seniors and people with disabilities.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "302 S. Joplin Ave, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. Barton, Jasper, McDonald and Newton counties.",
+      "telephone_number": "(417) 627-2067",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Rental assistance vouchers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/housingassistance/",
+      "source_urls": [
+        "https://www.escswa.org/housingassistance/",
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-esc-hs",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [
+        "loc-ja-esc-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "McDonald",
+          "Newton",
+          "Jasper",
+          "Barton"
+        ],
+        "description": "11 centers in McDonald, Newton, Jasper and Barton counties (including Carthage, Joplin, Carl Junction, Webb City)."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Head Start / Early Head Start",
+      "resource_description": "Free, income-qualified preschool for children 3–5 plus Early Head Start.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1810 Baker Boulevard, Carthage, MO 64836",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): McDonald, Newton, Jasper, Barton counties. 11 centers in McDonald, Newton, Jasper and Barton counties (including Carthage, Joplin, Carl Junction, Webb City).",
+      "telephone_number": "(417) 359-8870",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool; Early Head Start",
+      "populations_served": null,
+      "age_requirements": "Ages 3–5 (Head Start); infants/toddlers (Early Head Start)",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/hs_ehs/",
+      "source_urls": [
+        "https://www.escswa.org/hs_ehs/",
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-tilc-the-independent-living-center-inc",
+      "organization_id": "org-bb-tilc-the-independent-living-center-inc",
+      "location_ids": [
+        "loc-bb-cil-tilc-the-independent-living-center-inc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Dade",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "MOSILC directory 'Serves': Barry, Barton, Dade, Jasper, McDonald, and Newton."
+      },
+      "organization_name": "TILC – The Independent Living Center, Inc",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "2639 E 34th St, Joplin, MO 64804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Dade, Jasper, McDonald, Newton counties. MOSILC directory 'Serves': Barry, Barton, Dade, Jasper, McDonald, and Newton.",
+      "telephone_number": "(417) 659-8086",
+      "email_address": "jflowers@ilcenter.org",
+      "official_website": "https://www.ilcenter.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/pg/2/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/pg/2/",
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-jasper-county-health-department",
+      "organization_id": "org-bb-jasper-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-jasper-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Jasper County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Jasper County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County health department in Carthage: free immunizations for residents outside Joplin city limits, pregnancy tests/temporary Medicaid, lead screening, communicable disease follow-up and environmental services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "105 Lincoln, Carthage, MO 64836",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. DHSS Local Public Health Agency Directory lists this agency for Jasper County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 358-3111",
+      "email_address": "Debbie.Darby@lpha.mo.gov",
+      "official_website": "https://www.jaspercountymo.gov/health-department",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; pregnancy tests/temporary Medicaid; lead screening; environmental services; vital records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=4",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=4",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/jasper-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.jaspercountymo.gov/health-department",
+        "https://www.jaspercountymo.gov/medical-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-vital",
+      "organization_id": "org-bb-jasper-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-jasper-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Jasper County (Carthage office)."
+      },
+      "organization_name": "Jasper County Health Department",
+      "program_name": "Birth & Death Certificates (Jasper County Health Department)",
+      "resource_description": "Missouri birth (after 1920) and death (after 1980) certificates; fee-based service.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "105 Lincoln, Carthage, MO 64836",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Jasper County (Carthage office).",
+      "telephone_number": "417-358-3111",
+      "email_address": null,
+      "official_website": "https://www.jaspercountymo.gov/health-department",
+      "hours_of_operation": "8:30 AM–4:30 PM Monday–Friday (closed Friday noon–1 PM)",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.jaspercountymo.gov/medical-services",
+      "source_urls": [
+        "https://www.jaspercountymo.gov/medical-services",
+        "https://www.jaspercountymo.gov/health-department"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-joplin-vital",
+      "organization_id": "org-joplin-hd",
+      "location_ids": [
+        "loc-ja-joplin-vital"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "City of Joplin office."
+      },
+      "organization_name": "Joplin Health Department",
+      "program_name": "Birth & Death Certificates (Joplin Health Department)",
+      "resource_description": "Copies of birth certificates (Missouri births after 1920) and death certificates (Missouri deaths after 1980), in person or by notarized mail application.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "321 E 4th Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. City of Joplin office.",
+      "telephone_number": "(417) 623-6122",
+      "email_address": null,
+      "official_website": "https://www.joplinmo.gov/resident-services/health-department",
+      "hours_of_operation": "8 AM–4:30 PM Monday–Friday (excluding holidays)",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.joplinmo.gov/resident-services/health-department/birth-death-certificates-vital-records",
+      "source_urls": [
+        "https://www.joplinmo.gov/resident-services/health-department/birth-death-certificates-vital-records"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-ozark-tri-county-health-care-consortium--jasper",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_ids": [
+        "loc-bb-hrsa-ozark-tri-county-health-care-consortium--jasper-1",
+        "loc-bb-hrsa-ozark-tri-county-health-care-consortium--jasper-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Site county per HRSA data (Jasper). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "OZARK TRI-COUNTY HEALTH CARE CONSORTIUM",
+      "program_name": "Health Center Sites – Jasper County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Jasper County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1335 E Fairview Ave, Carthage, MO 64836; 530 S Maiden Ln, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Site county per HRSA data (Jasper). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.accessfamilycare.org",
+      "hours_of_operation": "ACCESS Family Care Carthage Clinic: 52 hours per week (HRSA-reported); Access Family Care Joplin: 53.5 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-afc",
+      "organization_id": "org-afc",
+      "location_ids": [
+        "loc-ja-afc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Dental/Vision"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin and southwest Missouri."
+      },
+      "organization_name": "ACCESS Family Care – Joplin Medical & Dental Clinics and Pharmacy",
+      "program_name": "ACCESS Family Care – Joplin",
+      "resource_description": "Community health center with medical, dental, pharmacy and behavioral health care; accepts all Missouri Medicaid plans; walk-in medical clinic Monday–Thursday 10 AM–6 PM.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Dental/Vision",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "530 S. Maiden Lane, Joplin, Missouri 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin and southwest Missouri.",
+      "telephone_number": "(417) 782.6200",
+      "email_address": null,
+      "official_website": "https://www.accessfamilycare.org/",
+      "hours_of_operation": "Monday–Thursday 7 AM–6 PM; Friday 7 AM–5 PM",
+      "services_provided": "Primary medical care; dental care; pharmacy; walk-in clinic",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.accessfamilycare.org/locations/",
+      "source_urls": [
+        "https://www.accessfamilycare.org/locations/",
+        "https://www.accessfamilycare.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-ozark-center",
+      "organization_id": "org-bb-ozark-center",
+      "location_ids": [
+        "loc-bb-ccbhc-ozark-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Missouri DMH assigned service area(s) 9; counties served: Barton, Jasper, Newton, McDonald."
+      },
+      "organization_name": "Ozark Center",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Jasper County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1105 East 32nd Street, Suite 1, P.O. Box 2526, Joplin, MO 64804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Jasper, McDonald, Newton counties. Missouri DMH assigned service area(s) 9; counties served: Barton, Jasper, Newton, McDonald.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-joplin-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-joplin-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Office located in Jasper County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial, Joplin, MO 64802",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Office located in Jasper County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-joplin",
+      "organization_id": "org-bb-missouri-job-center-joplin",
+      "location_ids": [
+        "loc-bb-jobcenter-joplin"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Job center located in Jasper County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Joplin",
+      "program_name": "Missouri Job Center (Comprehensive)",
+      "resource_description": "Missouri Job Center (Comprehensive location) of the Missouri Office of Workforce Development network. Statewide line (888) 728-JOBS (5627) rings at the nearest job center.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [],
+      "physical_address": "730 S. Wall Ave., Joplin, MO 64801-4542",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Job center located in Jasper County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(417) 629-3000",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Civil legal aid program whose service area includes Jasper County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-missouri-southern-state-university-mssu",
+      "organization_id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "location_ids": [
+        "loc-bb-sbdc-at-missouri-southern-state-university-mssu"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Vernon"
+        ],
+        "description": "Location page: Serving Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, and Vernon counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center at Missouri Southern State University, Joplin.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3950 Newman Road, Joplin, MO 64801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, Vernon counties. Location page: Serving Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, and Vernon counties.",
+      "telephone_number": "(417) 625-3128",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-10",
+      "organization_id": "org-bb-region-x-aaa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "ma4 lists AAA Region 10 counties served: Barton, Jasper, Newton, McDonald."
+      },
+      "organization_name": "Region X AAA",
+      "program_name": "Area Agency on Aging Services",
+      "resource_description": "Missouri Area Agency on Aging, Region 10. AAAs are the local experts on programs for older adults and caregivers in their service area; each AAA may offer services differently (DHSS).",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Jasper, McDonald, Newton counties. ma4 lists AAA Region 10 counties served: Barton, Jasper, Newton, McDonald.",
+      "telephone_number": "(417) 781-7562",
+      "email_address": "aaax@aaaregionx.org",
+      "official_website": "https://www.aaaregionx.org",
+      "hours_of_operation": null,
+      "services_provided": "Services AAAs provide (DHSS list; offerings vary by AAA): Information & Assistance; Nutrition; Transportation; Exercise & Health Programs; Legal Assistance; Caregiver Services; In-Home Services; Home Modifications. Missouri Senior Resource Line 1-800-235-5503 connects callers to their local AAA by ZIP code.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-centers",
+      "organization_id": "org-aaa10-sc",
+      "location_ids": [
+        "loc-aaa10-carthage",
+        "loc-aaa10-cj",
+        "loc-aaa10-joplin"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Carthage, Carl Junction and Joplin."
+      },
+      "organization_name": "Area Agency on Aging Region X – Senior Centers",
+      "program_name": "Region X Senior Centers (Jasper County)",
+      "resource_description": "Senior centers serving weekday lunch (requested $4.50 donation for 60+, $9.00 for guests under 60), nutrition education, wellness programs, recreation and exercise.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "404 E. 3rd St., Carthage, MO 64836; 303 N. Main St., Carl Junction, MO 64834; 2616 S. Picher Ave., Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Carthage, Carl Junction and Joplin.",
+      "telephone_number": "417-781-9353",
+      "email_address": null,
+      "official_website": "https://aaaregionx.org/",
+      "hours_of_operation": "Lunch Monday–Friday 11:30 AM–12:30 PM",
+      "services_provided": "Congregate meals; wellness and recreation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Requested $4.50 donation (60+); $9.00 guests under 60",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://aaaregionx.org/senior-centers",
+      "source_urls": [
+        "https://aaaregionx.org/senior-centers",
+        "https://aaaregionx.org/services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-ja-ema",
+      "location_ids": [
+        "loc-ja-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Jasper County."
+      },
+      "organization_name": "Jasper County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (David Holden) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "303 East 3rd Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Jasper County.",
+      "telephone_number": "(417) 624-0820",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=097",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=097"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-joplin",
+      "location_ids": [
+        "loc-mvc-joplin"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "McDonald",
+          "Newton",
+          "Jasper",
+          "Barton"
+        ],
+        "description": "Joplin office serving McDonald, Newton, Jasper, Barton counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Joplin Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): McDonald, Newton, Jasper, Barton counties. Joplin office serving McDonald, Newton, Jasper, Barton counties.",
+      "telephone_number": "417-629-3538",
+      "email_address": "VSOJoplin@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Jasper%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Jasper%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Jasper County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Jasper County",
+      "resource_description": "Nonprofit public transportation open to the general public; scheduled routes and in-town/county fares.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Jasper County. Jasper County.",
+      "telephone_number": "417-887-9272",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Scheduled general-public bus rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "In-town $2.00; county $3.00; adjacent county $4.00",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/jasper",
+      "source_urls": [
+        "https://www.oatstransit.org/jasper"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-salv",
+      "organization_id": "org-salv-joplin",
+      "location_ids": [
+        "loc-ja-salv"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin area."
+      },
+      "organization_name": "The Salvation Army – Joplin Corps",
+      "program_name": "Salvation Army Emergency Rent & Utility Assistance",
+      "resource_description": "Emergency rent and utility assistance to help struggling families stay in their homes.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "320 East 8th Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin area.",
+      "telephone_number": "(417) 624-4528",
+      "email_address": null,
+      "official_website": "https://www.salvationarmyusa.org/mo/joplin/east-8th-street-corps/",
+      "hours_of_operation": null,
+      "services_provided": "Emergency rent and utility assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.salvationarmyusa.org/mo/joplin/east-8th-street-corps/utility-rent-assistance/",
+      "source_urls": [
+        "https://www.salvationarmyusa.org/mo/joplin/east-8th-street-corps/utility-rent-assistance/",
+        "https://www.salvationarmyusa.org/mo/joplin/east-8th-street-corps/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-crosslines-food",
+      "organization_id": "org-crosslines",
+      "location_ids": [
+        "loc-crosslines"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin, Carl Junction and Webb City areas (USDA commodities for western Jasper County)."
+      },
+      "organization_name": "Crosslines Ministries of the Joplin Area",
+      "program_name": "Crosslines Emergency Food Pantry & USDA Commodities",
+      "resource_description": "Emergency food pantry and the only USDA Foods distributor in western Jasper County; free for qualifying low-income clients.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "320 S School Ave., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin, Carl Junction and Webb City areas (USDA commodities for western Jasper County).",
+      "telephone_number": "(417) 782-8384",
+      "email_address": null,
+      "official_website": "https://www.crosslinesjoplin.org/",
+      "hours_of_operation": "Tuesday & Thursday 10 AM–2 PM; USDA/TEFAP Wednesdays 10 AM–1:30 PM and 1st Monday 4–6:30 PM",
+      "services_provided": "Emergency food pantry; USDA commodities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.crosslinesjoplin.org/services-4",
+      "source_urls": [
+        "https://www.crosslinesjoplin.org/services-4",
+        "https://www.crosslinesjoplin.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-crosslines-cloth",
+      "organization_id": "org-crosslines",
+      "location_ids": [
+        "loc-crosslines"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Clothing"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin, Carl Junction and Webb City areas."
+      },
+      "organization_name": "Crosslines Ministries of the Joplin Area",
+      "program_name": "Crosslines Clothing & Houseware Area",
+      "resource_description": "Free clothing for household members and houseware items, open on non-USDA food days.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Clothing",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "320 S School Ave., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin, Carl Junction and Webb City areas.",
+      "telephone_number": "(417) 782-8384",
+      "email_address": null,
+      "official_website": "https://www.crosslinesjoplin.org/",
+      "hours_of_operation": "Tuesday & Thursday 10 AM–2 PM; Wednesdays 10 AM–1:30 PM and 1st Monday 4–6:30 PM (USDA only)",
+      "services_provided": "Clothing; housewares",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.crosslinesjoplin.org/services-4",
+      "source_urls": [
+        "https://www.crosslinesjoplin.org/services-4"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-souls-housing",
+      "organization_id": "org-souls",
+      "location_ids": [
+        "loc-souls"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin area."
+      },
+      "organization_name": "Souls Harbor of Joplin",
+      "program_name": "Souls Harbor Emergency & Transitional Housing",
+      "resource_description": "Christ-centered human services and transitional housing facility in downtown Joplin with limited emergency shelter beds, daily meals and a food pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "817 South Main Street, Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin area.",
+      "telephone_number": "417-623-7927",
+      "email_address": null,
+      "official_website": "https://soulsharborjoplin.org/",
+      "hours_of_operation": null,
+      "services_provided": "Emergency shelter beds; transitional housing; daily meals; food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://soulsharborjoplin.org/",
+      "source_urls": [
+        "https://soulsharborjoplin.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-souls-free",
+      "organization_id": "org-souls",
+      "location_ids": [
+        "loc-souls"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Clothing"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin community."
+      },
+      "organization_name": "Souls Harbor of Joplin",
+      "program_name": "Souls Harbor Free Store",
+      "resource_description": "Free store providing clothing, footwear and household essentials at no cost to shelter residents and the broader community.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Clothing",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "817 South Main Street, Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin community.",
+      "telephone_number": "417-623-7927",
+      "email_address": null,
+      "official_website": "https://soulsharborjoplin.org/",
+      "hours_of_operation": "9:00 AM–3:00 PM",
+      "services_provided": "Free clothing and essentials",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://soulsharborjoplin.org/free-store/",
+      "source_urls": [
+        "https://soulsharborjoplin.org/free-store/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-carthage-crisis",
+      "organization_id": "org-carthage-crisis",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Carthage area."
+      },
+      "organization_name": "Carthage Crisis Center",
+      "program_name": "Carthage Crisis Center Transitional Housing",
+      "resource_description": "Church-founded center providing transitional housing, food and a supportive environment for people working toward self-sufficiency.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Jasper County. Carthage area.",
+      "telephone_number": "417.358.3533",
+      "email_address": null,
+      "official_website": "https://www.carthagecrisiscenter.org/",
+      "hours_of_operation": null,
+      "services_provided": "Transitional housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.carthagecrisiscenter.org/",
+      "source_urls": [
+        "https://www.carthagecrisiscenter.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-closet",
+      "organization_id": "org-closet",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Clothing"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Southwest Missouri families."
+      },
+      "organization_name": "Community Closet of Joplin",
+      "program_name": "Community Closet of Joplin",
+      "resource_description": "Nonprofit providing clothing for men, women and children, infant necessities and resource connections to families in need.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Clothing",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Jasper County. Southwest Missouri families.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.communityclosetjoplin.org/",
+      "hours_of_operation": null,
+      "services_provided": "Free clothing; infant necessities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.communityclosetjoplin.org/",
+      "source_urls": [
+        "https://www.communityclosetjoplin.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-library",
+      "organization_id": "org-joplin-lib",
+      "location_ids": [
+        "loc-ja-library"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin."
+      },
+      "organization_name": "Joplin Public Library",
+      "program_name": "Joplin Public Library – Public Computers & Internet",
+      "resource_description": "Public library offering public computers and internet access.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "1901 East 20th Street, Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin.",
+      "telephone_number": "417-623-7953",
+      "email_address": null,
+      "official_website": "https://www.joplinpubliclibrary.org/",
+      "hours_of_operation": null,
+      "services_provided": "Public computers; internet access",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.joplinpubliclibrary.org/",
+      "source_urls": [
+        "https://www.joplinpubliclibrary.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ja-ymca",
+      "organization_id": "org-joplin-y",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin."
+      },
+      "organization_name": "Joplin Family YMCA",
+      "program_name": "Joplin Family Y – After School & Youth Sports",
+      "resource_description": "YMCA after-school program providing safe spaces for children, plus youth sports and school-age services.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Jasper County. Joplin.",
+      "telephone_number": "417-781-9622",
+      "email_address": null,
+      "official_website": "https://www.joplinfamilyy.org/",
+      "hours_of_operation": null,
+      "services_provided": "After-school program; youth sports",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.joplinfamilyy.org/",
+      "source_urls": [
+        "https://www.joplinfamilyy.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael-carthage",
+      "organization_id": "org-carthage-ael",
+      "location_ids": [
+        "loc-ael-carthage"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "DESE-funded AEL program with a Carthage class site."
+      },
+      "organization_name": "Carthage Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Carthage",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "609 S. River Street, Carthage, MO 64836",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Jasper County. DESE-funded AEL program with a Carthage class site.",
+      "telephone_number": "(417) 359-7095",
+      "email_address": "schaefferb@carthagetigers.org",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael-joplin",
+      "organization_id": "org-joplin-ael",
+      "location_ids": [
+        "loc-ael-joplin"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "DESE-funded AEL program with a Joplin and Webb City class site."
+      },
+      "organization_name": "Joplin AEL Learning Center",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Joplin and Webb City",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "123 S. Main Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Jasper County. DESE-funded AEL program with a Joplin and Webb City class site.",
+      "telephone_number": "417-625-5263",
+      "email_address": "kelseylittle@joplinschools.org",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049135",
+      "organization_id": "org-sd-049135",
+      "location_ids": [
+        "loc-sd-049135"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Avilla R-XIII attendance area (Jasper County)."
+      },
+      "organization_name": "Avilla R-XIII",
+      "program_name": "Avilla R-XIII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "400 Sarcoxie St, Avilla, MO 64833",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Avilla R-XIII attendance area (Jasper County).",
+      "telephone_number": "(417) 246-5330 (liaison: Tammi Brinkhoff)",
+      "email_address": "tbrinkhoff@avillapanthers.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049132",
+      "organization_id": "org-sd-049132",
+      "location_ids": [
+        "loc-sd-049132"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Carl Junction R-I attendance area (Jasper County)."
+      },
+      "organization_name": "Carl Junction R-I",
+      "program_name": "Carl Junction R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "206 S Roney, Carl Junction, MO 64834",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Carl Junction R-I attendance area (Jasper County).",
+      "telephone_number": "(417) 649-7026 (liaison: Kari Arehart)",
+      "email_address": "karehart@cjr1.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049142",
+      "organization_id": "org-sd-049142",
+      "location_ids": [
+        "loc-sd-049142"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Carthage R-IX attendance area (Jasper County)."
+      },
+      "organization_name": "Carthage R-IX",
+      "program_name": "Carthage R-IX – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "709 W Centennial Ave., Carthage, MO 64836",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Carthage R-IX attendance area (Jasper County).",
+      "telephone_number": "(417) 758-0899 (liaison: Kim Bausinger)",
+      "email_address": "bausingerk@carthagetigers.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049137",
+      "organization_id": "org-sd-049137",
+      "location_ids": [
+        "loc-sd-049137"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Jasper County R-V attendance area (Jasper County)."
+      },
+      "organization_name": "Jasper County R-V",
+      "program_name": "Jasper County R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "201 W Mercer, Jasper, MO 64755",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Jasper County R-V attendance area (Jasper County).",
+      "telephone_number": "(417) 394-2511 (liaison: Stacy Pope)",
+      "email_address": "stacy.pope@jasper.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049148",
+      "organization_id": "org-sd-049148",
+      "location_ids": [
+        "loc-sd-049148"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Joplin Schools attendance area (Jasper County)."
+      },
+      "organization_name": "Joplin Schools",
+      "program_name": "Joplin Schools – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "825 S Pearl St, Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Joplin Schools attendance area (Jasper County).",
+      "telephone_number": "(417) 625-5200 (liaison: Traci Pattison)",
+      "email_address": "tracipattison@joplinschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049140",
+      "organization_id": "org-sd-049140",
+      "location_ids": [
+        "loc-sd-049140"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Sarcoxie R-II attendance area (Jasper County)."
+      },
+      "organization_name": "Sarcoxie R-II",
+      "program_name": "Sarcoxie R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "101 S 17th St, Sarcoxie, MO 64862",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Sarcoxie R-II attendance area (Jasper County).",
+      "telephone_number": "(417) 548-2153 (liaison: Ashley Lambeth)",
+      "email_address": "alambeth@sarcoxie.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-049144",
+      "organization_id": "org-sd-049144",
+      "location_ids": [
+        "loc-sd-049144"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jasper"
+        ],
+        "description": "Webb City R-VII attendance area (Jasper County)."
+      },
+      "organization_name": "Webb City R-VII",
+      "program_name": "Webb City R-VII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "411 N Madison, Webb City, MO 64870",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (county): Jasper County. Webb City R-VII attendance area (Jasper County).",
+      "telephone_number": "(417) 673-3402 (liaison: April Foulks)",
+      "email_address": "afoulks@wcr7.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Watered Gardens Gospel Rescue Mission (Joplin)",
+      "program_name": "Shelter services, address, phone",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "Homepage fetched but no address/phone/service details on the page; get-help page returned 404.",
+      "partial_contact": null,
+      "partial_url": "https://wateredgardens.org/"
+    },
+    {
+      "organization_name": "Boys & Girls Club of Southwest Missouri (Joplin)",
+      "program_name": "Youth program details",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "reason": "bgcswmo.org failed SSL certificate verification; details only on directories.",
+      "partial_contact": "417-623-8072",
+      "partial_url": "https://bgcswmo.org/"
+    },
+    {
+      "organization_name": "Joplin Health Department WIC / immunizations",
+      "program_name": "Service details",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "reason": "Only seen as site menu items; vital records page content verified, other services not.",
+      "partial_contact": "(417) 623-6122",
+      "partial_url": "https://www.joplinmo.gov/resident-services/health-department"
+    }
+  ]
+}

@@ -1,0 +1,3230 @@
+{
+  "metadata": {
+    "county": "Cole",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 29,
+    "total_programs": 37,
+    "total_service_locations": 26,
+    "programs_physically_in_county": 19,
+    "programs_regional_or_out_of_county": 18,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 37,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "4/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Transportation",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Employment",
+      "Education",
+      "Foster Youth & Independent Living (Chafee)"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "midmosamaritan.org (included)",
+        "salvationarmyusa.org (included)",
+        "cccnmo.diojeffcity.org (included)",
+        "elpuentemo.org (included)",
+        "chccmo.org (included)",
+        "agingbest.org (included)",
+        "colehealth.org (connection dropped)"
+      ]
+    },
+    "notes": "Phase 4 batch 4 hand-verified file for Cole County (Jefferson City, Russellville, St. Martins, Wardsville, Taos, Centertown, Eugene). Statewide agency HQ programs already in the statewide catalog are not re-listed. RACS shelter address intentionally omitted. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 4"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-mmls",
+      "organization_name": "Mid-Missouri Legal Services",
+      "official_website": "https://mmls.org/",
+      "telephone_number": "(573) 442-0116",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Jefferson City District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(573) 751-2343",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-cmca",
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "official_website": "https://cmca.us/",
+      "telephone_number": "(573) 582-7864",
+      "email_address": null
+    },
+    {
+      "id": "org-flourish",
+      "organization_name": "Flourish Initiative",
+      "official_website": "https://www.allyouthflourish.org/",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org"
+    },
+    {
+      "id": "org-cac",
+      "organization_name": "Child Advocacy Center of Central Missouri (CACCMO)",
+      "official_website": "https://caccmo.org/",
+      "telephone_number": "(573) 307-4788",
+      "email_address": "bporter@caccmo.org"
+    },
+    {
+      "id": "org-spoe6",
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ilrc-independent-living-resource-center",
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "official_website": "https://www.ilrcjcmo.org",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org"
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-jefferson",
+      "organization_name": "Housing Authority of the City of Jefferson",
+      "official_website": null,
+      "telephone_number": "(573) 635-6163",
+      "email_address": "michelle@jchamo.org"
+    },
+    {
+      "id": "org-bb-racs-jefferson-city-rape-and-abuse-crisis-service",
+      "organization_name": "RACS - Jefferson City Rape & Abuse Crisis Service",
+      "official_website": "http://www.racsjc.org",
+      "telephone_number": "(800) 303-0013",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-community-health-center-of-central-missouri",
+      "organization_name": "Community Health Center of Central Missouri",
+      "official_website": "https://www.chccmo.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-cole-county-health-department",
+      "organization_name": "Cole County Health Department",
+      "official_website": "https://www.colehealth.org/",
+      "telephone_number": "(573) 636-2181",
+      "email_address": "kcampbell@colecounty.org"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-co-ema",
+      "organization_name": "Cole County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 634-9330",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-jc",
+      "organization_name": "Missouri Veterans Commission – Jefferson City Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-522-4225",
+      "email_address": "VSOJeffersonCity@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-lu-ael",
+      "organization_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "573-659-3122",
+      "email_address": "wisem@lincolnu.edu"
+    },
+    {
+      "id": "org-samaritan",
+      "organization_name": "Samaritan Center",
+      "official_website": "https://midmosamaritan.org/",
+      "telephone_number": "(573) 634-7776",
+      "email_address": "samaritan@midmosamaritan.org"
+    },
+    {
+      "id": "org-sa-jc",
+      "organization_name": "The Salvation Army – Jefferson City Center of Hope",
+      "official_website": "https://www.salvationarmyusa.org/mo/jefferson-city/",
+      "telephone_number": "(573) 635-1975",
+      "email_address": null
+    },
+    {
+      "id": "org-cccnmo",
+      "organization_name": "Catholic Charities of Central and Northern Missouri",
+      "official_website": "https://cccnmo.diojeffcity.org/",
+      "telephone_number": "573-635-7719",
+      "email_address": null
+    },
+    {
+      "id": "org-elpuente",
+      "organization_name": "El Puente Hispanic Ministry",
+      "official_website": "https://elpuentemo.org/",
+      "telephone_number": "573-635-2540",
+      "email_address": "info@elpuentemo.org"
+    },
+    {
+      "id": "org-ab-jc",
+      "organization_name": "Aging Best – Jefferson City Senior Center",
+      "official_website": "https://www.agingbest.org/nutrition-activity-centers/cole",
+      "telephone_number": "(573) 443-5823",
+      "email_address": "eahlstrand@agingbest.org"
+    },
+    {
+      "id": "org-sd-026002",
+      "organization_name": "Blair Oaks R-II",
+      "official_website": null,
+      "telephone_number": "(573) 636-2020",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-026001",
+      "organization_name": "Cole County R-I",
+      "official_website": null,
+      "telephone_number": "(573) 782-4814",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-026005",
+      "organization_name": "Cole County R-V",
+      "official_website": null,
+      "telephone_number": "(573) 498-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-026006",
+      "organization_name": "Jefferson City",
+      "official_website": null,
+      "telephone_number": "(573) 659-3152",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mmls",
+      "organization_id": "org-mmls",
+      "location_name": "Mid-Missouri Legal Services – Columbia Office",
+      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Phone applications Mon–Fri 9:00 AM–3:30 PM; online application anytime",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Jefferson City District Office",
+      "physical_address": "1500 Southridge Drive, Suite 200, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-flourish",
+      "organization_id": "org-flourish",
+      "location_name": "Flourish Initiative (mailing/admin)",
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cac",
+      "organization_id": "org-cac",
+      "location_name": "Child Advocacy Center of Central Missouri",
+      "physical_address": "307 Locust Street, Columbia, MO 65201",
+      "county": "Boone",
+      "hours_of_operation": "Office Mon–Fri 8:30 AM–4:30 PM; available 24/7 for emergencies",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe6",
+      "organization_id": "org-spoe6",
+      "location_name": "Region 6 SPOE (Center for Human Services)",
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Central Missouri Regional Office",
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_name": "ILRC – Independent Living Resource Center",
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo009",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-jefferson",
+      "location_name": "Housing Authority of the City of Jefferson",
+      "physical_address": "1040 MYRTLE Ave, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-community-health-center-of-central-missouri--cole",
+      "organization_id": "org-bb-community-health-center-of-central-missouri",
+      "location_name": "Community Health Center of Central Missouri - Christy Drive",
+      "physical_address": "1511 Christy Dr, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": "56.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-cole-county-health-department",
+      "organization_id": "org-bb-cole-county-health-department",
+      "location_name": "Cole County Health Department",
+      "physical_address": "3400 W. Truman Blvd., Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-jefferson-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Jefferson City Resource Center",
+      "physical_address": "3600 Country Club Drive, Suite 2004, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-co-ema",
+      "organization_id": "org-co-ema",
+      "location_name": "Cole County Emergency Management",
+      "physical_address": "1736 Southridge Dr., Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-jc",
+      "organization_id": "org-mvc-jc",
+      "location_name": "Jefferson City Veteran Service Office",
+      "physical_address": "1500 Southridge Dr., Jefferson City, MO",
+      "county": "Cole",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lu-ael",
+      "organization_id": "org-lu-ael",
+      "location_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "physical_address": "812 E. Dunklin Street, Room 19, Martin Luther King Hall, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-samaritan",
+      "organization_id": "org-samaritan",
+      "location_name": "Samaritan Center",
+      "physical_address": "1310 E. McCarty Street, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": "Pantry Mon–Wed 10 AM–Noon; Thu 10 AM–Noon and 4–5:30 PM. Business hours Mon–Wed 8:30 AM–3 PM; Thu 8:30 AM–5:30 PM; Fri 9 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-jc",
+      "organization_id": "org-sa-jc",
+      "location_name": "Center of Hope Family Shelter",
+      "physical_address": "927 Jefferson Street, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cccnmo",
+      "organization_id": "org-cccnmo",
+      "location_name": "Catholic Charities of Central and Northern Missouri",
+      "physical_address": "1015 Edmonds Street, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-elpuente",
+      "organization_id": "org-elpuente",
+      "location_name": "El Puente – Jefferson City office",
+      "physical_address": "2709 Industrial Dr., Ste B, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ab-jc",
+      "organization_id": "org-ab-jc",
+      "location_name": "Aging Best – Jefferson City",
+      "physical_address": "2027 Christy Drive, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-026002",
+      "organization_id": "org-sd-026002",
+      "location_name": "Blair Oaks R-II – liaison office",
+      "physical_address": "6124 Falcon Ln, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-026001",
+      "organization_id": "org-sd-026001",
+      "location_name": "Cole County R-I – liaison office",
+      "physical_address": "13600 Rte C, Russellville, MO 65074",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-026005",
+      "organization_id": "org-sd-026005",
+      "location_name": "Cole County R-V – liaison office",
+      "physical_address": "14803 Hwy 17, Eugene, MO 65032",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-026006",
+      "organization_id": "org-sd-026006",
+      "location_name": "Jefferson City – liaison office",
+      "physical_address": "315 E Dunklin St, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mmls",
+      "organization_id": "org-mmls",
+      "location_ids": [
+        "loc-mmls"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Criminal Re-Entry"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Osage",
+          "Randolph"
+        ],
+        "description": "MMLS serves 11 central Missouri counties including Audrain."
+      },
+      "organization_name": "Mid-Missouri Legal Services",
+      "program_name": "Free Civil Legal Services",
+      "resource_description": "Free civil legal help for low-income residents in family law/domestic violence, housing, consumer, estate planning, record sealing/expungement, and public benefits and education matters. No criminal cases.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Basic Need > Housing & Homeless Support",
+        "Special Populations > Criminal Re-Entry",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Audrain.",
+      "telephone_number": "(573) 442-0116; toll-free (800) 568-4931; TTY (800) 735-2966",
+      "email_address": null,
+      "official_website": "https://mmls.org/",
+      "hours_of_operation": "Phone applications Mon–Fri 9:00 AM–3:30 PM; online application anytime",
+      "services_provided": "Family law and domestic violence; housing/eviction; consumer; estate planning; record sealing and expungement; public benefits and education law",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Low-income eligibility guidelines apply",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Apply by phone Mon–Fri 9:00 AM–3:30 PM or online",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Interpretation available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mmls.org/",
+      "source_urls": [
+        "https://mmls.org/",
+        "https://mmls.org/get-legal-help/",
+        "https://mmls.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "Jefferson City VR district serves Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan and Osage counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Jefferson City District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "1500 Southridge Drive, Suite 200, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. Jefferson City VR district serves Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan and Osage counties.",
+      "telephone_number": "(573) 751-2343; toll-free (866) 661-9106; Relay 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services for employment",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmca-liheap",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Osage"
+        ],
+        "description": "CMCA LIHEAP service area: Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau and Osage counties."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Low Income Home Energy Assistance: Energy Assistance (EA) toward winter heating costs and Energy Crisis Intervention (ECIP) for households facing disconnection or out of fuel, in winter and summer.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau, Osage counties. CMCA LIHEAP service area: Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau and Osage counties.",
+      "telephone_number": "(573) 200-6655 (option 1 application status; option 2 disconnect notice)",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Energy Assistance (e.g., up to $318 electric, $326 natural gas, $495 propane); ECIP crisis help up to $800 (winter) and $300 (summer)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "US citizen or permanent resident; household resources of $3,000 or less; responsible for home energy costs",
+      "income_requirements": "Income limits by household size (e.g., 1 person $2,942/month)",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Elderly/disabled households may apply beginning October 1; all others beginning November 1",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/get-help/energy-assistance/",
+      "source_urls": [
+        "https://cmca.us/get-help/energy-assistance/",
+        "https://cmca.us/callaway-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmca-hs",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Hickory",
+          "Howard",
+          "Morgan",
+          "Moniteau",
+          "Osage"
+        ],
+        "description": "CMCA Head Start/Early Head Start service area (11 counties); Audrain classroom at Community R-VI in Laddonia."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "Head Start / Early Head Start (CMCA Preschool at Community R-VI)",
+      "resource_description": "Free early childhood education and family support for income-eligible pregnant women and children from birth to age 5.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education",
+        "Family & Community > Parenting Assistance",
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Benton, Boone, Callaway, Cole, Cooper, Hickory, Howard, Morgan, Moniteau, Osage counties. CMCA Head Start/Early Head Start service area (11 counties); Audrain classroom at Community R-VI in Laddonia.",
+      "telephone_number": "Fulton Head Start 573-642-3201; enrollment (855) 708-7567 ext. 235",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Preschool education; early childhood development; health and nutrition services; family support",
+      "populations_served": null,
+      "age_requirements": "Prenatal through age 5",
+      "eligibility_criteria": "Priority to families under 100% FPL, homeless families, children in foster care, and families receiving SNAP or TANF",
+      "income_requirements": "Generally at or below 100% FPL (categorical eligibility for homeless, foster, SNAP/TANF)",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/get-help/early-childhood-education/",
+      "source_urls": [
+        "https://cmca.us/get-help/early-childhood-education/",
+        "https://cmca.us/audrain-county/",
+        "https://cmca.us/callaway-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-flourish",
+      "organization_id": "org-flourish",
+      "location_ids": [
+        "loc-flourish"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Foster Youth & Independent Living (Chafee)"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Gasconade",
+          "Howard",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Montgomery",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone)."
+      },
+      "organization_name": "Flourish Initiative",
+      "program_name": "Flourish Home, Youth Street Outreach & Basic Needs Assistance (ages 16–24)",
+      "resource_description": "Transitional housing (Flourish Home) for youth and young adults ages 16–24 with mentoring, case management and savings support; Youth Homelessness Demonstration Project crisis street outreach for ages 16–24 in Region 5; basic needs assistance for Boone County students (via school counselors); paid high school internships and scholarships.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Youth & Education > Youth Services",
+        "Youth & Education > Education",
+        "Youth & Education > Foster Youth & Independent Living (Chafee)"
+      ],
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Gasconade, Howard, Maries, Miller, Moniteau, Montgomery, Morgan, Osage, Phelps, Pulaski counties. Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone).",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org",
+      "official_website": "https://www.allyouthflourish.org/",
+      "hours_of_operation": null,
+      "services_provided": "Transitional housing; crisis street outreach; mentoring; case management; basic needs assistance; paid internships; scholarships",
+      "populations_served": null,
+      "age_requirements": "16–24",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Community partners and school counselors refer by calling (573) 615-6135 or emailing info@allyouthflourish.org; basic needs assistance prioritized for youth enrolled in Flourish programs",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.allyouthflourish.org/flourish-home/",
+      "source_urls": [
+        "https://www.allyouthflourish.org/flourish-home/",
+        "https://www.allyouthflourish.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cac",
+      "organization_id": "org-cac",
+      "location_ids": [
+        "loc-cac"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "CACCMO serves Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon and Randolph counties."
+      },
+      "organization_name": "Child Advocacy Center of Central Missouri (CACCMO)",
+      "program_name": "Child Advocacy Center: Forensic Interviews, Safe Care Exams, Advocacy & Therapy",
+      "resource_description": "Child-first, trauma-informed services for children who may have been abused: forensic interviews, Safe Care medical evaluations, family/caregiver advocacy through court and beyond (including safety planning) and mental health network therapy services. (Successor to the Rainbow House child advocacy center.)",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "307 Locust Street, Columbia, MO 65201",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon, Randolph counties. CACCMO serves Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon and Randolph counties.",
+      "telephone_number": "(573) 307-4788",
+      "email_address": "bporter@caccmo.org",
+      "official_website": "https://caccmo.org/",
+      "hours_of_operation": "Office Mon–Fri 8:30 AM–4:30 PM; available 24/7 for emergencies",
+      "services_provided": "Forensic interviews; Safe Care medical exams; caregiver advocacy and safety planning; trauma-informed therapy referrals",
+      "populations_served": "Child victims of abuse and their safe caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referrals come from the multidisciplinary team (law enforcement, Children's Division, prosecuting attorney, juvenile office, SAFE medical providers); report concerns to the Missouri Child Abuse & Neglect Hotline 1-800-392-3738",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://caccmo.org/services/",
+      "source_urls": [
+        "https://caccmo.org/services/",
+        "https://caccmo.org/",
+        "https://caccmo.org/about-caccmo/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe6",
+      "organization_id": "org-spoe6",
+      "location_ids": [
+        "loc-spoe6"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "First Steps Region 6 (Central) System Point of Entry includes Boone County."
+      },
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "program_name": "Missouri First Steps Early Intervention – Region 6 SPOE",
+      "resource_description": "Regional System Point of Entry for Missouri First Steps, the early intervention program for infants and toddlers (birth to age 3) with developmental delays or disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Boone, Callaway, Camden, Carroll, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Morgan, Pettis, Randolph, Saline counties. First Steps Region 6 (Central) System Point of Entry includes Boone County.",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, intake and service coordination",
+      "populations_served": null,
+      "age_requirements": "Birth to 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "DMH Central Missouri Regional Office covers Benton County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Benton County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Benton, Boone, Callaway, Carroll, Chariton, Cole, Cooper, Howard, Moniteau, Morgan, Pettis, Randolph, Saline counties. DMH Central Missouri Regional Office covers Benton County.",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_ids": [
+        "loc-bb-cil-ilrc-independent-living-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only)."
+      },
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Center for Independent Living based in Jefferson City serving central Missouri counties including Callaway.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only).",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org",
+      "official_website": "https://www.ilrcjcmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Independent living skills; advocacy; peer support; information and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries and mobile pantries in Cole County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries; mobile pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo009",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-jefferson",
+      "location_ids": [
+        "loc-bb-pha-mo009"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "HUD lists the PHA's physical address in Cole County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Jefferson",
+      "program_name": "Public Housing",
+      "resource_description": "Jefferson City Housing Authority (HUD PHA MO009).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "1040 MYRTLE Ave, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. HUD lists the PHA's physical address in Cole County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 635-6163",
+      "email_address": "michelle@jchamo.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-racs-jefferson-city-rape-and-abuse-crisis-servic",
+      "organization_id": "org-bb-racs-jefferson-city-rape-and-abuse-crisis-service",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Gasconade",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOCADSV public directory lists counties served: Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage."
+      },
+      "organization_name": "RACS - Jefferson City Rape & Abuse Crisis Service",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Human Trafficking. Phone lines: Hotline (Toll-Free): (800) 303-0013; Shelter: (573) 634-4911; Office: (573) 634-8346.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage counties. MOCADSV public directory lists counties served: Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage.",
+      "telephone_number": "(800) 303-0013",
+      "email_address": null,
+      "official_website": "http://www.racsjc.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Telephonic interpreting; Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-community-health-center-of-central-missouri--cole",
+      "organization_id": "org-bb-community-health-center-of-central-missouri",
+      "location_ids": [
+        "loc-bb-hrsa-community-health-center-of-central-missouri--cole"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Site county per HRSA data (Cole). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Community Health Center of Central Missouri",
+      "program_name": "Health Center Sites – Cole County",
+      "resource_description": "Federally Qualified Health Center in Jefferson City.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1511 Christy Dr, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Site county per HRSA data (Cole). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "573-632-2777",
+      "email_address": null,
+      "official_website": "https://www.chccmo.org",
+      "hours_of_operation": "56.5 hours per week (HRSA-reported)",
+      "services_provided": "Primary medical care; sliding-fee community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/",
+        "https://chccmo.org/jeff-city-clinic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-chccmo-dental",
+      "organization_id": "org-bb-community-health-center-of-central-missouri",
+      "location_ids": [
+        "loc-bb-hrsa-community-health-center-of-central-missouri--cole"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City clinic (CHCCMO also serves its California, Fulton and Linn clinics)."
+      },
+      "organization_name": "Community Health Center of Central Missouri",
+      "program_name": "Dental Care & Optometry",
+      "resource_description": "Community health center dental care for the whole family (preventive, emergency, restorative, dentures/partials); the Jefferson City clinic also has an optometry department.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [],
+      "physical_address": "1511 Christy Dr, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Cole County. Jefferson City clinic (CHCCMO also serves its California, Fulton and Linn clinics).",
+      "telephone_number": "573-632-2777",
+      "email_address": null,
+      "official_website": "https://www.chccmo.org",
+      "hours_of_operation": "Dental Monday–Thursday 7:30 AM–5 PM; Friday 8 AM–5 PM",
+      "services_provided": "Preventive, emergency and restorative dental care; dentures/partials; optometry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://chccmo.org/department/dental-care/",
+      "source_urls": [
+        "https://chccmo.org/department/dental-care/",
+        "https://chccmo.org/jeff-city-clinic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-cole-county-health-department",
+      "organization_id": "org-bb-cole-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-cole-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Cole County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Cole County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County health department providing local public health services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "3400 W. Truman Blvd., Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. DHSS Local Public Health Agency Directory lists this agency for Cole County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 636-2181",
+      "email_address": "kcampbell@colecounty.org",
+      "official_website": "https://www.colehealth.org/",
+      "hours_of_operation": null,
+      "services_provided": "Public health services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=2",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=2",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/cole-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Cole County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-jefferson-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-jefferson-city-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Office located in Cole County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "3600 Country Club Drive, Suite 2004, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Office located in Cole County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-co-ema",
+      "location_ids": [
+        "loc-co-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Cole County."
+      },
+      "organization_name": "Cole County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Mackinley Kennedy) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1736 Southridge Dr., Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Cole County.",
+      "telephone_number": "(573) 634-9330",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=051",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=051"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-jc",
+      "location_ids": [
+        "loc-mvc-jc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cole",
+          "Osage",
+          "Moniteau"
+        ],
+        "description": "Jefferson City office serving Cole, Osage, Moniteau counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Jefferson City Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1500 Southridge Dr., Jefferson City, MO",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Cole, Osage, Moniteau counties. Jefferson City office serving Cole, Osage, Moniteau counties.",
+      "telephone_number": "573-522-4225",
+      "email_address": "VSOJeffersonCity@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cole%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cole%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-lu-ael",
+      "location_ids": [
+        "loc-lu-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "DESE-funded AEL program with a Jefferson City class site."
+      },
+      "organization_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Jefferson City site",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "812 E. Dunklin Street, Room 19, Martin Luther King Hall, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Cole County. DESE-funded AEL program with a Jefferson City class site.",
+      "telephone_number": "573-659-3122",
+      "email_address": "wisem@lincolnu.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-samaritan-food",
+      "organization_id": "org-samaritan",
+      "location_ids": [
+        "loc-samaritan"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City / Cole County."
+      },
+      "organization_name": "Samaritan Center",
+      "program_name": "Food Pantry & Basic Needs",
+      "resource_description": "Monthly pantry assistance plus clothing, bedding, towels, blankets and household items during open pantry hours; infant formula, baby food, cribs and car seats when available.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Clothing",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "1310 E. McCarty Street, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Jefferson City / Cole County.",
+      "telephone_number": "(573) 634-7776",
+      "email_address": "samaritan@midmosamaritan.org",
+      "official_website": "https://midmosamaritan.org/",
+      "hours_of_operation": "Pantry Mon–Wed 10 AM–Noon; Thu 10 AM–Noon and 4–5:30 PM",
+      "services_provided": "Food pantry (once a month); clothing and household items; baby items",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://midmosamaritan.org/services/",
+      "source_urls": [
+        "https://midmosamaritan.org/",
+        "https://midmosamaritan.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-samaritan-rx",
+      "organization_id": "org-samaritan",
+      "location_ids": [
+        "loc-samaritan"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City / Cole County."
+      },
+      "organization_name": "Samaritan Center",
+      "program_name": "Prescription & Tax Assistance",
+      "resource_description": "Prescription assistance as funds are available, adult disposable undergarments when available, and professional tax-filing help (appointments start the end of January).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Prescription & Medication Assistance",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1310 E. McCarty Street, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Jefferson City / Cole County.",
+      "telephone_number": "(573) 634-7776",
+      "email_address": "samaritan@midmosamaritan.org",
+      "official_website": "https://midmosamaritan.org/",
+      "hours_of_operation": "Pantry Mon–Wed 10 AM–Noon; Thu 10 AM–Noon and 4–5:30 PM. Business hours Mon–Wed 8:30 AM–3 PM; Thu 8:30 AM–5:30 PM; Fri 9 AM–12:30 PM",
+      "services_provided": "Prescription assistance; free tax filing help",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://midmosamaritan.org/services/",
+      "source_urls": [
+        "https://midmosamaritan.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-jc-shelter",
+      "organization_id": "org-sa-jc",
+      "location_ids": [
+        "loc-sa-jc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City."
+      },
+      "organization_name": "The Salvation Army – Jefferson City Center of Hope",
+      "program_name": "Center of Hope Family Shelter",
+      "resource_description": "Salvation Army emergency shelter for families and individuals.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "927 Jefferson Street, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Jefferson City.",
+      "telephone_number": "(573) 635-1975",
+      "email_address": null,
+      "official_website": "https://www.salvationarmyusa.org/mo/jefferson-city/",
+      "hours_of_operation": null,
+      "services_provided": "Emergency shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://www.salvationarmyusa.org/mo/jefferson-city/",
+      "source_urls": [
+        "https://www.salvationarmyusa.org/mo/jefferson-city/",
+        "https://www.salvationarmyusa.org/mo/jefferson-city/jefferson-street-1/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cccnmo-ils",
+      "organization_id": "org-cccnmo",
+      "location_ids": [
+        "loc-cccnmo"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Diocese of Jefferson City (38 counties); office in Jefferson City."
+      },
+      "organization_name": "Catholic Charities of Central and Northern Missouri",
+      "program_name": "Mother Cabrini Immigration Legal Services",
+      "resource_description": "Immigration legal services (formerly Family Immigration Services) provided by DOJ-accredited representatives.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Immigration & Multicultural Services",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "1015 Edmonds Street, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Cole County. Diocese of Jefferson City (38 counties); office in Jefferson City.",
+      "telephone_number": "573-635-7719",
+      "email_address": null,
+      "official_website": "https://cccnmo.diojeffcity.org/",
+      "hours_of_operation": null,
+      "services_provided": "Immigration legal services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cccnmo.diojeffcity.org/immigration-legal-services",
+      "source_urls": [
+        "https://cccnmo.diojeffcity.org/immigration-legal-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-elpuente",
+      "organization_id": "org-elpuente",
+      "location_ids": [
+        "loc-elpuente"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City office (also California, MO)."
+      },
+      "organization_name": "El Puente Hispanic Ministry",
+      "program_name": "Hispanic Ministry Programs & Services",
+      "resource_description": "Welcome program for newcomers, English classes (Saturdays 10 AM at the Jefferson City office), notary services, access to immigration-attorney consultations, school enrollment support and help connecting to financial assistance.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Immigration & Multicultural Services",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "2709 Industrial Dr., Ste B, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Jefferson City office (also California, MO).",
+      "telephone_number": "573-635-2540",
+      "email_address": "info@elpuentemo.org",
+      "official_website": "https://elpuentemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "English classes; welcome/newcomer support; immigration attorney consultations; notary",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; English",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://elpuentemo.org/programs_services/",
+      "source_urls": [
+        "https://elpuentemo.org/programs_services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-jc-center",
+      "organization_id": "org-ab-jc",
+      "location_ids": [
+        "loc-ab-jc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City / Cole County."
+      },
+      "organization_name": "Aging Best – Jefferson City Senior Center",
+      "program_name": "Jefferson City Senior Nutrition & Activity Center",
+      "resource_description": "Aging Best nutrition and activity center with meals, activities and a monthly calendar of events.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "2027 Christy Drive, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Jefferson City / Cole County.",
+      "telephone_number": "(573) 443-5823",
+      "email_address": "eahlstrand@agingbest.org",
+      "official_website": "https://www.agingbest.org/nutrition-activity-centers/cole",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "services_provided": "Congregate meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/cole",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/cole"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-026002",
+      "organization_id": "org-sd-026002",
+      "location_ids": [
+        "loc-sd-026002"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Blair Oaks R-II attendance area (Cole County)."
+      },
+      "organization_name": "Blair Oaks R-II",
+      "program_name": "Blair Oaks R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "6124 Falcon Ln, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Blair Oaks R-II attendance area (Cole County).",
+      "telephone_number": "(573) 636-2020 (liaison: Ben Meldrum)",
+      "email_address": "bmeldrum@blairoaks.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-026001",
+      "organization_id": "org-sd-026001",
+      "location_ids": [
+        "loc-sd-026001"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Cole County R-I attendance area (Cole County)."
+      },
+      "organization_name": "Cole County R-I",
+      "program_name": "Cole County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "13600 Rte C, Russellville, MO 65074",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Cole County R-I attendance area (Cole County).",
+      "telephone_number": "(573) 782-4814 (liaison: Lori Clark)",
+      "email_address": "lclark@coler1indians.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-026005",
+      "organization_id": "org-sd-026005",
+      "location_ids": [
+        "loc-sd-026005"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Cole County R-V attendance area (Cole County)."
+      },
+      "organization_name": "Cole County R-V",
+      "program_name": "Cole County R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "14803 Hwy 17, Eugene, MO 65032",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Cole County R-V attendance area (Cole County).",
+      "telephone_number": "(573) 498-4002 (liaison: Sarah Hansen)",
+      "email_address": "sarah.hansen@coler5.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-026006",
+      "organization_id": "org-sd-026006",
+      "location_ids": [
+        "loc-sd-026006"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cole"
+        ],
+        "description": "Jefferson City attendance area (Cole County)."
+      },
+      "organization_name": "Jefferson City",
+      "program_name": "Jefferson City – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "315 E Dunklin St, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (county): Cole County. Jefferson City attendance area (Cole County).",
+      "telephone_number": "(573) 659-3152 (liaison: Mindie Friederich)",
+      "email_address": "mindie.friederich@jcschools.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Cole County Health Department",
+      "program_name": "Vital records / WIC details",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "reason": "colehealth.org dropped the connection (direct fetch and fallback); services not confirmed.",
+      "partial_contact": "(573) 636-2181",
+      "partial_url": "https://www.colehealth.org/"
+    },
+    {
+      "organization_name": "Jefferson City/Cole County local resource list",
+      "program_name": "Resource directory",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "colecounty.org page closed the connection.",
+      "partial_contact": null,
+      "partial_url": "http://www.colecounty.org/872/Jefferson-CityCole-County-Local-Resource"
+    },
+    {
+      "organization_name": "Lincoln University SBDC (backbone)",
+      "program_name": "Small business advising",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "reason": "Backbone address 917 Leslie Blvd not found in source text; not carried.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Capital City Missouri Job Center (backbone 'POI only')",
+      "program_name": "Job center",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "reason": "Backbone flags this as a point of interest only; services not confirmed.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

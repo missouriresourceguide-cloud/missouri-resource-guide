@@ -1,0 +1,4348 @@
+{
+  "metadata": {
+    "county": "Cape Girardeau",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 46,
+    "total_programs": 53,
+    "total_service_locations": 44,
+    "programs_physically_in_county": 46,
+    "programs_regional_or_out_of_county": 7,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 38,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Emergency & Safety Services",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Financial",
+      "Unemployment",
+      "Education",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Child Care",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 4,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "capecountyhealth.com (included)",
+        "capewarmingcenter.org / capecaresmo.org (included)",
+        "capelibrary.org (included)",
+        "semofoodbank.org pantries (included)",
+        "crosstrails.us (included via webFetch; urllib got 202)",
+        "salvationarmy Cape pages (404)",
+        "semosafehouse.org (202)"
+      ]
+    },
+    "notes": "Phase 4 batch 2 hand-verified file for Cape Girardeau County (Cape Girardeau, Jackson, Delta, Oak Ridge, Whitewater, Gordonville). Pantry hours come from the SEMO Food Bank partner pantry list. Safe House / Cottage shelter addresses follow the source records. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 2"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-sadi",
+      "organization_name": "SEMO Alliance for Disability Independence (SADI)",
+      "official_website": "https://sadi.org/",
+      "telephone_number": "(573) 651-6464",
+      "email_address": null
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "telephone_number": "573-472-5300",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-safe",
+      "organization_name": "Safe House of Southeast Missouri",
+      "official_website": "https://semosafehouse.org/",
+      "telephone_number": "1-800-341-1830",
+      "email_address": null
+    },
+    {
+      "id": "org-cottage",
+      "organization_name": "The Cottage Domestic Violence Shelter (formerly Regional Family Crisis Center)",
+      "official_website": "https://cottagedvs.org/",
+      "telephone_number": "1-877-527-4747",
+      "email_address": null
+    },
+    {
+      "id": "org-nasv",
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "official_website": "https://semonasv.org/",
+      "telephone_number": "(573) 332-1900",
+      "email_address": "info@semonasv.org"
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(573) 651-4806",
+      "email_address": null
+    },
+    {
+      "id": "org-ccsomo",
+      "organization_name": "Catholic Charities of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://ccsomo.org/",
+      "telephone_number": "(573) 335-0905",
+      "email_address": null
+    },
+    {
+      "id": "org-cpsemo",
+      "organization_name": "Community Partnership of Southeast Missouri (CPSEMO)",
+      "official_website": "https://www.cpsemo.org/",
+      "telephone_number": "(573) 651-3747",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-290-5788",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc",
+      "organization_name": "Missouri Veterans Commission – Cape Girardeau Veterans Service Office",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "telephone_number": "573-986-4034",
+      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 22 (Cape Girardeau)",
+      "official_website": "https://doc.mo.gov/doc-family-district-22",
+      "telephone_number": "(573) 290-5820",
+      "email_address": null
+    },
+    {
+      "id": "org-emaa",
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "official_website": "https://eastmoaa.org/",
+      "telephone_number": "(573) 238-4220",
+      "email_address": null
+    },
+    {
+      "id": "org-juv",
+      "organization_name": "32nd Judicial Circuit Juvenile Office",
+      "official_website": "https://www.capecounty.us/juvenile-office",
+      "telephone_number": "(573) 334-6001",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-ct",
+      "organization_name": "Cross Trails Medical Center – Marble Hill",
+      "official_website": "https://crosstrails.us/",
+      "telephone_number": "(573) 238-2725",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-east-missouri-action-agency",
+      "organization_name": "East Missouri Action Agency",
+      "official_website": null,
+      "telephone_number": "(800) 392-8663",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-cape-girardeau-county-public-health-center",
+      "organization_name": "Cape Girardeau County Public Health Center",
+      "official_website": "https://www.capecountyhealth.com",
+      "telephone_number": "(573) 335-7846",
+      "email_address": "Autumn.Grim@capecountyhealth.com"
+    },
+    {
+      "id": "org-bb-community-counseling-center",
+      "organization_name": "Community Counseling Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-cape-girardeau-semo",
+      "organization_name": "Missouri Job Center – Cape Girardeau - SEMO",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(573) 381-2464",
+      "email_address": null
+    },
+    {
+      "id": "org-cg-ema",
+      "organization_name": "Cape Girardeau County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 204-0911",
+      "email_address": null
+    },
+    {
+      "id": "org-va-cg",
+      "organization_name": "VA Poplar Bluff Health Care – Cape Girardeau VA Clinic",
+      "official_website": "https://www.va.gov/poplar-bluff-health-care/locations/cape-girardeau-va-clinic/",
+      "telephone_number": "573-686-4151",
+      "email_address": null
+    },
+    {
+      "id": "org-cgps-ael",
+      "organization_name": "Cape Girardeau Public Schools – Adult Education and Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com"
+    },
+    {
+      "id": "org-cgpl",
+      "organization_name": "Cape Girardeau Public Library",
+      "official_website": "https://www.capelibrary.org/",
+      "telephone_number": "(573) 334-5279",
+      "email_address": "info@capelibrary.org"
+    },
+    {
+      "id": "org-capecares",
+      "organization_name": "Cape Cares, Inc. – Cape Warming Center",
+      "official_website": "https://capewarmingcenter.org/",
+      "telephone_number": "573-285-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-sa-cg",
+      "organization_name": "The Salvation Army – Cape Girardeau",
+      "official_website": null,
+      "telephone_number": "573-335-7000",
+      "email_address": null
+    },
+    {
+      "id": "org-cfn",
+      "organization_name": "Cape First Church of the Nazarene",
+      "official_website": null,
+      "telephone_number": "573-335-6767",
+      "email_address": null
+    },
+    {
+      "id": "org-csm",
+      "organization_name": "Catholic Social Ministries Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-335-9347",
+      "email_address": null
+    },
+    {
+      "id": "org-christepis",
+      "organization_name": "Christ Episcopal Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-579-3984",
+      "email_address": null
+    },
+    {
+      "id": "org-fish",
+      "organization_name": "FISH Volunteers of Cape Girardeau",
+      "official_website": null,
+      "telephone_number": "573-334-0207",
+      "email_address": null
+    },
+    {
+      "id": "org-fruitland",
+      "organization_name": "Fruitland Community Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-204-0724",
+      "email_address": null
+    },
+    {
+      "id": "org-lakegir",
+      "organization_name": "Lake Girardeau Assembly of God Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-282-0398",
+      "email_address": null
+    },
+    {
+      "id": "org-newbethel",
+      "organization_name": "New Bethel Missionary Baptist Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-979-9358",
+      "email_address": null
+    },
+    {
+      "id": "org-ofw",
+      "organization_name": "Options for Women Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-339-2032",
+      "email_address": null
+    },
+    {
+      "id": "org-redstar",
+      "organization_name": "Red Star Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-200-1565",
+      "email_address": null
+    },
+    {
+      "id": "org-rockofcape",
+      "organization_name": "Rock of Cape Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-339-1811",
+      "email_address": null
+    },
+    {
+      "id": "org-stjohn",
+      "organization_name": "St. John the Theologian Orthodox Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "314-601-5151",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-016096",
+      "organization_name": "Cape Girardeau 63",
+      "official_website": null,
+      "telephone_number": "(573) 335-1867",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-016092",
+      "organization_name": "Delta R-V",
+      "official_website": null,
+      "telephone_number": "(573) 794-2511",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-016090",
+      "organization_name": "Jackson R-II",
+      "official_website": null,
+      "telephone_number": "(573) 243-9501",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-016097",
+      "organization_name": "Nell Holcomb R-IV",
+      "official_website": null,
+      "telephone_number": "(573) 334-3644",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-016094",
+      "organization_name": "Oak Ridge R-VI",
+      "official_website": null,
+      "telephone_number": "(573) 266-3630",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sadi",
+      "organization_id": "org-sadi",
+      "location_name": "SADI",
+      "physical_address": "755 S Kingshighway, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:30 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Sikeston Regional Office",
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-safe",
+      "organization_id": "org-safe",
+      "location_name": "Safe House Outreach Office",
+      "physical_address": "2350 Independence St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nasv",
+      "organization_id": "org-nasv",
+      "location_name": "SEMO-NASV Main Office",
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_name": "Catholic Charities – Cape Girardeau",
+      "physical_address": "231 Main Street, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cpsemo",
+      "organization_id": "org-cpsemo",
+      "location_name": "CPSEMO Office",
+      "physical_address": "40 S Sprigg St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Cape Girardeau District Office",
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc",
+      "organization_id": "org-mvc",
+      "location_name": "MVC Cape Girardeau Veterans Service Office (Missouri Veterans Home)",
+      "physical_address": "2400 Veterans Memorial Dr. (1st floor), Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:00 PM; Fri 8:00 AM–12:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 22",
+      "physical_address": "471 Siemers Drive, Suite I, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Women's Wellness Center – Cape Girardeau",
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-juv",
+      "organization_id": "org-juv",
+      "location_name": "32nd Circuit Juvenile Office",
+      "physical_address": "2137 Rust Ave., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy-se",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Southeast Region transition specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ct-cape",
+      "organization_id": "org-ct",
+      "location_name": "Cross Trails Medical Center – Cape Girardeau",
+      "physical_address": "408 S. Broadview, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Medical Mon–Fri 7:00 AM–5:30 PM; Dental Mon–Fri 7:00 AM–5:30 PM (by appointment)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-east-missouri-action-agency",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_name": "East Missouri Action Agency – LIHEAP office",
+      "physical_address": "403 Parkway Dr., Park Hills, MO 63601-0308",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-cape-girardeau-county-public-health-center",
+      "organization_id": "org-bb-cape-girardeau-county-public-health-center",
+      "location_name": "Cape Girardeau County Public Health Center",
+      "physical_address": "1121 Linden, P.O. Box 1839, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-community-counseling-center",
+      "organization_id": "org-bb-community-counseling-center",
+      "location_name": "Community Counseling Center – primary address",
+      "physical_address": "402 Silver Springs Road, Cape Girardeau, MO 63703",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-cape-girardeau-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Cape Girardeau Resource Center (Blattner Building)",
+      "physical_address": "3102 Blattner Dr, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-cape-girardeau-semo",
+      "organization_id": "org-bb-missouri-job-center-cape-girardeau-semo",
+      "location_name": "Missouri Job Center – Cape Girardeau - SEMO",
+      "physical_address": "612 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 8 a.m. - 4 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cg-ema",
+      "organization_id": "org-cg-ema",
+      "location_name": "Cape Girardeau County Emergency Management",
+      "physical_address": "1 Barton Sq, Suite 102, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-va-cg",
+      "organization_id": "org-va-cg",
+      "location_name": "Cape Girardeau VA Clinic",
+      "physical_address": "711 South Mount Auburn Road, Cape Girardeau, MO 63703-6387",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cgps-ael",
+      "organization_id": "org-cgps-ael",
+      "location_name": "Cape Girardeau Adult Education and Literacy",
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-warming",
+      "organization_id": "org-capecares",
+      "location_name": "Cape Warming Center (hosted at The Salvation Army)",
+      "physical_address": "701 Good Hope St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-cg",
+      "organization_id": "org-sa-cg",
+      "location_name": "The Salvation Army (Good Hope)",
+      "physical_address": "701 Good Hope, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cfn",
+      "organization_id": "org-cfn",
+      "location_name": "Cape First Church of the Nazarene",
+      "physical_address": "2601 Independence, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Tuesdays 9:30 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-csm",
+      "organization_id": "org-csm",
+      "location_name": "Catholic Social Ministries Food Pantry",
+      "physical_address": "141 S. Frederick St, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Tuesdays & Saturdays 8:30–11:30 AM (closed the last full week of the month)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-christepis",
+      "organization_id": "org-christepis",
+      "location_name": "Christ Episcopal Church Food Pantry",
+      "physical_address": "101 N. Fountain, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Sundays 12–1 PM & 4:30–5:30 PM; Thursdays 10–11:30 AM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fish",
+      "organization_id": "org-fish",
+      "location_name": "FISH Volunteers of Cape Girardeau",
+      "physical_address": "106 S. Sprigg St, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Monday/Wednesday/Friday 9–11:30 AM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fruitland",
+      "organization_id": "org-fruitland",
+      "location_name": "Fruitland Community Church Food Pantry",
+      "physical_address": "6040 Hwy 61 North, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "2nd Tuesday 10 AM–12 PM (USDA); Tuesday–Thursday 9 AM–4 PM by appointment",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lakegir",
+      "organization_id": "org-lakegir",
+      "location_name": "Lake Girardeau Assembly of God Food Pantry",
+      "physical_address": "4581 State Hwy U, Whitewater, MO 63785",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "3rd Sunday 1:30–3:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-newbethel",
+      "organization_id": "org-newbethel",
+      "location_name": "New Bethel Missionary Baptist Church Food Pantry",
+      "physical_address": "1029 S. Benton, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "4th Saturday 10 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ofw",
+      "organization_id": "org-ofw",
+      "location_name": "Options for Women Food Pantry",
+      "physical_address": "2436 Myra Dr, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Monday–Thursday 10 AM–4 PM by appointment",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-redstar",
+      "organization_id": "org-redstar",
+      "location_name": "Red Star Food Pantry",
+      "physical_address": "361 Country Club Dr, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Tuesday/Friday 5:30 PM (4:30 PM fall/winter); 3rd Thursday 11 AM–1 PM (USDA senior); 4th Saturday 8–10 AM (USDA)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rockofcape",
+      "organization_id": "org-rockofcape",
+      "location_name": "Rock of Cape Church Food Pantry",
+      "physical_address": "4250 State Hwy K, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "1st Saturday 9–11 AM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-stjohn",
+      "organization_id": "org-stjohn",
+      "location_name": "St. John the Theologian Orthodox Church Food Pantry",
+      "physical_address": "304 Daisy, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Sundays 12–3 PM, call for appointment",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-016096",
+      "organization_id": "org-sd-016096",
+      "location_name": "Cape Girardeau 63 – liaison office",
+      "physical_address": "301 N Clark St, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-016092",
+      "organization_id": "org-sd-016092",
+      "location_name": "Delta R-V – liaison office",
+      "physical_address": "324 Liberty St, Delta, MO 63744",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-016090",
+      "organization_id": "org-sd-016090",
+      "location_name": "Jackson R-II – liaison office",
+      "physical_address": "614 E Adams St, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-016097",
+      "organization_id": "org-sd-016097",
+      "location_name": "Nell Holcomb R-IV – liaison office",
+      "physical_address": "6547 State Hwy 177, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-016094",
+      "organization_id": "org-sd-016094",
+      "location_name": "Oak Ridge R-VI – liaison office",
+      "physical_address": "4198 State Hwy E, Oak Ridge, MO 63769",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sadi",
+      "organization_id": "org-sadi",
+      "location_ids": [
+        "loc-sadi"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "Perry",
+          "Scott"
+        ],
+        "description": "SADI serves Bollinger, Cape Girardeau, Perry, Scott and Mississippi counties."
+      },
+      "organization_name": "SEMO Alliance for Disability Independence (SADI)",
+      "program_name": "Independent Living & Personal Care Services",
+      "resource_description": "Center for independent living: information and referral, peer support, life skills training, advocacy, assistive technology (donated equipment free to those unable to afford it), employment mentoring and transition services; personal care including consumer-directed services, in-home services, veteran personal care and respite.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support",
+        "Health & Wellbeing > Rehabilitation",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "755 S Kingshighway, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, Perry, Scott counties. SADI serves Bollinger, Cape Girardeau, Perry, Scott and Mississippi counties.",
+      "telephone_number": "(573) 651-6464",
+      "email_address": null,
+      "official_website": "https://sadi.org/",
+      "hours_of_operation": "Mon–Fri 8:30 AM–4:30 PM",
+      "services_provided": "Independent living services; assistive technology; personal care; transition services",
+      "populations_served": "People with disabilities and older adults needing support to remain at home",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sadi.org/about/",
+      "source_urls": [
+        "https://sadi.org/about/",
+        "https://sadi.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Ste. Genevieve"
+        ],
+        "description": "DMH Sikeston Regional Office covers Bollinger County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Bollinger County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "geographic_service_coverage_text": "Physical: Scott County. Coverage (regional): Bollinger, Cape Girardeau, Madison, Mississippi, New Madrid, Pemiscot, Perry, Scott, Ste. Genevieve counties. DMH Sikeston Regional Office covers Bollinger County.",
+      "telephone_number": "573-472-5300",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-safe",
+      "organization_id": "org-safe",
+      "location_ids": [
+        "loc-safe"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Scott"
+        ],
+        "description": "Missouri DPS Crime Victim Services directory lists Safe House as serving Cape Girardeau, Bollinger and Scott counties."
+      },
+      "organization_name": "Safe House of Southeast Missouri",
+      "program_name": "24-Hour Hotline, Emergency Shelter & Survivor Services",
+      "resource_description": "24/7 confidential crisis hotline; secure emergency shelter for up to 40 women and children; court advocacy; case management; individual counseling and support groups; transitional housing; pet protection; certified batterers' intervention program.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Legal",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "2350 Independence St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Scott counties. Missouri DPS Crime Victim Services directory lists Safe House as serving Cape Girardeau, Bollinger and Scott counties.",
+      "telephone_number": "24-hour hotline 1-800-341-1830 or 573-651-1614; text 573-340-1060; outreach 573-335-7745",
+      "email_address": null,
+      "official_website": "https://semosafehouse.org/",
+      "hours_of_operation": "Hotline and shelter 24/7",
+      "services_provided": "Crisis hotline; emergency shelter; court advocacy; case management; counseling",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://semosafehouse.org/program-services/",
+      "source_urls": [
+        "https://semosafehouse.org/program-services/",
+        "https://dps.mo.gov/dir/programs/cvsu/counties/bollinger.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cottage",
+      "organization_id": "org-cottage",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve"
+        ],
+        "description": "The Cottage serves Perry, Ste. Genevieve, Bollinger, Cape Girardeau, St. Francois and Madison counties."
+      },
+      "organization_name": "The Cottage Domestic Violence Shelter (formerly Regional Family Crisis Center)",
+      "program_name": "24-Hour Crisis Hotline & Domestic Violence Shelter",
+      "resource_description": "Emergency shelter and residential and non-residential support for people affected by domestic violence and sexual assault: crisis support, advocacy, help with protection orders, housing assistance and counseling. Shelter location confidential; mailing address P.O. Box 231, Perryville, MO 63775.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Madison, Perry, St. Francois, Ste. Genevieve counties. The Cottage serves Perry, Ste. Genevieve, Bollinger, Cape Girardeau, St. Francois and Madison counties.",
+      "telephone_number": "24-hour crisis hotline 1-877-527-4747; business office (573) 547-2480",
+      "email_address": null,
+      "official_website": "https://cottagedvs.org/",
+      "hours_of_operation": "Hotline 24/7",
+      "services_provided": "Crisis hotline; emergency shelter; advocacy; protection order help; housing assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://cottagedvs.org/about",
+      "source_urls": [
+        "https://cottagedvs.org/about",
+        "https://cottagedvs.org/get-help",
+        "https://cottagedvs.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nasv",
+      "organization_id": "org-nasv",
+      "location_ids": [
+        "loc-nasv"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties."
+      },
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "program_name": "Sexual Violence Crisis Line, Advocacy, Forensic Exams & Counseling",
+      "resource_description": "24/7 crisis hotline; advocacy including after-hours emergency response, medical and legal advocacy and safety planning; forensic interviews; child and adult medical exams; free trauma-informed counseling on site or by telehealth.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties.",
+      "telephone_number": "Crisis hotline 877-820-6278 (24/7); office (573) 332-1900",
+      "email_address": "info@semonasv.org",
+      "official_website": "https://semonasv.org/",
+      "hours_of_operation": null,
+      "services_provided": "Crisis hotline; advocacy; forensic interviews; medical exams; counseling",
+      "populations_served": "Adult and child survivors of sexual assault and abuse and their non-offending caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Counseling free of charge",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Counseling by appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://semonasv.org/history-mission/",
+      "source_urls": [
+        "https://semonasv.org/history-mission/",
+        "https://semonasv.org/advocacy/",
+        "https://semonasv.org/counseling/",
+        "https://semonasv.org/medical-exams/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard"
+        ],
+        "description": "LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal representation for low-income and elderly residents in domestic/sexual violence (orders of protection), family, consumer, housing, public benefits and elder law matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Domestic Violence Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard counties. LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties.",
+      "telephone_number": "(573) 651-4806; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income and elderly; based on household income, assets and the legal problem; no criminal, municipal, personal injury or workers' compensation cases",
+      "income_requirements": null,
+      "cost_of_services": "Free; clients may be responsible for court costs",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by telephone or online; contact the office serving your county",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish application information available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_ids": [
+        "loc-ccsomo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison"
+        ],
+        "description": "Catholic Charities Cape Girardeau office covers Bollinger, Cape Girardeau, Iron and Madison counties for housing services."
+      },
+      "organization_name": "Catholic Charities of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Homeless & Homelessness Prevention Services and HUD-Certified Housing Counseling",
+      "resource_description": "Rapid re-housing, rent and mortgage assistance, housing case management and HUD-certified housing and financial counseling (foreclosure assistance) for people who are homeless or at risk of homelessness.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "231 Main Street, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison counties. Catholic Charities Cape Girardeau office covers Bollinger, Cape Girardeau, Iron and Madison counties for housing services.",
+      "telephone_number": "(573) 335-0905",
+      "email_address": null,
+      "official_website": "https://ccsomo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Rent/mortgage assistance; rapid re-housing; case management; housing and financial counseling",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Homeless or at risk of homelessness per HUD definitions (including fleeing domestic violence); each funding source has its own requirements; assistance not guaranteed",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call the Cape Girardeau office for an initial screening",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ccsomo.org/housing-services/",
+      "source_urls": [
+        "https://ccsomo.org/housing-services/",
+        "https://ccsomo.org/our-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cpsemo-hero",
+      "organization_id": "org-cpsemo",
+      "location_ids": [
+        "loc-cpsemo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "CPSEMO serves Cape Girardeau, Perry and Bollinger counties."
+      },
+      "organization_name": "Community Partnership of Southeast Missouri (CPSEMO)",
+      "program_name": "HeRO Home Repair Opportunity Program",
+      "resource_description": "MHDC-funded non-cosmetic home repairs addressing health, safety, accessibility, weatherization and housing code concerns for eligible low- and moderate-income homeowners.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "40 S Sprigg St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. CPSEMO serves Cape Girardeau, Perry and Bollinger counties.",
+      "telephone_number": "573-388-0371 (HeRO questions); (573) 651-3747",
+      "email_address": "calvin@cpsemo.org",
+      "official_website": "https://www.cpsemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home repair assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low- and moderate-income homeowners meeting income and property qualifications",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Complete the HeRO application and email it to calvin@cpsemo.org",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cpsemo.org/hero",
+      "source_urls": [
+        "https://www.cpsemo.org/hero",
+        "https://www.cpsemo.org/affordable-housing-opportunities"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cpsemo-edd",
+      "organization_id": "org-cpsemo",
+      "location_ids": [
+        "loc-cpsemo"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "CPSEMO serves Cape Girardeau, Perry and Bollinger counties."
+      },
+      "organization_name": "Community Partnership of Southeast Missouri (CPSEMO)",
+      "program_name": "Every Day Dads",
+      "resource_description": "18-month program (12 months of meetings plus 6 months follow-up) helping fathers strengthen relationships with their children, co-parenting communication and career and education opportunities.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "40 S Sprigg St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. CPSEMO serves Cape Girardeau, Perry and Bollinger counties.",
+      "telephone_number": "(573) 651-3747",
+      "email_address": null,
+      "official_website": "https://www.cpsemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Fatherhood workshops; co-parenting support; career development",
+      "populations_served": "Custodial and non-custodial fathers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cpsemo.org/edd",
+      "source_urls": [
+        "https://www.cpsemo.org/edd",
+        "https://www.cpsemo.org/affordable-housing-opportunities"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "VR Cape Girardeau District Office serves Bollinger and 9 other counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Dunklin, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. VR Cape Girardeau District Office serves Bollinger and 9 other counties.",
+      "telephone_number": "573-290-5788; toll-free 1-877-702-9883",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc",
+      "location_ids": [
+        "loc-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "MVC Cape Girardeau office serves Perry, Cape Girardeau and Bollinger counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Cape Girardeau Veterans Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "Missouri Veterans Commission service officers help veterans and dependents with VA benefits and claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "2400 Veterans Memorial Dr. (1st floor), Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. MVC Cape Girardeau office serves Perry, Cape Girardeau and Bollinger counties.",
+      "telephone_number": "573-986-4034 or 573-986-4033",
+      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:00 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "VA benefits counseling; claims assistance",
+      "populations_served": "Veterans and their dependents",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Bollinger%25%27&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Bollinger%25%27&outFields=*&f=html",
+        "https://mvc.dps.mo.gov/service/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Stoddard"
+        ],
+        "description": "Probation & Parole District 22 serves Bollinger, Perry, Cape Girardeau and Stoddard counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 22 (Cape Girardeau)",
+      "program_name": "Probation & Parole Supervision (District 22)",
+      "resource_description": "Case management and supervision for probation and parole clients, including specialized caseloads (domestic violence, severe mental illness, sex offender).",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "471 Siemers Drive, Suite I, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry, Stoddard counties. Probation & Parole District 22 serves Bollinger, Perry, Cape Girardeau and Stoddard counties.",
+      "telephone_number": "(573) 290-5820",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-22",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-22",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-22",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing?page=2"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-ww"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Women's Wellness Center (Family Planning & Show Me Healthy Women)",
+      "resource_description": "Confidential reproductive health care: birth control (including IUD and implant), pregnancy confirmation and preconception care, STD screening and treatment, well-woman exams and breast/cervical cancer screening; telehealth available.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau.",
+      "telephone_number": "573-334-2516 (Cape Girardeau)",
+      "email_address": "womenswellness@eastmoaa.org",
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "services_provided": "Family planning; pregnancy testing; STD screening; well-woman exams",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Low or no cost on a sliding fee scale; files Medicaid, managed care and most private plans; contraception at no cost for uninsured through The Right Time grant",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointments typically 2–3 weeks out for non-urgent concerns; telephone and video visits offered",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/services/womens-wellness/",
+      "source_urls": [
+        "https://eastmoaa.org/services/womens-wellness/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-juv",
+      "organization_id": "org-juv",
+      "location_ids": [
+        "loc-juv"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Special Populations",
+          "subcategory": "Criminal Re-Entry"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "32nd Judicial Circuit (Bollinger, Cape Girardeau and Perry counties)."
+      },
+      "organization_name": "32nd Judicial Circuit Juvenile Office",
+      "program_name": "Juvenile Office – 32nd Judicial Circuit",
+      "resource_description": "Juvenile office for the 32nd Judicial Circuit, which includes Bollinger County.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Special Populations > Criminal Re-Entry"
+      ],
+      "physical_address": "2137 Rust Ave., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. 32nd Judicial Circuit (Bollinger, Cape Girardeau and Perry counties).",
+      "telephone_number": "(573) 334-6001",
+      "email_address": null,
+      "official_website": "https://www.capecounty.us/juvenile-office",
+      "hours_of_operation": null,
+      "services_provided": "Juvenile court services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capecounty.us/juvenile-office",
+      "source_urls": [
+        "https://www.capecounty.us/juvenile-office",
+        "https://dss.mo.gov/32nd-circuit-0"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy-se"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Children's Division Southeast Region (25 counties)."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "program_name": "Older Youth Program (Chafee Transition Services) – Southeast Region",
+      "resource_description": "Transition specialist support for current and former foster youth: independent living skills, Chafee services and aftercare.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Children's Division Southeast Region (25 counties).",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Older youth transition services; Chafee independent living support",
+      "populations_served": "Current and former foster youth",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ct-med",
+      "organization_id": "org-ct",
+      "location_ids": [
+        "loc-ct-cape"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Stoddard"
+        ],
+        "description": "Cross Trails Medical Center (FQHC) serves Bollinger, Cape Girardeau, Stoddard and Perry counties."
+      },
+      "organization_name": "Cross Trails Medical Center – Marble Hill",
+      "program_name": "Primary Medical Care (Federally Qualified Health Center)",
+      "resource_description": "Federally Qualified Health Center site in Cape Girardeau offering primary medical care; after-hours access line through the office number.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "408 S. Broadview, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry, Stoddard counties. Cross Trails Medical Center (FQHC) serves Bollinger, Cape Girardeau, Stoddard and Perry counties.",
+      "telephone_number": "(573) 332-0808",
+      "email_address": null,
+      "official_website": "https://crosstrails.us/",
+      "hours_of_operation": "Medical Mon–Fri 7:00 AM–5:30 PM; Dental Mon–Fri 7:00 AM–5:30 PM (by appointment)",
+      "services_provided": "Primary care; immunizations; women's health; chronic disease management; X-ray; medication assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Accepts Medicaid, Medicare and most commercial insurance; self-pay welcome; sliding fee discount based on family size and income for those who qualify; no one denied access due to inability to pay",
+      "required_documentation": "For the sliding fee: previous year 1040 and W-2 forms or other proof of income (pay stub, unemployment letter); with no income, a Medicaid denial letter; insurance card if insured",
+      "application_procedures": "Call the office to schedule; staff will explain new-patient paperwork",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment; walk-ins seen as time allows",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://crosstrails.us/services/medical-services/",
+      "source_urls": [
+        "https://crosstrails.us/services/medical-services/",
+        "https://crosstrails.us/contact-us/",
+        "https://crosstrails.us/services/special-programs/",
+        "https://crosstrails.us/sliding-fee-discount/",
+        "https://crosstrails.us/faq/",
+        "https://crosstrails.us/after-hours-care/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ct-dental",
+      "organization_id": "org-ct",
+      "location_ids": [
+        "loc-ct-cape"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Stoddard"
+        ],
+        "description": "Cross Trails Medical Center serves Bollinger, Cape Girardeau, Stoddard and Perry counties."
+      },
+      "organization_name": "Cross Trails Medical Center – Marble Hill",
+      "program_name": "Dental Services",
+      "resource_description": "Community health center dental clinic at the Cape Girardeau site (by appointment).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "408 S. Broadview, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry, Stoddard counties. Cross Trails Medical Center serves Bollinger, Cape Girardeau, Stoddard and Perry counties.",
+      "telephone_number": "(573) 332-0808",
+      "email_address": null,
+      "official_website": "https://crosstrails.us/",
+      "hours_of_operation": "Medical Mon–Fri 7:00 AM–5:30 PM; Dental Mon–Fri 7:00 AM–5:30 PM (by appointment)",
+      "services_provided": "Comprehensive dental care; referrals for specialty dentistry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Accepts Medicaid, Medicare and most commercial insurance; self-pay welcome; sliding fee discount based on family size and income for those who qualify; no one denied access due to inability to pay",
+      "required_documentation": "For the sliding fee: previous year 1040 and W-2 forms or other proof of income (pay stub, unemployment letter); with no income, a Medicaid denial letter; insurance card if insured",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://crosstrails.us/services/dental-services/",
+      "source_urls": [
+        "https://crosstrails.us/services/dental-services/",
+        "https://crosstrails.us/contact-us/",
+        "https://crosstrails.us/faq/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries, soup kitchens, mobile pantries and senior distributions across southeast Missouri, including Cape Girardeau County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries; mobile food pantries; pantry locator",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/",
+        "https://semofoodbank.org/mobile-food-pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-east-missouri-action-agency",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_ids": [
+        "loc-bb-liheap-east-missouri-action-agency"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington."
+      },
+      "organization_name": "East Missouri Action Agency",
+      "program_name": "Energy Assistance (LIHEAP)",
+      "resource_description": "Community action agency contracted for LIHEAP energy assistance in Cape Girardeau County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "403 Parkway Dr., Park Hills, MO 63601-0308",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, Ste. Genevieve, St. Francois, Washington counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington.",
+      "telephone_number": "(800) 392-8663",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP energy assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-cape-girardeau-county-public-health-center",
+      "organization_id": "org-bb-cape-girardeau-county-public-health-center",
+      "location_ids": [
+        "loc-bb-lpha-cape-girardeau-county-public-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Cape Girardeau County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Cape Girardeau County Public Health Center",
+      "program_name": "Local Public Health Services, Rural Health Clinic & WIC",
+      "resource_description": "County public health center offering WIC, a rural health clinic, STD clinic, immunizations, HIV/AIDS case management and pregnancy testing with temporary Medicaid.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "1121 Linden, P.O. Box 1839, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. DHSS Local Public Health Agency Directory lists this agency for Cape Girardeau County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "573-335-7846",
+      "email_address": "Autumn.Grim@capecountyhealth.com",
+      "official_website": "https://www.capecountyhealth.com",
+      "hours_of_operation": "Monday 7:30 AM–4:30 PM; Tuesday–Friday 8:30 AM–4:30 PM",
+      "services_provided": "WIC; rural health clinic; STD clinic; immunizations; HIV/AIDS case management; pregnancy testing and temporary Medicaid",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=1",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=1",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/cape-girardeau-county-public-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.capecountyhealth.com/",
+        "https://www.capecountyhealth.com/wic.php",
+        "https://www.capecountyhealth.com/contact.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-community-counseling-center",
+      "organization_id": "org-bb-community-counseling-center",
+      "location_ids": [
+        "loc-bb-ccbhc-community-counseling-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Perry",
+          "Ste. Genevieve"
+        ],
+        "description": "Missouri DMH assigned service area(s) 21; counties served: Madison, Bollinger, Cape Girardeau, Ste. Genevieve, Perry."
+      },
+      "organization_name": "Community Counseling Center",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Cape Girardeau County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "402 Silver Springs Road, Cape Girardeau, MO 63703",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Madison, Perry, Ste. Genevieve counties. Missouri DMH assigned service area(s) 21; counties served: Madison, Bollinger, Cape Girardeau, Ste. Genevieve, Perry.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-cape-girardeau-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-cape-girardeau-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Office located in Cape Girardeau County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "3102 Blattner Dr, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Office located in Cape Girardeau County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-cape-girardeau-semo",
+      "organization_id": "org-bb-missouri-job-center-cape-girardeau-semo",
+      "location_ids": [
+        "loc-bb-jobcenter-cape-girardeau-semo"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Job center located in Cape Girardeau County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Cape Girardeau - SEMO",
+      "program_name": "Missouri Job Center – Cape Girardeau",
+      "resource_description": "State job center offering job search, career services and help connecting to unemployment insurance resources.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "612 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Job center located in Cape Girardeau County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(573) 381-2464",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 8 a.m. - 4 p.m.",
+      "services_provided": "Job search; career services; training referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cghd-vital",
+      "organization_id": "org-bb-cape-girardeau-county-public-health-center",
+      "location_ids": [
+        "loc-bb-lpha-cape-girardeau-county-public-health-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Local registrar for Cape Girardeau County; issues Missouri certificates."
+      },
+      "organization_name": "Cape Girardeau County Public Health Center",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth certificates (born after 1920) and death certificates (deaths after 1980), printed during your visit; requests also accepted by mail.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1121 Linden, P.O. Box 1839, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Local registrar for Cape Girardeau County; issues Missouri certificates.",
+      "telephone_number": "573-335-7846",
+      "email_address": "Autumn.Grim@capecountyhealth.com",
+      "official_website": "https://www.capecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:30 AM–4:00 PM (no appointment needed)",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first copy, $11 each additional copy ordered at the same time (+$2 card fee)",
+      "required_documentation": "Proper identification (driver's license preferred)",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capecountyhealth.com/vital-records.php",
+      "source_urls": [
+        "https://www.capecountyhealth.com/vital-records.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-cg-ema",
+      "location_ids": [
+        "loc-cg-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Cape Girardeau County."
+      },
+      "organization_name": "Cape Girardeau County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Sam Herndon) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1 Barton Sq, Suite 102, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Cape Girardeau County.",
+      "telephone_number": "(573) 204-0911",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=031",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=031"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-va",
+      "organization_id": "org-va-cg",
+      "location_ids": [
+        "loc-va-cg"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Dental/Vision"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "VA health care center serving southeast Missouri veterans."
+      },
+      "organization_name": "VA Poplar Bluff Health Care – Cape Girardeau VA Clinic",
+      "program_name": "Cape Girardeau VA Health Care Center",
+      "resource_description": "VA health care center offering primary care and specialty services including mental health care, dermatology, physical therapy, chiropractic/acupuncture, cardiology, optometry and audiology.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Dental/Vision"
+      ],
+      "physical_address": "711 South Mount Auburn Road, Cape Girardeau, MO 63703-6387",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Cape Girardeau County. VA health care center serving southeast Missouri veterans.",
+      "telephone_number": "573-686-4151",
+      "email_address": null,
+      "official_website": "https://www.va.gov/poplar-bluff-health-care/locations/cape-girardeau-va-clinic/",
+      "hours_of_operation": null,
+      "services_provided": "Primary care; mental health; specialty care; optometry; audiology",
+      "populations_served": "Enrolled veterans",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.va.gov/poplar-bluff-health-care/locations/cape-girardeau-va-clinic/",
+      "source_urls": [
+        "https://www.va.gov/poplar-bluff-health-care/locations/cape-girardeau-va-clinic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-cgps-ael",
+      "location_ids": [
+        "loc-cgps-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "DESE-funded AEL program with a Cape Girardeau class site."
+      },
+      "organization_name": "Cape Girardeau Public Schools – Adult Education and Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep)",
+      "resource_description": "State-funded adult education and literacy classes run by Cape Girardeau Public Schools.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Cape Girardeau County. DESE-funded AEL program with a Cape Girardeau class site.",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cgpl-wifi",
+      "organization_id": "org-cgpl",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "City of Cape Girardeau public parks and library."
+      },
+      "organization_name": "Cape Girardeau Public Library",
+      "program_name": "Community Wi-Fi in Parks & Tech Tutoring",
+      "resource_description": "Free Wi-Fi at Cape Girardeau public parks through a library–Parks & Recreation partnership (no library card needed), plus print/copy/fax and adult tech tutoring at the library.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Cape Girardeau County. City of Cape Girardeau public parks and library.",
+      "telephone_number": "(573) 334-5279",
+      "email_address": "info@capelibrary.org",
+      "official_website": "https://www.capelibrary.org/",
+      "hours_of_operation": "Library: Sun 1–5 PM; Mon–Thu 9 AM–9 PM; Fri–Sat 9 AM–5 PM",
+      "services_provided": "Free public Wi-Fi; printing, copying and faxing; tech tutoring for adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free Wi-Fi; fees may apply for printing",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capelibrary.org/services/community-wifi",
+      "source_urls": [
+        "https://www.capelibrary.org/services/community-wifi",
+        "https://www.capelibrary.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-warming",
+      "organization_id": "org-capecares",
+      "location_ids": [
+        "loc-warming"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "City of Cape Girardeau."
+      },
+      "organization_name": "Cape Cares, Inc. – Cape Warming Center",
+      "program_name": "Cape Warming Center (Seasonal Overnight Shelter)",
+      "resource_description": "Low-barrier overnight warming shelter for adults experiencing homelessness or housing instability, open November–March when extreme-cold criteria are met; provides a place to sleep, meals and basic necessities; volunteers welcome.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "701 Good Hope St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. City of Cape Girardeau.",
+      "telephone_number": "573-285-2929",
+      "email_address": null,
+      "official_website": "https://capewarmingcenter.org/",
+      "hours_of_operation": "7 PM–7 AM on activation nights (call after 9 AM to confirm)",
+      "services_provided": "Emergency overnight shelter; meals; basic necessities; resource connections",
+      "populations_served": "Adults experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": "Adults; minimal paperwork, no formal ID required",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://capewarmingcenter.org/faq/",
+      "source_urls": [
+        "https://capewarmingcenter.org/faq/",
+        "https://capecaresmo.org/our-program/",
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-cg-pantry",
+      "organization_id": "org-sa-cg",
+      "location_ids": [
+        "loc-sa-cg"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau."
+      },
+      "organization_name": "The Salvation Army – Cape Girardeau",
+      "program_name": "Salvation Army Food Pantry",
+      "resource_description": "Food pantry with USDA and USDA senior distributions (SEMO Food Bank partner).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "701 Good Hope, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau.",
+      "telephone_number": "573-335-7000",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Tuesdays 9 AM–12 PM",
+      "services_provided": "Groceries; USDA senior distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-cg-soup",
+      "organization_id": "org-sa-cg",
+      "location_ids": [
+        "loc-sa-cg"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau."
+      },
+      "organization_name": "The Salvation Army – Cape Girardeau",
+      "program_name": "Salvation Army Soup Kitchen",
+      "resource_description": "Free hot noon meal (USDA soup kitchen, SEMO Food Bank partner).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [],
+      "physical_address": "701 Good Hope, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau.",
+      "telephone_number": "573-335-7000",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday, Wednesday, Friday 12–1 PM",
+      "services_provided": "Hot meals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cfn",
+      "organization_id": "org-cfn",
+      "location_ids": [
+        "loc-cfn"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Cape First Church of the Nazarene",
+      "program_name": "Cape First Church of the Nazarene",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2601 Independence, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-335-6767",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Tuesdays 9:30 AM–12 PM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-csm",
+      "organization_id": "org-csm",
+      "location_ids": [
+        "loc-csm"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Catholic Social Ministries Food Pantry",
+      "program_name": "Catholic Social Ministries Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "141 S. Frederick St, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-335-9347",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Tuesdays & Saturdays 8:30–11:30 AM (closed the last full week of the month)",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-christepis",
+      "organization_id": "org-christepis",
+      "location_ids": [
+        "loc-christepis"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Christ Episcopal Church Food Pantry",
+      "program_name": "Christ Episcopal Church Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "101 N. Fountain, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-579-3984",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Sundays 12–1 PM & 4:30–5:30 PM; Thursdays 10–11:30 AM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fish",
+      "organization_id": "org-fish",
+      "location_ids": [
+        "loc-fish"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "FISH Volunteers of Cape Girardeau",
+      "program_name": "FISH Volunteers of Cape Girardeau",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "106 S. Sprigg St, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-334-0207",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday/Wednesday/Friday 9–11:30 AM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fruitland",
+      "organization_id": "org-fruitland",
+      "location_ids": [
+        "loc-fruitland"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Fruitland Community Church Food Pantry",
+      "program_name": "Fruitland Community Church Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "6040 Hwy 61 North, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-204-0724",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd Tuesday 10 AM–12 PM (USDA); Tuesday–Thursday 9 AM–4 PM by appointment",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lakegir",
+      "organization_id": "org-lakegir",
+      "location_ids": [
+        "loc-lakegir"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Lake Girardeau Assembly of God Food Pantry",
+      "program_name": "Lake Girardeau Assembly of God Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "4581 State Hwy U, Whitewater, MO 63785",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-282-0398",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "3rd Sunday 1:30–3:30 PM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-newbethel",
+      "organization_id": "org-newbethel",
+      "location_ids": [
+        "loc-newbethel"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "New Bethel Missionary Baptist Church Food Pantry",
+      "program_name": "New Bethel Missionary Baptist Church Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "1029 S. Benton, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-979-9358",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "4th Saturday 10 AM–12 PM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ofw",
+      "organization_id": "org-ofw",
+      "location_ids": [
+        "loc-ofw"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Options for Women Food Pantry",
+      "program_name": "Options for Women Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2436 Myra Dr, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-339-2032",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Thursday 10 AM–4 PM by appointment",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-redstar",
+      "organization_id": "org-redstar",
+      "location_ids": [
+        "loc-redstar"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Red Star Food Pantry",
+      "program_name": "Red Star Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "361 Country Club Dr, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-200-1565",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Tuesday/Friday 5:30 PM (4:30 PM fall/winter); 3rd Thursday 11 AM–1 PM (USDA senior); 4th Saturday 8–10 AM (USDA)",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rockofcape",
+      "organization_id": "org-rockofcape",
+      "location_ids": [
+        "loc-rockofcape"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "Rock of Cape Church Food Pantry",
+      "program_name": "Rock of Cape Church Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "4250 State Hwy K, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "573-339-1811",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "1st Saturday 9–11 AM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-stjohn",
+      "organization_id": "org-stjohn",
+      "location_ids": [
+        "loc-stjohn"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "SEMO Food Bank partner site in Cape Girardeau County."
+      },
+      "organization_name": "St. John the Theologian Orthodox Church Food Pantry",
+      "program_name": "St. John the Theologian Orthodox Church Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "304 Daisy, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. SEMO Food Bank partner site in Cape Girardeau County.",
+      "telephone_number": "314-601-5151",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Sundays 12–3 PM, call for appointment",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Photo ID and proof of residence",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-016096",
+      "organization_id": "org-sd-016096",
+      "location_ids": [
+        "loc-sd-016096"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Cape Girardeau 63 attendance area (Cape Girardeau County)."
+      },
+      "organization_name": "Cape Girardeau 63",
+      "program_name": "Cape Girardeau 63 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "301 N Clark St, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Cape Girardeau 63 attendance area (Cape Girardeau County).",
+      "telephone_number": "(573) 335-1867 (liaison: Mandy Keys)",
+      "email_address": "keysm@capetigers.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-016092",
+      "organization_id": "org-sd-016092",
+      "location_ids": [
+        "loc-sd-016092"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Delta R-V attendance area (Cape Girardeau County)."
+      },
+      "organization_name": "Delta R-V",
+      "program_name": "Delta R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "324 Liberty St, Delta, MO 63744",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Delta R-V attendance area (Cape Girardeau County).",
+      "telephone_number": "(573) 794-2511 (liaison: Heather Elfrink)",
+      "email_address": "heather.elfrink@deltarv.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-016090",
+      "organization_id": "org-sd-016090",
+      "location_ids": [
+        "loc-sd-016090"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Jackson R-II attendance area (Cape Girardeau County)."
+      },
+      "organization_name": "Jackson R-II",
+      "program_name": "Jackson R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "614 E Adams St, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Jackson R-II attendance area (Cape Girardeau County).",
+      "telephone_number": "(573) 243-9501 (liaison: Jessica Maxwell)",
+      "email_address": "jmaxwell@jr2mail.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-016097",
+      "organization_id": "org-sd-016097",
+      "location_ids": [
+        "loc-sd-016097"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Nell Holcomb R-IV attendance area (Cape Girardeau County)."
+      },
+      "organization_name": "Nell Holcomb R-IV",
+      "program_name": "Nell Holcomb R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "6547 State Hwy 177, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Nell Holcomb R-IV attendance area (Cape Girardeau County).",
+      "telephone_number": "(573) 334-3644 (liaison: Mike Wortmann)",
+      "email_address": "mwortmann@nhshawks.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-016094",
+      "organization_id": "org-sd-016094",
+      "location_ids": [
+        "loc-sd-016094"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cape Girardeau"
+        ],
+        "description": "Oak Ridge R-VI attendance area (Cape Girardeau County)."
+      },
+      "organization_name": "Oak Ridge R-VI",
+      "program_name": "Oak Ridge R-VI – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "4198 State Hwy E, Oak Ridge, MO 63769",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (county): Cape Girardeau County. Oak Ridge R-VI attendance area (Cape Girardeau County).",
+      "telephone_number": "(573) 266-3630 (liaison: Karen Schroeder)",
+      "email_address": "kschroeder@oakridge.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "The Salvation Army – Cape Girardeau",
+      "program_name": "Corps services beyond food (assistance, shelter host)",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "southernusa.salvationarmy.org Cape Girardeau pages returned 404; food programs included from the SEMO Food Bank partner list only.",
+      "partial_contact": "573-335-7000",
+      "partial_url": null
+    },
+    {
+      "organization_name": "Safe House for Women (semosafehouse.org)",
+      "program_name": "Own website",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "reason": "semosafehouse.org returned a 202 bot challenge; record re-used from the Bollinger file, which was verified earlier.",
+      "partial_contact": null,
+      "partial_url": "https://www.semosafehouse.org/"
+    },
+    {
+      "organization_name": "Feed Cape (feedcape.org)",
+      "program_name": "Daily free-food calendar",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Third-party aggregator (operator not identified); not used as a verification source.",
+      "partial_contact": null,
+      "partial_url": "https://www.feedcape.org/"
+    },
+    {
+      "organization_name": "Cape Girardeau public transit",
+      "program_name": "Transit / paratransit",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "reason": "Not researched in this pass; Aging Matters transportation referral is included.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

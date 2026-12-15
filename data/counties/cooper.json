@@ -1,0 +1,3190 @@
+{
+  "metadata": {
+    "county": "Cooper",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 27,
+    "total_programs": 37,
+    "total_service_locations": 22,
+    "programs_physically_in_county": 11,
+    "programs_regional_or_out_of_county": 26,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 35,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "9/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Hygiene, Diapers & Household Essentials",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Immigration & Multicultural Services",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Employment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "coopercohealth.gov (included)",
+        "nhnfp.org (included)",
+        "agingbest.org (included)",
+        "Boonslick Senior Center (manual check)"
+      ]
+    },
+    "notes": "Phase 4 batch 4 hand-verified file for Cooper County (Boonville, Bunceton, Blackwater, Otterville, Pilot Grove, Prairie Home, New Franklin area). CASA shelter address follows its source record. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 4"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-mmls",
+      "organization_name": "Mid-Missouri Legal Services",
+      "official_website": "https://mmls.org/",
+      "telephone_number": "(573) 442-0116",
+      "email_address": null
+    },
+    {
+      "id": "org-sil",
+      "organization_name": "Services for Independent Living (SIL)",
+      "official_website": "https://silcolumbia.org/",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org"
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "telephone_number": "(573) 884-7667",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Columbia District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-441-6327",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-cmca",
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "official_website": "https://cmca.us/",
+      "telephone_number": "(573) 582-7864",
+      "email_address": null
+    },
+    {
+      "id": "org-cac",
+      "organization_name": "Child Advocacy Center of Central Missouri (CACCMO)",
+      "official_website": "https://caccmo.org/",
+      "telephone_number": "(573) 307-4788",
+      "email_address": "bporter@caccmo.org"
+    },
+    {
+      "id": "org-spoe6",
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null
+    },
+    {
+      "id": "org-casa",
+      "organization_name": "Citizens Against Spouse Abuse (CASA) – Sedalia",
+      "official_website": null,
+      "telephone_number": "(660) 827-5559",
+      "email_address": null
+    },
+    {
+      "id": "org-childsafe",
+      "organization_name": "Child Safe of Central Missouri",
+      "official_website": "https://www.childsafehouse.org/",
+      "telephone_number": "(660) 829-3434",
+      "email_address": "info@childsafehouse.org"
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-boonville",
+      "organization_name": "Housing Authority of the City of Boonville",
+      "official_website": null,
+      "telephone_number": "(660) 882-7332",
+      "email_address": "bob@boonvillepha.com"
+    },
+    {
+      "id": "org-bb-cooper-county-public-health-center",
+      "organization_name": "Cooper County Public Health Center",
+      "official_website": "https://www.coopercohealth.gov",
+      "telephone_number": "(660) 882-2626",
+      "email_address": "Scott.Clardy@coopercohealth.gov"
+    },
+    {
+      "id": "org-bb-burrell-behavioral-health",
+      "organization_name": "Burrell Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-cp-ema",
+      "organization_name": "Cooper County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(660) 882-2614",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-sed",
+      "organization_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-530-5544",
+      "email_address": "VSOSedalia@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-sfcc-ael",
+      "organization_name": "State Fair Community College – Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-530-5815",
+      "email_address": "agodwin@sfccmo.edu"
+    },
+    {
+      "id": "org-nhnfp",
+      "organization_name": "Neighbors Helping Neighbors Food Pantry",
+      "official_website": "https://www.nhnfp.org/",
+      "telephone_number": "660-888-1567",
+      "email_address": "info.nhnfp@gmail.com"
+    },
+    {
+      "id": "org-sd-027055",
+      "organization_name": "Blackwater R-II",
+      "official_website": null,
+      "telephone_number": "(660) 846-2461",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-027061",
+      "organization_name": "Boonville R-I",
+      "official_website": null,
+      "telephone_number": "(660) 882-7474",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-027056",
+      "organization_name": "Cooper County R-IV",
+      "official_website": null,
+      "telephone_number": "(660) 427-5347",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-027058",
+      "organization_name": "Otterville R-VI",
+      "official_website": null,
+      "telephone_number": "(660) 366-4616",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-027059",
+      "organization_name": "Pilot Grove C-4",
+      "official_website": null,
+      "telephone_number": "(660) 834-4415",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-027057",
+      "organization_name": "Prairie Home R-V",
+      "official_website": null,
+      "telephone_number": "(660) 841-5296",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mmls",
+      "organization_id": "org-mmls",
+      "location_name": "Mid-Missouri Legal Services – Columbia Office",
+      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Phone applications Mon–Fri 9:00 AM–3:30 PM; online application anytime",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sil",
+      "organization_id": "org-sil",
+      "location_name": "Services for Independent Living",
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM (appointments strongly encouraged); Access Services/DME Mon–Wed 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at MU – Parkade Center",
+      "physical_address": "601 W. Business Loop 70, Parkade Center, Suite 105, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Columbia District Office",
+      "physical_address": "900 W. Nifong, Suite 210, Columbia, MO 65203-4467",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cac",
+      "organization_id": "org-cac",
+      "location_name": "Child Advocacy Center of Central Missouri",
+      "physical_address": "307 Locust Street, Columbia, MO 65201",
+      "county": "Boone",
+      "hours_of_operation": "Office Mon–Fri 8:30 AM–4:30 PM; available 24/7 for emergencies",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe6",
+      "organization_id": "org-spoe6",
+      "location_name": "Region 6 SPOE (Center for Human Services)",
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Central Missouri Regional Office",
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-childsafe",
+      "organization_id": "org-childsafe",
+      "location_name": "Child Safe of Central Missouri",
+      "physical_address": "3309 W. Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo054",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-boonville",
+      "location_name": "Housing Authority of the City of Boonville",
+      "physical_address": "506 POWELL Court, Boonville, MO 65233",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-cooper-county-public-health-center",
+      "organization_id": "org-bb-cooper-county-public-health-center",
+      "location_name": "Cooper County Public Health Center",
+      "physical_address": "17040 Klinton Dr., Boonville, MO 65233",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_name": "Burrell Behavioral Health – primary address",
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-boonville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Boonville Resource Center",
+      "physical_address": "512 Jackson Road, Boonville, MO 65233",
+      "county": "Cooper",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cp-ema",
+      "organization_id": "org-cp-ema",
+      "location_name": "Cooper County Emergency Management",
+      "physical_address": "200 Main Street, Room 911, Boonville, MO 65233",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-sed",
+      "organization_id": "org-mvc-sed",
+      "location_name": "Sedalia Veteran Service Office",
+      "physical_address": "515 South Kentucky St., Sedalia, MO",
+      "county": "Pettis",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-027055",
+      "organization_id": "org-sd-027055",
+      "location_name": "Blackwater R-II – liaison office",
+      "physical_address": "300 Doddridge, Blackwater, MO 65322",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-027061",
+      "organization_id": "org-sd-027061",
+      "location_name": "Boonville R-I – liaison office",
+      "physical_address": "736 Main St, Boonville, MO 65233",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-027056",
+      "organization_id": "org-sd-027056",
+      "location_name": "Cooper County R-IV – liaison office",
+      "physical_address": "500 East Main, Bunceton, MO 65237",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-027058",
+      "organization_id": "org-sd-027058",
+      "location_name": "Otterville R-VI – liaison office",
+      "physical_address": "101 W Georgetown St, Otterville, MO 65348",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-027059",
+      "organization_id": "org-sd-027059",
+      "location_name": "Pilot Grove C-4 – liaison office",
+      "physical_address": "107 School St, Pilot Grove, MO 65276",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-027057",
+      "organization_id": "org-sd-027057",
+      "location_name": "Prairie Home R-V – liaison office",
+      "physical_address": "301 Hwy Drive, Prairie Home, MO 65068",
+      "county": "Cooper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mmls",
+      "organization_id": "org-mmls",
+      "location_ids": [
+        "loc-mmls"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Criminal Re-Entry"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Osage",
+          "Randolph"
+        ],
+        "description": "MMLS serves 11 central Missouri counties including Audrain."
+      },
+      "organization_name": "Mid-Missouri Legal Services",
+      "program_name": "Free Civil Legal Services",
+      "resource_description": "Free civil legal help for low-income residents in family law/domestic violence, housing, consumer, estate planning, record sealing/expungement, and public benefits and education matters. No criminal cases.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Basic Need > Housing & Homeless Support",
+        "Special Populations > Criminal Re-Entry",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Audrain.",
+      "telephone_number": "(573) 442-0116; toll-free (800) 568-4931; TTY (800) 735-2966",
+      "email_address": null,
+      "official_website": "https://mmls.org/",
+      "hours_of_operation": "Phone applications Mon–Fri 9:00 AM–3:30 PM; online application anytime",
+      "services_provided": "Family law and domestic violence; housing/eviction; consumer; estate planning; record sealing and expungement; public benefits and education law",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Low-income eligibility guidelines apply",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Apply by phone Mon–Fri 9:00 AM–3:30 PM or online",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Interpretation available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mmls.org/",
+      "source_urls": [
+        "https://mmls.org/",
+        "https://mmls.org/get-legal-help/",
+        "https://mmls.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL's seven-county service area: Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "Independent Living Services, Free DME, Assistive Technology & Youth Transition",
+      "resource_description": "Center for independent living for people with disabilities, seniors and veterans: free durable medical equipment loans/reuse within the service area, assistive technology demonstrations (low vision devices, amplified phones), limited home modifications in Columbia, advocacy, and youth transition services and independent living skills classes for ages 14+.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Rehabilitation",
+        "Youth & Education > Youth Services",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL's seven-county service area: Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph.",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM (appointments strongly encouraged); Access Services/DME Mon–Wed 9:00 AM–4:00 PM",
+      "services_provided": "Free durable medical equipment; assistive technology demonstration center; home modification (Columbia, as funded); advocacy; youth transition/IEP-504 support; independent living skills classes",
+      "populations_served": "People with disabilities, seniors and veterans",
+      "age_requirements": "Youth transition: ages 14+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "DME free within service area",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointments strongly encouraged",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/access-services/",
+      "source_urls": [
+        "https://silcolumbia.org/access-services/",
+        "https://silcolumbia.org/education-and-transition/",
+        "https://silcolumbia.org/contact/",
+        "https://silcolumbia.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil-cds",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL service area."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "Consumer Directed Services (CDS) & Senior Connect",
+      "resource_description": "Missouri Medicaid CDS program letting adults with physical disabilities hire and direct their own personal care attendant (SIL is fiscal agent), plus Senior Connect for Columbia adults 55+: case management, grocery/supplemental nutrition delivery and friendly visiting.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL service area.",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM (appointments strongly encouraged); Access Services/DME Mon–Wed 9:00 AM–4:00 PM",
+      "services_provided": "CDS personal care attendant fiscal agent; Senior Connect case management, supplemental nutrition delivery and friendly visiting",
+      "populations_served": null,
+      "age_requirements": "CDS 18+; Senior Connect 55+",
+      "eligibility_criteria": "CDS: Missouri resident, Medicaid-eligible, physical disability, able to direct own care, DSDS level-of-care assessment (866-835-3505); Senior Connect: low-to-moderate income age 55+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/consumer-directed-services/",
+      "source_urls": [
+        "https://silcolumbia.org/consumer-directed-services/",
+        "https://silcolumbia.org/senior-connect/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil-transport",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL service area."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "SIL Door-to-Door Transportation",
+      "resource_description": "Door-to-door rides Mon–Fri 8:00 AM–4:30 PM for people with disabilities, adults 55+ and veterans; free for Medicaid recipients, veterans and spouses (Veterans United Foundation) and SIL events; fee-for-service otherwise.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Senior Resources > Senior Living",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL service area.",
+      "telephone_number": "(573) 874-1646 ext. 248 (ride requests)",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Door-to-door rides to medical appointments, shopping and errands",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Disability, and/or age 55+, and/or veteran; new riders must complete onboarding",
+      "income_requirements": null,
+      "cost_of_services": "Free with Medicaid, for veterans/spouses or to SIL events; otherwise fee-for-service",
+      "required_documentation": null,
+      "application_procedures": "Call as early as possible; first come, first served",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Wheelchair, walker and cane users served; attendants ride free",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/transportation/",
+      "source_urls": [
+        "https://silcolumbia.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
+      },
+      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "program_name": "Small Business Development Center Counseling",
+      "resource_description": "Small business development center (MU Extension business outreach and technical assistance provider) serving entrepreneurs and small businesses in seven central Missouri counties.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "601 W. Business Loop 70, Parkade Center, Suite 105, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties.",
+      "telephone_number": "(573) 884-7667",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "hours_of_operation": null,
+      "services_provided": "Business counseling and technical assistance; business training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Cooper",
+          "Howard",
+          "Randolph"
+        ],
+        "description": "Columbia VR district serves Boone, Cooper, Howard and Randolph counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Columbia District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "900 W. Nifong, Suite 210, Columbia, MO 65203-4467",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Boone, Cooper, Howard, Randolph counties. Columbia VR district serves Boone, Cooper, Howard and Randolph counties.",
+      "telephone_number": "573-441-6327; toll-free 1-877-222-8961; Relay Missouri 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation counseling, training and job placement",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmca-liheap",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Osage"
+        ],
+        "description": "CMCA LIHEAP service area: Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau and Osage counties."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Low Income Home Energy Assistance: Energy Assistance (EA) toward winter heating costs and Energy Crisis Intervention (ECIP) for households facing disconnection or out of fuel, in winter and summer.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau, Osage counties. CMCA LIHEAP service area: Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau and Osage counties.",
+      "telephone_number": "(573) 200-6655 (option 1 application status; option 2 disconnect notice)",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Energy Assistance (e.g., up to $318 electric, $326 natural gas, $495 propane); ECIP crisis help up to $800 (winter) and $300 (summer)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "US citizen or permanent resident; household resources of $3,000 or less; responsible for home energy costs",
+      "income_requirements": "Income limits by household size (e.g., 1 person $2,942/month)",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Elderly/disabled households may apply beginning October 1; all others beginning November 1",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/get-help/energy-assistance/",
+      "source_urls": [
+        "https://cmca.us/get-help/energy-assistance/",
+        "https://cmca.us/callaway-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmca-hs",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Hickory",
+          "Howard",
+          "Morgan",
+          "Moniteau",
+          "Osage"
+        ],
+        "description": "CMCA Head Start/Early Head Start service area (11 counties); Audrain classroom at Community R-VI in Laddonia."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "Head Start / Early Head Start (CMCA Preschool at Community R-VI)",
+      "resource_description": "Free early childhood education and family support for income-eligible pregnant women and children from birth to age 5.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education",
+        "Family & Community > Parenting Assistance",
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Benton, Boone, Callaway, Cole, Cooper, Hickory, Howard, Morgan, Moniteau, Osage counties. CMCA Head Start/Early Head Start service area (11 counties); Audrain classroom at Community R-VI in Laddonia.",
+      "telephone_number": "Fulton Head Start 573-642-3201; enrollment (855) 708-7567 ext. 235",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Preschool education; early childhood development; health and nutrition services; family support",
+      "populations_served": null,
+      "age_requirements": "Prenatal through age 5",
+      "eligibility_criteria": "Priority to families under 100% FPL, homeless families, children in foster care, and families receiving SNAP or TANF",
+      "income_requirements": "Generally at or below 100% FPL (categorical eligibility for homeless, foster, SNAP/TANF)",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/get-help/early-childhood-education/",
+      "source_urls": [
+        "https://cmca.us/get-help/early-childhood-education/",
+        "https://cmca.us/audrain-county/",
+        "https://cmca.us/callaway-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cac",
+      "organization_id": "org-cac",
+      "location_ids": [
+        "loc-cac"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "CACCMO serves Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon and Randolph counties."
+      },
+      "organization_name": "Child Advocacy Center of Central Missouri (CACCMO)",
+      "program_name": "Child Advocacy Center: Forensic Interviews, Safe Care Exams, Advocacy & Therapy",
+      "resource_description": "Child-first, trauma-informed services for children who may have been abused: forensic interviews, Safe Care medical evaluations, family/caregiver advocacy through court and beyond (including safety planning) and mental health network therapy services. (Successor to the Rainbow House child advocacy center.)",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "307 Locust Street, Columbia, MO 65201",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon, Randolph counties. CACCMO serves Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon and Randolph counties.",
+      "telephone_number": "(573) 307-4788",
+      "email_address": "bporter@caccmo.org",
+      "official_website": "https://caccmo.org/",
+      "hours_of_operation": "Office Mon–Fri 8:30 AM–4:30 PM; available 24/7 for emergencies",
+      "services_provided": "Forensic interviews; Safe Care medical exams; caregiver advocacy and safety planning; trauma-informed therapy referrals",
+      "populations_served": "Child victims of abuse and their safe caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referrals come from the multidisciplinary team (law enforcement, Children's Division, prosecuting attorney, juvenile office, SAFE medical providers); report concerns to the Missouri Child Abuse & Neglect Hotline 1-800-392-3738",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://caccmo.org/services/",
+      "source_urls": [
+        "https://caccmo.org/services/",
+        "https://caccmo.org/",
+        "https://caccmo.org/about-caccmo/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe6",
+      "organization_id": "org-spoe6",
+      "location_ids": [
+        "loc-spoe6"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "First Steps Region 6 (Central) System Point of Entry includes Boone County."
+      },
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "program_name": "Missouri First Steps Early Intervention – Region 6 SPOE",
+      "resource_description": "Regional System Point of Entry for Missouri First Steps, the early intervention program for infants and toddlers (birth to age 3) with developmental delays or disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Boone, Callaway, Camden, Carroll, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Morgan, Pettis, Randolph, Saline counties. First Steps Region 6 (Central) System Point of Entry includes Boone County.",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, intake and service coordination",
+      "populations_served": null,
+      "age_requirements": "Birth to 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "DMH Central Missouri Regional Office covers Benton County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Benton County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Benton, Boone, Callaway, Carroll, Chariton, Cole, Cooper, Howard, Moniteau, Morgan, Pettis, Randolph, Saline counties. DMH Central Missouri Regional Office covers Benton County.",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-casa",
+      "organization_id": "org-casa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Cooper",
+          "Henry",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "CASA serves Pettis, Benton, Cooper, Henry, Lafayette, Morgan and Saline counties (shelter location confidential)."
+      },
+      "organization_name": "Citizens Against Spouse Abuse (CASA) – Sedalia",
+      "program_name": "Domestic Violence & Sexual Assault Services (24-Hour Hotline & Shelter)",
+      "resource_description": "24-hour crisis hotline, emergency shelter and food, court advocacy, hospital response for sexual assault, and bilingual services for Spanish speakers, plus volunteer training.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Immigration & Multicultural Services",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Benton, Cooper, Henry, Lafayette, Morgan, Pettis, Saline counties. CASA serves Pettis, Benton, Cooper, Henry, Lafayette, Morgan and Saline counties (shelter location confidential).",
+      "telephone_number": "24-hour hotline (800) 894-1151; office (660) 827-5559",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "24-hour hotline; emergency shelter; court advocacy; sexual assault hospital response; Spanish-language services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish (bilingual staff); language line",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-childsafe",
+      "organization_id": "org-childsafe",
+      "location_ids": [
+        "loc-childsafe"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Carroll",
+          "Chariton",
+          "Cooper",
+          "Henry",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "Child advocacy center serving 12 central Missouri counties including Benton."
+      },
+      "organization_name": "Child Safe of Central Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews & Family Advocacy)",
+      "resource_description": "Forensic interviews and family advocacy for children who are alleged victims of abuse, including help with Crime Victims' Compensation claims.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "3309 W. Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Carroll, Chariton, Cooper, Henry, Johnson, Lafayette, Linn, Moniteau, Morgan, Pettis, Saline counties. Child advocacy center serving 12 central Missouri counties including Benton.",
+      "telephone_number": "(660) 829-3434",
+      "email_address": "info@childsafehouse.org",
+      "official_website": "https://www.childsafehouse.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; Crime Victims' Compensation help",
+      "populations_served": "Children who are alleged victims of abuse and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referrals from law enforcement, Children's Division or the juvenile office",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.childsafehouse.org/",
+      "source_urls": [
+        "https://www.childsafehouse.org/",
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries and mobile pantries in Cooper County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries; mobile pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo054",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-boonville",
+      "location_ids": [
+        "loc-bb-pha-mo054"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "HUD lists the PHA's physical address in Cooper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Boonville",
+      "program_name": "Public Housing",
+      "resource_description": "Boonville Housing Authority (HUD PHA MO054).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "506 POWELL Court, Boonville, MO 65233",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. HUD lists the PHA's physical address in Cooper County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 882-7332",
+      "email_address": "bob@boonvillepha.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-cooper-county-public-health-center",
+      "organization_id": "org-bb-cooper-county-public-health-center",
+      "location_ids": [
+        "loc-bb-lpha-cooper-county-public-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Cooper County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Cooper County Public Health Center",
+      "program_name": "Local Public Health Services & WIC",
+      "resource_description": "County public health center offering immunizations, TB testing and treatment, WIC (with breastfeeding support), environmental health and vital records.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "17040 Klinton Dr., Boonville, MO 65233",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. DHSS Local Public Health Agency Directory lists this agency for Cooper County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(660) 882-2626",
+      "email_address": "Scott.Clardy@coopercohealth.gov",
+      "official_website": "https://www.coopercohealth.gov",
+      "hours_of_operation": "Monday–Friday 8 AM–5 PM (open during lunch)",
+      "services_provided": "Immunizations; TB testing; WIC; environmental health; vital records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=2",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=2",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/cooper-county-public-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.coopercohealth.gov",
+        "https://www.coopercohealth.gov/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-burrell-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Carroll",
+          "Chariton",
+          "Christian",
+          "Cooper",
+          "Dallas",
+          "Greene",
+          "Howard",
+          "Jackson",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "Randolph",
+          "Saline",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson."
+      },
+      "organization_name": "Burrell Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Cooper County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Carroll, Chariton, Christian, Cooper, Dallas, Greene, Howard, Jackson, Moniteau, Morgan, Pettis, Polk, Randolph, Saline, Stone, Taney, Webster counties. Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-boonville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-boonville-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Office located in Cooper County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "512 Jackson Road, Boonville, MO 65233",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Office located in Cooper County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cphd-vital",
+      "organization_id": "org-bb-cooper-county-public-health-center",
+      "location_ids": [
+        "loc-bb-lpha-cooper-county-public-health-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Cooper County."
+      },
+      "organization_name": "Cooper County Public Health Center",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified copies of Missouri birth records (born after 1920) and death certificates (1985 to present), usually in about 15 minutes in person.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "17040 Klinton Dr., Boonville, MO 65233",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Cooper County.",
+      "telephone_number": "(660) 882-2626",
+      "email_address": "Scott.Clardy@coopercohealth.gov",
+      "official_website": "https://www.coopercohealth.gov",
+      "hours_of_operation": "Monday–Friday 8 AM–5 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.coopercohealth.gov/vital-records",
+      "source_urls": [
+        "https://www.coopercohealth.gov/vital-records"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-cp-ema",
+      "location_ids": [
+        "loc-cp-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Cooper County."
+      },
+      "organization_name": "Cooper County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Larry Oerly) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "200 Main Street, Room 911, Boonville, MO 65233",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Cooper County.",
+      "telephone_number": "(660) 882-2614",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=053",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=053"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-sed",
+      "location_ids": [
+        "loc-mvc-sed"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Saline",
+          "Benton",
+          "Pettis",
+          "Cooper"
+        ],
+        "description": "Sedalia office serving Saline, Benton, Pettis, Cooper counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "515 South Kentucky St., Sedalia, MO",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Saline, Benton, Pettis, Cooper counties. Sedalia office serving Saline, Benton, Pettis, Cooper counties.",
+      "telephone_number": "660-530-5544",
+      "email_address": "VSOSedalia@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-sfcc-ael",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "DESE-funded AEL program with a Boonville class site."
+      },
+      "organization_name": "State Fair Community College – Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Boonville site",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cooper County. DESE-funded AEL program with a Boonville class site.",
+      "telephone_number": "660-530-5815",
+      "email_address": "agodwin@sfccmo.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-cooper-hdm",
+      "organization_id": "org-ab",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Cooper County."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Home-Delivered Meals – Cooper County",
+      "resource_description": "Aging Best home-delivered meals for adults physically unable to attend a local center (each meal meets one-third of daily nutrition needs).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Cooper County. Cooper County.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/cooper",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/cooper"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nhnfp",
+      "organization_id": "org-nhnfp",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Cooper County and surrounding areas."
+      },
+      "organization_name": "Neighbors Helping Neighbors Food Pantry",
+      "program_name": "Food Pantry (Boonville)",
+      "resource_description": "Food and household items for Cooper County residents; first-time visitors complete a short intake form at any distribution (income is self-declared).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Cooper County. Cooper County and surrounding areas.",
+      "telephone_number": "660-888-1567",
+      "email_address": "info.nhnfp@gmail.com",
+      "official_website": "https://www.nhnfp.org/",
+      "hours_of_operation": "1st Tuesday 8–10 AM; 2nd and 3rd Tuesdays 5–6:30 PM (dates may shift around holidays)",
+      "services_provided": "Groceries; household items",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Come to any distribution; complete the Neighbor Intake Form",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.nhnfp.org/distribution-info",
+      "source_urls": [
+        "https://www.nhnfp.org/distribution-info",
+        "https://www.nhnfp.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-027055",
+      "organization_id": "org-sd-027055",
+      "location_ids": [
+        "loc-sd-027055"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Blackwater R-II attendance area (Cooper County)."
+      },
+      "organization_name": "Blackwater R-II",
+      "program_name": "Blackwater R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "300 Doddridge, Blackwater, MO 65322",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Blackwater R-II attendance area (Cooper County).",
+      "telephone_number": "(660) 846-2461 (liaison: Tanya Brown)",
+      "email_address": "tbrown@blackwater.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-027061",
+      "organization_id": "org-sd-027061",
+      "location_ids": [
+        "loc-sd-027061"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Boonville R-I attendance area (Cooper County)."
+      },
+      "organization_name": "Boonville R-I",
+      "program_name": "Boonville R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "736 Main St, Boonville, MO 65233",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Boonville R-I attendance area (Cooper County).",
+      "telephone_number": "(660) 882-7474 (liaison: Cynthia Dwyer)",
+      "email_address": "cynthia.dwyer@bpsk12.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-027056",
+      "organization_id": "org-sd-027056",
+      "location_ids": [
+        "loc-sd-027056"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Cooper County R-IV attendance area (Cooper County)."
+      },
+      "organization_name": "Cooper County R-IV",
+      "program_name": "Cooper County R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "500 East Main, Bunceton, MO 65237",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Cooper County R-IV attendance area (Cooper County).",
+      "telephone_number": "(660) 427-5347 (liaison: Kathryn Anderson)",
+      "email_address": "kanderson@bunceton.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-027058",
+      "organization_id": "org-sd-027058",
+      "location_ids": [
+        "loc-sd-027058"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Otterville R-VI attendance area (Cooper County)."
+      },
+      "organization_name": "Otterville R-VI",
+      "program_name": "Otterville R-VI – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "101 W Georgetown St, Otterville, MO 65348",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Otterville R-VI attendance area (Cooper County).",
+      "telephone_number": "(660) 366-4616 (liaison: Maria Schoen)",
+      "email_address": "mschoen@ottervillervi.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-027059",
+      "organization_id": "org-sd-027059",
+      "location_ids": [
+        "loc-sd-027059"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Pilot Grove C-4 attendance area (Cooper County)."
+      },
+      "organization_name": "Pilot Grove C-4",
+      "program_name": "Pilot Grove C-4 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "107 School St, Pilot Grove, MO 65276",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Pilot Grove C-4 attendance area (Cooper County).",
+      "telephone_number": "(660) 834-4415 (liaison: Melissa Leverton)",
+      "email_address": "mleverton@pilotgrove.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-027057",
+      "organization_id": "org-sd-027057",
+      "location_ids": [
+        "loc-sd-027057"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cooper"
+        ],
+        "description": "Prairie Home R-V attendance area (Cooper County)."
+      },
+      "organization_name": "Prairie Home R-V",
+      "program_name": "Prairie Home R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "301 Hwy Drive, Prairie Home, MO 65068",
+      "county": "Cooper",
+      "geographic_service_coverage_text": "Physical: Cooper County. Coverage (county): Cooper County. Prairie Home R-V attendance area (Cooper County).",
+      "telephone_number": "(660) 841-5296 (liaison: Abigail Sneed)",
+      "email_address": "asneed@prairiehome.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Boonslick Senior Center (Boonville)",
+      "program_name": "Senior center, 520 Ryan St.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Aging Best partner page still lists it, but news reports it became independent July 1, 2025; Aging Best's own Cooper page lists only home-delivered meals.",
+      "partial_contact": "(660) 882-2344",
+      "partial_url": "https://agingbestseniorcenters.godaddysites.com/cooper-county-center"
+    },
+    {
+      "organization_name": "Neighbors Helping Neighbors pantry street address",
+      "program_name": "Address",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Own site gives only P.O. Box 371; 509 E. Water St. appears only in third-party listings.",
+      "partial_contact": "660-888-1567",
+      "partial_url": "https://www.nhnfp.org/distribution-info"
+    },
+    {
+      "organization_name": "Sedalia VSO (Benton record)",
+      "program_name": "Veterans services",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "Benton prg-mvc phone did not match today's MVC data; new Sedalia record built from MVC ArcGIS instead.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

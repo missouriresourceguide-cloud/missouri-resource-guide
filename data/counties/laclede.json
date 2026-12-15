@@ -1,0 +1,3890 @@
+{
+  "metadata": {
+    "county": "Laclede",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 35,
+    "total_programs": 46,
+    "total_service_locations": 37,
+    "programs_physically_in_county": 22,
+    "programs_regional_or_out_of_county": 24,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 35,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 5,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "lebanonmissouri.org Community Resources (official city page; included)",
+        "lacledecountyhealth.com (included)",
+        "l-life.org (included)",
+        "lifepointlebanon.com (included)",
+        "hughesseniorcenter.com / agingbest.org (included)",
+        "lafcares.org nonprofit sheet (leads only)"
+      ]
+    },
+    "notes": "Phase 4 batch 9 hand-verified file for Laclede County (Lebanon). DV shelter addresses intentionally omitted. Listings sourced from the City of Lebanon Police Department Community Resources page are treated as an official local resource list. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 9"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-mvc-leb",
+      "organization_name": "Missouri Veterans Commission – Lebanon Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "417-532-6754",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe8",
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net"
+    },
+    {
+      "id": "org-vr-sgfn",
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield North District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "417-895-5863",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 20 (Camdenton)",
+      "official_website": "https://doc.mo.gov/doc-family-district-20",
+      "telephone_number": "(573) 346-2878",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozark-action-inc",
+      "organization_name": "Ozark Action, Inc.",
+      "official_website": null,
+      "telephone_number": "(417) 256-6147",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-lebanon-housing-authority",
+      "organization_name": "Lebanon Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 532-4912",
+      "email_address": "lebanonha@lebanonha.com"
+    },
+    {
+      "id": "org-bb-missouri-ozarks-community-action-inc",
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "official_website": null,
+      "telephone_number": "(573) 765-3263",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-cope",
+      "organization_name": "COPE",
+      "official_website": "http://www.copeoflebanon.com",
+      "telephone_number": "(417) 532-2885",
+      "email_address": "copeshelter@gmail.com"
+    },
+    {
+      "id": "org-bb-harmony-house-family-violence-center-inc",
+      "organization_name": "Harmony House (Family Violence Center Inc.)",
+      "official_website": "http://www.myharmonyhouse.org",
+      "telephone_number": "(417) 864-7233",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-safe-harbor-formerly-webster-county",
+      "organization_name": "Safe Harbor (formerly Webster County)",
+      "official_website": "http://www.SafeHarborMO.org",
+      "telephone_number": "(888) 453-5554",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-southern-missouri",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "http://www.lsosm.org",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-tcil-tri-county-center-for-independent-living",
+      "organization_name": "TCIL – Tri-County Center for Independent Living",
+      "official_website": "https://www.tricountycenter.com",
+      "telephone_number": "(573) 368-5933",
+      "email_address": "Tonya.Lewis@tricountycenter.com"
+    },
+    {
+      "id": "org-bb-laclede-county-health-department",
+      "organization_name": "Laclede County Health Department",
+      "official_website": "https://lacledecountyhealth.com",
+      "telephone_number": "(417) 532-2134",
+      "email_address": "Louetta.dismang@lpha.mo.gov"
+    },
+    {
+      "id": "org-bb-advocates-for-a-healthy-community-inc",
+      "organization_name": "ADVOCATES FOR A HEALTHY COMMUNITY INC",
+      "official_website": "https://www.JordanValley.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-lebanon",
+      "organization_name": "Missouri Job Center – Lebanon",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(417) 532-6146",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-aging-best",
+      "organization_name": "Aging Best",
+      "official_website": "https://www.agingbest.org",
+      "telephone_number": "(573) 443-5823",
+      "email_address": "help4u@AgingBest.org"
+    },
+    {
+      "id": "org-lc-llife",
+      "organization_name": "L-Life Food Pantry",
+      "official_website": "https://l-life.org/",
+      "telephone_number": "(417) 991-3663",
+      "email_address": null
+    },
+    {
+      "id": "org-lc-lifepoint",
+      "organization_name": "LifePoint Church – The Market",
+      "official_website": "https://lifepointlebanon.com/pantry",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-lc-elevate",
+      "organization_name": "Elevate Lebanon",
+      "official_website": "https://www.elevatelebanon.org/",
+      "telephone_number": "(417) 288-6339",
+      "email_address": null
+    },
+    {
+      "id": "org-lc-freestore",
+      "organization_name": "The Free Store",
+      "official_website": null,
+      "telephone_number": "(417) 532-3023",
+      "email_address": null
+    },
+    {
+      "id": "org-lc-lanechange",
+      "organization_name": "Lane Change",
+      "official_website": null,
+      "telephone_number": "(417) 991-3727",
+      "email_address": null
+    },
+    {
+      "id": "org-lc-mercy",
+      "organization_name": "Mercy Hospital Lebanon",
+      "official_website": null,
+      "telephone_number": "(417) 533-6100",
+      "email_address": null
+    },
+    {
+      "id": "org-lc-ema",
+      "organization_name": "Laclede County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 532-6992",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-269-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-otc-ael",
+      "organization_name": "Ozarks Technical Community College Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "417-447-8860",
+      "email_address": "whipplel@otc.edu"
+    },
+    {
+      "id": "org-sd-053112",
+      "organization_name": "Gasconade C-4",
+      "official_website": null,
+      "telephone_number": "(417) 532-4821",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-053114",
+      "organization_name": "Laclede County C-5",
+      "official_website": null,
+      "telephone_number": "(417) 532-4837",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-053111",
+      "organization_name": "Laclede County R-I",
+      "official_website": null,
+      "telephone_number": "(417) 589-2941",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-053113",
+      "organization_name": "Lebanon R-III",
+      "official_website": null,
+      "telephone_number": "(417) 657-6113",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-leb",
+      "organization_id": "org-mvc-leb",
+      "location_name": "Lebanon Veteran Service Office",
+      "physical_address": "2639 South Jefferson Ave., Lebanon, MO",
+      "county": "Laclede",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe8",
+      "organization_id": "org-spoe8",
+      "location_name": "First Steps Region 8 SPOE",
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-sgfn",
+      "organization_id": "org-vr-sgfn",
+      "location_name": "Missouri Vocational Rehabilitation – Springfield North",
+      "physical_address": "613 East Kearney, Springfield, MO 65803",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 20",
+      "physical_address": "409 West US Highway 54, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo079",
+      "organization_id": "org-bb-lebanon-housing-authority",
+      "location_name": "Lebanon Housing Authority",
+      "physical_address": "1225 MAPLE Lane, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-legal-services-of-southern-missouri",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Legal Services of Southern Missouri - SW",
+      "physical_address": "3130 South Delaware Avenue, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-tcil-tri-county-center-for-independent-living",
+      "organization_id": "org-bb-tcil-tri-county-center-for-independent-living",
+      "location_name": "TCIL – Tri-County Center for Independent Living",
+      "physical_address": "1406 Hwy 72 E, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-laclede-county-health-department",
+      "organization_id": "org-bb-laclede-county-health-department",
+      "location_name": "Laclede County Health Department",
+      "physical_address": "405 Harwood Avenue, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-advocates-for-a-healthy-community-inc--laclede-1",
+      "organization_id": "org-bb-advocates-for-a-healthy-community-inc",
+      "location_name": "Jordan Valley Community Health Center - Lebanon",
+      "physical_address": "860 Lynn St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-advocates-for-a-healthy-community-inc--laclede-2",
+      "organization_id": "org-bb-advocates-for-a-healthy-community-inc",
+      "location_name": "Jordan Valley Community Health Center - Lebanon Evergreen",
+      "physical_address": "2020 Evergreen Pkwy, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": "47.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-jv",
+      "organization_id": "org-bb-advocates-for-a-healthy-community-inc",
+      "location_name": "Jordan Valley Community Health Center – Lynn St",
+      "physical_address": "860 Lynn St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-compass",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – Lebanon",
+      "physical_address": "860 Lynn St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-lebanon-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Lebanon Resource Center",
+      "physical_address": "2639 S Jefferson Ave, Jim Sears Tech Center, Room 117, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-lebanon",
+      "organization_id": "org-bb-missouri-job-center-lebanon",
+      "location_name": "Missouri Job Center – Lebanon",
+      "physical_address": "2639 S. Jefferson Ave., Suite 1, Lebanon, MO 65536-5205",
+      "county": "Laclede",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-1",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Springfield",
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-2",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Sikeston Office",
+      "physical_address": "2201 E. Malone Avenue, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-3",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Rolla Office",
+      "physical_address": "1000 N. Pine, Suite B, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-4",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #2, Cape Girardeau, MO 63701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-5",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – West Plains Office",
+      "physical_address": "408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_name": "Missouri SBDC at State Fair Community College",
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-aaa-region-6",
+      "organization_id": "org-bb-aging-best",
+      "location_name": "Aging Best",
+      "physical_address": "201 W. Broadway, Ste. 1E, Columbia, MO 65203",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-hughes",
+      "organization_id": "org-bb-aging-best",
+      "location_name": "Hughes Senior Center",
+      "physical_address": "460 W 5th St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-llife",
+      "organization_id": "org-lc-llife",
+      "location_name": "L-Life Food Pantry",
+      "physical_address": "1448 W Elm St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-market",
+      "organization_id": "org-lc-lifepoint",
+      "location_name": "The Market at LifePoint",
+      "physical_address": "158 N. Adams, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-elevate",
+      "organization_id": "org-lc-elevate",
+      "location_name": "Elevate Lebanon",
+      "physical_address": "324A N Jefferson Ave, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": "Monday–Friday 9 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-freestore",
+      "organization_id": "org-lc-freestore",
+      "location_name": "The Free Store",
+      "physical_address": "615 W Elm St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-lanechange",
+      "organization_id": "org-lc-lanechange",
+      "location_name": "Lane Change",
+      "physical_address": "679 W Elm St #2, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lc-mercy",
+      "organization_id": "org-lc-mercy",
+      "location_name": "Mercy Hospital Lebanon",
+      "physical_address": "100 Hospital Dr, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-otc-ael",
+      "location_name": "Ozarks Technical Community College Adult Education & Literacy",
+      "physical_address": "1001 East Chestnut Expressway, Springfield, MO 65802",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-053112",
+      "organization_id": "org-sd-053112",
+      "location_name": "Gasconade C-4 – liaison office",
+      "physical_address": "32959 Hwy 32, Falcon, MO 65470",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-053114",
+      "organization_id": "org-sd-053114",
+      "location_name": "Laclede County C-5 – liaison office",
+      "physical_address": "16050 Hwy Kk, Lebanon, MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-053111",
+      "organization_id": "org-sd-053111",
+      "location_name": "Laclede County R-I – liaison office",
+      "physical_address": "726 W. Jefferson Ave, Conway, MO 65632",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-053113",
+      "organization_id": "org-sd-053113",
+      "location_name": "Lebanon R-III – liaison office",
+      "physical_address": "224 W. Commercial Street Lebanon, , MO 65536",
+      "county": "Laclede",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-leb",
+      "location_ids": [
+        "loc-mvc-leb"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Webster",
+          "Dallas",
+          "Laclede"
+        ],
+        "description": "Lebanon office serving Webster, Dallas, Laclede counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Lebanon Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "2639 South Jefferson Ave., Lebanon, MO",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (regional): Webster, Dallas, Laclede counties. Lebanon office serving Webster, Dallas, Laclede counties.",
+      "telephone_number": "417-532-6754",
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dallas%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dallas%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe8",
+      "organization_id": "org-spoe8",
+      "location_ids": [
+        "loc-spoe8"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Laclede",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties."
+      },
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 8",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties. Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties.",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-sgfn",
+      "location_ids": [
+        "loc-vr-sgfn"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Laclede",
+          "Polk",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Springfield North district office serving Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield North District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "613 East Kearney, Springfield, MO 65803",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties. Springfield North district office serving Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties.",
+      "telephone_number": "417-895-5863; toll-free 1-877-222-8965",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Camden",
+          "Hickory",
+          "Laclede",
+          "Miller",
+          "Morgan"
+        ],
+        "description": "Probation & Parole District 20 serves Benton, Morgan, Miller, Hickory, Camden and Laclede counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 20 (Camdenton)",
+      "program_name": "Probation & Parole Supervision (District 20)",
+      "resource_description": "Case management and supervision for probation and parole clients.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "409 West US Highway 54, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Benton, Camden, Hickory, Laclede, Miller, Morgan counties. Probation & Parole District 20 serves Benton, Morgan, Miller, Hickory, Camden and Laclede counties.",
+      "telephone_number": "(573) 346-2878",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-20",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-20",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-20",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing?page=1"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ho-oai-ce",
+      "organization_id": "org-bb-ozark-action-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dent",
+          "Douglas",
+          "Howell",
+          "Laclede",
+          "Oregon",
+          "Ozark",
+          "Shannon",
+          "Texas",
+          "Wright"
+        ],
+        "description": "Region 8 Coordinated Entry counties."
+      },
+      "organization_name": "Ozark Action, Inc.",
+      "program_name": "Homeless Assistance – Region 8 Coordinated Entry",
+      "resource_description": "Coordinated Entry is the entry point for homeless services for anyone experiencing homelessness in the Region 8 counties.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dent, Douglas, Howell, Laclede, Oregon, Ozark, Shannon, Texas, Wright counties. Region 8 Coordinated Entry counties.",
+      "telephone_number": "844-554-6635",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Homeless assessment and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oaiwp.org/homeless-assistance/",
+      "source_urls": [
+        "https://oaiwp.org/homeless-assistance/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Ozarks Food Harvest regional food bank supplying partner pantries in Laclede County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo079",
+      "organization_id": "org-bb-lebanon-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo079"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "HUD lists the PHA's physical address in Laclede County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Lebanon Housing Authority",
+      "program_name": "Public Housing (Lebanon)",
+      "resource_description": "Housing authority (HUD PHA MO079) in Lebanon.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "1225 MAPLE Lane, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. HUD lists the PHA's physical address in Laclede County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 532-4912",
+      "email_address": "lebanonha@lebanonha.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-missouri-ozarks-community-action-inc",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden",
+          "Crawford",
+          "Gasconade",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski."
+      },
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Missouri Ozarks Community Action administers LIHEAP heating/cooling assistance and energy crisis help for Laclede County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski.",
+      "telephone_number": "(573) 765-3263",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-cope",
+      "organization_id": "org-bb-cope",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dallas",
+          "Laclede",
+          "Texas",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Dallas, Laclede, Texas, Wright."
+      },
+      "organization_name": "COPE",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "COPE in Lebanon provides shelter, a 24-hour crisis hotline and advocacy for survivors of domestic violence. Shelter address withheld.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dallas, Laclede, Texas, Wright counties. MOCADSV public directory lists counties served: Dallas, Laclede, Texas, Wright.",
+      "telephone_number": "(417) 532-2885",
+      "email_address": "copeshelter@gmail.com",
+      "official_website": "http://www.copeoflebanon.com",
+      "hours_of_operation": null,
+      "services_provided": "24-hour hotline; emergency shelter; advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/",
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-harmony-house-family-violence-center-inc",
+      "organization_id": "org-bb-harmony-house-family-violence-center-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Christian, Dallas, Douglas, Greene, Laclede, Polk, Stone, Taney, Texas, Webster, Wright."
+      },
+      "organization_name": "Harmony House (Family Violence Center Inc.)",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services. Phone lines: Hotline: (417) 864-7233; Hotline (Toll-Free): (800) 831-6863; Shelter: (417) 837-7730; Office: (417) 837-7700.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Dallas, Douglas, Greene, Laclede, Polk, Stone, Taney, Texas, Webster, Wright counties. MOCADSV public directory lists counties served: Barry, Christian, Dallas, Douglas, Greene, Laclede, Polk, Stone, Taney, Texas, Webster, Wright.",
+      "telephone_number": "(417) 864-7233",
+      "email_address": null,
+      "official_website": "http://www.myharmonyhouse.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-safe-harbor-formerly-webster-county",
+      "organization_id": "org-bb-safe-harbor-formerly-webster-county",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dallas",
+          "Greene",
+          "Laclede",
+          "Webster"
+        ],
+        "description": "MOCADSV public directory lists counties served: Dallas, Greene, Laclede, Webster."
+      },
+      "organization_name": "Safe Harbor (formerly Webster County)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Prevention, DV Legal Services, SV Legal Services. Phone lines: Hotline (Toll-Free): (888) 453-5554; Office: (417) 859-7129.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dallas, Greene, Laclede, Webster counties. MOCADSV public directory lists counties served: Dallas, Greene, Laclede, Webster.",
+      "telephone_number": "(888) 453-5554",
+      "email_address": null,
+      "official_website": "http://www.SafeHarborMO.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Legal representation; Professional therapy for adults; Professional therapy for children; Professional therapy for teens",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-legal-services-of-southern-missouri",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-mocadsv-legal-services-of-southern-missouri"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, DV Legal Services, SV Legal Services. Phone lines: Office: (417) 881-1397; Office (Toll-Free): (800) 444-4863.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "3130 South Delaware Avenue, Springfield, MO 65804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. MOCADSV public directory lists counties served: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Spanish; Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals; American Sign Language fluency",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-tcil-tri-county-center-for-independent-living",
+      "organization_id": "org-bb-tcil-tri-county-center-for-independent-living",
+      "location_ids": [
+        "loc-bb-cil-tcil-tri-county-center-for-independent-living"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Laclede",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "MOSILC directory 'Serves': Laclede, Phelps, and Pulaski."
+      },
+      "organization_name": "TCIL – Tri-County Center for Independent Living",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1406 Hwy 72 E, Rolla, MO 65401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Laclede, Phelps, Pulaski counties. MOSILC directory 'Serves': Laclede, Phelps, and Pulaski.",
+      "telephone_number": "(573) 368-5933",
+      "email_address": "Tonya.Lewis@tricountycenter.com",
+      "official_website": "https://www.tricountycenter.com",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-laclede-county-health-department",
+      "organization_id": "org-bb-laclede-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-laclede-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Laclede County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Laclede County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Laclede County Health Department in Lebanon offers nursing services (immunizations, blood pressure and blood sugar checks, community lab work, diabetic foot care), WIC, vital records and environmental sanitation.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "405 Harwood Avenue, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. DHSS Local Public Health Agency Directory lists this agency for Laclede County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 532-2134",
+      "email_address": "Louetta.dismang@lpha.mo.gov",
+      "official_website": "https://lacledecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8 AM–12 PM and 1–5 PM (services 8–11:30 AM and 1–4:30 PM)",
+      "services_provided": "Immunizations; screenings; lab work; WIC; vital records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=5",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=5",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/laclede-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://lacledecountyhealth.com/",
+        "https://lacledecountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-nursing",
+      "organization_id": "org-bb-laclede-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-laclede-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County."
+      },
+      "organization_name": "Laclede County Health Department",
+      "program_name": "Nursing Services (Screenings, Lab Work, Diabetic Foot Care)",
+      "resource_description": "Free blood pressure and blood sugar checks, communicable disease follow-up, head-lice checks and diabetic foot/nail care (appointment, program guidelines); community lab work with a physician order.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "405 Harwood Avenue, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County.",
+      "telephone_number": "417-532-2134",
+      "email_address": "Louetta.dismang@lpha.mo.gov",
+      "official_website": "https://lacledecountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "BP and blood sugar screening; lab draws; diabetic foot care; immunizations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Screenings free; lab work $10 per visit plus test fees; hemoglobin $3",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lacledecountyhealth.com/nursing-services/",
+      "source_urls": [
+        "https://lacledecountyhealth.com/nursing-services/",
+        "https://lacledecountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-vital",
+      "organization_id": "org-bb-laclede-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-laclede-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County (Lebanon office)."
+      },
+      "organization_name": "Laclede County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified birth and death certificates; applications can be delivered in person at 405 Harwood Ave or mailed (mailed forms must be notarized).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "405 Harwood Avenue, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County (Lebanon office).",
+      "telephone_number": "417-532-2134",
+      "email_address": "Louetta.dismang@lpha.mo.gov",
+      "official_website": "https://lacledecountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lacledecountyhealth.com/birth-and-death-certificates/",
+      "source_urls": [
+        "https://lacledecountyhealth.com/birth-and-death-certificates/",
+        "https://lacledecountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-wic",
+      "organization_id": "org-bb-laclede-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-laclede-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County."
+      },
+      "organization_name": "Laclede County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Supplemental nutrition program for eligible pregnant and postpartum women, infants and children under 5.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "405 Harwood Avenue, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County.",
+      "telephone_number": "417-532-1271",
+      "email_address": "Louetta.dismang@lpha.mo.gov",
+      "official_website": "https://lacledecountyhealth.com",
+      "hours_of_operation": "Monday–Thursday 8:00–11:30 AM and 1:00–4:30 PM; closed Fridays",
+      "services_provided": "WIC foods; nutrition education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Income guidelines apply",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lacledecountyhealth.com/wic/",
+      "source_urls": [
+        "https://lacledecountyhealth.com/wic/",
+        "https://lacledecountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-advocates-for-a-healthy-community-inc--laclede",
+      "organization_id": "org-bb-advocates-for-a-healthy-community-inc",
+      "location_ids": [
+        "loc-bb-hrsa-advocates-for-a-healthy-community-inc--laclede-1",
+        "loc-bb-hrsa-advocates-for-a-healthy-community-inc--laclede-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Site county per HRSA data (Laclede). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "ADVOCATES FOR A HEALTHY COMMUNITY INC",
+      "program_name": "Health Center Sites – Laclede County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Laclede County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "860 Lynn St, Lebanon, MO 65536; 2020 Evergreen Pkwy, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Site county per HRSA data (Laclede). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.JordanValley.org",
+      "hours_of_operation": "Jordan Valley Community Health Center - Lebanon: 50 hours per week (HRSA-reported); Jordan Valley Community Health Center - Lebanon Evergreen: 47.5 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/",
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-jvdental",
+      "organization_id": "org-bb-advocates-for-a-healthy-community-inc",
+      "location_ids": [
+        "loc-lc-jv"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Lebanon and surrounding area."
+      },
+      "organization_name": "ADVOCATES FOR A HEALTHY COMMUNITY INC",
+      "program_name": "Jordan Valley Community Health Center – Lebanon (Medical & Dental)",
+      "resource_description": "Community health center at 860 Lynn St offering medical and dental care with walk-in hours.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "860 Lynn St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Lebanon and surrounding area.",
+      "telephone_number": "(417) 334-8337",
+      "email_address": null,
+      "official_website": "https://www.JordanValley.org",
+      "hours_of_operation": "Walk-ins Monday–Friday 7:40 AM–6:00 PM",
+      "services_provided": "Medical care; dental care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lebanonmissouri.org/831/Community-Resources",
+      "source_urls": [
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Laclede County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-compass",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-lc-compass"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Lebanon area."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Compass Health – Lebanon Behavioral Health",
+      "resource_description": "Local Compass Health behavioral health services in Lebanon.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "860 Lynn St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Lebanon area.",
+      "telephone_number": "(844) 853-8937",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Behavioral health; substance use treatment",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lebanonmissouri.org/831/Community-Resources",
+      "source_urls": [
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-lebanon-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-lebanon-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Office located in Laclede County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "2639 S Jefferson Ave, Jim Sears Tech Center, Room 117, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Office located in Laclede County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-lebanon",
+      "organization_id": "org-bb-missouri-job-center-lebanon",
+      "location_ids": [
+        "loc-bb-jobcenter-lebanon"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Job center located in Laclede County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Lebanon",
+      "program_name": "Missouri Job Center (Comprehensive)",
+      "resource_description": "Missouri Job Center (Comprehensive location) of the Missouri Office of Workforce Development network. Statewide line (888) 728-JOBS (5627) rings at the nearest job center.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [],
+      "physical_address": "2639 S. Jefferson Ave., Suite 1, Lebanon, MO 65536-5205",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Job center located in Laclede County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(417) 532-6146",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lssm",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lssm-1",
+        "loc-bb-legal-lssm-2",
+        "loc-bb-legal-lssm-3",
+        "loc-bb-legal-lssm-4",
+        "loc-bb-legal-lssm-5"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Legal Services of Southern Missouri civil legal help for eligible low-income Laclede County residents.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-0533",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsmo.org/page/1129/offices",
+      "source_urls": [
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_ids": [
+        "loc-bb-sbdc-at-state-fair-community-college"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "St. Clair",
+          "Saline"
+        ],
+        "description": "Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties."
+      },
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center at State Fair Community College whose region includes Laclede County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, St. Clair, Saline counties. Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties.",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-6",
+      "organization_id": "org-bb-aging-best",
+      "location_ids": [
+        "loc-bb-aaa-region-6"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "ma4 lists AAA Region 6 counties served: Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Morgan, Moniteau, Osage, Phelps, Pulaski, Washington."
+      },
+      "organization_name": "Aging Best",
+      "program_name": "Aging Best (Area Agency on Aging)",
+      "resource_description": "Area Agency on Aging serving older adults in Laclede County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "201 W. Broadway, Ste. 1E, Columbia, MO 65203",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. ma4 lists AAA Region 6 counties served: Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Morgan, Moniteau, Osage, Phelps, Pulaski, Washington.",
+      "telephone_number": "(573) 443-5823",
+      "email_address": "help4u@AgingBest.org",
+      "official_website": "https://www.agingbest.org",
+      "hours_of_operation": null,
+      "services_provided": "Senior services information; nutrition; in-home services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-hughes",
+      "organization_id": "org-bb-aging-best",
+      "location_ids": [
+        "loc-lc-hughes"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Lebanon and Laclede County."
+      },
+      "organization_name": "Aging Best",
+      "program_name": "Hughes Senior Center (Nutrition & Activity Center)",
+      "resource_description": "Aging Best nutrition and activity center serving weekday lunch and activities for adults 60+.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "460 W 5th St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Lebanon and Laclede County.",
+      "telephone_number": null,
+      "email_address": "ddowden@agingbest.org",
+      "official_website": "https://www.agingbest.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM; lunch 11:00 AM–12:30 PM",
+      "services_provided": "Congregate lunch; activities",
+      "populations_served": "Adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://hughesseniorcenter.com/",
+      "source_urls": [
+        "https://hughesseniorcenter.com/",
+        "https://hughesseniorcenter.com/contact",
+        "https://www.agingbest.org/nutrition-activity-centers/laclede"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-llife",
+      "organization_id": "org-lc-llife",
+      "location_ids": [
+        "loc-lc-llife"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County residents."
+      },
+      "organization_name": "L-Life Food Pantry",
+      "program_name": "L-Life Food Pantry, CSFP & WorkForce",
+      "resource_description": "Food pantry offering emergency food boxes and registered distribution every two weeks, CSFP senior boxes, weekly packages for people experiencing homelessness and a WorkForce program.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "1448 W Elm St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County residents.",
+      "telephone_number": "(417) 991-3663",
+      "email_address": null,
+      "official_website": "https://l-life.org/",
+      "hours_of_operation": "Registration Mon & Wed 10 AM–1 PM; distribution Tue & Thu 11 AM–2 PM",
+      "services_provided": "Food pantry; CSFP; homeless food packages; WorkForce program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://l-life.org/",
+      "source_urls": [
+        "https://l-life.org/",
+        "https://l-life.org/contact/",
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-market",
+      "organization_id": "org-lc-lifepoint",
+      "location_ids": [
+        "loc-lc-market"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Any Laclede County resident."
+      },
+      "organization_name": "LifePoint Church – The Market",
+      "program_name": "The Market Food Pantry (LifePoint)",
+      "resource_description": "Client-choice food pantry open to Laclede County residents once every 30 days.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "158 N. Adams, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Any Laclede County resident.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://lifepointlebanon.com/pantry",
+      "hours_of_operation": "Monday–Thursday 9:00 AM–3:00 PM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Laclede County residents; once every 30 days",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lifepointlebanon.com/pantry",
+      "source_urls": [
+        "https://lifepointlebanon.com/pantry"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-elevate",
+      "organization_id": "org-lc-elevate",
+      "location_ids": [
+        "loc-lc-elevate"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County residents."
+      },
+      "organization_name": "Elevate Lebanon",
+      "program_name": "Elevate Lebanon – Connections, Thrift & Work",
+      "resource_description": "Elevate Connections helps with housing and utility needs; Elevate Work supports employment; Elevate Thrift Store offers low-cost goods.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Work & Finance > Employment",
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "324A N Jefferson Ave, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County residents.",
+      "telephone_number": "(417) 288-6339",
+      "email_address": null,
+      "official_website": "https://www.elevatelebanon.org/",
+      "hours_of_operation": "Monday–Friday 9:00 AM–4:00 PM",
+      "services_provided": "Housing and utility help; employment support; thrift store",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lebanonmissouri.org/831/Community-Resources",
+      "source_urls": [
+        "https://lebanonmissouri.org/831/Community-Resources",
+        "https://www.elevatelebanon.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-freestore",
+      "organization_id": "org-lc-freestore",
+      "location_ids": [
+        "loc-lc-freestore"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Vital Records"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Lebanon area."
+      },
+      "organization_name": "The Free Store",
+      "program_name": "The Free Store – ID Help, Showers, Laundry & Free Items",
+      "resource_description": "Help obtaining IDs, showers, laundry and free secondhand items.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Hygiene, Diapers & Household Essentials",
+      "additional_service_classifications": [
+        "Basic Need > Clothing",
+        "Family & Community > Vital Records"
+      ],
+      "physical_address": "615 W Elm St, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Lebanon area.",
+      "telephone_number": "(417) 532-3023",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "ID assistance; showers; laundry; free clothing and household items",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lebanonmissouri.org/831/Community-Resources",
+      "source_urls": [
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-lanechange",
+      "organization_id": "org-lc-lanechange",
+      "location_ids": [
+        "loc-lc-lanechange"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Substance Use Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Lebanon area."
+      },
+      "organization_name": "Lane Change",
+      "program_name": "Lane Change – Substance Use Recovery Support",
+      "resource_description": "Local substance-use recovery support.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Substance Use Support",
+      "additional_service_classifications": [],
+      "physical_address": "679 W Elm St #2, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Lebanon area.",
+      "telephone_number": "(417) 991-3727",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Recovery support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lebanonmissouri.org/831/Community-Resources",
+      "source_urls": [
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lc-mercy",
+      "organization_id": "org-lc-mercy",
+      "location_ids": [
+        "loc-lc-mercy"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County."
+      },
+      "organization_name": "Mercy Hospital Lebanon",
+      "program_name": "Mercy Hospital Lebanon",
+      "resource_description": "Community hospital in Lebanon.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "100 Hospital Dr, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County.",
+      "telephone_number": "(417) 533-6100",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Hospital and emergency care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lebanonmissouri.org/831/Community-Resources",
+      "source_urls": [
+        "https://lebanonmissouri.org/831/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-lc-ema",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County."
+      },
+      "organization_name": "Laclede County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Randy S. Rowe) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Laclede County. Laclede County.",
+      "telephone_number": "(417) 532-6992",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=105",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=105"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Laclede County",
+      "resource_description": "Public transportation open to everyone, including in-town Lebanon service.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Laclede County. Laclede County.",
+      "telephone_number": "573-449-3789",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": "In-town Lebanon Monday–Friday 7 AM–4 PM; office Monday–Friday 8 AM–4 PM",
+      "services_provided": "In-town Lebanon rides; scheduled regional trips",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2.00 one way in town",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/laclede",
+      "source_urls": [
+        "https://www.oatstransit.org/laclede"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-otc-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "DESE-funded AEL program with a Lebanon class site."
+      },
+      "organization_name": "Ozarks Technical Community College Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Lebanon",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "1001 East Chestnut Expressway, Springfield, MO 65802",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Laclede County. DESE-funded AEL program with a Lebanon class site.",
+      "telephone_number": "417-447-8860",
+      "email_address": "whipplel@otc.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-053112",
+      "organization_id": "org-sd-053112",
+      "location_ids": [
+        "loc-sd-053112"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Gasconade C-4 attendance area (Laclede County)."
+      },
+      "organization_name": "Gasconade C-4",
+      "program_name": "Gasconade C-4 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "32959 Hwy 32, Falcon, MO 65470",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Gasconade C-4 attendance area (Laclede County).",
+      "telephone_number": "(417) 532-4821 (liaison: Brandon Delmont)",
+      "email_address": "bdelmont@gasconadec4.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-053114",
+      "organization_id": "org-sd-053114",
+      "location_ids": [
+        "loc-sd-053114"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County C-5 attendance area (Laclede County)."
+      },
+      "organization_name": "Laclede County C-5",
+      "program_name": "Laclede County C-5 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "16050 Hwy Kk, Lebanon, MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County C-5 attendance area (Laclede County).",
+      "telephone_number": "(417) 532-4837 (liaison: Aleah Bench)",
+      "email_address": "abench@jebc5.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-053111",
+      "organization_id": "org-sd-053111",
+      "location_ids": [
+        "loc-sd-053111"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Laclede County R-I attendance area (Laclede County)."
+      },
+      "organization_name": "Laclede County R-I",
+      "program_name": "Laclede County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "726 W. Jefferson Ave, Conway, MO 65632",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Laclede County R-I attendance area (Laclede County).",
+      "telephone_number": "(417) 589-2941 (liaison: Rebecca Strubbe)",
+      "email_address": "rstrubbe@lcr1.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-053113",
+      "organization_id": "org-sd-053113",
+      "location_ids": [
+        "loc-sd-053113"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Laclede"
+        ],
+        "description": "Lebanon R-III attendance area (Laclede County)."
+      },
+      "organization_name": "Lebanon R-III",
+      "program_name": "Lebanon R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "224 W. Commercial Street Lebanon, , MO 65536",
+      "county": "Laclede",
+      "geographic_service_coverage_text": "Physical: Laclede County. Coverage (county): Laclede County. Lebanon R-III attendance area (Laclede County).",
+      "telephone_number": "(417) 657-6113 (liaison: Lori Ranfeld)",
+      "email_address": "lranfeld@lebanon.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Lebanon-Laclede County Library",
+      "program_name": "Library services, internet",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "reason": "Library site fetch failed (remote disconnect).",
+      "partial_contact": null,
+      "partial_url": "https://www.lebanon-laclede.lib.mo.us/"
+    },
+    {
+      "organization_name": "Project 360 Youth Services",
+      "program_name": "Youth/homeless youth programs",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "reason": "Provider site fetch failed (SSL error).",
+      "partial_contact": null,
+      "partial_url": "https://www.project360youth.org/"
+    },
+    {
+      "organization_name": "Laclede County Community Resource Guide (health dept.)",
+      "program_name": "County resource guide",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "The health department's posted guide is dated 2021, so it is not current and was not used as a sole source.",
+      "partial_contact": "417-532-2134",
+      "partial_url": "https://lacledecountyhealth.com/laclede-county-community-resource-guide/"
+    },
+    {
+      "organization_name": "Missouri Ozarks Community Action – Laclede office",
+      "program_name": "Local office details",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "reason": "mocaa.org fetch failed (SSL error); backbone LIHEAP record published.",
+      "partial_contact": null,
+      "partial_url": "https://www.mocaa.org/"
+    },
+    {
+      "organization_name": "Lebanon R-III area food resources list",
+      "program_name": "Pantry list",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "School district page returned HTTP 403.",
+      "partial_contact": null,
+      "partial_url": "https://www.lebanonr3.org/for-families/area-food-resources"
+    }
+  ]
+}

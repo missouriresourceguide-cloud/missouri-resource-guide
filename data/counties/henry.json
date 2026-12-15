@@ -1,0 +1,4472 @@
+{
+  "metadata": {
+    "county": "Henry",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 40,
+    "total_programs": 55,
+    "total_service_locations": 41,
+    "programs_physically_in_county": 21,
+    "programs_regional_or_out_of_county": 34,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 43,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "8/8",
+      "Family & Community": "10/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Child Care",
+      "Parenting Assistance",
+      "Immigration & Multicultural Services",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Financial",
+      "Unemployment",
+      "Education",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "henrycohealth.org (included)",
+        "goaging.org Clinton/Windsor (included; Windsor closed)",
+        "henrycolib.org resource guide (included)",
+        "gvdoorofhope.org (included)",
+        "projecthomeless-clinton.com (included)",
+        "compasshealthnetwork.org Clinton dental (included)",
+        "oatstransit.org/henry (included)"
+      ]
+    },
+    "notes": "Phase 4 batch 7 hand-verified file for Henry County (Clinton, Windsor, Montrose, Calhoun, Deepwater). Domestic violence shelter addresses intentionally omitted. Windsor Senior Center closed (Care Connection, Oct 2025). Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 7"
+  },
+  "organizations": [
+    {
+      "id": "org-cc",
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "official_website": "https://goaging.org/",
+      "telephone_number": "(800) 748-7826",
+      "email_address": "information@goaging.org"
+    },
+    {
+      "id": "org-wc",
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "official_website": "https://wcmcaa.org/",
+      "telephone_number": "(660) 476-2185",
+      "email_address": "info@wcmcaa.org"
+    },
+    {
+      "id": "org-ng",
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "official_website": "https://newgrowthmo.org/",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null
+    },
+    {
+      "id": "org-omo",
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "official_website": "https://www.omoinc.org/",
+      "telephone_number": "(417) 667-7007",
+      "email_address": null
+    },
+    {
+      "id": "org-wdb",
+      "organization_name": "Workforce Development Board of Western Missouri / Missouri Job Centers",
+      "official_website": "https://skillupmissouri.org/",
+      "telephone_number": "(660) 827-3722",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 5 (Nevada)",
+      "official_website": "https://doc.mo.gov/doc-family-district-5",
+      "telephone_number": "(417) 448-1250",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-childsafe",
+      "organization_name": "Child Safe of Central Missouri",
+      "official_website": "https://www.childsafehouse.org/",
+      "telephone_number": "(660) 829-3434",
+      "email_address": "info@childsafehouse.org"
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Sedalia District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(660) 530-5560",
+      "email_address": "mackenzie.hockaday@vr.dese.mo.gov"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe5",
+      "organization_name": "Missouri First Steps – Region 5 SPOE (Greater KC)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "816-363-1078",
+      "email_address": "dperry@firststepsmo.com"
+    },
+    {
+      "id": "org-casa",
+      "organization_name": "Citizens Against Spouse Abuse (CASA) – Sedalia",
+      "official_website": null,
+      "telephone_number": "(660) 827-5559",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-harvesters",
+      "organization_name": "Harvesters",
+      "official_website": "https://www.harvesters.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-hope-haven-of-cass-county",
+      "organization_name": "Hope Haven of Cass County",
+      "official_website": "http://www.hopehavenofcasscounty.org",
+      "telephone_number": "(816) 380-4663",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-survival-adult-abuse-center-inc",
+      "organization_name": "Survival Adult Abuse Center Inc.",
+      "official_website": "http://www.survivalhouse.org",
+      "telephone_number": "(800) 846-7597",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-wils-west-central-independent-living-solutions",
+      "organization_name": "WILS – West-central Independent Living Solutions",
+      "official_website": "https://www.w-ils.org",
+      "telephone_number": "(660) 422-7883",
+      "email_address": "info@w-ils.org"
+    },
+    {
+      "id": "org-bb-clinton-housing-authority",
+      "organization_name": "Clinton Housing Authority",
+      "official_website": null,
+      "telephone_number": "(660) 885-5852",
+      "email_address": "cathycha@earthlink.net"
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "COMPASS HEALTH, INC",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-henry-county-health-center",
+      "organization_name": "Henry County Health Center",
+      "official_website": "https://henrycohealth.org",
+      "telephone_number": "(660) 885-8193",
+      "email_address": "Peggy.Cable@lpha.mo.gov"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null
+    },
+    {
+      "id": "org-hn-ema",
+      "organization_name": "Henry County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(660) 383-1061",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-wb",
+      "organization_name": "Missouri Veterans Commission – Warrensburg Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-543-7930",
+      "email_address": "VSOWarrensburg@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "660-827-2611",
+      "email_address": null
+    },
+    {
+      "id": "org-ccs",
+      "organization_name": "Clinton Senior Center (Care Connection for Aging Services)",
+      "official_website": "https://goaging.org/",
+      "telephone_number": "660-885-3482",
+      "email_address": null
+    },
+    {
+      "id": "org-samc",
+      "organization_name": "The Samaritan Center & Thrift Shoppe",
+      "official_website": null,
+      "telephone_number": "660-885-8555",
+      "email_address": "director@clintonsamaritancenter.com"
+    },
+    {
+      "id": "org-gvdoh",
+      "organization_name": "Golden Valley Door of Hope",
+      "official_website": "https://gvdoorofhope.org/",
+      "telephone_number": "(660) 890-7011",
+      "email_address": null
+    },
+    {
+      "id": "org-phc",
+      "organization_name": "Project Homeless Clinton",
+      "official_website": "https://projecthomeless-clinton.com/",
+      "telephone_number": "660-890-7011",
+      "email_address": null
+    },
+    {
+      "id": "org-cmp-dent",
+      "organization_name": "Compass Health Network – Clinton Dental",
+      "official_website": "https://compasshealthnetwork.org/locations/clinton-dental/",
+      "telephone_number": "660-890-8195",
+      "email_address": null
+    },
+    {
+      "id": "org-clinton-parks",
+      "organization_name": "City of Clinton Parks and Recreation",
+      "official_website": "https://www.cityofclintonmo.gov/departments/parks_recreation/youth_programs.php",
+      "telephone_number": "660-885-6121",
+      "email_address": null
+    },
+    {
+      "id": "org-sfcc-ael",
+      "organization_name": "State Fair Community College AEL",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-530-5815",
+      "email_address": "agodwin@sfccmo.edu"
+    },
+    {
+      "id": "org-sd-042117",
+      "organization_name": "Calhoun R-VIII",
+      "official_website": null,
+      "telephone_number": "(660) 694-3422",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-042124",
+      "organization_name": "Clinton",
+      "official_website": null,
+      "telephone_number": "(660) 885-2237",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-042119",
+      "organization_name": "Davis R-XII",
+      "official_website": null,
+      "telephone_number": "(660) 885-2629",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-042111",
+      "organization_name": "Henry County R-I",
+      "official_website": null,
+      "telephone_number": "(660) 647-3106",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-042118",
+      "organization_name": "Leesville R-IX",
+      "official_website": null,
+      "telephone_number": "(660) 477-3406",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-042121",
+      "organization_name": "Montrose R-XIV",
+      "official_website": null,
+      "telephone_number": "(660) 693-4812",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-042113",
+      "organization_name": "Shawnee R-III",
+      "official_website": null,
+      "telephone_number": "(660) 885-3620",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-cc-carr",
+      "organization_id": "org-cc",
+      "location_name": "Carrollton Senior Center (Carroll County Area YMCA building)",
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-hq",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Central Office / Administrative Headquarters (Appleton City)",
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-south",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Southern Office / Liston Center (El Dorado Springs)",
+      "physical_address": "508 North Main St, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ng",
+      "organization_id": "org-ng",
+      "location_name": "New Growth / New Growth Transit (Liston Center, El Dorado Springs)",
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-omo",
+      "organization_id": "org-omo",
+      "location_name": "On My Own, Inc. – Nevada Office",
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-nev",
+      "organization_id": "org-wdb",
+      "location_name": "Missouri Job Center – Nevada (Affiliate)",
+      "physical_address": "14230 E. Highway 54, Suite C, Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:30 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-clin",
+      "organization_id": "org-wdb",
+      "location_name": "Missouri Job Center – Clinton (Affiliate, State Fair Community College campus)",
+      "physical_address": "1701 N. 2nd Street, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 5 – Nevada",
+      "physical_address": "330 South Prewitt Ln., Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-childsafe",
+      "organization_id": "org-childsafe",
+      "location_name": "Child Safe of Central Missouri",
+      "physical_address": "3309 W. Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Sedalia",
+      "physical_address": "808A Westwood Ave., Sedalia, MO 65301-2182",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Developmental Disabilities – Joplin Satellite Office",
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe5",
+      "organization_id": "org-spoe5",
+      "location_name": "First Steps Region 5 SPOE",
+      "physical_address": "14500 E. 42nd Street, Suite 205, Independence, MO 64055",
+      "county": "Jackson",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-wils-west-central-independent-living-solutions",
+      "organization_id": "org-bb-wils-west-central-independent-living-solutions",
+      "location_name": "WILS – West-central Independent Living Solutions",
+      "physical_address": "612 N Ridgeview Dr., Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo031",
+      "organization_id": "org-bb-clinton-housing-authority",
+      "location_name": "Clinton Housing Authority",
+      "physical_address": "7 BRADSHAW Drive, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--henry-1",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health (Clinton, Missouri)",
+      "physical_address": "1800 Community, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--henry-2",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Heatlh Inc.",
+      "physical_address": "2000 N Gaines Dr, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-henry-county-health-center",
+      "organization_id": "org-bb-henry-county-health-center",
+      "location_name": "Henry County Health Center",
+      "physical_address": "111 N. 3rd St., Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-clinton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Clinton Resource Center",
+      "physical_address": "1661 North 2nd, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_name": "Missouri SBDC at State Fair Community College",
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hn-ema",
+      "organization_id": "org-hn-ema",
+      "location_name": "Henry County Emergency Management",
+      "physical_address": "220B S. Washington Street, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-wb",
+      "organization_id": "org-mvc-wb",
+      "location_name": "Warrensburg Veteran Service Office",
+      "physical_address": "1300 Veterans Road, Warrensburg, MO 64093",
+      "county": "Johnson",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccs",
+      "organization_id": "org-ccs",
+      "location_name": "Clinton Senior Center",
+      "physical_address": "970 E. Sedalia Avenue, Clinton, MO",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-samc",
+      "organization_id": "org-samc",
+      "location_name": "The Samaritan Center",
+      "physical_address": "1317 S. 2nd St., Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gvdoh",
+      "organization_id": "org-gvdoh",
+      "location_name": "Golden Valley Door of Hope",
+      "physical_address": "205 S. Washington, Clinton, MO",
+      "county": "Henry",
+      "hours_of_operation": "Monday–Thursday 9 AM–5 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-phc",
+      "organization_id": "org-phc",
+      "location_name": "Project Homeless Clinton (office)",
+      "physical_address": "205 South Washington Street, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "09:00 AM–05:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cmp-dent",
+      "organization_id": "org-cmp-dent",
+      "location_name": "Compass Health Network – Clinton Dental",
+      "physical_address": "2000 N. Gaines Drive, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "Monday–Friday 7:30 AM–6:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042117",
+      "organization_id": "org-sd-042117",
+      "location_name": "Calhoun R-VIII – liaison office",
+      "physical_address": "409 S College, Calhoun, MO 65323",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042124",
+      "organization_id": "org-sd-042124",
+      "location_name": "Clinton – liaison office",
+      "physical_address": "701 S 8th St, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042119",
+      "organization_id": "org-sd-042119",
+      "location_name": "Davis R-XII – liaison office",
+      "physical_address": "6714 SW Hwy T, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042111",
+      "organization_id": "org-sd-042111",
+      "location_name": "Henry County R-I – liaison office",
+      "physical_address": "210 North St, Windsor, MO 65360",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042118",
+      "organization_id": "org-sd-042118",
+      "location_name": "Leesville R-IX – liaison office",
+      "physical_address": "8229 E Highway 7, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042121",
+      "organization_id": "org-sd-042121",
+      "location_name": "Montrose R-XIV – liaison office",
+      "physical_address": "307 E 2nd Street, Montrose, MO 64770",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-042113",
+      "organization_id": "org-sd-042113",
+      "location_name": "Shawnee R-III – liaison office",
+      "physical_address": "11913 N Highway 13, Chilhowee, MO 64733",
+      "county": "Henry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-cc-ih",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection serves 13 counties including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "In-Home Services (Home Care Assistance) & Care Management",
+      "resource_description": "In-home services including housekeeping, personal care, telephone reassurance and friendly visiting; care managers assess needs, offer safety tips and connect qualified older adults with meals, medical care, transportation and financial help.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection serves 13 counties including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Housekeeping; personal care; telephone reassurance; friendly visiting; care management",
+      "populations_served": "Older adults and their caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/support-services/in-home-services-home-care-assistance/",
+      "source_urls": [
+        "https://goaging.org/services/support-services/in-home-services-home-care-assistance/",
+        "https://goaging.org/services/support-services/senior-care-management/",
+        "https://goaging.org/about-us/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-fcs",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Family Caregiver Support (incl. Grandparents Raising Grandchildren)",
+      "resource_description": "Information and training for family caregivers, respite care coordination, a dementia/Alzheimer's caregiver support group, a support group and information for grandparents raising grandchildren, financial help with dietary supplements and incontinence supplies, and help acquiring aids such as grab bars or bath chairs.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Caregiver information and training; respite coordination; dementia caregiver support group; grandparents raising grandchildren support; incontinence supplies and dietary supplements; grab bars and bath chairs",
+      "populations_served": "Family caregivers of older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/support-services/family-caregiver-support/",
+      "source_urls": [
+        "https://goaging.org/services/support-services/family-caregiver-support/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-bec",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Phone & Internet Access"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Benefits Enrollment Center",
+      "resource_description": "Screening and step-by-step application help for state and federal programs that help older adults pay for food, medicine, health insurance, phone service and energy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Basic Need > Phone & Internet Access",
+        "Basic Need > Utility Assistance",
+        "Basic Need > Food"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Benefits screening; application assistance (food, medicine, health insurance, phone, energy)",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/benefits-enrollment-center/",
+      "source_urls": [
+        "https://goaging.org/services/benefits-enrollment-center/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-ship",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner) & Senior Medicare Patrol",
+      "resource_description": "Certified counselors and care managers help people understand Medicare Parts A, B, C and D and Medigap, run personalized prescription drug plan comparisons, answer Medicare and Medicaid eligibility, benefits and claims questions and offer workshops; Care Connection also directs the statewide Missouri SMP fraud-prevention program.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Medicare plan comparisons; Part D counseling; Medicaid eligibility questions; workshops; Medicare fraud prevention (SMP)",
+      "populations_served": "Medicare beneficiaries, families and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/senior-health-insurance-assistant-program/",
+      "source_urls": [
+        "https://goaging.org/senior-health-insurance-assistant-program/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-mkt",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Health Insurance Marketplace Navigators",
+      "resource_description": "Licensed navigators help people of all ages enroll in the Health Insurance Marketplace, with free, unbiased information on plans, tax credits and costs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Marketplace enrollment help; tax credit and plan cost information",
+      "populations_served": "All ages",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/health-insurance-marketplace/",
+      "source_urls": [
+        "https://goaging.org/health-insurance-marketplace/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-omb",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Regional Long-Term Care Ombudsman Program for Care Connection's 13 counties."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Volunteer ombudsmen advocate for residents' rights in nearly 90 long-term care homes, help resolve complaints, help families compare nursing homes and educate the public about elder abuse.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Regional Long-Term Care Ombudsman Program for Care Connection's 13 counties.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Resident rights advocacy; complaint resolution; nursing home comparison help; elder abuse education",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/elder-care-advocate/",
+      "source_urls": [
+        "https://goaging.org/services/elder-care-advocate/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-vol",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection senior centers including Butler."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Senior Center & Agency Volunteer Opportunities",
+      "resource_description": "Volunteers support senior center day-to-day operations, transportation, education, fundraising, fitness and recreation, and programs such as Tax Counseling for the Elderly, the Ombudsman Program and Missouri SMP.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Volunteer & Civic Engagement",
+      "additional_service_classifications": [],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection senior centers including Butler.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Senior center volunteering; ombudsman, SMP and tax counseling volunteer roles",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/senior-center-volunteer-opportunities/",
+      "source_urls": [
+        "https://goaging.org/senior-center-volunteer-opportunities/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-tr",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Senior Transportation (OATS contract, Consumer-Directed Transportation & Provide-A-Ride)",
+      "resource_description": "Contracted OATS and local transportation to senior centers, shopping, pharmacies and medical appointments; Consumer-Directed Transportation reimburses some costs when clients find their own driver for qualified medical appointments; Provide-A-Ride volunteers drive seniors to medical appointments where available.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Senior rides; mileage reimbursement for medical trips; volunteer medical rides",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/support-services/senior-transportation/",
+      "source_urls": [
+        "https://goaging.org/services/support-services/senior-transportation/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-liheap",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "DSS-designated LIHEAP contractor for Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair and Vernon counties."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Energy Assistance is a one-time payment toward the main heating fuel bill (October–May; no disconnect notice needed). ECIP helps when there is a disconnect notice, a terminated account, a propane tank at or below 20%, or a prepaid electric account about to run out. Allow 30 working days for processing.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. DSS-designated LIHEAP contractor for Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair and Vernon counties.",
+      "telephone_number": "(660) 476-2185 (utility assistance: phone tree option 1); text (660) 466-2134",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "services_provided": "Heating bill assistance; winter and summer energy crisis intervention",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Winter ECIP (November–May) maximum $800; Summer ECIP (June–September) maximum $300",
+      "required_documentation": null,
+      "application_procedures": "Download/print or complete the application online, or text (660) 466-2134 to request a mailed application; submit by mail or electronically, in person at any office, or at the Mobile Action Center (mail: WCMCAA, Attn: Energy Assistance, 112 West 4th Street, Appleton City, MO 64724)",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/ea/",
+      "source_urls": [
+        "https://wcmcaa.org/ea/",
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-wx",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "West Central service region (primary service area includes Bates)."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "Weatherization & HeRO Home Repair",
+      "resource_description": "Weatherization provides insulation and repairs to improve home energy efficiency and reduce heating costs; the HeRO Home Repair Program provides improvements and repairs so the home is healthy and safe for homeowners and their families.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. West Central service region (primary service area includes Bates).",
+      "telephone_number": "(660) 476-2185; text (660) 466-2134",
+      "email_address": "energyconservation@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Weatherization (insulation, energy repairs); HeRO health and safety home repairs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Weatherization: households at or below 200% of the federal poverty level may be eligible (elderly, physically disadvantaged and families with children especially)",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/utilities-turned-off/",
+      "source_urls": [
+        "https://wcmcaa.org/utilities-turned-off/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-faces",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq",
+        "loc-wc-south"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "WCMCAA primary service area includes Bates County."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "FACES – Family & Community Engagement (CSBG Community Services)",
+      "resource_description": "Connects individuals and communities to resources for employment, education, income, housing, health and civic engagement; assistance can be requested by phone, text, email, in person at a hub (Mon–Thu) or at the Mobile Action Center.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial",
+        "Work & Finance > Employment",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724; 508 North Main St, El Dorado Springs, MO 64744",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. WCMCAA primary service area includes Bates County.",
+      "telephone_number": "(660) 476-2185 option 6 (leave a message); text (660) 466-2134",
+      "email_address": "FACES@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM; replies within 24–48 business hours",
+      "services_provided": "Family and community assistance; resource connection; emergency assistance referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/community-services/",
+      "source_urls": [
+        "https://wcmcaa.org/community-services/",
+        "https://wcmcaa.org/service-directory/",
+        "https://wcmcaa.org/mac-schedule/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ngt",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Eligibility is based on where the rider lives (Bates and 11 other west central counties)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Transit (Volunteer Driver Rides)",
+      "resource_description": "Volunteer driver network providing free rides, primarily to medical appointments; with available funding some rides can be for groceries, employment, banking and other community resources. No fixed routes; rides go to local appointments and regional communities such as Springfield, Bolivar, Columbia, Kansas City and Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Bates, Benton, Cass, Cedar, Dallas, Henry, Hickory, Morgan, Pettis, Polk, St. Clair, Vernon counties. Eligibility is based on where the rider lives (Bates and 11 other west central counties).",
+      "telephone_number": "(417) 283-7991",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": "Call Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Free volunteer rides to medical appointments and, as funding allows, other community destinations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Residents of the 12 service counties; Medicaid-eligible rides must be booked through MTM at 866-269-5927",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/transportation/",
+      "source_urls": [
+        "https://wcmcaa.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ng-wbc",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Women's Business Center",
+      "resource_description": "SBA-funded business center coaching rural entrepreneurs at all stages of business development, meeting clients at partner sites; New Growth also offers microloans and credit building. Services are open to men and women.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Barton, Bates, Benton, Camden, Cedar, Dade, Dallas, Henry, Hickory, Morgan, Polk, St. Clair, Vernon counties. New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS).",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Business coaching; resource connection; microloans; credit building",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Generally no cost or low cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Accommodates persons with disabilities",
+      "languages_available": "Accommodates clients who speak other languages",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://newgrowthmo.org/new-growth-womens-business-center/",
+      "source_urls": [
+        "https://newgrowthmo.org/new-growth-womens-business-center/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-omo-ih",
+      "organization_id": "org-omo",
+      "location_ids": [
+        "loc-omo"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Polk",
+          "Henry",
+          "Vernon"
+        ],
+        "description": "Agency-directed in-home care for Bates, Cedar, Hickory, St. Clair, Polk, Henry and Vernon counties."
+      },
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "program_name": "In-Home Care (Agency Directed Services)",
+      "resource_description": "Nursing services (weekly visits, diabetic nail care, medication and insulin set-up, skin monitoring, simple dressing changes) and aide services (bathing, dressing, grooming, housekeeping, laundry, meal preparation, shopping and errands).",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cedar, Hickory, St. Clair, Polk, Henry, Vernon counties. Agency-directed in-home care for Bates, Cedar, Hickory, St. Clair, Polk, Henry and Vernon counties.",
+      "telephone_number": "(417) 667-7007",
+      "email_address": null,
+      "official_website": "https://www.omoinc.org/",
+      "hours_of_operation": null,
+      "services_provided": "In-home nursing; personal care aides; housekeeping; meal preparation; errands",
+      "populations_served": "People with disabilities; older adults; children with special needs",
+      "age_requirements": "All ages",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Payment options: VA payment programs, private pay, Medicaid, long-term care insurance",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.omoinc.org/programs/agency-directed-services-in-home/",
+      "source_urls": [
+        "https://www.omoinc.org/programs/agency-directed-services-in-home/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc",
+      "organization_id": "org-wdb",
+      "location_ids": [
+        "loc-jc-nev",
+        "loc-jc-clin"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Workforce Development Board of Western Missouri 13-county region including Bates (Job Centers in Clinton, Nevada and Sedalia)."
+      },
+      "organization_name": "Workforce Development Board of Western Missouri / Missouri Job Centers",
+      "program_name": "Missouri Job Centers – Nevada & Clinton",
+      "resource_description": "Missouri Job Center services matching job seekers with employment opportunities and helping employers find qualified workers.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "14230 E. Highway 54, Suite C, Nevada, MO 64772; 1701 N. 2nd Street, Clinton, MO 64735",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Workforce Development Board of Western Missouri 13-county region including Bates (Job Centers in Clinton, Nevada and Sedalia).",
+      "telephone_number": "Nevada (417) 448-1177; Clinton (660) 383-1613",
+      "email_address": null,
+      "official_website": "https://skillupmissouri.org/",
+      "hours_of_operation": "Missouri Job Center – Nevada (Affiliate): Mon–Thu 8:00 AM–5:00 PM; Fri 8:30 AM–4:00 PM; Missouri Job Center – Clinton (Affiliate, State Fair Community College campus): Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search assistance; employment and training services; employer services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request for individuals with disabilities",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://skillupmissouri.org/info/",
+      "source_urls": [
+        "https://skillupmissouri.org/info/",
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://skillupmissouri.org/wp-content/uploads/2026/02/Board-Member-Orienation.pptx.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Johnson",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Probation & Parole District 5 serves Cass, Johnson, Bates, Henry, Vernon, St. Clair and Cedar counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 5 (Nevada)",
+      "program_name": "Probation & Parole Supervision (District 5)",
+      "resource_description": "Case management and supervision for probation and parole clients, including interstate, felony and misdemeanor probation, board cases, sex offender, lifetime supervision, domestic violence and severe mental illness caseloads.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "330 South Prewitt Ln., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cass, Cedar, Henry, Johnson, St. Clair, Vernon counties. Probation & Parole District 5 serves Cass, Johnson, Bates, Henry, Vernon, St. Clair and Cedar counties.",
+      "telephone_number": "(417) 448-1250",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-5",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-5",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-5",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Bates County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood offering services and financial help with education, independence, finances and life skills.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Bates County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; independence and life skills support; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-childsafe",
+      "organization_id": "org-childsafe",
+      "location_ids": [
+        "loc-childsafe"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Carroll",
+          "Chariton",
+          "Cooper",
+          "Henry",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "Child advocacy center serving 12 central Missouri counties including Benton."
+      },
+      "organization_name": "Child Safe of Central Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews & Family Advocacy)",
+      "resource_description": "Forensic interviews and family advocacy for children who are alleged victims of abuse, including help with Crime Victims' Compensation claims.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "3309 W. Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Carroll, Chariton, Cooper, Henry, Johnson, Lafayette, Linn, Moniteau, Morgan, Pettis, Saline counties. Child advocacy center serving 12 central Missouri counties including Benton.",
+      "telephone_number": "(660) 829-3434",
+      "email_address": "info@childsafehouse.org",
+      "official_website": "https://www.childsafehouse.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; Crime Victims' Compensation help",
+      "populations_served": "Children who are alleged victims of abuse and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referrals from law enforcement, Children's Division or the juvenile office",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.childsafehouse.org/",
+      "source_urls": [
+        "https://www.childsafehouse.org/",
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Henry",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "VR Sedalia District Office serves Benton, Henry, Johnson, Lafayette, Pettis and Saline counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Sedalia District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "808A Westwood Ave., Sedalia, MO 65301-2182",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Henry, Johnson, Lafayette, Pettis, Saline counties. VR Sedalia District Office serves Benton, Henry, Johnson, Lafayette, Pettis and Saline counties.",
+      "telephone_number": "(660) 530-5560; toll-free 1-844-487-0495",
+      "email_address": "mackenzie.hockaday@vr.dese.mo.gov",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services for employment",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Cedar",
+          "Dade",
+          "Henry",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Joplin Satellite Office covers Barton and 10 other counties."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "program_name": "Division of Developmental Disabilities – Intake & Eligibility (Joplin Satellite Office)",
+      "resource_description": "State regional office for developmental disability services eligibility and service authorization for Barton County residents.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Barry, Cedar, Dade, Henry, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Joplin Satellite Office covers Barton and 10 other counties.",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "hours_of_operation": null,
+      "services_provided": "DD eligibility determination; service authorization",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe5",
+      "organization_id": "org-spoe5",
+      "location_ids": [
+        "loc-spoe5"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette"
+        ],
+        "description": "Region 5 (Greater KC): Cass, Henry, Jackson, Johnson and Lafayette counties."
+      },
+      "organization_name": "Missouri First Steps – Region 5 SPOE (Greater KC)",
+      "program_name": "Missouri First Steps Early Intervention – Region 5",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "14500 E. 42nd Street, Suite 205, Independence, MO 64055",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Cass, Henry, Jackson, Johnson, Lafayette counties. Region 5 (Greater KC): Cass, Henry, Jackson, Johnson and Lafayette counties.",
+      "telephone_number": "816-363-1078",
+      "email_address": "dperry@firststepsmo.com",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-skillup",
+      "organization_id": "org-wc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "SkillUP offered at WCMCAA hubs serving its primary service area."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "SkillUP Employment & Training (for SNAP recipients)",
+      "resource_description": "Free program helping SNAP (food stamp) recipients build skills, get training and connect with employers; a case manager creates an individual plan and can help pay for short-term training, certifications and some daycare, work or training costs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. SkillUP offered at WCMCAA hubs serving its primary service area.",
+      "telephone_number": "(660) 476-2185 option 6",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "WCMCAA Central Office / Administrative Headquarters (Appleton City): Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM; WCMCAA Southern Office / Liston Center (El Dorado Springs): Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Case management; workshops and classes; short-term training and certification costs; resume help; employer connections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "SNAP (food stamp) recipients",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Complete the online SkillUP intake form or call (660) 476-2185, option 6",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/need-jobskills-training/",
+      "source_urls": [
+        "https://wcmcaa.org/need-jobskills-training/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-casa",
+      "organization_id": "org-casa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Cooper",
+          "Henry",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "CASA serves Pettis, Benton, Cooper, Henry, Lafayette, Morgan and Saline counties (shelter location confidential)."
+      },
+      "organization_name": "Citizens Against Spouse Abuse (CASA) – Sedalia",
+      "program_name": "Domestic Violence & Sexual Assault Services (24-Hour Hotline & Shelter)",
+      "resource_description": "24-hour crisis hotline, emergency shelter and food, court advocacy, hospital response for sexual assault, and bilingual services for Spanish speakers, plus volunteer training.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Immigration & Multicultural Services",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Benton, Cooper, Henry, Lafayette, Morgan, Pettis, Saline counties. CASA serves Pettis, Benton, Cooper, Henry, Lafayette, Morgan and Saline counties (shelter location confidential).",
+      "telephone_number": "24-hour hotline (800) 894-1151; office (660) 827-5559",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "24-hour hotline; emergency shelter; court advocacy; sexual assault hospital response; Spanish-language services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish (bilingual staff); language line",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-harvesters",
+      "organization_id": "org-bb-harvesters",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray."
+      },
+      "organization_name": "Harvesters",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries in Henry County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray counties. Feeding Missouri lists this food bank for: Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.harvesters.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://www.harvesters.org/get-food-assistance/food-locator",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://www.harvesters.org/get-food-assistance/food-locator",
+        "https://www.harvesters.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-hope-haven-of-cass-county",
+      "organization_id": "org-bb-hope-haven-of-cass-county",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Clay",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray",
+          "Vernon"
+        ],
+        "description": "MOCADSV public directory lists counties served: Bates, Cass, Clay, Henry, Jackson, Johnson, Johnson (KS), Kansas City Metro, Lafayette, Miami (KS), Platte, Ray, Vernon, Wyandotte (KS)."
+      },
+      "organization_name": "Hope Haven of Cass County",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (816) 380-4663; Main Office: (816) 380-2833.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray, Vernon counties. MOCADSV public directory lists counties served: Bates, Cass, Clay, Henry, Jackson, Johnson, Johnson (KS), Kansas City Metro, Lafayette, Miami (KS), Platte, Ray, Vernon, Wyandotte (KS).",
+      "telephone_number": "(816) 380-4663",
+      "email_address": null,
+      "official_website": "http://www.hopehavenofcasscounty.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Economic education and advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Contracted interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-survival-adult-abuse-center-inc",
+      "organization_id": "org-bb-survival-adult-abuse-center-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Henry",
+          "Johnson"
+        ],
+        "description": "MOCADSV public directory lists counties served: Henry, Johnson."
+      },
+      "organization_name": "Survival Adult Abuse Center Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Human Trafficking, Prevention. Phone lines: Hotline (Toll-free): (800) 846-7597; Shelter: (660) 429-0522; Office: (660) 429-1088.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Henry, Johnson counties. MOCADSV public directory lists counties served: Henry, Johnson.",
+      "telephone_number": "(800) 846-7597",
+      "email_address": null,
+      "official_website": "http://www.survivalhouse.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Economic education and advocacy; Prevention specific programming",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-wils-west-central-independent-living-solutions",
+      "organization_id": "org-bb-wils-west-central-independent-living-solutions",
+      "location_ids": [
+        "loc-bb-cil-wils-west-central-independent-living-solutions"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Henry",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "MOSILC directory 'Serves': Benton, Henry, Johnson, Lafayette, Pettis, and Saline."
+      },
+      "organization_name": "WILS – West-central Independent Living Solutions",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Center for Independent Living serving west-central Missouri counties including Henry.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "612 N Ridgeview Dr., Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Benton, Henry, Johnson, Lafayette, Pettis, Saline counties. MOSILC directory 'Serves': Benton, Henry, Johnson, Lafayette, Pettis, and Saline.",
+      "telephone_number": "(660) 422-7883",
+      "email_address": "info@w-ils.org",
+      "official_website": "https://www.w-ils.org",
+      "hours_of_operation": null,
+      "services_provided": "Independent living skills; advocacy; peer support; information and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/pg/2/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/pg/2/",
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo031",
+      "organization_id": "org-bb-clinton-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo031"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "HUD lists the PHA's physical address in Henry County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Clinton Housing Authority",
+      "program_name": "Public Housing",
+      "resource_description": "Housing authority (HUD PHA MO031) in Henry County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "7 BRADSHAW Drive, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. HUD lists the PHA's physical address in Henry County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 885-5852",
+      "email_address": "cathycha@earthlink.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--henry",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--henry-1",
+        "loc-bb-hrsa-compass-health-inc--henry-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Site county per HRSA data (Henry). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "COMPASS HEALTH, INC",
+      "program_name": "Health Center Sites – Henry County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Henry County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1800 Community, Clinton, MO 64735; 2000 N Gaines Dr, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Site county per HRSA data (Henry). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "Compass Health (Clinton, Missouri): 40 hours per week (HRSA-reported); Compass Heatlh Inc.: 40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-henry-county-health-center",
+      "organization_id": "org-bb-henry-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-henry-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Henry County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Henry County Health Center",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County health center in Clinton providing nursing services, immunizations, WIC, environmental services and birth/death certificates.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "111 N. 3rd St., Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. DHSS Local Public Health Agency Directory lists this agency for Henry County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(660) 885-8193",
+      "email_address": "Peggy.Cable@lpha.mo.gov",
+      "official_website": "https://henrycohealth.org",
+      "hours_of_operation": null,
+      "services_provided": "Nursing services; immunizations; WIC; environmental services; birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=4",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=4",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/henry-county-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://henrycohealth.org"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-vital",
+      "organization_id": "org-bb-henry-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-henry-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County (Clinton office)."
+      },
+      "organization_name": "Henry County Health Center",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Missouri birth and death certificates issued at the health center to the individual, guardian or other legal party.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "111 N. 3rd St., Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County (Clinton office).",
+      "telephone_number": "(660) 885-8193",
+      "email_address": null,
+      "official_website": "https://henrycohealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Individual, guardian or other legal party (Missouri records are not open to the general public)",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://henrycohealth.org",
+      "source_urls": [
+        "https://henrycohealth.org"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-wic",
+      "organization_id": "org-bb-henry-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-henry-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County."
+      },
+      "organization_name": "Henry County Health Center",
+      "program_name": "WIC (Women, Infants and Children)",
+      "resource_description": "WIC nutrition program for low-income pregnant, postpartum and breastfeeding women, infants and children up to age 5.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "111 N. 3rd St., Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County.",
+      "telephone_number": "(660) 885-8193",
+      "email_address": null,
+      "official_website": "https://henrycohealth.org",
+      "hours_of_operation": null,
+      "services_provided": "WIC nutrition benefits and education",
+      "populations_served": "Pregnant/postpartum/breastfeeding women, infants, children under 5",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Low-income (WIC income guidelines)",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://henrycohealth.org",
+      "source_urls": [
+        "https://henrycohealth.org"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Henry County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-clinton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-clinton-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Office located in Henry County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1661 North 2nd, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Office located in Henry County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Civil legal aid program whose service area includes Henry County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_ids": [
+        "loc-bb-sbdc-at-state-fair-community-college"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "St. Clair",
+          "Saline"
+        ],
+        "description": "Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties."
+      },
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center serving Henry County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, St. Clair, Saline counties. Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties.",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-hn-ema",
+      "location_ids": [
+        "loc-hn-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County."
+      },
+      "organization_name": "Henry County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Mark Hardin) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "220B S. Washington Street, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County.",
+      "telephone_number": "(660) 383-1061",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=083",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=083"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-wb",
+      "location_ids": [
+        "loc-mvc-wb"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Johnson",
+          "Cass",
+          "Lafayette",
+          "Henry"
+        ],
+        "description": "Warrensburg office serving Johnson, Cass, Lafayette, Henry counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Warrensburg Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1300 Veterans Road, Warrensburg, MO 64093",
+      "county": "Johnson",
+      "geographic_service_coverage_text": "Physical: Johnson County. Coverage (regional): Johnson, Cass, Lafayette, Henry counties. Warrensburg office serving Johnson, Cass, Lafayette, Henry counties.",
+      "telephone_number": "660-543-7930",
+      "email_address": "VSOWarrensburg@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Henry%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Henry%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Henry County",
+      "resource_description": "Nonprofit public transportation open to the general public, including older adults and people with disabilities; rides are scheduled by phone.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Henry County. Henry County.",
+      "telephone_number": "660-827-2611",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Scheduled general-public bus rides for medical, shopping and other trips",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Rides scheduled by phone in advance",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/henry",
+      "source_urls": [
+        "https://www.oatstransit.org/henry"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-senior",
+      "organization_id": "org-ccs",
+      "location_ids": [
+        "loc-ccs"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "All of Henry County (Windsor center closed)."
+      },
+      "organization_name": "Clinton Senior Center (Care Connection for Aging Services)",
+      "program_name": "Clinton Senior Center",
+      "resource_description": "Care Connection for Aging Services senior center in Clinton; after the Windsor Senior Center closed, Henry County residents are directed here for services.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "970 E. Sedalia Avenue, Clinton, MO",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. All of Henry County (Windsor center closed).",
+      "telephone_number": "660-885-3482",
+      "email_address": null,
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": null,
+      "services_provided": "Senior meals; activities; service referrals",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/local-centers/henry-county-senior-center/clinton-senior-center/contact-location/",
+      "source_urls": [
+        "https://goaging.org/services/local-centers/henry-county-senior-center/clinton-senior-center/contact-location/",
+        "https://goaging.org/2025/difficult-decision-made-to-close-windsor-senior-center/",
+        "https://goaging.org/services/local-centers/henry-county-senior-center/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-sam-pantry",
+      "organization_id": "org-samc",
+      "location_ids": [
+        "loc-samc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County."
+      },
+      "organization_name": "The Samaritan Center & Thrift Shoppe",
+      "program_name": "Samaritan Center Food Pantry",
+      "resource_description": "Food pantry in Clinton; one visit per month, income guidelines apply.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "1317 S. 2nd St., Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County.",
+      "telephone_number": "660-885-8555",
+      "email_address": "director@clintonsamaritancenter.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Income guidelines apply",
+      "cost_of_services": "Free",
+      "required_documentation": "ID and a current piece of mail for everyone in the household",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.henrycolib.org/?page_id=3816",
+      "source_urls": [
+        "https://www.henrycolib.org/?page_id=3816"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-sam-assist",
+      "organization_id": "org-samc",
+      "location_ids": [
+        "loc-samc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County."
+      },
+      "organization_name": "The Samaritan Center & Thrift Shoppe",
+      "program_name": "Samaritan Center Emergency Assistance",
+      "resource_description": "Listed by the Henry County Library resource guide for rental assistance and emergency lodging, plus no-cost fans and portable heaters based on availability.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "1317 S. 2nd St., Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County.",
+      "telephone_number": "660-885-8555",
+      "email_address": "director@clintonsamaritancenter.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Rental assistance; emergency lodging; fans and portable heaters",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.henrycolib.org/?page_id=3816",
+      "source_urls": [
+        "https://www.henrycolib.org/?page_id=3816"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-sam-thrift",
+      "organization_id": "org-samc",
+      "location_ids": [
+        "loc-samc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Clothing"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County."
+      },
+      "organization_name": "The Samaritan Center & Thrift Shoppe",
+      "program_name": "Samaritan Center Thrift Shoppe (Clothing & Furniture)",
+      "resource_description": "Thrift shop listed for clothing and furniture/appliances.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Clothing",
+      "additional_service_classifications": [],
+      "physical_address": "1317 S. 2nd St., Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County.",
+      "telephone_number": "660-885-3407",
+      "email_address": "director@clintonsamaritancenter.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Clothing; furniture and appliances",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.henrycolib.org/?page_id=3816",
+      "source_urls": [
+        "https://www.henrycolib.org/?page_id=3816"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-doh",
+      "organization_id": "org-gvdoh",
+      "location_ids": [
+        "loc-gvdoh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Clinton / Henry County."
+      },
+      "organization_name": "Golden Valley Door of Hope",
+      "program_name": "Golden Valley Door of Hope",
+      "resource_description": "Pregnancy resource center providing information on parenting and adoption and supplying diapers and wipes.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "205 S. Washington, Clinton, MO",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Clinton / Henry County.",
+      "telephone_number": "(660) 890-7011",
+      "email_address": null,
+      "official_website": "https://gvdoorofhope.org/",
+      "hours_of_operation": "Monday–Thursday 9 AM–5 PM",
+      "services_provided": "Pregnancy information; diapers and wipes; parenting support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gvdoorofhope.org/",
+      "source_urls": [
+        "https://gvdoorofhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-phc",
+      "organization_id": "org-phc",
+      "location_ids": [
+        "loc-phc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Clinton / Henry County."
+      },
+      "organization_name": "Project Homeless Clinton",
+      "program_name": "Project Homeless Clinton",
+      "resource_description": "Local nonprofit providing shelter and support to neighbors experiencing homelessness.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "205 South Washington Street, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Clinton / Henry County.",
+      "telephone_number": "660-890-7011",
+      "email_address": null,
+      "official_website": "https://projecthomeless-clinton.com/",
+      "hours_of_operation": "09:00 AM–05:00 PM",
+      "services_provided": "Shelter and support for people experiencing homelessness",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://projecthomeless-clinton.com/",
+      "source_urls": [
+        "https://projecthomeless-clinton.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-dental",
+      "organization_id": "org-cmp-dent",
+      "location_ids": [
+        "loc-cmp-dent"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Clinton / Henry County."
+      },
+      "organization_name": "Compass Health Network – Clinton Dental",
+      "program_name": "Clinton Dental Clinic",
+      "resource_description": "Community health center dental clinic in Clinton.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [],
+      "physical_address": "2000 N. Gaines Drive, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Clinton / Henry County.",
+      "telephone_number": "660-890-8195",
+      "email_address": null,
+      "official_website": "https://compasshealthnetwork.org/locations/clinton-dental/",
+      "hours_of_operation": "Monday–Friday 7:30 AM–6:00 PM",
+      "services_provided": "Dental care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://compasshealthnetwork.org/locations/clinton-dental/",
+      "source_urls": [
+        "https://compasshealthnetwork.org/locations/clinton-dental/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hn-youth",
+      "organization_id": "org-clinton-parks",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "City of Clinton."
+      },
+      "organization_name": "City of Clinton Parks and Recreation",
+      "program_name": "Clinton Parks & Recreation Youth Sports",
+      "resource_description": "City youth sports leagues (such as youth basketball) with online registration.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Henry County. City of Clinton.",
+      "telephone_number": "660-885-6121",
+      "email_address": null,
+      "official_website": "https://www.cityofclintonmo.gov/departments/parks_recreation/youth_programs.php",
+      "hours_of_operation": null,
+      "services_provided": "Youth sports leagues",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cityofclintonmo.gov/departments/parks_recreation/youth_programs.php",
+      "source_urls": [
+        "https://www.cityofclintonmo.gov/departments/parks_recreation/youth_programs.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-sfcc-ael",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "DESE-funded AEL program with a Clinton class site."
+      },
+      "organization_name": "State Fair Community College AEL",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Clinton site",
+      "resource_description": "State-funded adult education and literacy classes; State Fair Community College lists a Clinton class site.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Henry County. DESE-funded AEL program with a Clinton class site.",
+      "telephone_number": "660-530-5815",
+      "email_address": "agodwin@sfccmo.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042117",
+      "organization_id": "org-sd-042117",
+      "location_ids": [
+        "loc-sd-042117"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Calhoun R-VIII attendance area (Henry County)."
+      },
+      "organization_name": "Calhoun R-VIII",
+      "program_name": "Calhoun R-VIII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "409 S College, Calhoun, MO 65323",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Calhoun R-VIII attendance area (Henry County).",
+      "telephone_number": "(660) 694-3422 (liaison: Stacy Rusche)",
+      "email_address": "srusche@calhoun.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042124",
+      "organization_id": "org-sd-042124",
+      "location_ids": [
+        "loc-sd-042124"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Clinton attendance area (Henry County)."
+      },
+      "organization_name": "Clinton",
+      "program_name": "Clinton – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "701 S 8th St, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Clinton attendance area (Henry County).",
+      "telephone_number": "(660) 885-2237 (liaison: Jill Ragan)",
+      "email_address": "jragan@clintoncardinals.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042119",
+      "organization_id": "org-sd-042119",
+      "location_ids": [
+        "loc-sd-042119"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Davis R-XII attendance area (Henry County)."
+      },
+      "organization_name": "Davis R-XII",
+      "program_name": "Davis R-XII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "6714 SW Hwy T, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Davis R-XII attendance area (Henry County).",
+      "telephone_number": "(660) 885-2629 (liaison: Mitch Towne)",
+      "email_address": "mitch.towne@davisr12.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042111",
+      "organization_id": "org-sd-042111",
+      "location_ids": [
+        "loc-sd-042111"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Henry County R-I attendance area (Henry County)."
+      },
+      "organization_name": "Henry County R-I",
+      "program_name": "Henry County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "210 North St, Windsor, MO 65360",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Henry County R-I attendance area (Henry County).",
+      "telephone_number": "(660) 647-3106 (liaison: Christy Morgan)",
+      "email_address": "morganc@henrycountyr1.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042118",
+      "organization_id": "org-sd-042118",
+      "location_ids": [
+        "loc-sd-042118"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Leesville R-IX attendance area (Henry County)."
+      },
+      "organization_name": "Leesville R-IX",
+      "program_name": "Leesville R-IX – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "8229 E Highway 7, Clinton, MO 64735",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Leesville R-IX attendance area (Henry County).",
+      "telephone_number": "(660) 477-3406 (liaison: Brett Gray)",
+      "email_address": "bgray@leesville.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042121",
+      "organization_id": "org-sd-042121",
+      "location_ids": [
+        "loc-sd-042121"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Montrose R-XIV attendance area (Henry County)."
+      },
+      "organization_name": "Montrose R-XIV",
+      "program_name": "Montrose R-XIV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "307 E 2nd Street, Montrose, MO 64770",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Montrose R-XIV attendance area (Henry County).",
+      "telephone_number": "(660) 693-4812 (liaison: Erin Vogel)",
+      "email_address": "evogel@montrose.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-042113",
+      "organization_id": "org-sd-042113",
+      "location_ids": [
+        "loc-sd-042113"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Henry"
+        ],
+        "description": "Shawnee R-III attendance area (Henry County)."
+      },
+      "organization_name": "Shawnee R-III",
+      "program_name": "Shawnee R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "11913 N Highway 13, Chilhowee, MO 64733",
+      "county": "Henry",
+      "geographic_service_coverage_text": "Physical: Henry County. Coverage (county): Henry County. Shawnee R-III attendance area (Henry County).",
+      "telephone_number": "(660) 885-3620 (liaison: Nancy Akert)",
+      "email_address": "akert@shawnee.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "The Samaritan Center & Thrift Shoppe",
+      "program_name": "Hours; own website",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Hours not on a primary source (clintonsamaritancenter.com returned an empty page); details come from the Henry County Library resource guide.",
+      "partial_contact": "660-885-8555",
+      "partial_url": "https://www.henrycolib.org/?page_id=3816"
+    },
+    {
+      "organization_name": "Project Homeless Clinton warming center",
+      "program_name": "Warming center location/season",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "Warming-center site (220 S. Washington per news coverage) not confirmed on a primary source.",
+      "partial_contact": "660-890-7011",
+      "partial_url": "https://projecthomeless-clinton.com/"
+    },
+    {
+      "organization_name": "Henry County Rescue Mission – Lord's Warehouse (Windsor)",
+      "program_name": "Clothing / services",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Clothing",
+      "reason": "Listed only in the library resource guide; no primary source verified.",
+      "partial_contact": "660-492-6880",
+      "partial_url": "https://www.henrycolib.org/?page_id=3816"
+    },
+    {
+      "organization_name": "Missouri Chafee / Older Youth Program (Henry County)",
+      "program_name": "Foster Youth & Independent Living",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "reason": "No verified Chafee provider record covering Henry County.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

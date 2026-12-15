@@ -1,0 +1,3781 @@
+{
+  "metadata": {
+    "county": "Butler",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 38,
+    "total_programs": 44,
+    "total_service_locations": 45,
+    "programs_physically_in_county": 29,
+    "programs_regional_or_out_of_county": 15,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 38,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "9/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Unemployment",
+      "Education",
+      "Youth Services",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 8,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "butlercountyhealth.org (included)",
+        "extension.missouri.edu/butler (not fetched)",
+        "poplarbluffchamber.org (chamber guide; not a primary source)",
+        "mersgoodwill.org (not verified)",
+        "butlercountycasa.org (SSL failure – manual check)",
+        "kvc.org (manual check)",
+        "fccinc.org (backbone CCBHC kept)",
+        "sfmc.net, dentalartsgroup.com, aspendental.com (commercial providers – excluded)"
+      ],
+      "excluded_commercial": [
+        "Dental Arts Group",
+        "Aspen Dental"
+      ],
+      "deferred_to_statewide_federal_catalog": [
+        "ssa.gov",
+        "jobs.mo.gov",
+        "hud.gov",
+        "fosteradopt.org",
+        "Nurse-Family Partnership",
+        "MO ABLE"
+      ]
+    },
+    "notes": "Phase 4 batch 1 hand-verified file for Butler County (Poplar Bluff, Fisk, Neelyville, Qulin, Broseley). Pantry and nutrition-site hours come from the SEMO Food Bank pantry locator (official partner list). Haven House shelter address intentionally omitted (confidential). Regional records reused from bollinger.json and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 1"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(573) 651-4806",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-poplar-bluff",
+      "organization_name": "Housing Authority of the City of Poplar Bluff",
+      "official_website": null,
+      "telephone_number": "(573) 785-8265",
+      "email_address": "pbhadjt@pbhousing.org"
+    },
+    {
+      "id": "org-bb-south-central-missouri-community-action-agency",
+      "organization_name": "South Central Missouri Community Action Agency",
+      "official_website": null,
+      "telephone_number": "(800) 325-4633",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ilcsemo-independent-living-center-of-southeast-missouri",
+      "organization_name": "ILCSEMO – Independent Living Center of Southeast Missouri",
+      "official_website": "https://www.ilcsemo.org",
+      "telephone_number": "(573) 686-2333",
+      "email_address": "info@ilcsemo.org"
+    },
+    {
+      "id": "org-bb-big-springs-medical-association-inc",
+      "organization_name": "Big Springs Medical Association",
+      "official_website": "https://www.mohigh.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-butler-county-health-department",
+      "organization_name": "Butler County Health Department",
+      "official_website": "https://www.butlercountyhealth.org",
+      "telephone_number": "(573) 785-8478",
+      "email_address": "Emily.Goodin@lpha.mo.gov"
+    },
+    {
+      "id": "org-bb-fcc-behavioral-health",
+      "organization_name": "FCC Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-poplar-bluff",
+      "organization_name": "Missouri Job Center – Poplar Bluff",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(573) 840-9595",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "(573) 651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-bt-ema",
+      "organization_name": "Butler County Emergency Management",
+      "official_website": "https://butlercountymo.com/directory/",
+      "telephone_number": "(573) 686-8686",
+      "email_address": null
+    },
+    {
+      "id": "org-va-pb",
+      "organization_name": "VA Poplar Bluff Health Care – John J. Pershing VA Medical Center",
+      "official_website": "https://www.va.gov/poplar-bluff-health-care/locations/john-j-pershing-veterans-administration-medical-center/",
+      "telephone_number": "573-686-4151",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc",
+      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-doc",
+      "organization_name": "Missouri Department of Corrections – Probation & Parole",
+      "official_website": "https://doc.mo.gov/",
+      "telephone_number": "(573) 840-9555",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-haven-pb",
+      "organization_name": "Haven House",
+      "official_website": "https://havenhousepoplarbluff.org/",
+      "telephone_number": "573-686-4873",
+      "email_address": null
+    },
+    {
+      "id": "org-crc",
+      "organization_name": "Community Resource Council (Butler County Community Partnership)",
+      "official_website": "https://www.thecrc.org/",
+      "telephone_number": "(573) 776-7830",
+      "email_address": "dalene.armstrong@thecrc.org"
+    },
+    {
+      "id": "org-timothy",
+      "organization_name": "The Timothy Foundation",
+      "official_website": "https://www.timothyfoundationpb.org/",
+      "telephone_number": "(573) 300-7862",
+      "email_address": null
+    },
+    {
+      "id": "org-svdp-pb",
+      "organization_name": "Society of St. Vincent de Paul – Sacred Heart Conference",
+      "official_website": "https://stvincentpb.org/",
+      "telephone_number": "573-686-1948",
+      "email_address": "latnereida@aol.com"
+    },
+    {
+      "id": "org-breadshed",
+      "organization_name": "Breaking Bread Kitchen – Bread Shed",
+      "official_website": null,
+      "telephone_number": "573-712-6597",
+      "email_address": null
+    },
+    {
+      "id": "org-feedseed",
+      "organization_name": "Feed & Seed Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-718-6710",
+      "email_address": null
+    },
+    {
+      "id": "org-holycross-pb",
+      "organization_name": "Holy Cross Episcopal Church",
+      "official_website": null,
+      "telephone_number": "573-300-4648",
+      "email_address": null
+    },
+    {
+      "id": "org-lifeline-fisk",
+      "organization_name": "Lifeline Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-703-2352",
+      "email_address": null
+    },
+    {
+      "id": "org-neelyville-fp",
+      "organization_name": "Neelyville Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-712-6874",
+      "email_address": null
+    },
+    {
+      "id": "org-qulin-fp",
+      "organization_name": "Qulin Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-778-6378",
+      "email_address": null
+    },
+    {
+      "id": "org-shepherdsfold",
+      "organization_name": "Shepherd's Fold Church",
+      "official_website": null,
+      "telephone_number": "573-208-9413",
+      "email_address": null
+    },
+    {
+      "id": "org-ugrm",
+      "organization_name": "United Gospel Rescue Mission",
+      "official_website": null,
+      "telephone_number": "573-785-3013",
+      "email_address": null
+    },
+    {
+      "id": "org-northside-nc",
+      "organization_name": "Northside Nutrition Center",
+      "official_website": null,
+      "telephone_number": "573-686-2074",
+      "email_address": null
+    },
+    {
+      "id": "org-qulin-nc",
+      "organization_name": "Qulin Nutrition Center",
+      "official_website": null,
+      "telephone_number": "573-328-4406",
+      "email_address": null
+    },
+    {
+      "id": "org-broseley-sc",
+      "organization_name": "Broseley Senior Center",
+      "official_website": null,
+      "telephone_number": "573-328-1126",
+      "email_address": null
+    },
+    {
+      "id": "org-pbml",
+      "organization_name": "Poplar Bluff Municipal Library",
+      "official_website": "https://www.poplarbluff.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-msu-ael",
+      "organization_name": "Missouri State University–West Plains Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "417-255-7744",
+      "email_address": "joanwright@missouristate.edu"
+    },
+    {
+      "id": "org-sd-012108",
+      "organization_name": "Neelyville R-IV",
+      "official_website": null,
+      "telephone_number": "(573) 989-3815",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-012109",
+      "organization_name": "Poplar Bluff R-I",
+      "official_website": null,
+      "telephone_number": "(573) 712-2197",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-012110",
+      "organization_name": "Twin Rivers R-X",
+      "official_website": null,
+      "telephone_number": "(573) 328-1195",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo013",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-poplar-bluff",
+      "location_name": "Housing Authority of the City of Poplar Bluff",
+      "physical_address": "302 North \"E\" Street, Poplar Bluff, MO 63902",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-ilcsemo-independent-living-center-of-southeast-m",
+      "organization_id": "org-bb-ilcsemo-independent-living-center-of-southeast-missouri",
+      "location_name": "ILCSEMO – Independent Living Center of Southeast Missouri",
+      "physical_address": "511 Cedar St, Poplar Bluff, MO 63901",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-1",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Clinical Lab",
+      "physical_address": "2879 James Blvd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-2",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Clinical Lab",
+      "physical_address": "225 Physicians Park, Ste 104, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-3",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Dental - Poplar Bluff",
+      "physical_address": "1407 N Westwood Blvd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-4",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Poplar Bluff",
+      "physical_address": "225 Physicians Park, Suite 304, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-5",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Poplar Bluff",
+      "physical_address": "2210 Barron Rd, Suite 120, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-6",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care Family Care Clinic",
+      "physical_address": "3001 Warrior Ln, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "42.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-7",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands OB/GYN & Pediatric Clinic",
+      "physical_address": "2879 James Blvd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-8",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Pediatrics - Poplar Bluff",
+      "physical_address": "225 Physicians Park, Suite 200, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-9",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Urgent Care - Poplar Bluff",
+      "physical_address": "225 Physicians Park, Suite 102, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "56 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--butler-10",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Poplar Bluff Regional Medical Center",
+      "physical_address": "3100 Oak Grove Rd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-butler-county-health-department",
+      "organization_id": "org-bb-butler-county-health-department",
+      "location_name": "Butler County Health Department",
+      "physical_address": "1619 North Main, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-fcc-behavioral-health",
+      "organization_id": "org-bb-fcc-behavioral-health",
+      "location_name": "FCC Behavioral Health – primary address",
+      "physical_address": "925 Highway VV, P.O. Box 71, Kennett, MO 63857",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-poplar-bluff-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Poplar Bluff Resource Center (Poplar Bluff Square)",
+      "physical_address": "1903 Northwood Drive, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-poplar-bluff",
+      "organization_id": "org-bb-missouri-job-center-poplar-bluff",
+      "location_name": "Missouri Job Center – Poplar Bluff",
+      "physical_address": "2080 Three Rivers Blvd., Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-southeast-missouri-state-university-semo",
+      "organization_id": "org-bb-missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "location_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bt-ema",
+      "organization_id": "org-bt-ema",
+      "location_name": "Butler County Emergency Management",
+      "physical_address": "614 Lindsay Avenue, Ste 1C, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-va-pb",
+      "organization_id": "org-va-pb",
+      "location_name": "John J. Pershing VA Medical Center",
+      "physical_address": "1500 North Westwood Boulevard, Poplar Bluff, MO 63901-3318",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM (hours vary by service)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc",
+      "organization_id": "org-mvc",
+      "location_name": "Poplar Bluff Veterans Service Office",
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-doc25",
+      "organization_id": "org-doc",
+      "location_name": "District 25 – Poplar Bluff Community Supervision Center",
+      "physical_address": "1441 Black River Industrial Park Drive, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy-se",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Southeast Region transition specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-crc",
+      "organization_id": "org-crc",
+      "location_name": "Community Resource Council",
+      "physical_address": "644 Charles Street, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-timothy",
+      "organization_id": "org-timothy",
+      "location_name": "The Timothy Foundation",
+      "physical_address": "445 CR-5231, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-svdp-pb",
+      "organization_id": "org-svdp-pb",
+      "location_name": "St. Vincent de Paul Food Pantry & Thrift Store",
+      "physical_address": "213–215 South Broadway, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-breadshed",
+      "organization_id": "org-breadshed",
+      "location_name": "Breaking Bread Kitchen – Bread Shed",
+      "physical_address": "203 N. D St, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Sundays 12–2 PM (soup kitchen); 3rd Thursday 9–11 AM (USDA senior distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-feedseed",
+      "organization_id": "org-feedseed",
+      "location_name": "Feed & Seed Food Pantry",
+      "physical_address": "703 Franklin St, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "3rd Thursday 3–5 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-holycross-pb",
+      "organization_id": "org-holycross-pb",
+      "location_name": "Holy Cross Episcopal Church",
+      "physical_address": "420 N. Main St, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Wednesdays 1–3 PM (USDA distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lifeline-fisk",
+      "organization_id": "org-lifeline-fisk",
+      "location_name": "Lifeline Church Food Pantry",
+      "physical_address": "5272 Hwy 51, Fisk, MO 63940",
+      "county": "Butler",
+      "hours_of_operation": "Last Sunday of the month 12:30–2 PM; Monday–Saturday by appointment",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-neelyville-fp",
+      "organization_id": "org-neelyville-fp",
+      "location_name": "Neelyville Food Pantry",
+      "physical_address": "150 Park St, Neelyville, MO 63954",
+      "county": "Butler",
+      "hours_of_operation": "3rd Saturday 10 AM–12 PM (USDA distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-qulin-fp",
+      "organization_id": "org-qulin-fp",
+      "location_name": "Qulin Food Pantry",
+      "physical_address": "235 2nd St, Qulin, MO 63961",
+      "county": "Butler",
+      "hours_of_operation": "3rd Tuesday 8–10:30 AM (USDA distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-shepherdsfold",
+      "organization_id": "org-shepherdsfold",
+      "location_name": "Shepherd's Fold Church",
+      "physical_address": "1961 Co Rd 272, Neelyville, MO 63954",
+      "county": "Butler",
+      "hours_of_operation": "4th Saturday 9:30–11:30 AM (USDA senior distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ugrm",
+      "organization_id": "org-ugrm",
+      "location_name": "United Gospel Rescue Mission",
+      "physical_address": "400 S. Broadway, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Friday 12–1 PM (soup kitchen)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-northside-nc",
+      "organization_id": "org-northside-nc",
+      "location_name": "Northside Nutrition Center",
+      "physical_address": "506 E. Hazel, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Friday 8 AM–2 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-qulin-nc",
+      "organization_id": "org-qulin-nc",
+      "location_name": "Qulin Nutrition Center",
+      "physical_address": "235 2nd St, Qulin, MO 63961",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Friday 10 AM–1 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-broseley-sc",
+      "organization_id": "org-broseley-sc",
+      "location_name": "Broseley Senior Center",
+      "physical_address": "2470 Co Rd 650, Broseley, MO 63932",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Friday 6 AM–1 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pbml",
+      "organization_id": "org-pbml",
+      "location_name": "Poplar Bluff Municipal Library – Main",
+      "physical_address": "318 North Main Street, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Mon–Thu 9 AM–7 PM; Fri 10 AM–5 PM; Sat 11 AM–3 PM; Sun 1–5 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-msu-ael",
+      "organization_id": "org-msu-ael",
+      "location_name": "MSU–West Plains AEL program office",
+      "physical_address": "128 Garfield Avenue, West Plains, MO 65775",
+      "county": "Howell",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-012108",
+      "organization_id": "org-sd-012108",
+      "location_name": "Neelyville R-IV – liaison office",
+      "physical_address": "289 Broadway St, Neelyville, MO 63954",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-012109",
+      "organization_id": "org-sd-012109",
+      "location_name": "Poplar Bluff R-I – liaison office",
+      "physical_address": "1110 N Westwood Blvd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-012110",
+      "organization_id": "org-sd-012110",
+      "location_name": "Twin Rivers R-X – liaison office",
+      "physical_address": "9261 Hwy 51, Broseley, MO 63932",
+      "county": "Butler",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard"
+        ],
+        "description": "LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal representation for low-income and elderly residents in domestic/sexual violence (orders of protection), family, consumer, housing, public benefits and elder law matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Domestic Violence Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard counties. LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties.",
+      "telephone_number": "(573) 651-4806; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income and elderly; based on household income, assets and the legal problem; no criminal, municipal, personal injury or workers' compensation cases",
+      "income_requirements": null,
+      "cost_of_services": "Free; clients may be responsible for court costs",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by telephone or online; contact the office serving your county",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish application information available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries, soup kitchens and senior distributions across southeast Missouri, including Butler County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries; pantry locator",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo013",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-poplar-bluff",
+      "location_ids": [
+        "loc-bb-pha-mo013"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "HUD lists the PHA's physical address in Butler County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Poplar Bluff",
+      "program_name": "Public Housing & Housing Choice Vouchers",
+      "resource_description": "Housing Authority of the City of Poplar Bluff (HUD PHA MO013) administers public housing and vouchers.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "302 North \"E\" Street, Poplar Bluff, MO 63902",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. HUD lists the PHA's physical address in Butler County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 785-8265",
+      "email_address": "pbhadjt@pbhousing.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing; Housing Choice Vouchers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-south-central-missouri-community-action-agency",
+      "organization_id": "org-bb-south-central-missouri-community-action-agency",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dent",
+          "Reynolds",
+          "Ripley",
+          "Shannon",
+          "Wayne"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Butler, Carter, Dent, Reynolds, Ripley, Shannon, Wayne."
+      },
+      "organization_name": "South Central Missouri Community Action Agency",
+      "program_name": "Energy Assistance (LIHEAP) & Community Services",
+      "resource_description": "Community action agency serving Butler, Carter, Dent, Reynolds, Ripley, Shannon and Wayne counties with energy assistance, weatherization, Head Start/Early Head Start, housing, Skill-Up and community services.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Child Care",
+        "Work & Finance > Employment",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dent, Reynolds, Ripley, Shannon, Wayne counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Butler, Carter, Dent, Reynolds, Ripley, Shannon, Wayne.",
+      "telephone_number": "(800) 325-4633",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP energy assistance; weatherization; Head Start/Early Head Start; housing; Skill-Up employment training; community services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap",
+        "https://www.scmcaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-ilcsemo-independent-living-center-of-southeast-m",
+      "organization_id": "org-bb-ilcsemo-independent-living-center-of-southeast-missouri",
+      "location_ids": [
+        "loc-bb-cil-ilcsemo-independent-living-center-of-southeast-m"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Ripley",
+          "Wayne"
+        ],
+        "description": "MOSILC directory 'Serves': Butler, Carter, Ripley, and Wayne."
+      },
+      "organization_name": "ILCSEMO – Independent Living Center of Southeast Missouri",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Center for Independent Living headquartered in Poplar Bluff serving people with disabilities in southeast Missouri.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "511 Cedar St, Poplar Bluff, MO 63901",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Ripley, Wayne counties. MOSILC directory 'Serves': Butler, Carter, Ripley, and Wayne.",
+      "telephone_number": "(573) 686-2333",
+      "email_address": "info@ilcsemo.org",
+      "official_website": "https://www.ilcsemo.org",
+      "hours_of_operation": null,
+      "services_provided": "Independent living skills; advocacy; peer support; information and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-big-springs-medical-association-inc--butler",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_ids": [
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-1",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-2",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-3",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-4",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-5",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-6",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-7",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-8",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-9",
+        "loc-bb-hrsa-big-springs-medical-association-inc--butler-10"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Site county per HRSA data (Butler). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Big Springs Medical Association",
+      "program_name": "Health Center Sites – Butler County",
+      "resource_description": "Federally Qualified Health Center with three Poplar Bluff sites.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "2879 James Blvd, Poplar Bluff, MO 63901; 225 Physicians Park, Ste 104, Poplar Bluff, MO 63901; 1407 N Westwood Blvd, Poplar Bluff, MO 63901; 225 Physicians Park, Suite 304, Poplar Bluff, MO 63901; 2210 Barron Rd, Suite 120, Poplar Bluff, MO 63901; 3001 Warrior Ln, Poplar Bluff, MO 63901; 2879 James Blvd, Poplar Bluff, MO 63901; 225 Physicians Park, Suite 200, Poplar Bluff, MO 63901; 225 Physicians Park, Suite 102, Poplar Bluff, MO 63901; 3100 Oak Grove Rd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Site county per HRSA data (Butler). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.mohigh.org",
+      "hours_of_operation": "Missouri Highlands Clinical Lab: 50 hours per week (HRSA-reported); Missouri Highlands Clinical Lab: 50 hours per week (HRSA-reported); Missouri Highlands Dental - Poplar Bluff: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Poplar Bluff: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Poplar Bluff: 42 hours per week (HRSA-reported); Missouri Highlands Health Care Family Care Clinic: 42.5 hours per week (HRSA-reported); Missouri Highlands OB/GYN & Pediatric Clinic: 42 hours per week (HRSA-reported); Missouri Highlands Pediatrics - Poplar Bluff: 40 hours per week (HRSA-reported); Missouri Highlands Urgent Care - Poplar Bluff: 56 hours per week (HRSA-reported); Poplar Bluff Regional Medical Center: 40 hours per week (HRSA-reported)",
+      "services_provided": "Primary medical care; sliding-fee community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-butler-county-health-department",
+      "organization_id": "org-bb-butler-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-butler-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Butler County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Butler County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County health department offering public health services including WIC, STI testing and treatment, and HIV services and case management.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "1619 North Main, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. DHSS Local Public Health Agency Directory lists this agency for Butler County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 785-8478",
+      "email_address": "Emily.Goodin@lpha.mo.gov",
+      "official_website": "https://www.butlercountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Public health services; WIC; STI testing and treatment; HIV services and case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/butler-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.butlercountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-fcc-behavioral-health",
+      "organization_id": "org-bb-fcc-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-fcc-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Pemiscot",
+          "Reynolds",
+          "Ripley",
+          "Wayne"
+        ],
+        "description": "Missouri DMH assigned service area(s) 19; counties served: Reynolds, Carter, Wayne, Ripley, Butler, Dunklin, Pemiscot."
+      },
+      "organization_name": "FCC Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Butler County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "925 Highway VV, P.O. Box 71, Kennett, MO 63857",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Pemiscot, Reynolds, Ripley, Wayne counties. Missouri DMH assigned service area(s) 19; counties served: Reynolds, Carter, Wayne, Ripley, Butler, Dunklin, Pemiscot.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-poplar-bluff-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-poplar-bluff-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Office located in Butler County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1903 Northwood Drive, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Office located in Butler County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-poplar-bluff",
+      "organization_id": "org-bb-missouri-job-center-poplar-bluff",
+      "location_ids": [
+        "loc-bb-jobcenter-poplar-bluff"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Job center located in Butler County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Poplar Bluff",
+      "program_name": "Missouri Job Center – Poplar Bluff",
+      "resource_description": "State job center offering job search, career services and help connecting to unemployment insurance resources.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "2080 Three Rivers Blvd., Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Job center located in Butler County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(573) 840-9595",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "services_provided": "Job search; career services; training referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-southeast-missouri-state-university-semo",
+      "organization_id": "org-bb-missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "location_ids": [
+        "loc-bb-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Location page: Serving Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington and Wayne counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center serving southeast Missouri.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Stoddard, Washington, Wayne counties. Location page: Serving Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington and Wayne counties.",
+      "telephone_number": "(573) 651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bchd-vital",
+      "organization_id": "org-bb-butler-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-butler-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Issues Missouri birth and death certificates."
+      },
+      "organization_name": "Butler County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified copies of Missouri birth and death certificates.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1619 North Main, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Issues Missouri birth and death certificates.",
+      "telephone_number": "(573) 785-8478",
+      "email_address": "Emily.Goodin@lpha.mo.gov",
+      "official_website": "https://www.butlercountyhealth.org",
+      "hours_of_operation": "Monday–Friday; arrive before 4:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15 per copy; death $14 first copy, $11 each additional",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.butlercountyhealth.org/services/vital-records/",
+      "source_urls": [
+        "https://www.butlercountyhealth.org/services/vital-records/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-bt-ema",
+      "location_ids": [
+        "loc-bt-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Butler County."
+      },
+      "organization_name": "Butler County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Robert Myers) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "614 Lindsay Avenue, Ste 1C, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Butler County.",
+      "telephone_number": "(573) 686-8686",
+      "email_address": null,
+      "official_website": "https://butlercountymo.com/directory/",
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=023",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=023",
+        "https://butlercountymo.com/directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-va",
+      "organization_id": "org-va-pb",
+      "location_ids": [
+        "loc-va-pb"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "VA medical center serving southeast Missouri veterans."
+      },
+      "organization_name": "VA Poplar Bluff Health Care – John J. Pershing VA Medical Center",
+      "program_name": "John J. Pershing VA Medical Center",
+      "resource_description": "VA medical center with primary care, specialty and mental health services (cardiology, audiology, PTSD therapy, addiction treatment, suicide prevention and more) plus van transportation to scheduled appointments through DAV and the Veterans Transportation Service.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Substance Use Support",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "1500 North Westwood Boulevard, Poplar Bluff, MO 63901-3318",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler County. VA medical center serving southeast Missouri veterans.",
+      "telephone_number": "573-686-4151 (main); VA health connect 833-381-1943",
+      "email_address": null,
+      "official_website": "https://www.va.gov/poplar-bluff-health-care/locations/john-j-pershing-veterans-administration-medical-center/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM (hours vary by service)",
+      "services_provided": "Primary care; specialty care; mental health; addiction treatment; van transportation to appointments",
+      "populations_served": "Veterans enrolled in VA health care",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.va.gov/poplar-bluff-health-care/locations/john-j-pershing-veterans-administration-medical-center/",
+      "source_urls": [
+        "https://www.va.gov/poplar-bluff-health-care/locations/john-j-pershing-veterans-administration-medical-center/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc",
+      "location_ids": [
+        "loc-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Wayne",
+          "Carter",
+          "Ripley",
+          "Dunklin",
+          "Pemiscot"
+        ],
+        "description": "Poplar Bluff VSO serves Butler, Wayne, Carter, Ripley, Dunklin and Pemiscot counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "Free help for veterans and families filing VA benefit claims and appeals.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties. Poplar Bluff VSO serves Butler, Wayne, Carter, Ripley, Dunklin and Pemiscot counties.",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA claims and benefits assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Butler%25%27&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Butler%25%27&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-doc25",
+      "organization_id": "org-doc",
+      "location_ids": [
+        "loc-doc25"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Poplar Bluff district office."
+      },
+      "organization_name": "Missouri Department of Corrections – Probation & Parole",
+      "program_name": "Probation & Parole – District 25 (Poplar Bluff Community Supervision Center)",
+      "resource_description": "State probation and parole supervision and reentry case management.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "1441 Black River Industrial Park Drive, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Poplar Bluff district office.",
+      "telephone_number": "(573) 840-9555",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; reentry case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/facilities/probation-parole/csc-crc-address-listing",
+      "source_urls": [
+        "https://doc.mo.gov/facilities/probation-parole/csc-crc-address-listing"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy-se"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Children's Division Southeast Region (25 counties)."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "program_name": "Older Youth Program (Chafee Transition Services) – Southeast Region",
+      "resource_description": "Transition specialist support for current and former foster youth: independent living skills, Chafee services and aftercare.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Children's Division Southeast Region (25 counties).",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Older youth transition services; Chafee independent living support",
+      "populations_served": "Current and former foster youth",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-haven-pb",
+      "organization_id": "org-haven-pb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Poplar Bluff-based; court advocacy in the 36th Judicial Circuit."
+      },
+      "organization_name": "Haven House",
+      "program_name": "Domestic & Sexual Violence Shelter, 24-Hour Hotline & Advocacy",
+      "resource_description": "Free, confidential 31-bed shelter, 24-hour hotline/textline, outreach, court advocacy (protection orders, safety planning, Crime Victims Compensation applications) and support groups for survivors of domestic or sexual violence and their children. Shelter location is confidential.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Legal",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler County. Poplar Bluff-based; court advocacy in the 36th Judicial Circuit.",
+      "telephone_number": "Hotline 573-686-5064 (24/7); text 573-429-5730; office 573-686-4873",
+      "email_address": null,
+      "official_website": "https://havenhousepoplarbluff.org/",
+      "hours_of_operation": null,
+      "services_provided": "Emergency shelter; 24/7 hotline and textline; outreach; court advocacy; support groups",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://havenhousepoplarbluff.org/about/",
+      "source_urls": [
+        "https://havenhousepoplarbluff.org/",
+        "https://havenhousepoplarbluff.org/about/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-haven-pb-parenting",
+      "organization_id": "org-haven-pb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Poplar Bluff."
+      },
+      "organization_name": "Haven House",
+      "program_name": "Parenting After Divorce Class",
+      "resource_description": "Class teaching parents how to co-parent in a healthy way after divorce.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler County. Poplar Bluff.",
+      "telephone_number": "573-686-4873",
+      "email_address": null,
+      "official_website": "https://havenhousepoplarbluff.org/",
+      "hours_of_operation": null,
+      "services_provided": "Co-parenting class",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call Haven House to schedule a class",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://havenhousepoplarbluff.org/about/",
+      "source_urls": [
+        "https://havenhousepoplarbluff.org/about/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-crc",
+      "organization_id": "org-crc",
+      "location_ids": [
+        "loc-crc"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "One of Missouri's 20 Community Partnerships, serving Southeast Missouri."
+      },
+      "organization_name": "Community Resource Council (Butler County Community Partnership)",
+      "program_name": "Community Partnership Programs (Young Parent Mentoring, RSVP, CASA of the 36th Judicial Circuit, coalitions)",
+      "resource_description": "Community Partnership coordinating social service providers and running programs including the Young Parent Mentoring Program (parents 26 and under), the AmeriCorps Seniors RSVP volunteer program, CASA of the 36th Judicial Circuit, and the Mental Health and We Can Be Drug Free coalitions.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Family & Community > Volunteer & Civic Engagement",
+        "Family & Community > Foster & Kinship Care Support",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "644 Charles Street, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler County. One of Missouri's 20 Community Partnerships, serving Southeast Missouri.",
+      "telephone_number": "(573) 776-7830",
+      "email_address": "dalene.armstrong@thecrc.org",
+      "official_website": "https://www.thecrc.org/",
+      "hours_of_operation": null,
+      "services_provided": "Young parent mentoring; senior volunteer program (RSVP); CASA volunteer advocates for children in court; community coalitions",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.thecrc.org/",
+      "source_urls": [
+        "https://www.thecrc.org/",
+        "https://www.thecrc.org/early-childhood-resources",
+        "https://butlercountyrsvp.wixsite.com/bcrsvp"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-timothy-pantry",
+      "organization_id": "org-timothy",
+      "location_ids": [
+        "loc-timothy"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Serves Butler County and surrounding areas."
+      },
+      "organization_name": "The Timothy Foundation",
+      "program_name": "Helping Hands Food Pantry",
+      "resource_description": "Free food for individuals and families in need (SEMO Food Bank partner, non-USDA distribution).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "445 CR-5231, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler County. Serves Butler County and surrounding areas.",
+      "telephone_number": "(573) 300-7862",
+      "email_address": null,
+      "official_website": "https://www.timothyfoundationpb.org/",
+      "hours_of_operation": "Wednesdays 10 AM–12 PM and 2–6 PM; Thursdays 3–6 PM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.timothyfoundationpb.org/helping-hands-food-pantry.html",
+      "source_urls": [
+        "https://www.timothyfoundationpb.org/helping-hands-food-pantry.html",
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-timothy-ael",
+      "organization_id": "org-timothy",
+      "location_ids": [
+        "loc-timothy"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Serves Butler County and surrounding areas."
+      },
+      "organization_name": "The Timothy Foundation",
+      "program_name": "Adult Education Center (HiSET Prep)",
+      "resource_description": "Goal-setting and HiSET prep classes (in partnership with Missouri State University) taught by a state-certified adult education teacher, plus referrals to job training and the Missouri Job Center.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "445 CR-5231, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler County. Serves Butler County and surrounding areas.",
+      "telephone_number": "(573) 772-2879",
+      "email_address": null,
+      "official_website": "https://www.timothyfoundationpb.org/",
+      "hours_of_operation": null,
+      "services_provided": "HiSET preparation; tutoring; education and job-training referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Request a goal-setting appointment by phone",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.timothyfoundationpb.org/adult-education-center.html",
+      "source_urls": [
+        "https://www.timothyfoundationpb.org/adult-education-center.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-svdp-pb",
+      "organization_id": "org-svdp-pb",
+      "location_ids": [
+        "loc-svdp-pb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Poplar Bluff."
+      },
+      "organization_name": "Society of St. Vincent de Paul – Sacred Heart Conference",
+      "program_name": "Food Pantry & Thrift Store",
+      "resource_description": "USDA food pantry (SEMO Food Bank partner) and thrift store run by the Catholic lay Society of St. Vincent de Paul.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "213–215 South Broadway, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Poplar Bluff.",
+      "telephone_number": "573-686-1948 (pantry)",
+      "email_address": "latnereida@aol.com",
+      "official_website": "https://stvincentpb.org/",
+      "hours_of_operation": "Pantry: Mon & Wed 12:30–3:30 PM, Tue & Thu 9:00 AM–12:00 PM; thrift store: Mon–Wed 10 AM–3 PM, Thu 9 AM–12 PM",
+      "services_provided": "Food pantry; thrift store",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stvincentpb.org/",
+      "source_urls": [
+        "https://stvincentpb.org/",
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-breadshed",
+      "organization_id": "org-breadshed",
+      "location_ids": [
+        "loc-breadshed"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Breaking Bread Kitchen – Bread Shed",
+      "program_name": "Breaking Bread Kitchen – Bread Shed",
+      "resource_description": "Meals / soup kitchen and senior food distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "203 N. D St, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-712-6597",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Sundays 12–2 PM (soup kitchen); 3rd Thursday 9–11 AM (USDA senior distribution)",
+      "services_provided": "Meals; senior food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-feedseed",
+      "organization_id": "org-feedseed",
+      "location_ids": [
+        "loc-feedseed"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Feed & Seed Food Pantry",
+      "program_name": "Feed & Seed Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "703 Franklin St, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-718-6710",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "3rd Thursday 3–5 PM",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-holycross-pb",
+      "organization_id": "org-holycross-pb",
+      "location_ids": [
+        "loc-holycross-pb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Holy Cross Episcopal Church",
+      "program_name": "Holy Cross Episcopal Church",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "420 N. Main St, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-300-4648",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Wednesdays 1–3 PM (USDA distribution)",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lifeline-fisk",
+      "organization_id": "org-lifeline-fisk",
+      "location_ids": [
+        "loc-lifeline-fisk"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Lifeline Church Food Pantry",
+      "program_name": "Lifeline Church Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "5272 Hwy 51, Fisk, MO 63940",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-703-2352",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Last Sunday of the month 12:30–2 PM; Monday–Saturday by appointment",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-neelyville-fp",
+      "organization_id": "org-neelyville-fp",
+      "location_ids": [
+        "loc-neelyville-fp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Neelyville Food Pantry",
+      "program_name": "Neelyville Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "150 Park St, Neelyville, MO 63954",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-712-6874",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "3rd Saturday 10 AM–12 PM (USDA distribution)",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-qulin-fp",
+      "organization_id": "org-qulin-fp",
+      "location_ids": [
+        "loc-qulin-fp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Qulin Food Pantry",
+      "program_name": "Qulin Food Pantry",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "235 2nd St, Qulin, MO 63961",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-778-6378",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "3rd Tuesday 8–10:30 AM (USDA distribution)",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-shepherdsfold",
+      "organization_id": "org-shepherdsfold",
+      "location_ids": [
+        "loc-shepherdsfold"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Shepherd's Fold Church",
+      "program_name": "Shepherd's Fold Church",
+      "resource_description": "Food pantry distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "1961 Co Rd 272, Neelyville, MO 63954",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-208-9413",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "4th Saturday 9:30–11:30 AM (USDA senior distribution)",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ugrm",
+      "organization_id": "org-ugrm",
+      "location_ids": [
+        "loc-ugrm"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "United Gospel Rescue Mission",
+      "program_name": "United Gospel Rescue Mission",
+      "resource_description": "Meals / soup kitchen and senior food distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [],
+      "physical_address": "400 S. Broadway, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-785-3013",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 12–1 PM (soup kitchen)",
+      "services_provided": "Meals; senior food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-northside-nc",
+      "organization_id": "org-northside-nc",
+      "location_ids": [
+        "loc-northside-nc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Northside Nutrition Center",
+      "program_name": "Northside Nutrition Center",
+      "resource_description": "Aging Matters senior nutrition center in Poplar Bluff with congregate meals, activities (PACE exercise, bingo) and senior food distribution (SEMO Food Bank partner).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Food"
+      ],
+      "physical_address": "506 E. Hazel, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-686-2074",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 8 AM–2 PM",
+      "services_provided": "Meals; senior food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/",
+        "https://www.agingmatters2u.com/poplar-bluff"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-qulin-nc",
+      "organization_id": "org-qulin-nc",
+      "location_ids": [
+        "loc-qulin-nc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Qulin Nutrition Center",
+      "program_name": "Qulin Nutrition Center",
+      "resource_description": "Meals / soup kitchen and senior food distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "235 2nd St, Qulin, MO 63961",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-328-4406",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 10 AM–1 PM",
+      "services_provided": "Meals; senior food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-broseley-sc",
+      "organization_id": "org-broseley-sc",
+      "location_ids": [
+        "loc-broseley-sc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "SEMO Food Bank partner site in Butler County."
+      },
+      "organization_name": "Broseley Senior Center",
+      "program_name": "Broseley Senior Center",
+      "resource_description": "Meals / soup kitchen and senior food distribution (SEMO Food Bank partner site).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2470 Co Rd 650, Broseley, MO 63932",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. SEMO Food Bank partner site in Butler County.",
+      "telephone_number": "573-328-1126",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 6 AM–1 PM",
+      "services_provided": "Meals; senior food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pbml",
+      "organization_id": "org-pbml",
+      "location_ids": [
+        "loc-pbml"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Poplar Bluff Municipal Library District."
+      },
+      "organization_name": "Poplar Bluff Municipal Library",
+      "program_name": "Free Wi-Fi, Public Computers & HiSET Study Resources",
+      "resource_description": "Free unlimited Wi-Fi, public computers and printers, plus HiSET practice tests, study guides and prep books with a library card; passport services.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "318 North Main Street, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Poplar Bluff Municipal Library District.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.poplarbluff.org/",
+      "hours_of_operation": "Mon–Thu 9 AM–7 PM; Fri 10 AM–5 PM; Sat 11 AM–3 PM; Sun 1–5 PM",
+      "services_provided": "Wi-Fi; public computers; printing; HiSET practice tests and prep books; passport services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.poplarbluff.org/usingthelibrary.html",
+      "source_urls": [
+        "https://www.poplarbluff.org/usingthelibrary.html",
+        "https://www.poplarbluff.org/hiset.html",
+        "https://www.poplarbluff.org/hours.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-msu-ael",
+      "location_ids": [
+        "loc-msu-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "DESE AEL program with a Poplar Bluff class site."
+      },
+      "organization_name": "Missouri State University–West Plains Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Poplar Bluff site",
+      "resource_description": "State-funded adult education and literacy classes with a Poplar Bluff site (program based at MSU–West Plains).",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "128 Garfield Avenue, West Plains, MO 65775",
+      "county": "Howell",
+      "geographic_service_coverage_text": "Physical: Howell County. Coverage (regional): Butler County. DESE AEL program with a Poplar Bluff class site.",
+      "telephone_number": "417-255-7744",
+      "email_address": "joanwright@missouristate.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-012108",
+      "organization_id": "org-sd-012108",
+      "location_ids": [
+        "loc-sd-012108"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Neelyville R-IV attendance area (Butler County)."
+      },
+      "organization_name": "Neelyville R-IV",
+      "program_name": "Neelyville R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "289 Broadway St, Neelyville, MO 63954",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Neelyville R-IV attendance area (Butler County).",
+      "telephone_number": "(573) 989-3815 (liaison: Brandi Lumby)",
+      "email_address": "blumby@neelyville.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-012109",
+      "organization_id": "org-sd-012109",
+      "location_ids": [
+        "loc-sd-012109"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Poplar Bluff R-I attendance area (Butler County)."
+      },
+      "organization_name": "Poplar Bluff R-I",
+      "program_name": "Poplar Bluff R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1110 N Westwood Blvd, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Poplar Bluff R-I attendance area (Butler County).",
+      "telephone_number": "(573) 712-2197 (liaison: Misty Dodson)",
+      "email_address": "mistydodson@pb.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-012110",
+      "organization_id": "org-sd-012110",
+      "location_ids": [
+        "loc-sd-012110"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Butler"
+        ],
+        "description": "Twin Rivers R-X attendance area (Butler County)."
+      },
+      "organization_name": "Twin Rivers R-X",
+      "program_name": "Twin Rivers R-X – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "9261 Hwy 51, Broseley, MO 63932",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (county): Butler County. Twin Rivers R-X attendance area (Butler County).",
+      "telephone_number": "(573) 328-1195 (liaison: Tonya Snider)",
+      "email_address": "tsnider@tr10.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff VSO address discrepancy",
+      "program_name": "Veteran Service Office location",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "MVC's ArcGIS layer (used) lists 1903 Northwood Dr., Suite 6, 573-778-9689; the older gis.mo.gov DPS layer lists 218 B North Broadway, 573-840-9770.",
+      "partial_contact": "573-778-9689",
+      "partial_url": "https://gis.mo.gov/arcgis/rest/services/DPS/VeteranService/MapServer/8"
+    },
+    {
+      "organization_name": "United Gospel Rescue Mission",
+      "program_name": "Emergency shelter (421 W Pine St per third-party directories)",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "ugrm.org failed (SSL error); only the soup kitchen is confirmed via the SEMO Food Bank partner list. Shelter intake, address and hours not verified.",
+      "partial_contact": "573-785-3013",
+      "partial_url": null
+    },
+    {
+      "organization_name": "The Salvation Army – Poplar Bluff",
+      "program_name": "Corps services",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "salvationarmyusa.org/mo/poplar-bluff/ returned 404; services not confirmed.",
+      "partial_contact": null,
+      "partial_url": "https://www.salvationarmyusa.org/mo/poplar-bluff/"
+    },
+    {
+      "organization_name": "Butler County CASA (butlercountycasa.org)",
+      "program_name": "Court Appointed Special Advocates",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Foster & Kinship Care Support",
+      "reason": "butlercountycasa.org failed (SSL error). The CRC lists 'CASA of the 36th Judicial Circuit' as a program (included in the CRC record); standalone contact not confirmed.",
+      "partial_contact": null,
+      "partial_url": "https://butlercountycasa.org/"
+    },
+    {
+      "organization_name": "Butler County Health Department – WIC page",
+      "program_name": "WIC clinic schedule",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "reason": "The WIC page timed out; WIC is listed on the department's service menu but clinic days/hours were not confirmed.",
+      "partial_contact": "(573) 785-8478",
+      "partial_url": "https://www.butlercountyhealth.org/services/wic/"
+    },
+    {
+      "organization_name": "Young Parent Mentoring Program (youngparent.org)",
+      "program_name": "Program website",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "reason": "youngparent.org did not respond; the program is described from the CRC's early childhood page.",
+      "partial_contact": null,
+      "partial_url": "http://youngparent.org"
+    },
+    {
+      "organization_name": "Missouri Probation & Parole District 25 – counties served",
+      "program_name": "District coverage",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "reason": "District 25 counties served were not stated on a fetched DOC page; the record is scoped to Butler County (office location).",
+      "partial_contact": "(573) 840-9555",
+      "partial_url": "https://doc.mo.gov/facilities/probation-parole/csc-crc-address-listing"
+    },
+    {
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "program_name": "Domestic violence services (Doniphan)",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "reason": "Backbone MOCADSV listing; not re-verified against KVC's own site in this pass, so not carried into the county file.",
+      "partial_contact": "(800) 681-1419",
+      "partial_url": null
+    }
+  ]
+}

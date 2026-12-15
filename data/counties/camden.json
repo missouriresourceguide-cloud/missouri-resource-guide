@@ -1,0 +1,3499 @@
+{
+  "metadata": {
+    "county": "Camden",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 31,
+    "total_programs": 39,
+    "total_service_locations": 36,
+    "programs_physically_in_county": 20,
+    "programs_regional_or_out_of_county": 19,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 38,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Transportation",
+      "Clothing",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Community Resources",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Financial",
+      "Unemployment",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Child Care",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 7,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "camdencountyhealth.org (included)",
+        "ccld.us (manual check)",
+        "mocaonline.org (included)",
+        "camdencountymo.gov/emergency-management-agency (included)",
+        "camdencountymo.gov/recorder (included)",
+        "camdencountychildadvocacy.org (SSL failure)",
+        "cadv-voc.org (included)",
+        "camdentonschools.org (homeless liaison via DESE)",
+        "ccddr.org (not verified)"
+      ],
+      "excluded_not_social_service": [
+        "county clerk, assessor, collector, commission, planning & zoning, road & bridge, treasurer, auditor, sheriff, public administrator, prosecuting attorney general pages"
+      ]
+    },
+    "notes": "Phase 4 batch 1 hand-verified file for Camden County (Camdenton, Osage Beach, Lake Ozark, Linn Creek, Macks Creek, Climax Springs, Sunrise Beach, Stoutland). Share the Harvest hours come from the Lake of the Ozarks Food Bank Advisory Council member list. CADV shelter address intentionally omitted. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 1"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 20 (Camdenton)",
+      "official_website": "https://doc.mo.gov/doc-family-district-20",
+      "telephone_number": "(573) 346-2878",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe6",
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org"
+    },
+    {
+      "id": "org-flourish",
+      "organization_name": "Flourish Initiative",
+      "official_website": "https://www.allyouthflourish.org/",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org"
+    },
+    {
+      "id": "org-jc",
+      "organization_name": "Columbia Missouri Job Center (Central Workforce Development Board)",
+      "official_website": "https://cwdregion.com/jobcenters/",
+      "telephone_number": "573.441.6361",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-ng",
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "official_website": "https://newgrowthmo.org/",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-ozarks-community-action-inc",
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "official_website": null,
+      "telephone_number": "(573) 765-3263",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ilrc-independent-living-resource-center",
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "official_website": "https://www.ilrcjcmo.org",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org"
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "Compass Health Network",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-richland-medical-center-inc",
+      "organization_name": "Richland Medical Center",
+      "official_website": "https://www.centralozarks.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-camden-county-health-department",
+      "organization_name": "Camden County Health Department",
+      "official_website": "https://camdencountyhealth.org",
+      "telephone_number": "(573) 346-5479",
+      "email_address": "Jennifer.Finley@lpha.mo.gov"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-state-fair-community-college-osage-beach-sa",
+      "organization_name": "Missouri SBDC at State Fair Community College — Osage Beach (satellite)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college-osage-beach-satellite",
+      "telephone_number": "(573) 693-9010",
+      "email_address": null
+    },
+    {
+      "id": "org-cm-recorder",
+      "organization_name": "Camden County Recorder of Deeds",
+      "official_website": "https://camdencountymo.gov/departments/recorder/",
+      "telephone_number": "573-346-4440 ext. 1300",
+      "email_address": null
+    },
+    {
+      "id": "org-cm-ema",
+      "organization_name": "Camden County Emergency Management Agency",
+      "official_website": "https://camdenmoema.com/",
+      "telephone_number": "(573) 346-7108",
+      "email_address": null
+    },
+    {
+      "id": "org-va-cam",
+      "organization_name": "VA Columbia Missouri Health Care – Camdenton VA Clinic",
+      "official_website": "https://www.va.gov/columbia-missouri-health-care/locations/camdenton-va-clinic/",
+      "telephone_number": "573-317-9660",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc",
+      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-348-2641",
+      "email_address": "VSOOsageBeach@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-cadv",
+      "organization_name": "Citizens Against Domestic Violence (CADV)",
+      "official_website": "https://cadv-voc.org/",
+      "telephone_number": "(573) 346-9630",
+      "email_address": "info@cadv-voc.org"
+    },
+    {
+      "id": "org-lamb",
+      "organization_name": "L.A.M.B. House Food Pantry & Thrift Store",
+      "official_website": "https://lambhouse.org/",
+      "telephone_number": "(573) 346-2168",
+      "email_address": null
+    },
+    {
+      "id": "org-sth",
+      "organization_name": "Share the Harvest Food Pantry",
+      "official_website": null,
+      "telephone_number": "(573) 873-5855",
+      "email_address": null
+    },
+    {
+      "id": "org-osagehills",
+      "organization_name": "The Church at Osage Hills",
+      "official_website": "https://osagehills.org/",
+      "telephone_number": "(573) 348-1030",
+      "email_address": null
+    },
+    {
+      "id": "org-laah",
+      "organization_name": "Lake Area Helping Hands",
+      "official_website": "https://lakeareahelpinghands.com/",
+      "telephone_number": "573-346-4968",
+      "email_address": "lakeareahelpinghands@gmail.com"
+    },
+    {
+      "id": "org-sfcc-ael",
+      "organization_name": "State Fair Community College Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-530-5815",
+      "email_address": "agodwin@sfccmo.edu"
+    },
+    {
+      "id": "org-sd-015002",
+      "organization_name": "Camdenton R-III",
+      "official_website": null,
+      "telephone_number": "(573) 346-9245",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-015003",
+      "organization_name": "Climax Springs R-IV",
+      "official_website": null,
+      "telephone_number": "(573) 347-2351",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-015004",
+      "organization_name": "Macks Creek R-V",
+      "official_website": null,
+      "telephone_number": "(573) 363-5911",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-015001",
+      "organization_name": "Stoutland R-II",
+      "official_website": null,
+      "telephone_number": "(417) 286-3711",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 20",
+      "physical_address": "409 West US Highway 54, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe6",
+      "organization_id": "org-spoe6",
+      "location_name": "Region 6 SPOE (Center for Human Services)",
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-flourish",
+      "organization_id": "org-flourish",
+      "location_name": "Flourish Initiative (mailing/admin)",
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc",
+      "organization_id": "org-jc",
+      "location_name": "Columbia Job Center",
+      "physical_address": "101 Park De Ville Dr., Ste E, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ng",
+      "organization_id": "org-ng",
+      "location_name": "New Growth / New Growth Transit (Liston Center, El Dorado Springs)",
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_name": "ILRC – Independent Living Resource Center",
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--camden",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health, Inc.",
+      "physical_address": "1091 Midway Dr, Linn Creek, MO 65052",
+      "county": "Camden",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-richland-medical-center-inc--camden",
+      "organization_id": "org-bb-richland-medical-center-inc",
+      "location_name": "Central Ozarks Medical Center Camdenton",
+      "physical_address": "1652 S Business Route 5, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-camden-county-health-department",
+      "organization_id": "org-bb-camden-county-health-department",
+      "location_name": "Camden County Health Department",
+      "physical_address": "1976 North Business Route 5, P.O. Box 816, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-camdenton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Camdenton Resource Center",
+      "physical_address": "146 Rodeo Road, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-state-fair-community-college-osage-beach-sate",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college-osage-beach-sa",
+      "location_name": "Missouri SBDC at State Fair Community College — Osage Beach (satellite)",
+      "physical_address": "3797 Osage Beach Pkwy., Osage Beach, MO 65065",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cm-recorder",
+      "organization_id": "org-cm-recorder",
+      "location_name": "Camden County Courthouse – Recorder of Deeds",
+      "physical_address": "1 Court Circle NW, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cm-ema",
+      "organization_id": "org-cm-ema",
+      "location_name": "Camden County EMA",
+      "physical_address": "12 VFW Rd., Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-va-cam",
+      "organization_id": "org-va-cam",
+      "location_name": "Camdenton VA Clinic",
+      "physical_address": "30 Lakeview Drive, Camdenton, MO 65020-7108",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc",
+      "organization_id": "org-mvc",
+      "location_name": "Osage Beach Veterans Service Office (City Hall basement)",
+      "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lamb",
+      "organization_id": "org-lamb",
+      "location_name": "L.A.M.B. House",
+      "physical_address": "93 Morgan Street, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sth",
+      "organization_id": "org-sth",
+      "location_name": "Share the Harvest Food Pantry",
+      "physical_address": "689 N MO-7, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": "Tuesday 1–7 PM; Wednesday & Thursday 10 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-osagehills",
+      "organization_id": "org-osagehills",
+      "location_name": "The Church at Osage Hills (parking lot)",
+      "physical_address": "5237 Osage Beach Pkwy, Osage Beach, MO 65065",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-laah",
+      "organization_id": "org-laah",
+      "location_name": "Lake Area Helping Hands (mailing: PO Box 1141)",
+      "physical_address": "68 Holden Drive, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ab-camdenton",
+      "organization_id": "org-ab",
+      "location_name": "Camdenton Senior Center",
+      "physical_address": "594 Old South 5, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": "Mon–Fri 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ab-macks",
+      "organization_id": "org-ab",
+      "location_name": "Macks Creek Senior Center",
+      "physical_address": "558 Carnahan, Macks Creek, MO 65786",
+      "county": "Camden",
+      "hours_of_operation": "Mon–Fri 8 AM–2 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ab-ob",
+      "organization_id": "org-ab",
+      "location_name": "Osage Beach Senior Center",
+      "physical_address": "5709 A Osage Beach Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "hours_of_operation": "Mon–Fri 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-015002",
+      "organization_id": "org-sd-015002",
+      "location_name": "Camdenton R-III – liaison office",
+      "physical_address": "119 Service Rd, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-015003",
+      "organization_id": "org-sd-015003",
+      "location_name": "Climax Springs R-IV – liaison office",
+      "physical_address": "571 Climax Ave, Climax Springs, MO 65324",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-015004",
+      "organization_id": "org-sd-015004",
+      "location_name": "Macks Creek R-V – liaison office",
+      "physical_address": "245 State Road N, Macks Creek, MO 65786",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-015001",
+      "organization_id": "org-sd-015001",
+      "location_name": "Stoutland R-II – liaison office",
+      "physical_address": "7584 State Rd T, Stoutland, MO 65567",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Camden",
+          "Hickory",
+          "Laclede",
+          "Miller",
+          "Morgan"
+        ],
+        "description": "Probation & Parole District 20 serves Benton, Morgan, Miller, Hickory, Camden and Laclede counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 20 (Camdenton)",
+      "program_name": "Probation & Parole Supervision (District 20)",
+      "resource_description": "Case management and supervision for probation and parole clients.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "409 West US Highway 54, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Benton, Camden, Hickory, Laclede, Miller, Morgan counties. Probation & Parole District 20 serves Benton, Morgan, Miller, Hickory, Camden and Laclede counties.",
+      "telephone_number": "(573) 346-2878",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-20",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-20",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-20",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing?page=1"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe6",
+      "organization_id": "org-spoe6",
+      "location_ids": [
+        "loc-spoe6"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "First Steps Region 6 (Central) System Point of Entry includes Boone County."
+      },
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "program_name": "Missouri First Steps Early Intervention – Region 6 SPOE",
+      "resource_description": "Regional System Point of Entry for Missouri First Steps, the early intervention program for infants and toddlers (birth to age 3) with developmental delays or disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Boone, Callaway, Camden, Carroll, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Morgan, Pettis, Randolph, Saline counties. First Steps Region 6 (Central) System Point of Entry includes Boone County.",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, intake and service coordination",
+      "populations_served": null,
+      "age_requirements": "Birth to 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-flourish",
+      "organization_id": "org-flourish",
+      "location_ids": [
+        "loc-flourish"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Foster Youth & Independent Living (Chafee)"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Gasconade",
+          "Howard",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Montgomery",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone)."
+      },
+      "organization_name": "Flourish Initiative",
+      "program_name": "Flourish Home, Youth Street Outreach & Basic Needs Assistance (ages 16–24)",
+      "resource_description": "Transitional housing (Flourish Home) for youth and young adults ages 16–24 with mentoring, case management and savings support; Youth Homelessness Demonstration Project crisis street outreach for ages 16–24 in Region 5; basic needs assistance for Boone County students (via school counselors); paid high school internships and scholarships.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Youth & Education > Youth Services",
+        "Youth & Education > Education",
+        "Youth & Education > Foster Youth & Independent Living (Chafee)"
+      ],
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Gasconade, Howard, Maries, Miller, Moniteau, Montgomery, Morgan, Osage, Phelps, Pulaski counties. Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone).",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org",
+      "official_website": "https://www.allyouthflourish.org/",
+      "hours_of_operation": null,
+      "services_provided": "Transitional housing; crisis street outreach; mentoring; case management; basic needs assistance; paid internships; scholarships",
+      "populations_served": null,
+      "age_requirements": "16–24",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Community partners and school counselors refer by calling (573) 615-6135 or emailing info@allyouthflourish.org; basic needs assistance prioritized for youth enrolled in Flourish programs",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.allyouthflourish.org/flourish-home/",
+      "source_urls": [
+        "https://www.allyouthflourish.org/flourish-home/",
+        "https://www.allyouthflourish.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc",
+      "organization_id": "org-jc",
+      "location_ids": [
+        "loc-jc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Central Workforce Development Region job center in Columbia."
+      },
+      "organization_name": "Columbia Missouri Job Center (Central Workforce Development Board)",
+      "program_name": "Columbia Missouri Job Center",
+      "resource_description": "Full-service job center: job search help, resume building, career counseling and training (WIOA), reemployment services and employer services.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "101 Park De Ville Dr., Ste E, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Central Workforce Development Region job center in Columbia.",
+      "telephone_number": "573.441.6361",
+      "email_address": null,
+      "official_website": "https://cwdregion.com/jobcenters/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search; resume help; career counseling; training assistance; reemployment services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cwdregion.com/jobcenters/",
+      "source_urls": [
+        "https://cwdregion.com/jobcenters/",
+        "https://cwdregion.com/about-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ng-wbc",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Women's Business Center",
+      "resource_description": "SBA-funded business center coaching rural entrepreneurs at all stages of business development, meeting clients at partner sites; New Growth also offers microloans and credit building. Services are open to men and women.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Barton, Bates, Benton, Camden, Cedar, Dade, Dallas, Henry, Hickory, Morgan, Polk, St. Clair, Vernon counties. New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS).",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Business coaching; resource connection; microloans; credit building",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Generally no cost or low cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Accommodates persons with disabilities",
+      "languages_available": "Accommodates clients who speak other languages",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://newgrowthmo.org/new-growth-womens-business-center/",
+      "source_urls": [
+        "https://newgrowthmo.org/new-growth-womens-business-center/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-missouri-ozarks-community-action-inc",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden",
+          "Crawford",
+          "Gasconade",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski."
+      },
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "program_name": "Energy Assistance (LIHEAP) & Community Services",
+      "resource_description": "Community action agency serving Camden County; central office applications and questions by phone or email.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski.",
+      "telephone_number": "(573) 765-3263 ext. 106",
+      "email_address": "admin@mocacaa.org",
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 8 AM–noon and 1–3:30 PM",
+      "services_provided": "LIHEAP energy assistance; community services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap",
+        "https://www.mocaonline.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_ids": [
+        "loc-bb-cil-ilrc-independent-living-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only)."
+      },
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Center for Independent Living based in Jefferson City serving central Missouri counties including Camden.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only).",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org",
+      "official_website": "https://www.ilrcjcmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Independent living skills; advocacy; peer support; information and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--camden",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--camden"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Site county per HRSA data (Camden). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Compass Health Network",
+      "program_name": "Health Center Sites – Camden County",
+      "resource_description": "Federally Qualified Health Center site in Linn Creek.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1091 Midway Dr, Linn Creek, MO 65052",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Site county per HRSA data (Camden). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(844) 853-8937",
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": "Primary care; behavioral health; community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-richland-medical-center-inc--camden",
+      "organization_id": "org-bb-richland-medical-center-inc",
+      "location_ids": [
+        "loc-bb-hrsa-richland-medical-center-inc--camden"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Site county per HRSA data (Camden). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Richland Medical Center",
+      "program_name": "Health Center Sites – Camden County",
+      "resource_description": "Federally Qualified Health Center site in Camdenton.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1652 S Business Route 5, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Site county per HRSA data (Camden). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(573) 346-4446",
+      "email_address": null,
+      "official_website": "https://www.centralozarks.org",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "services_provided": "Primary medical care; sliding-fee community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-camden-county-health-department",
+      "organization_id": "org-bb-camden-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-camden-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Camden County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Camden County Health Department",
+      "program_name": "Local Public Health Services & WIC",
+      "resource_description": "County health department offering public health nursing, communicable disease services, lab work, TB skin tests and WIC (for Missouri residents who are categorically eligible, at nutritional risk and meet income guidelines).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "1976 North Business Route 5, P.O. Box 816, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. DHSS Local Public Health Agency Directory lists this agency for Camden County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 346-5479",
+      "email_address": "Jennifer.Finley@lpha.mo.gov",
+      "official_website": "https://camdencountyhealth.org",
+      "hours_of_operation": "Monday–Friday 7:30 AM–4:00 PM",
+      "services_provided": "Public health nursing; communicable disease services; lab work; TB skin tests; WIC",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=1",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=1",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/camden-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.camdencountyhealth.org/wic.php",
+        "https://www.camdencountyhealth.org/vital-records.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Camden County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-camdenton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-camdenton-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Office located in Camden County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "146 Rodeo Road, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Office located in Camden County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Civil legal aid program whose service area includes Camden County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-state-fair-community-college-osage-beach-sate",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college-osage-beach-sa",
+      "location_ids": [
+        "loc-bb-sbdc-at-state-fair-community-college-osage-beach-sate"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "St. Clair",
+          "Saline"
+        ],
+        "description": "Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties."
+      },
+      "organization_name": "Missouri SBDC at State Fair Community College — Osage Beach (satellite)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center satellite in Osage Beach.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3797 Osage Beach Pkwy., Osage Beach, MO 65065",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, St. Clair, Saline counties. Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties.",
+      "telephone_number": "(573) 693-9010",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college-osage-beach-satellite",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college-osage-beach-satellite",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college-osage-beach-satellite",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmhd-vital",
+      "organization_id": "org-bb-camden-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-camden-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Issues Missouri birth and death certificates."
+      },
+      "organization_name": "Camden County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth and death certificates printed in the office while you wait (Missouri events only).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1976 North Business Route 5, P.O. Box 816, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Issues Missouri birth and death certificates.",
+      "telephone_number": "573-346-5479",
+      "email_address": "Jennifer.Finley@lpha.mo.gov",
+      "official_website": "https://camdencountyhealth.org",
+      "hours_of_operation": "Monday–Friday 7:30 AM–4:00 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Completed application and photo ID or other acceptable identification",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.camdencountyhealth.org/vital-records.php",
+      "source_urls": [
+        "https://www.camdencountyhealth.org/vital-records.php",
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=1"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cm-recorder",
+      "organization_id": "org-cm-recorder",
+      "location_ids": [
+        "loc-cm-recorder"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camden County."
+      },
+      "organization_name": "Camden County Recorder of Deeds",
+      "program_name": "Marriage Licenses & Land Records",
+      "resource_description": "Issues marriage licenses and records deeds and other land instruments.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1 Court Circle NW, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Camden County.",
+      "telephone_number": "573-346-4440 ext. 1300",
+      "email_address": null,
+      "official_website": "https://camdencountymo.gov/departments/recorder/",
+      "hours_of_operation": "Marriage applications 8:30 AM–3:30 PM",
+      "services_provided": "Marriage licenses; recording of deeds and land records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Marriage license $53.00 (cash or debit/credit; card adds $2.00; no checks)",
+      "required_documentation": "Both parties appear with photo ID",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://camdencountymo.gov/departments/recorder/",
+      "source_urls": [
+        "https://camdencountymo.gov/departments/recorder/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-cm-ema",
+      "location_ids": [
+        "loc-cm-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camden County."
+      },
+      "organization_name": "Camden County Emergency Management Agency",
+      "program_name": "County Emergency Management & HyperReach Alerts",
+      "resource_description": "County emergency management agency coordinating disaster preparedness, response and recovery, with HyperReach emergency alert sign-up.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "12 VFW Rd., Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Camden County.",
+      "telephone_number": "Office (573) 346-7108; Director's 24/7 duty cell (573) 836-0178",
+      "email_address": null,
+      "official_website": "https://camdenmoema.com/",
+      "hours_of_operation": null,
+      "services_provided": "Disaster coordination; emergency alert sign-up",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://camdencountymo.gov/departments/emergency-management-agency/",
+      "source_urls": [
+        "https://camdencountymo.gov/departments/emergency-management-agency/",
+        "https://camdenmoema.com/",
+        "https://sema.dps.mo.gov/county/search.php?id=029"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-va",
+      "organization_id": "org-va-cam",
+      "location_ids": [
+        "loc-va-cam"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "VA outpatient clinic serving Lake of the Ozarks-area veterans."
+      },
+      "organization_name": "VA Columbia Missouri Health Care – Camdenton VA Clinic",
+      "program_name": "Camdenton VA Clinic",
+      "resource_description": "VA outpatient clinic offering primary care for enrolled veterans.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "30 Lakeview Drive, Camdenton, MO 65020-7108",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Camden County. VA outpatient clinic serving Lake of the Ozarks-area veterans.",
+      "telephone_number": "573-317-9660 (main); VA health connect 833-381-1943",
+      "email_address": null,
+      "official_website": "https://www.va.gov/columbia-missouri-health-care/locations/camdenton-va-clinic/",
+      "hours_of_operation": null,
+      "services_provided": "Primary care",
+      "populations_served": "Veterans enrolled in VA health care",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.va.gov/columbia-missouri-health-care/locations/camdenton-va-clinic/",
+      "source_urls": [
+        "https://www.va.gov/columbia-missouri-health-care/locations/camdenton-va-clinic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc",
+      "location_ids": [
+        "loc-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Morgan",
+          "Miller",
+          "Camden"
+        ],
+        "description": "Camden-area VSO serves Morgan, Miller and Camden counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "Free help for veterans and families filing VA benefit claims and appeals.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Morgan, Miller, Camden counties. Camden-area VSO serves Morgan, Miller and Camden counties.",
+      "telephone_number": "573-348-2641",
+      "email_address": "VSOOsageBeach@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA claims and benefits assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Camden%25%27&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Camden%25%27&outFields=*&f=html",
+        "https://gis.mo.gov/arcgis/rest/services/DPS/VeteranService/MapServer/8"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cadv",
+      "organization_id": "org-cadv",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden",
+          "Miller",
+          "Morgan",
+          "Benton"
+        ],
+        "description": "Lake of the Ozarks: Camden, Miller, Morgan and Benton counties."
+      },
+      "organization_name": "Citizens Against Domestic Violence (CADV)",
+      "program_name": "24/7 Hotline, Emergency Shelter, Advocacy & Support Groups",
+      "resource_description": "24/7 support, safe shelter and advocacy for survivors of domestic violence, sexual assault and human trafficking, with weekly support groups in Miller, Morgan, Benton and Camden counties plus aftercare and community-based services. Shelter location is confidential.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Camden, Miller, Morgan, Benton counties. Lake of the Ozarks: Camden, Miller, Morgan and Benton counties.",
+      "telephone_number": "24/7 hotline 888-809-SAFE (7233); shelter/office (573) 346-9630; Deaf videophone crisis line 321-800-3323",
+      "email_address": "info@cadv-voc.org",
+      "official_website": "https://cadv-voc.org/",
+      "hours_of_operation": null,
+      "services_provided": "24/7 hotline; emergency shelter; advocacy; support groups; aftercare",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish; ASL videophone",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://cadv-voc.org/domestic-violence/",
+      "source_urls": [
+        "https://cadv-voc.org/",
+        "https://cadv-voc.org/domestic-violence/",
+        "https://www.camdencountymoprosecutor.org/community-resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lamb-pantry",
+      "organization_id": "org-lamb",
+      "location_ids": [
+        "loc-lamb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camdenton / Camden County."
+      },
+      "organization_name": "L.A.M.B. House Food Pantry & Thrift Store",
+      "program_name": "L.A.M.B. House Food Pantry",
+      "resource_description": "Food pantry serving about 600 families a month, including Feeding America emergency food.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "93 Morgan Street, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Camdenton / Camden County.",
+      "telephone_number": "(573) 346-2168",
+      "email_address": null,
+      "official_website": "https://lambhouse.org/",
+      "hours_of_operation": "Distributions Monday, Wednesday and Friday 9:30 AM–1 PM",
+      "services_provided": "Groceries; emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lambhouse.org/whatwedo/",
+      "source_urls": [
+        "https://lambhouse.org/whatwedo/",
+        "https://feedinglakeoftheozarks.org/council-members-organizations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lamb-assist",
+      "organization_id": "org-lamb",
+      "location_ids": [
+        "loc-lamb"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Vital Records"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camdenton / Camden County."
+      },
+      "organization_name": "L.A.M.B. House Food Pantry & Thrift Store",
+      "program_name": "Prescription Help, Birth Certificate & ID Assistance, Clothing Vouchers & Thrift Store",
+      "resource_description": "Financial and other help with prescriptions, help obtaining birth certificates and government IDs, other approved emergency assistance, clothing vouchers (Mon/Wed/Fri) and a low-cost thrift store.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Prescription & Medication Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Vital Records",
+        "Basic Need > Clothing",
+        "Family & Community > Community Resources"
+      ],
+      "physical_address": "93 Morgan Street, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Camdenton / Camden County.",
+      "telephone_number": "(573) 346-2168",
+      "email_address": null,
+      "official_website": "https://lambhouse.org/",
+      "hours_of_operation": "Thrift store Monday–Friday 9:30 AM–1 PM",
+      "services_provided": "Prescription assistance; birth certificate and ID help; emergency assistance; clothing vouchers; thrift store",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lambhouse.org/whatwedo/",
+      "source_urls": [
+        "https://lambhouse.org/whatwedo/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sth",
+      "organization_id": "org-sth",
+      "location_ids": [
+        "loc-sth"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camden County."
+      },
+      "organization_name": "Share the Harvest Food Pantry",
+      "program_name": "Share the Harvest Food Pantry",
+      "resource_description": "Community food pantry (member of the Lake of the Ozarks Food Bank Advisory Council).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "689 N MO-7, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Camden County.",
+      "telephone_number": "(573) 873-5855",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Tuesday 1–7 PM; Wednesday & Thursday 10 AM–4 PM",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedinglakeoftheozarks.org/council-members-organizations/",
+      "source_urls": [
+        "https://feedinglakeoftheozarks.org/council-members-organizations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-osagehills",
+      "organization_id": "org-osagehills",
+      "location_ids": [
+        "loc-osagehills"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Miller",
+          "Morgan",
+          "Camden"
+        ],
+        "description": "Mobile pantry for Miller, Morgan and Camden counties."
+      },
+      "organization_name": "The Church at Osage Hills",
+      "program_name": "Mobile Food Pantry (The Food Bank truck)",
+      "resource_description": "Monthly bulk food distribution from The Food Bank's truck in the church parking lot; first-time visitors answer three questions; volunteers welcome.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "5237 Osage Beach Pkwy, Osage Beach, MO 65065",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Miller, Morgan, Camden counties. Mobile pantry for Miller, Morgan and Camden counties.",
+      "telephone_number": "(573) 348-1030",
+      "email_address": null,
+      "official_website": "https://osagehills.org/",
+      "hours_of_operation": "Second Friday of every month; vehicles line up from 12:30 PM",
+      "services_provided": "Drive-through bulk food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Drive up; first-timers answer three questions",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://osagehills.org/mobile-food-pantry",
+      "source_urls": [
+        "https://osagehills.org/mobile-food-pantry"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-laah",
+      "organization_id": "org-laah",
+      "location_ids": [
+        "loc-laah"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Homelessness"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camdenton and three surrounding counties."
+      },
+      "organization_name": "Lake Area Helping Hands",
+      "program_name": "Transitional Housing Shelter",
+      "resource_description": "Temporary emergency shelter and transitional housing with food and programming for homeless men, women, children and families.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Homelessness"
+      ],
+      "physical_address": "68 Holden Drive, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Camden County. Camdenton and three surrounding counties.",
+      "telephone_number": "573-346-4968",
+      "email_address": "lakeareahelpinghands@gmail.com",
+      "official_website": "https://lakeareahelpinghands.com/",
+      "hours_of_operation": null,
+      "services_provided": "Emergency shelter; transitional housing; meals; life-skills programming",
+      "populations_served": "Homeless men, women, children and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lakeareahelpinghands.com/",
+      "source_urls": [
+        "https://lakeareahelpinghands.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-camden-centers",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab-camdenton",
+        "loc-ab-macks",
+        "loc-ab-ob"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Aging Best nutrition & activity centers in Camden County."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Nutrition & Activity Centers – Camden County (Camdenton, Macks Creek, Osage Beach)",
+      "resource_description": "Senior centers with meals, monthly menus and activity calendars run through Aging Best, the area agency on aging.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "594 Old South 5, Camdenton, MO 65020; 558 Carnahan, Macks Creek, MO 65786; 5709 A Osage Beach Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Aging Best nutrition & activity centers in Camden County.",
+      "telephone_number": "Camdenton (573) 346-7757; Macks Creek (573) 363-0153; Osage Beach (573) 348-2909",
+      "email_address": "dclark@agingbest.org (Camdenton); mackscreek558@gmail.com; cnoel@agingbest.org (Osage Beach)",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": "Camdenton Senior Center: Mon–Fri 8 AM–4 PM; Macks Creek Senior Center: Mon–Fri 8 AM–2 PM; Osage Beach Senior Center: Mon–Fri 8 AM–4 PM",
+      "services_provided": "Congregate meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/camden",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/camden"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-sfcc-ael",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "DESE AEL program with a Lake of the Ozarks class site."
+      },
+      "organization_name": "State Fair Community College Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Lake of the Ozarks site",
+      "resource_description": "State-funded adult education and literacy classes with a Lake of the Ozarks site (program based at State Fair Community College, Fielding Technical Center Rm 213).",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Camden County. DESE AEL program with a Lake of the Ozarks class site.",
+      "telephone_number": "660-530-5815",
+      "email_address": "agodwin@sfccmo.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-015002",
+      "organization_id": "org-sd-015002",
+      "location_ids": [
+        "loc-sd-015002"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Camdenton R-III attendance area (Camden County)."
+      },
+      "organization_name": "Camdenton R-III",
+      "program_name": "Camdenton R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "119 Service Rd, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Camdenton R-III attendance area (Camden County).",
+      "telephone_number": "(573) 346-9245 (liaison: Angela Rogers)",
+      "email_address": "arogers@camdentonschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-015003",
+      "organization_id": "org-sd-015003",
+      "location_ids": [
+        "loc-sd-015003"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Climax Springs R-IV attendance area (Camden County)."
+      },
+      "organization_name": "Climax Springs R-IV",
+      "program_name": "Climax Springs R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "571 Climax Ave, Climax Springs, MO 65324",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Climax Springs R-IV attendance area (Camden County).",
+      "telephone_number": "(573) 347-2351 (liaison: Karla Spear)",
+      "email_address": "kspear@cspringsr4.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-015004",
+      "organization_id": "org-sd-015004",
+      "location_ids": [
+        "loc-sd-015004"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Macks Creek R-V attendance area (Camden County)."
+      },
+      "organization_name": "Macks Creek R-V",
+      "program_name": "Macks Creek R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "245 State Road N, Macks Creek, MO 65786",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Macks Creek R-V attendance area (Camden County).",
+      "telephone_number": "(573) 363-5911 (liaison: Lee Dobbs)",
+      "email_address": "ldobbs@mackscreekpirates.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-015001",
+      "organization_id": "org-sd-015001",
+      "location_ids": [
+        "loc-sd-015001"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Camden"
+        ],
+        "description": "Stoutland R-II attendance area (Camden County)."
+      },
+      "organization_name": "Stoutland R-II",
+      "program_name": "Stoutland R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "7584 State Rd T, Stoutland, MO 65567",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (county): Camden County. Stoutland R-II attendance area (Camden County).",
+      "telephone_number": "(417) 286-3711 (liaison: Jaime Rieke)",
+      "email_address": "riekej@stoutlandschools.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Missouri Veterans Commission – Camden VSO address discrepancy",
+      "program_name": "Veteran Service Office location",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "MVC's ArcGIS layer has two records for the same officer/phone (573-348-2641): 146 Rodeo Road, Camdenton and 1000 City Parkway, Osage Beach; the gis.mo.gov DPS layer agrees on Osage Beach City Hall (used).",
+      "partial_contact": "573-348-2641",
+      "partial_url": null
+    },
+    {
+      "organization_name": "Lighthouse Mission (Camdenton)",
+      "program_name": "Mission services at 20 Show Me Ln",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "lhministry.org closed the connection; listed on the Lake of the Ozarks Food Bank Advisory Council page (573-346-8303) but services not confirmed.",
+      "partial_contact": "(573) 346-8303",
+      "partial_url": "http://lhministry.org/"
+    },
+    {
+      "organization_name": "Camden County Library District",
+      "program_name": "Public computers & Wi-Fi",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "reason": "ccld.us pages render empty and the internet policy PDF is a scanned image; branch hours confirmed on the library calendar site but computer/Wi-Fi services not confirmed from text.",
+      "partial_contact": "(573) 346-5954",
+      "partial_url": "https://camdencounty.librarycalendar.com/branch/camdenton-library"
+    },
+    {
+      "organization_name": "Camden County Child Advocacy Center",
+      "program_name": "Child advocacy center",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "reason": "camdencountychildadvocacy.org failed (SSL error).",
+      "partial_contact": null,
+      "partial_url": "https://camdencountychildadvocacy.org/"
+    },
+    {
+      "organization_name": "Camden County System of Care",
+      "program_name": "Community resource hub",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "camdencountysoc.com returned an empty JavaScript page.",
+      "partial_contact": null,
+      "partial_url": "https://camdencountysoc.com/"
+    },
+    {
+      "organization_name": "Hope House (Lake Ozark)",
+      "program_name": "Food pantry, 40 Lakeland Rd",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Listed under Miller County on the Food Bank Advisory Council page; Camden service not confirmed.",
+      "partial_contact": "(573) 365-0099",
+      "partial_url": "https://feedinglakeoftheozarks.org/council-members-organizations/"
+    },
+    {
+      "organization_name": "MOCA resource guide (2023)",
+      "program_name": "Camden County resource list",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "MOCA's Camden County resource guide is dated 8/11/2023; not used as a verification source.",
+      "partial_contact": null,
+      "partial_url": "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Camden%20County%20.pdf"
+    }
+  ]
+}

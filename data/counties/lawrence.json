@@ -1,0 +1,4059 @@
+{
+  "metadata": {
+    "county": "Lawrence",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 40,
+    "total_programs": 49,
+    "total_service_locations": 37,
+    "programs_physically_in_county": 15,
+    "programs_regional_or_out_of_county": 34,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 32,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Emergency & Safety Services",
+      "Child Care",
+      "Volunteer & Civic Engagement",
+      "Substance Use Support",
+      "Financial",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 5,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "lawrencecohealth.com resources (official county list; included)",
+        "senioragemo.org (included)",
+        "lcbdd.org (included)",
+        "mtvchamber.com (leads only)",
+        "oacac.org (wrong organization; reused Barry OACAC records)"
+      ]
+    },
+    "notes": "Phase 4 batch 9 hand-verified file for Lawrence County (Mt. Vernon, Aurora, Marionville, Verona, Miller). DV shelter addresses intentionally omitted. Pantry listings from the Lawrence County Health Department resource page are published under the official county resource guide ruling. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 9"
+  },
+  "organizations": [
+    {
+      "id": "org-oacac",
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "official_website": "https://oac.ac/",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null
+    },
+    {
+      "id": "org-sa",
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "official_website": "https://www.senioragemo.org/",
+      "telephone_number": "(417) 862-0762",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Joplin District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(417) 629-3067",
+      "email_address": null
+    },
+    {
+      "id": "org-crowder",
+      "organization_name": "Crowder College",
+      "official_website": "https://www.crowder.edu/",
+      "telephone_number": "(417) 847-1706",
+      "email_address": "Cassville@Crowder.edu"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc",
+      "organization_name": "Missouri Veterans Commission – Veterans Service Office (Mt. Vernon)",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "(417) 572-2128",
+      "email_address": null
+    },
+    {
+      "id": "org-ccsomo",
+      "organization_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "official_website": "https://ccsomo.org/",
+      "telephone_number": "(417) 624-3790",
+      "email_address": null
+    },
+    {
+      "id": "org-jc",
+      "organization_name": "Missouri Job Center – Joplin (Southwest Region)",
+      "official_website": "https://jobs.mo.gov/",
+      "telephone_number": "(417) 629-3000",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe7",
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org"
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-aurora-housing-authority",
+      "organization_name": "Aurora Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 678-5437",
+      "email_address": "aha.valk@yahoo.com"
+    },
+    {
+      "id": "org-bb-marionville-housing-authority",
+      "organization_name": "Marionville Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 258-7665",
+      "email_address": "marhousea@sbcglobal.net"
+    },
+    {
+      "id": "org-bb-ozarks-area-community-action-corporation",
+      "organization_name": "Ozarks Area Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(417) 864-3460",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-harbor-house-domestic-violence-center",
+      "organization_name": "Harbor House Domestic Violence Center",
+      "official_website": "http://www.harborhousecenter.org",
+      "telephone_number": "(877) 507-7233",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-lafayette-house-family-self-help-center-inc-dba-lafayette-ho",
+      "organization_name": "Lafayette House (Family Self Help Center Inc. dba Lafayette House)",
+      "official_website": "http://www.lafayettehouse.org",
+      "telephone_number": "(800) 416-1772",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-southern-missouri",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "http://www.lsosm.org",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "organization_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "official_website": "https://www.empowerabilities.org",
+      "telephone_number": "(417) 886-1188",
+      "email_address": "sporter@empowerabilities.org"
+    },
+    {
+      "id": "org-bb-lawrence-county-health-department",
+      "organization_name": "Lawrence County Health Department",
+      "official_website": "https://lawrencecohealth.com",
+      "telephone_number": "(417) 466-2201",
+      "email_address": "Tana Bradshaw@lpha.mo.gov"
+    },
+    {
+      "id": "org-bb-ozark-tri-county-health-care-consortium",
+      "organization_name": "OZARK TRI-COUNTY HEALTH CARE CONSORTIUM",
+      "official_website": "https://www.accessfamilycare.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-clark-community-mental-health-center",
+      "organization_name": "Clark Community Mental Health Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "telephone_number": "(417) 625-3128",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-seniorage",
+      "organization_name": "SeniorAge",
+      "official_website": "https://www.senioragemo.org",
+      "telephone_number": "(417) 862-0762",
+      "email_address": "seniorageinformation@senioragemo.org"
+    },
+    {
+      "id": "org-lw-stsusanne",
+      "organization_name": "St. Susanne Food Pantry",
+      "official_website": null,
+      "telephone_number": "417-669-3839",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-harvest",
+      "organization_name": "Harvest Food Pantry",
+      "official_website": null,
+      "telephone_number": "417-678-2310",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-verona",
+      "organization_name": "Verona Baptist Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "417-498-6531",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-miller",
+      "organization_name": "Miller Christian Service Center",
+      "official_website": null,
+      "telephone_number": "417-452-3499",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-byron",
+      "organization_name": "Byron E. Taylor Christian Service Center",
+      "official_website": null,
+      "telephone_number": "417-678-4600",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-taxi",
+      "organization_name": "City of Mt. Vernon Taxi",
+      "official_website": null,
+      "telephone_number": "417-466-2122",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-lcbdd",
+      "organization_name": "Lawrence County Board for the Developmentally Disabled",
+      "official_website": "https://lcbdd.org/",
+      "telephone_number": "417-678-6079",
+      "email_address": null
+    },
+    {
+      "id": "org-lw-mvhome",
+      "organization_name": "Missouri Veterans Home – Mt. Vernon",
+      "official_website": "https://mvc.dps.mo.gov/homes/mtvernon.php",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-lw-ema",
+      "organization_name": "Lawrence County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 461-1077",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-770-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-055110",
+      "organization_name": "Aurora R-VIII",
+      "official_website": null,
+      "telephone_number": "(417) 678-3373",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-055106",
+      "organization_name": "Marionville R-IX",
+      "official_website": null,
+      "telephone_number": "(417) 258-2521",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-055104",
+      "organization_name": "Miller R-II",
+      "official_website": null,
+      "telephone_number": "(417) 452-3212",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-055108",
+      "organization_name": "Mt. Vernon R-V",
+      "official_website": null,
+      "telephone_number": "(417) 466-7545",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-055105",
+      "organization_name": "Pierce City R-VI",
+      "official_website": null,
+      "telephone_number": "(417) 476-2555",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-055111",
+      "organization_name": "Verona R-VII",
+      "official_website": null,
+      "telephone_number": "(833) 402-9580",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-oac-sgf",
+      "organization_id": "org-oacac",
+      "location_name": "OACAC Central Office (Springfield)",
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-sgf",
+      "organization_id": "org-sa",
+      "location_name": "SeniorAge Main Office (Springfield)",
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Joplin District Office",
+      "physical_address": "801 East 15th Street, Suite B, Joplin, MO 64804-0922",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-crowder-ael",
+      "organization_id": "org-crowder",
+      "location_name": "Crowder College Adult Education & Literacy (administrative office)",
+      "physical_address": "601 Laclede, Neosho, MO 64850",
+      "county": "Newton",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Developmental Disabilities – Joplin Satellite Office",
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc",
+      "organization_id": "org-mvc",
+      "location_name": "Veterans Service Office – Mt. Vernon",
+      "physical_address": "1600 S. Hickory St., Room A105, Mt. Vernon, MO 65712",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "physical_address": "2650 E. 32nd St, Suite 200, Joplin, MO 64804",
+      "county": "Newton",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc",
+      "organization_id": "org-jc",
+      "location_name": "Missouri Job Center – Joplin (Comprehensive)",
+      "physical_address": "730 S. Wall Ave., Joplin, MO 64801-4542",
+      "county": "Jasper",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe7",
+      "organization_id": "org-spoe7",
+      "location_name": "First Steps Region 7 SPOE",
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo071",
+      "organization_id": "org-bb-aurora-housing-authority",
+      "location_name": "Aurora Housing Authority",
+      "physical_address": "111 W SPRINGFIELD Street, Aurora, MO 65605",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo081",
+      "organization_id": "org-bb-marionville-housing-authority",
+      "location_name": "Marionville Housing Authority",
+      "physical_address": "105 E. O'Dell, Marionville, MO 65705",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-ozarks-area-community-action-corporation",
+      "organization_id": "org-bb-ozarks-area-community-action-corporation",
+      "location_name": "Ozarks Area Community Action Corporation – LIHEAP office",
+      "physical_address": "215 S Barnes Ave, Springfield, MO 65802-2204",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-legal-services-of-southern-missouri",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Legal Services of Southern Missouri - SW",
+      "physical_address": "3130 South Delaware Avenue, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-empower-abilities-formerly-known-as-scil-southwe",
+      "organization_id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "location_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "physical_address": "1450 W Cambridge St., Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-lawrence-county-health-department",
+      "organization_id": "org-bb-lawrence-county-health-department",
+      "location_name": "Lawrence County Health Department",
+      "physical_address": "1549 Missouri Drive, Mt Vernon, MO 65712",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lw-wic-aurora",
+      "organization_id": "org-bb-lawrence-county-health-department",
+      "location_name": "Aurora WIC Office (inside Aurora United Methodist Church)",
+      "physical_address": "1211 S. Carnation Dr., Aurora, MO 65605",
+      "county": "Lawrence",
+      "hours_of_operation": "Tuesday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-ozark-tri-county-health-care-consortium--lawrence",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_name": "ACCESS Family Care- Aurora Clinic",
+      "physical_address": "1810 S Carnation Dr, Aurora, MO 65605",
+      "county": "Lawrence",
+      "hours_of_operation": "47 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-clark-community-mental-health-center",
+      "organization_id": "org-bb-clark-community-mental-health-center",
+      "location_name": "Clark Community Mental Health Center – primary address",
+      "physical_address": "104 West Main, Pierce City, MO 65723",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-aurora-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Aurora Resource Center",
+      "physical_address": "1419 East Church Street, Aurora, MO 65605",
+      "county": "Lawrence",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-1",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Springfield",
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-2",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Sikeston Office",
+      "physical_address": "2201 E. Malone Avenue, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-3",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Rolla Office",
+      "physical_address": "1000 N. Pine, Suite B, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-4",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #2, Cape Girardeau, MO 63701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-5",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – West Plains Office",
+      "physical_address": "408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-missouri-southern-state-university-mssu",
+      "organization_id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "location_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "physical_address": "3950 Newman Road, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-aaa-region-1",
+      "organization_id": "org-bb-seniorage",
+      "location_name": "SeniorAge",
+      "physical_address": "1735 S. Fort Ave., Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lw-sc-mv",
+      "organization_id": "org-bb-seniorage",
+      "location_name": "Mt. Vernon Senior Center",
+      "physical_address": "425 North Main Street, Mount Vernon, Missouri 65712",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lw-sc-au",
+      "organization_id": "org-bb-seniorage",
+      "location_name": "Heritage Harmony House (Aurora)",
+      "physical_address": "700 South Hudson Avenue, Aurora, Missouri 65605",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lw-lcbdd",
+      "organization_id": "org-lw-lcbdd",
+      "location_name": "Lawrence County Board for the Developmentally Disabled",
+      "physical_address": "22768 State Hwy. 39, Suite D, Aurora, MO 65605",
+      "county": "Lawrence",
+      "hours_of_operation": "Monday–Friday 8:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-055110",
+      "organization_id": "org-sd-055110",
+      "location_name": "Aurora R-VIII – liaison office",
+      "physical_address": "201 S Madison, Aurora, MO 65605",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-055106",
+      "organization_id": "org-sd-055106",
+      "location_name": "Marionville R-IX – liaison office",
+      "physical_address": "200 West O'Dell, Marionville, MO 65705",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-055104",
+      "organization_id": "org-sd-055104",
+      "location_name": "Miller R-II – liaison office",
+      "physical_address": "110 W. Sixth St., Miller, MO 65707",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-055108",
+      "organization_id": "org-sd-055108",
+      "location_name": "Mt. Vernon R-V – liaison office",
+      "physical_address": "801 S Landrum St, Mt Vernon, MO 65712",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-055105",
+      "organization_id": "org-sd-055105",
+      "location_name": "Pierce City R-VI – liaison office",
+      "physical_address": "300 Myrtle St, Pierce City, MO 65723",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-055111",
+      "organization_id": "org-sd-055111",
+      "location_name": "Verona R-VII – liaison office",
+      "physical_address": "101 E Ella St, Verona, MO 65769",
+      "county": "Lawrence",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-oac-csbg",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "OACAC service area: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney and Webster counties."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Community Services (CSBG): Case Management & Emergency Assistance",
+      "resource_description": "Community Services Block Grant programs offering case management, emergency assistance, school readiness fairs and life skills classes. Appointments can be scheduled in person, virtually or by phone.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. OACAC service area: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney and Webster counties.",
+      "telephone_number": "(417) 350-5544",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Case management; emergency assistance; school readiness fairs; life skills classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Schedule an appointment in person, virtually or by phone at (417) 350-5544",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/csbg/",
+      "source_urls": [
+        "https://oac.ac/csbg/",
+        "https://oac.ac/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-hcv",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Housing Choice Voucher program covering OACAC's 10 counties including Barry."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Housing Choice Voucher (Section 8) Program",
+      "resource_description": "Rental assistance vouchers for eligible low-income households. OACAC also lists the Balance of State Coordinated Entry line for Barry County households experiencing homelessness: 1-833-329-1812.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. Housing Choice Voucher program covering OACAC's 10 counties including Barry.",
+      "telephone_number": "Housing Department (417) 864-3444; waitlist status (501) 404-4133; Coordinated Entry 1-833-329-1812",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": "Housing Department Mon–Thu 8:00 AM–5:00 PM",
+      "services_provided": "Housing Choice Vouchers; waitlist management; coordinated entry referral for homelessness",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply online (active email address required) or call for a paper application",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/housing-assistance/",
+      "source_urls": [
+        "https://oac.ac/housing-assistance/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-wx",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "OACAC service area including Barry County."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Weatherization Assistance Program",
+      "resource_description": "Free home energy-efficiency improvements for income-eligible households to lower utility costs; homes weatherized more than 15 years ago may be re-weatherized.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. OACAC service area including Barry County.",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Home energy audits; weatherization improvements",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Household income at or below 200% FPL",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Apply by mail, by appointment, or online through DocuSign",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/weatherization/",
+      "source_urls": [
+        "https://oac.ac/weatherization/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-hdm",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Home-Delivered Meals",
+      "resource_description": "Volunteers deliver meals and check on the well-being of homebound older adults.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals; well-being checks",
+      "populations_served": "Homebound older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services",
+        "https://www.senioragemo.org/counties-we-serve"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-care",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Care Coordination, Caregiver Support & Telephone Reassurance",
+      "resource_description": "One-on-one care coordination connecting older adults and families with home- and community-based and in-home services and benefits; caregiver education, guidance and support groups; regular telephone reassurance calls for seniors living alone; help signing up for public benefits.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Care coordination; caregiver education and support groups; telephone reassurance; information and assistance; benefits sign-up help",
+      "populations_served": null,
+      "age_requirements": "Care coordination: age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/care-coordination",
+      "source_urls": [
+        "https://www.senioragemo.org/care-coordination",
+        "https://www.senioragemo.org/caregiver-support",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-medicare",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Medicare Help & Insurance Counseling (Navigator)",
+      "resource_description": "Help understanding Medicare enrollment and options, plus trained Navigators who help people enroll in health insurance plans.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare enrollment guidance; insurance counseling; Health Insurance Marketplace navigation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/medicare",
+      "source_urls": [
+        "https://www.senioragemo.org/medicare",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-tax",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Tax Counseling for the Elderly & Property Tax/Renters Rebates",
+      "resource_description": "IRS-certified volunteers complete federal and state tax forms and the MO-PTC property tax/renters rebate at no charge; help finding money-saving programs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Free tax preparation; MO-PTC property tax/renters rebate filing; money-saving program referrals",
+      "populations_served": null,
+      "age_requirements": "Age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/tax-assistance",
+      "source_urls": [
+        "https://www.senioragemo.org/tax-assistance",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-omb",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Trained volunteers regularly visit nursing home residents to help address concerns and protect residents' rights, as part of SeniorAge's elder abuse prevention work.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Nursing home resident advocacy; elder abuse prevention; ombudsman volunteer opportunities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Joplin district office serves Barry, Barton, Jasper, Lawrence, McDonald and Newton counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Joplin District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Employment-focused rehabilitation services helping people with disabilities prepare for, find and keep jobs.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "801 East 15th Street, Suite B, Joplin, MO 64804-0922",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Jasper, Lawrence, McDonald, Newton counties. Joplin district office serves Barry, Barton, Jasper, Lawrence, McDonald and Newton counties.",
+      "telephone_number": "(417) 629-3067; toll-free 1-877-222-8964; Relay 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation; job preparation and placement for people with disabilities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-crowder-ael",
+      "organization_id": "org-crowder",
+      "location_ids": [
+        "loc-crowder-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Cedar",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Vernon"
+        ],
+        "description": "DESE-funded AEL program with class sites including Cassville and Monett."
+      },
+      "organization_name": "Crowder College",
+      "program_name": "Adult Education & Literacy (HSE Preparation)",
+      "resource_description": "DESE-funded adult education and literacy program with class sites in Cassville and Monett (also Aurora, El Dorado Springs, Joplin, Neosho, Nevada and Noel).",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "601 Laclede, Neosho, MO 64850",
+      "county": "Newton",
+      "geographic_service_coverage_text": "Physical: Newton County. Coverage (regional): Barry, Cedar, Jasper, Lawrence, McDonald, Newton, Vernon counties. DESE-funded AEL program with class sites including Cassville and Monett.",
+      "telephone_number": "(417) 455-5521",
+      "email_address": "julidenisco@crowder.edu",
+      "official_website": "https://www.crowder.edu/",
+      "hours_of_operation": null,
+      "services_provided": "Adult basic education; high school equivalency preparation; literacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Henry",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Joplin Satellite Office covers Barry and 10 other counties."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "program_name": "Division of Developmental Disabilities – Intake & Eligibility (Joplin Satellite Office)",
+      "resource_description": "State regional office for developmental disability services eligibility and service authorization for Barry County residents.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Cedar, Dade, Henry, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Joplin Satellite Office covers Barry and 10 other counties.",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "hours_of_operation": null,
+      "services_provided": "DD eligibility determination; service authorization",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc",
+      "location_ids": [
+        "loc-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Lawrence"
+        ],
+        "description": "Mt. Vernon Veterans Service Office services Barry and Lawrence counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Veterans Service Office (Mt. Vernon)",
+      "program_name": "Veterans Service Officer (Benefits Assistance)",
+      "resource_description": "Missouri Veterans Commission service officer assistance with VA benefits claims for veterans and their families.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1600 S. Hickory St., Room A105, Mt. Vernon, MO 65712",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (regional): Barry, Lawrence counties. Mt. Vernon Veterans Service Office services Barry and Lawrence counties.",
+      "telephone_number": "(417) 572-2128",
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+      "source_urls": [
+        "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+        "https://veteranbenefits.mo.gov/office-closures/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_ids": [
+        "loc-ccsomo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Joplin office covers Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald and Newton counties."
+      },
+      "organization_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "program_name": "Housing Services: Homelessness Prevention, Rent/Mortgage Assistance & Housing Counseling",
+      "resource_description": "Homeless and homelessness prevention services (including rapid re-housing), rent and mortgage assistance, housing case management, and financial and HUD-certified housing counseling. Assistance cannot be guaranteed due to varying funding eligibility.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "2650 E. 32nd St, Suite 200, Joplin, MO 64804",
+      "county": "Newton",
+      "geographic_service_coverage_text": "Physical: Newton County. Coverage (regional): Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald, Newton counties. Joplin office covers Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald and Newton counties.",
+      "telephone_number": "(417) 624-3790",
+      "email_address": null,
+      "official_website": "https://ccsomo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Homelessness prevention; rapid re-housing; rent and mortgage assistance; housing case management; HUD-certified housing counseling",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Individuals and households experiencing homelessness or at risk of homelessness (HUD definitions); eligibility varies by funding source",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call the nearest office (Joplin) to begin eligibility determination",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ccsomo.org/housing-services/",
+      "source_urls": [
+        "https://ccsomo.org/housing-services/",
+        "https://ccsomo.org/our-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc",
+      "organization_id": "org-jc",
+      "location_ids": [
+        "loc-jc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Comprehensive job center for the Southwest workforce region (Barry, Barton, Dade, Jasper, Lawrence, McDonald and Newton counties)."
+      },
+      "organization_name": "Missouri Job Center – Joplin (Southwest Region)",
+      "program_name": "Missouri Job Center – Joplin",
+      "resource_description": "Comprehensive job center offering Wagner-Peyser job search services, computer-based job matching and labor market information; veterans receive priority of service and special training programs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "730 S. Wall Ave., Joplin, MO 64801-4542",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Barry, Dade, Jasper, Lawrence, McDonald, Newton counties. Comprehensive job center for the Southwest workforce region (Barry, Barton, Dade, Jasper, Lawrence, McDonald and Newton counties).",
+      "telephone_number": "(417) 629-3000",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search assistance; job matching; labor market information; veterans priority services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://wibswmo.webnode.page/job-seeker-services/",
+        "https://wioaplans.dol.gov/node/473686"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe7",
+      "organization_id": "org-spoe7",
+      "location_ids": [
+        "loc-spoe7"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bates",
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties."
+      },
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "program_name": "Missouri First Steps Early Intervention – Region 7",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties.",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Ozarks Food Harvest regional food bank supplying partner pantries in Lawrence County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo071",
+      "organization_id": "org-bb-aurora-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo071"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "HUD lists the PHA's physical address in Lawrence County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Aurora Housing Authority",
+      "program_name": "Public Housing (Aurora)",
+      "resource_description": "Housing authority (HUD PHA MO071) in Aurora.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "111 W SPRINGFIELD Street, Aurora, MO 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. HUD lists the PHA's physical address in Lawrence County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 678-5437",
+      "email_address": "aha.valk@yahoo.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo081",
+      "organization_id": "org-bb-marionville-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo081"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "HUD lists the PHA's physical address in Lawrence County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Marionville Housing Authority",
+      "program_name": "Public Housing (Marionville)",
+      "resource_description": "Housing authority (HUD PHA MO081) in Marionville.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "105 E. O'Dell, Marionville, MO 65705",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. HUD lists the PHA's physical address in Lawrence County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 258-7665",
+      "email_address": "marhousea@sbcglobal.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-ozarks-area-community-action-corporation",
+      "organization_id": "org-bb-ozarks-area-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-ozarks-area-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Ozarks Area Community Action Corporation administers LIHEAP heating/cooling assistance and energy crisis help for Lawrence County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "215 S Barnes Ave, Springfield, MO 65802-2204",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster.",
+      "telephone_number": "(417) 864-3460",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-harbor-house-domestic-violence-center",
+      "organization_id": "org-bb-harbor-house-domestic-violence-center",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Greene",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright."
+      },
+      "organization_name": "Harbor House Domestic Violence Center",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (877) 507-7233; Shelter: (417) 739-1846.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright counties. MOCADSV public directory lists counties served: Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright.",
+      "telephone_number": "(877) 507-7233",
+      "email_address": null,
+      "official_website": "http://www.harborhousecenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-lafayette-house-family-self-help-center-inc-dba",
+      "organization_id": "org-bb-lafayette-house-family-self-help-center-inc-dba-lafayette-ho",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Barton, Dade, Jasper, Lawrence, McDonald, Newton."
+      },
+      "organization_name": "Lafayette House (Family Self Help Center Inc. dba Lafayette House)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (800) 416-1772; Shelter: (800) 416-1772; Office: (417) 782-1772; Neosho: (417) 451-6106.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Dade, Jasper, Lawrence, McDonald, Newton counties. MOCADSV public directory lists counties served: Barry, Barton, Dade, Jasper, Lawrence, McDonald, Newton.",
+      "telephone_number": "(800) 416-1772",
+      "email_address": null,
+      "official_website": "http://www.lafayettehouse.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Transitional housing; Professional therapy for adults; Professional therapy for teens; Professional therapy for children",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Spanish; Videophone availability for deaf and hard of hearing individuals; TTY",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-legal-services-of-southern-missouri",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-mocadsv-legal-services-of-southern-missouri"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, DV Legal Services, SV Legal Services. Phone lines: Office: (417) 881-1397; Office (Toll-Free): (800) 444-4863.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "3130 South Delaware Avenue, Springfield, MO 65804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. MOCADSV public directory lists counties served: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Spanish; Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals; American Sign Language fluency",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-empower-abilities-formerly-known-as-scil-southwe",
+      "organization_id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "location_ids": [
+        "loc-bb-cil-empower-abilities-formerly-known-as-scil-southwe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "MOSILC directory 'Serves': Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, and Webster."
+      },
+      "organization_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1450 W Cambridge St., Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. MOSILC directory 'Serves': Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, and Webster.",
+      "telephone_number": "(417) 886-1188",
+      "email_address": "sporter@empowerabilities.org",
+      "official_website": "https://www.empowerabilities.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-lawrence-county-health-department",
+      "organization_id": "org-bb-lawrence-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-lawrence-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Lawrence County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Lawrence County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Lawrence County Health Department in Mt. Vernon offers immunizations, lab services and WIC (vital records via the state service), with a WIC-only site in Aurora.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1549 Missouri Drive, Mt Vernon, MO 65712",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. DHSS Local Public Health Agency Directory lists this agency for Lawrence County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 466-2201",
+      "email_address": "Tana Bradshaw@lpha.mo.gov",
+      "official_website": "https://lawrencecohealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM (closed 12–1)",
+      "services_provided": "Immunizations; lab services; WIC",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=5",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=5",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/lawrence-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.lawrencecohealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-wic",
+      "organization_id": "org-bb-lawrence-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-lawrence-county-health-department",
+        "loc-lw-wic-aurora"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Lawrence County (Mt. Vernon and Aurora)."
+      },
+      "organization_name": "Lawrence County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Supplemental nutrition program for eligible pregnant and postpartum women, infants and children under 5; Aurora has a WIC-only office.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1549 Missouri Drive, Mt Vernon, MO 65712; 1211 S. Carnation Dr., Aurora, MO 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Lawrence County (Mt. Vernon and Aurora).",
+      "telephone_number": "(417) 466-2201",
+      "email_address": "Tana Bradshaw@lpha.mo.gov",
+      "official_website": "https://lawrencecohealth.com",
+      "hours_of_operation": "Mt. Vernon Monday–Friday 8 AM–4 PM (closed 12–1); Aurora Tuesday–Friday 8 AM–4 PM (417-678-3256)",
+      "services_provided": "WIC foods; nutrition education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Income guidelines apply",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-ozark-tri-county-health-care-consortium--lawrence",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_ids": [
+        "loc-bb-hrsa-ozark-tri-county-health-care-consortium--lawrence"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Site county per HRSA data (Lawrence). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "OZARK TRI-COUNTY HEALTH CARE CONSORTIUM",
+      "program_name": "Health Center Sites – Lawrence County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Lawrence County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1810 S Carnation Dr, Aurora, MO 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Site county per HRSA data (Lawrence). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(417) 461-0688",
+      "email_address": null,
+      "official_website": "https://www.accessfamilycare.org",
+      "hours_of_operation": "47 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-clark-community-mental-health-center",
+      "organization_id": "org-bb-clark-community-mental-health-center",
+      "location_ids": [
+        "loc-bb-ccbhc-clark-community-mental-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Dade",
+          "Lawrence"
+        ],
+        "description": "Missouri DMH assigned service area(s) 8A; counties served: Dade, Lawrence, Barry."
+      },
+      "organization_name": "Clark Community Mental Health Center",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Lawrence County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "104 West Main, Pierce City, MO 65723",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Dade, Lawrence counties. Missouri DMH assigned service area(s) 8A; counties served: Dade, Lawrence, Barry.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc",
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-aurora-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-aurora-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Office located in Lawrence County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1419 East Church Street, Aurora, MO 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Office located in Lawrence County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lssm",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lssm-1",
+        "loc-bb-legal-lssm-2",
+        "loc-bb-legal-lssm-3",
+        "loc-bb-legal-lssm-4",
+        "loc-bb-legal-lssm-5"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Legal Services of Southern Missouri civil legal help for eligible low-income Lawrence County residents.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-0533",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsmo.org/page/1129/offices",
+      "source_urls": [
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-missouri-southern-state-university-mssu",
+      "organization_id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "location_ids": [
+        "loc-bb-sbdc-at-missouri-southern-state-university-mssu"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Vernon"
+        ],
+        "description": "Location page: Serving Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, and Vernon counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center at Missouri Southern State University whose region includes Lawrence County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3950 Newman Road, Joplin, MO 64801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, Vernon counties. Location page: Serving Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, and Vernon counties.",
+      "telephone_number": "(417) 625-3128",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-1",
+      "organization_id": "org-bb-seniorage",
+      "location_ids": [
+        "loc-bb-aaa-region-1"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "ma4 lists AAA Region 1 counties served: Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright."
+      },
+      "organization_name": "SeniorAge",
+      "program_name": "SeniorAge Area Agency on Aging",
+      "resource_description": "Area Agency on Aging serving older adults in Lawrence County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "1735 S. Fort Ave., Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. ma4 lists AAA Region 1 counties served: Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright.",
+      "telephone_number": "(417) 862-0762",
+      "email_address": "seniorageinformation@senioragemo.org",
+      "official_website": "https://www.senioragemo.org",
+      "hours_of_operation": null,
+      "services_provided": "Senior services information; nutrition; in-home services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-centers",
+      "organization_id": "org-bb-seniorage",
+      "location_ids": [
+        "loc-lw-sc-mv",
+        "loc-lw-sc-au"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Mt. Vernon and Aurora."
+      },
+      "organization_name": "SeniorAge",
+      "program_name": "SeniorAge Senior Centers (Lawrence County)",
+      "resource_description": "SeniorAge senior centers offering meals, activities and social connection for older adults.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "425 North Main Street, Mount Vernon, Missouri 65712; 700 South Hudson Avenue, Aurora, Missouri 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Mt. Vernon and Aurora.",
+      "telephone_number": null,
+      "email_address": "seniorageinformation@senioragemo.org",
+      "official_website": "https://www.senioragemo.org",
+      "hours_of_operation": null,
+      "services_provided": "Congregate meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/senior-centers",
+      "source_urls": [
+        "https://www.senioragemo.org/senior-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-stsusanne",
+      "organization_id": "org-lw-stsusanne",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Mt. Vernon area, Lawrence County."
+      },
+      "organization_name": "St. Susanne Food Pantry",
+      "program_name": "St. Susanne Food Pantry (Mt. Vernon)",
+      "resource_description": "Food pantry serving the Mt. Vernon area, listed on the Lawrence County Health Department resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Mt. Vernon area, Lawrence County.",
+      "telephone_number": "417-669-3839",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/resources",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-harvest",
+      "organization_id": "org-lw-harvest",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Aurora area, Lawrence County."
+      },
+      "organization_name": "Harvest Food Pantry",
+      "program_name": "Harvest Food Pantry (Aurora)",
+      "resource_description": "Food pantry serving the Aurora area, listed on the Lawrence County Health Department resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Aurora area, Lawrence County.",
+      "telephone_number": "417-678-2310",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/resources",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-verona",
+      "organization_id": "org-lw-verona",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Verona area, Lawrence County."
+      },
+      "organization_name": "Verona Baptist Church Food Pantry",
+      "program_name": "Verona Baptist Church Food Pantry (Verona)",
+      "resource_description": "Food pantry serving the Verona area, listed on the Lawrence County Health Department resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Verona area, Lawrence County.",
+      "telephone_number": "417-498-6531",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/resources",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-miller",
+      "organization_id": "org-lw-miller",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Miller area, Lawrence County."
+      },
+      "organization_name": "Miller Christian Service Center",
+      "program_name": "Miller Christian Service Center (Miller)",
+      "resource_description": "Food pantry serving the Miller area, listed on the Lawrence County Health Department resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Miller area, Lawrence County.",
+      "telephone_number": "417-452-3499",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/resources",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-byron",
+      "organization_id": "org-lw-byron",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Aurora area, Lawrence County."
+      },
+      "organization_name": "Byron E. Taylor Christian Service Center",
+      "program_name": "Byron E. Taylor Christian Service Center (Aurora)",
+      "resource_description": "Food pantry serving the Aurora area, listed on the Lawrence County Health Department resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Aurora area, Lawrence County.",
+      "telephone_number": "417-678-4600",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/resources",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-taxi",
+      "organization_id": "org-lw-taxi",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Mt. Vernon."
+      },
+      "organization_name": "City of Mt. Vernon Taxi",
+      "program_name": "Mt. Vernon City Taxi",
+      "resource_description": "City-operated taxi service in Mt. Vernon.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Mt. Vernon.",
+      "telephone_number": "417-466-2122",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Local taxi rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lawrencecohealth.com/resources",
+      "source_urls": [
+        "https://www.lawrencecohealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-lcbdd",
+      "organization_id": "org-lw-lcbdd",
+      "location_ids": [
+        "loc-lw-lcbdd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Lawrence County residents with developmental disabilities."
+      },
+      "organization_name": "Lawrence County Board for the Developmentally Disabled",
+      "program_name": "Developmental Disability Case Management (LCBDD)",
+      "resource_description": "County developmental-disability board providing case management and service coordination.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "22768 State Hwy. 39, Suite D, Aurora, MO 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Lawrence County residents with developmental disabilities.",
+      "telephone_number": "417-678-6079",
+      "email_address": null,
+      "official_website": "https://lcbdd.org/",
+      "hours_of_operation": "Monday–Friday 8:30 AM–5:00 PM",
+      "services_provided": "DD case management; service coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lcbdd.org/",
+      "source_urls": [
+        "https://lcbdd.org/",
+        "https://lcbdd.org/resources/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lw-mvhome",
+      "organization_id": "org-lw-mvhome",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Eligible Missouri veterans."
+      },
+      "organization_name": "Missouri Veterans Home – Mt. Vernon",
+      "program_name": "Missouri Veterans Home – Mt. Vernon (Skilled Nursing)",
+      "resource_description": "State veterans home providing long-term skilled nursing care; 2027 monthly room and care rate is $3,423.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Eligible Missouri veterans.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/homes/mtvernon.php",
+      "hours_of_operation": null,
+      "services_provided": "Long-term skilled nursing care for veterans",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$3,423 per month (2027 rate)",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mvc.dps.mo.gov/homes/mtvernon.php",
+      "source_urls": [
+        "https://mvc.dps.mo.gov/homes/mtvernon.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-lw-ema",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Lawrence County."
+      },
+      "organization_name": "Lawrence County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Grant Selvey) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Lawrence County.",
+      "telephone_number": "(417) 461-1077",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=109",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=109"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Lawrence County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Lawrence County",
+      "resource_description": "Public demand-response transportation open to everyone; schedule rides in advance.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Lawrence County. Lawrence County.",
+      "telephone_number": "417-887-9272",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Scheduled public transportation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/lawrence",
+      "source_urls": [
+        "https://www.oatstransit.org/lawrence"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-055110",
+      "organization_id": "org-sd-055110",
+      "location_ids": [
+        "loc-sd-055110"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Aurora R-VIII attendance area (Lawrence County)."
+      },
+      "organization_name": "Aurora R-VIII",
+      "program_name": "Aurora R-VIII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "201 S Madison, Aurora, MO 65605",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Aurora R-VIII attendance area (Lawrence County).",
+      "telephone_number": "(417) 678-3373 (liaison: Brad Boettler)",
+      "email_address": "bboettler@aurorar8.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-055106",
+      "organization_id": "org-sd-055106",
+      "location_ids": [
+        "loc-sd-055106"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Marionville R-IX attendance area (Lawrence County)."
+      },
+      "organization_name": "Marionville R-IX",
+      "program_name": "Marionville R-IX – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "200 West O'Dell, Marionville, MO 65705",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Marionville R-IX attendance area (Lawrence County).",
+      "telephone_number": "(417) 258-2521 (liaison: Jaymi Bellah)",
+      "email_address": "jbellah@marionville.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-055104",
+      "organization_id": "org-sd-055104",
+      "location_ids": [
+        "loc-sd-055104"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Miller R-II attendance area (Lawrence County)."
+      },
+      "organization_name": "Miller R-II",
+      "program_name": "Miller R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "110 W. Sixth St., Miller, MO 65707",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Miller R-II attendance area (Lawrence County).",
+      "telephone_number": "(417) 452-3212 (liaison: Brooke Decker)",
+      "email_address": "bdecker@millerschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-055108",
+      "organization_id": "org-sd-055108",
+      "location_ids": [
+        "loc-sd-055108"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Mt. Vernon R-V attendance area (Lawrence County)."
+      },
+      "organization_name": "Mt. Vernon R-V",
+      "program_name": "Mt. Vernon R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "801 S Landrum St, Mt Vernon, MO 65712",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Mt. Vernon R-V attendance area (Lawrence County).",
+      "telephone_number": "(417) 466-7545 (liaison: Andrew Morton)",
+      "email_address": "mortonandrew@mtvernon.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-055105",
+      "organization_id": "org-sd-055105",
+      "location_ids": [
+        "loc-sd-055105"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Pierce City R-VI attendance area (Lawrence County)."
+      },
+      "organization_name": "Pierce City R-VI",
+      "program_name": "Pierce City R-VI – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "300 Myrtle St, Pierce City, MO 65723",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Pierce City R-VI attendance area (Lawrence County).",
+      "telephone_number": "(417) 476-2555 (liaison: Gabrielle Martin)",
+      "email_address": "gmartin@pcschools.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-055111",
+      "organization_id": "org-sd-055111",
+      "location_ids": [
+        "loc-sd-055111"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Lawrence"
+        ],
+        "description": "Verona R-VII attendance area (Lawrence County)."
+      },
+      "organization_name": "Verona R-VII",
+      "program_name": "Verona R-VII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "101 E Ella St, Verona, MO 65769",
+      "county": "Lawrence",
+      "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Verona R-VII attendance area (Lawrence County).",
+      "telephone_number": "(833) 402-9580 (liaison: Jodi Arnold)",
+      "email_address": "jarnold@veronar7.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Lawrence County Health Department vital records",
+      "program_name": "Local birth/death certificate service",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "reason": "Vital records page only links to the state service; local issuance details not confirmed.",
+      "partial_contact": "(417) 466-2201",
+      "partial_url": "https://www.lawrencecohealth.com/vital-records"
+    },
+    {
+      "organization_name": "The Hope Center (Mt. Vernon)",
+      "program_name": "Community assistance",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Provider site fetch failed (SSL error); otherwise only on the Chamber list.",
+      "partial_contact": null,
+      "partial_url": "https://www.thehopecentermv.org/"
+    },
+    {
+      "organization_name": "Barry-Lawrence Regional Library",
+      "program_name": "Library services, internet",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "reason": "Library site fetch failed (SSL error).",
+      "partial_contact": null,
+      "partial_url": "https://www.blrlibrary.org/"
+    },
+    {
+      "organization_name": "Pregnancy Care Center / diaper pantry / cleaning-supply closet (Mt. Vernon)",
+      "program_name": "Maternal and household items",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Hygiene, Diapers & Household Essentials",
+      "reason": "Listed only on the Mt. Vernon Chamber page (not official).",
+      "partial_contact": null,
+      "partial_url": "https://www.mtvchamber.com/organizations--resources.html"
+    },
+    {
+      "organization_name": "Food pantry street addresses (St. Susanne, Harvest, Verona Baptist, Miller CSC, Byron E. Taylor CSC)",
+      "program_name": "Street address/hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Health department list gives phone and town only; published without address or hours.",
+      "partial_contact": null,
+      "partial_url": "https://www.lawrencecohealth.com/resources"
+    }
+  ]
+}

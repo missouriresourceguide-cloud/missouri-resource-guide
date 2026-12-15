@@ -1,0 +1,3836 @@
+{
+  "metadata": {
+    "county": "Dunklin",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 40,
+    "total_programs": 47,
+    "total_service_locations": 42,
+    "programs_physically_in_county": 29,
+    "programs_regional_or_out_of_county": 18,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 34,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Employment",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "dunklincountyhealth.com (included)",
+        "agingmatters2u.com (included)",
+        "semofoodbank.org (included)",
+        "umos.org (included)",
+        "daeoc.com (included)"
+      ]
+    },
+    "notes": "Phase 4 batch 5 hand-verified file for Dunklin County (Kennett, Malden, Campbell, Holcomb, Senath, Hornersville, Cardwell, Clarkton, Arbyrd). DV shelter addresses intentionally omitted. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 5"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(573) 651-4806",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-290-5788",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-campbell",
+      "organization_name": "Housing Authority of the City of Campbell",
+      "official_website": null,
+      "telephone_number": "(573) 246-3103",
+      "email_address": "camelpha@outlook.com"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-cardwell",
+      "organization_name": "Housing Authority of the City of Cardwell",
+      "official_website": null,
+      "telephone_number": "(573) 654-3557",
+      "email_address": "chaward02@sbcglobal.net"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-clarkton",
+      "organization_name": "Housing Authority of the City of Clarkton",
+      "official_website": null,
+      "telephone_number": "(573) 448-3838",
+      "email_address": "clarkton1@sbcglobal.net"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-holcomb",
+      "organization_name": "Housing Authority of the City of Holcomb",
+      "official_website": null,
+      "telephone_number": "(573) 792-3576",
+      "email_address": "holcombha24@outlook.com"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-hornersville",
+      "organization_name": "Housing Authority of the City of Hornersville",
+      "official_website": null,
+      "telephone_number": "(573) 737-2533",
+      "email_address": "hhousing1984@gmail.com"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-kennett",
+      "organization_name": "Housing Authority of the City of Kennett",
+      "official_website": null,
+      "telephone_number": "(573) 888-4612",
+      "email_address": "vmcrill@clgw.net"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-malden",
+      "organization_name": "Housing Authority of the City of Malden",
+      "official_website": null,
+      "telephone_number": "(573) 276-3706",
+      "email_address": "housauth@bpsnetworks.com"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-senath",
+      "organization_name": "Housing Authority of the City of Senath",
+      "official_website": null,
+      "telephone_number": "(573) 738-2209",
+      "email_address": "senathhousingauthority@outlook.com"
+    },
+    {
+      "id": "org-bb-delta-area-economic-opportunity-corporation",
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 931-8400",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-daeoc-victim-response-team",
+      "organization_name": "DAEOC Victim Response Team",
+      "official_website": "http://www.daeoc.com",
+      "telephone_number": "(573) 276-4377",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-haven-house",
+      "organization_name": "Haven House",
+      "official_website": "http://www.havenhousepoplarbluff.org",
+      "telephone_number": "(573) 686-5064",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "official_website": "https://missouri.kvc.org/crisis-support-for-women-children/",
+      "telephone_number": "(800) 681-1419",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-bails-bootheel-area-independent-living-services",
+      "organization_name": "BAILS – Bootheel Area Independent Living Services",
+      "official_website": "http://www.bails.org",
+      "telephone_number": "(573) 888-0002",
+      "email_address": "tshaw@bails.org"
+    },
+    {
+      "id": "org-bb-dunklin-county-health-department",
+      "organization_name": "Dunklin County Health Department",
+      "official_website": "https://www.dunklincountyhealth.com",
+      "telephone_number": "(573) 888-9008",
+      "email_address": "ljohnson@dunklincountyhealth.com"
+    },
+    {
+      "id": "org-bb-southeast-missouri-health-network",
+      "organization_name": "Southeast Missouri Health Network",
+      "official_website": "https://www.semohealthnetwork.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-fcc-behavioral-health",
+      "organization_name": "FCC Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-du-ema",
+      "organization_name": "Dunklin County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 344-5545",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-pb",
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-cape-ael",
+      "organization_name": "Cape Girardeau Public Schools – Adult Education and Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com"
+    },
+    {
+      "id": "org-helpinghand-ken",
+      "organization_name": "Helping Hand Ministerial Alliance Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-888-9048",
+      "email_address": null
+    },
+    {
+      "id": "org-holcomb-aog",
+      "organization_name": "Holcomb Assembly of God Soup Kitchen",
+      "official_website": null,
+      "telephone_number": "573-344-1972",
+      "email_address": null
+    },
+    {
+      "id": "org-opendoor-holcomb",
+      "organization_name": "Open Door Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-717-0113",
+      "email_address": null
+    },
+    {
+      "id": "org-uvz-malden",
+      "organization_name": "United Voice of Zion Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-276-7626",
+      "email_address": null
+    },
+    {
+      "id": "org-umos",
+      "organization_name": "UMOS – Kennett Office (Farmworker Programs)",
+      "official_website": "https://www.umos.org/missouri/",
+      "telephone_number": "(573) 888-5266",
+      "email_address": null
+    },
+    {
+      "id": "org-mwh",
+      "organization_name": "Migrant Whole Health, Inc.",
+      "official_website": null,
+      "telephone_number": "1-573-888-9044",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035097",
+      "organization_name": "Clarkton C-4",
+      "official_website": null,
+      "telephone_number": "(573) 448-3712",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035094",
+      "organization_name": "Holcomb R-III",
+      "official_website": null,
+      "telephone_number": "(573) 792-3550",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035102",
+      "organization_name": "Kennett 39",
+      "official_website": null,
+      "telephone_number": "(573) 717-1140",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035092",
+      "organization_name": "Malden R-I",
+      "official_website": null,
+      "telephone_number": "(573) 276-5794",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035098",
+      "organization_name": "C-8",
+      "official_website": null,
+      "telephone_number": "(573) 737-2515",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035099",
+      "organization_name": "Southland C-9",
+      "official_website": null,
+      "telephone_number": "(573) 654-3564",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-035093",
+      "organization_name": "Campbell R-II",
+      "official_website": null,
+      "telephone_number": "(573) 246-2576",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Cape Girardeau District Office",
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy-se",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Southeast Region transition specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo026",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-campbell",
+      "location_name": "Housing Authority of the City of Campbell",
+      "physical_address": "930 Poplar St., Campbell, MO 63933",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo027",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-cardwell",
+      "location_name": "Housing Authority of the City of Cardwell",
+      "physical_address": "123 Circle Drive, Cardwell, MO 63829",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo025",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-clarkton",
+      "location_name": "Housing Authority of the City of Clarkton",
+      "physical_address": "404 E Clark Street, Clarkton, MO 63837",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo035",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-holcomb",
+      "location_name": "Housing Authority of the City of Holcomb",
+      "physical_address": "213 E Elm, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo029",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-hornersville",
+      "location_name": "Housing Authority of the City of Hornersville",
+      "physical_address": "201 JC Edmonston Cir, Hornersville, MO 63855",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo018",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-kennett",
+      "location_name": "Housing Authority of the City of Kennett",
+      "physical_address": "900 KENNETT ST, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo028",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-malden",
+      "location_name": "Housing Authority of the City of Malden",
+      "physical_address": "109 WATSON DRIVE, Malden, MO 63863",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo023",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-senath",
+      "location_name": "Housing Authority of the City of Senath",
+      "physical_address": "722 S Caneer St, Senath, MO 63876",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-delta-area-economic-opportunity-corporation",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "Delta Area Economic Opportunity Corporation – LIHEAP office",
+      "physical_address": "104 W Center St, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-dunklin-county-health-department",
+      "organization_id": "org-bb-dunklin-county-health-department",
+      "location_name": "Dunklin County Health Department",
+      "physical_address": "402 Recovery Road, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-southeast-missouri-health-network--dunklin-1",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_name": "Otto Bean Dental Clinic",
+      "physical_address": "500 Russell St, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-southeast-missouri-health-network--dunklin-2",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_name": "Otto Bean Medical Clinic",
+      "physical_address": "500 Russell St, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-fcc-behavioral-health",
+      "organization_id": "org-bb-fcc-behavioral-health",
+      "location_name": "FCC Behavioral Health – primary address",
+      "physical_address": "925 Highway VV, P.O. Box 71, Kennett, MO 63857",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-kennett-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Kennett Resource Center",
+      "physical_address": "1100 South Bypass, Suite 1, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-duhd-wic",
+      "organization_id": "org-bb-dunklin-county-health-department",
+      "location_name": "Dunklin County Health Department WIC Office",
+      "physical_address": "1108 N Douglas, Malden, MO 63863",
+      "county": "Dunklin",
+      "hours_of_operation": "Wednesdays 9:00 AM–3:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-du-ema",
+      "organization_id": "org-du-ema",
+      "location_name": "Dunklin County Emergency Management",
+      "physical_address": "100 Kennett Court Square, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-pb",
+      "organization_id": "org-mvc-pb",
+      "location_name": "Poplar Bluff Veteran Service Office",
+      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cape-ael",
+      "organization_id": "org-cape-ael",
+      "location_name": "Cape Girardeau Public Schools – Adult Education and Literacy",
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-am-kennett",
+      "organization_id": "org-am",
+      "location_name": "Kennett Nutrition Center",
+      "physical_address": "100 E. Harrison St, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": "8 AM–3 PM; lunch 11 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-am-malden",
+      "organization_id": "org-am",
+      "location_name": "Malden Nutrition Center",
+      "physical_address": "117 East Main Street, Malden, MO 63863",
+      "county": "Dunklin",
+      "hours_of_operation": "7 AM–2 PM; lunch 11 AM–12:30 PM (carryout from 10:30 AM)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-am-campbell",
+      "organization_id": "org-am",
+      "location_name": "Daisy Morris Nutrition Center",
+      "physical_address": "110 South Ash Street, Campbell, MO 63933",
+      "county": "Dunklin",
+      "hours_of_operation": "8 AM–1 PM; lunch 11 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-helpinghand-ken",
+      "organization_id": "org-helpinghand-ken",
+      "location_name": "Helping Hand Ministerial Alliance Food Pantry",
+      "physical_address": "511 Frisco St, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": "Monday–Friday 10 AM–2 PM (USDA & USDA senior distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-holcomb-aog",
+      "organization_id": "org-holcomb-aog",
+      "location_name": "Holcomb Assembly of God Soup Kitchen",
+      "physical_address": "208 Washington, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "hours_of_operation": "Wednesdays 6–7 PM (USDA soup kitchen)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-opendoor-holcomb",
+      "organization_id": "org-opendoor-holcomb",
+      "location_name": "Open Door Food Pantry",
+      "physical_address": "203 Elm St, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "hours_of_operation": "2nd Saturday 9 AM–12 PM (USDA & USDA senior distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-uvz-malden",
+      "organization_id": "org-uvz-malden",
+      "location_name": "United Voice of Zion Food Pantry",
+      "physical_address": "2780 N. Douglas, Malden, MO 63863",
+      "county": "Dunklin",
+      "hours_of_operation": "1st Saturday 8–11:30 AM (USDA & USDA senior distribution)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-umos",
+      "organization_id": "org-umos",
+      "location_name": "UMOS Kennett Office (MO081)",
+      "physical_address": "812 A Lester Street, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-umos-hs",
+      "organization_id": "org-umos",
+      "location_name": "UMOS Tri-Community Head Start",
+      "physical_address": "502 Independence Ave., Kennett, MO 63857-2516",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mwh",
+      "organization_id": "org-mwh",
+      "location_name": "Migrant Whole Health",
+      "physical_address": "1513 Saint Francis Street, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035097",
+      "organization_id": "org-sd-035097",
+      "location_name": "Clarkton C-4 – liaison office",
+      "physical_address": "Hwy 162, Clarkton, MO 63837",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035094",
+      "organization_id": "org-sd-035094",
+      "location_name": "Holcomb R-III – liaison office",
+      "physical_address": "102 S Cherry, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035102",
+      "organization_id": "org-sd-035102",
+      "location_name": "Kennett 39 – liaison office",
+      "physical_address": "510 College Ave, Kennett, MO 63857",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035092",
+      "organization_id": "org-sd-035092",
+      "location_name": "Malden R-I – liaison office",
+      "physical_address": "601 Burkhart St, Malden, MO 63863",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035098",
+      "organization_id": "org-sd-035098",
+      "location_name": "C-8 – liaison office",
+      "physical_address": "803 S State, Senath, MO 63876",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035099",
+      "organization_id": "org-sd-035099",
+      "location_name": "Southland C-9 – liaison office",
+      "physical_address": "500 S Main, Cardwell, MO 63829",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-035093",
+      "organization_id": "org-sd-035093",
+      "location_name": "Campbell R-II – liaison office",
+      "physical_address": "801 S State Rte 53, Campbell, MO 63933",
+      "county": "Dunklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard"
+        ],
+        "description": "LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal representation for low-income and elderly residents in domestic/sexual violence (orders of protection), family, consumer, housing, public benefits and elder law matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Domestic Violence Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard counties. LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties.",
+      "telephone_number": "(573) 651-4806; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income and elderly; based on household income, assets and the legal problem; no criminal, municipal, personal injury or workers' compensation cases",
+      "income_requirements": null,
+      "cost_of_services": "Free; clients may be responsible for court costs",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by telephone or online; contact the office serving your county",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish application information available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "VR Cape Girardeau District Office serves Bollinger and 9 other counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Dunklin, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. VR Cape Girardeau District Office serves Bollinger and 9 other counties.",
+      "telephone_number": "573-290-5788; toll-free 1-877-702-9883",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy-se"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Children's Division Southeast Region (25 counties)."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "program_name": "Older Youth Program (Chafee Transition Services) – Southeast Region",
+      "resource_description": "Transition specialist support for current and former foster youth: independent living skills, Chafee services and aftercare.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Children's Division Southeast Region (25 counties).",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Older youth transition services; Chafee independent living support",
+      "populations_served": "Current and former foster youth",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries, soup kitchens and senior distributions in Dunklin County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries; USDA senior distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo026",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-campbell",
+      "location_ids": [
+        "loc-bb-pha-mo026"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Campbell",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO026).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "930 Poplar St., Campbell, MO 63933",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 246-3103",
+      "email_address": "camelpha@outlook.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo027",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-cardwell",
+      "location_ids": [
+        "loc-bb-pha-mo027"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Cardwell",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO027).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "123 Circle Drive, Cardwell, MO 63829",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 654-3557",
+      "email_address": "chaward02@sbcglobal.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo025",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-clarkton",
+      "location_ids": [
+        "loc-bb-pha-mo025"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Clarkton",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO025).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "404 E Clark Street, Clarkton, MO 63837",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 448-3838",
+      "email_address": "clarkton1@sbcglobal.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo035",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-holcomb",
+      "location_ids": [
+        "loc-bb-pha-mo035"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Holcomb",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO035).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "213 E Elm, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 792-3576",
+      "email_address": "holcombha24@outlook.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo029",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-hornersville",
+      "location_ids": [
+        "loc-bb-pha-mo029"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Hornersville",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO029).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "201 JC Edmonston Cir, Hornersville, MO 63855",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 737-2533",
+      "email_address": "hhousing1984@gmail.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo018",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-kennett",
+      "location_ids": [
+        "loc-bb-pha-mo018"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Kennett",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO018).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "900 KENNETT ST, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 888-4612",
+      "email_address": "vmcrill@clgw.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo028",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-malden",
+      "location_ids": [
+        "loc-bb-pha-mo028"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Malden",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO028).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "109 WATSON DRIVE, Malden, MO 63863",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 276-3706",
+      "email_address": "housauth@bpsnetworks.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo023",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-senath",
+      "location_ids": [
+        "loc-bb-pha-mo023"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Senath",
+      "program_name": "Public Housing",
+      "resource_description": "Local housing authority (HUD PHA MO023).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "722 S Caneer St, Senath, MO 63876",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. HUD lists the PHA's physical address in Dunklin County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 738-2209",
+      "email_address": "senathhousingauthority@outlook.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-delta-area-economic-opportunity-corporation",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_ids": [
+        "loc-bb-liheap-delta-area-economic-opportunity-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard."
+      },
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "program_name": "Energy Assistance (LIHEAP)",
+      "resource_description": "Community action agency (DAEOC) contracted for LIHEAP energy assistance in Dunklin County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "104 W Center St, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard.",
+      "telephone_number": "(573) 931-8400",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP energy assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-daeoc-victim-response-team",
+      "organization_id": "org-bb-daeoc-victim-response-team",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "New Madrid",
+          "Pemiscot",
+          "Stoddard"
+        ],
+        "description": "MOCADSV public directory lists counties served: Dunklin, New Madrid, Pemiscot, Stoddard."
+      },
+      "organization_name": "DAEOC Victim Response Team",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Crisis Line: (573) 344-2028; Main Office: (573) 276-4377; Outreach: (573) 344-2028.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, New Madrid, Pemiscot, Stoddard counties. MOCADSV public directory lists counties served: Dunklin, New Madrid, Pemiscot, Stoddard.",
+      "telephone_number": "(573) 276-4377",
+      "email_address": null,
+      "official_website": "http://www.daeoc.com",
+      "hours_of_operation": null,
+      "services_provided": "Program Services not listed",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-haven-house",
+      "organization_id": "org-bb-haven-house",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Ripley",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Ripley, Stoddard, Wayne."
+      },
+      "organization_name": "Haven House",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Services for Batterers. Phone lines: Hotline (Toll-Free): (573) 686-5064; Text Hotline: (573) 429-5730; Shelter: (573) 686-4873; Main Office: (573) 686-4873.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Ripley, Stoddard, Wayne counties. MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Ripley, Stoddard, Wayne.",
+      "telephone_number": "(573) 686-5064",
+      "email_address": null,
+      "official_website": "http://www.havenhousepoplarbluff.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Services for batterers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; TTY",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Oregon",
+          "Reynolds",
+          "Ripley",
+          "Shannon",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne."
+      },
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (800) 681-1419; Shelter: (573) 996-2648; Main Office: (573) 996-2648.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne counties. MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne.",
+      "telephone_number": "(800) 681-1419",
+      "email_address": null,
+      "official_website": "https://missouri.kvc.org/crisis-support-for-women-children/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "American Sign Language fluency; Spanish; Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-bails-bootheel-area-independent-living-services",
+      "organization_id": "org-bb-bails-bootheel-area-independent-living-services",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "New Madrid",
+          "Pemiscot",
+          "Stoddard"
+        ],
+        "description": "MOSILC directory 'Serves': Dunklin, New Madrid, Pemiscot, Stoddard."
+      },
+      "organization_name": "BAILS – Bootheel Area Independent Living Services",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Center for Independent Living serving Bootheel counties including Dunklin.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, New Madrid, Pemiscot, Stoddard counties. MOSILC directory 'Serves': Dunklin, New Madrid, Pemiscot, Stoddard.",
+      "telephone_number": "(573) 888-0002",
+      "email_address": "tshaw@bails.org",
+      "official_website": "http://www.bails.org",
+      "hours_of_operation": null,
+      "services_provided": "Independent living skills; advocacy; peer support; information and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-dunklin-county-health-department",
+      "organization_id": "org-bb-dunklin-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-dunklin-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Dunklin County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Dunklin County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County health department offering immunizations, family planning, screenings, communicable disease services, Bootheel Mother's Milk, environmental health and birth/death certificates; walk-ins welcome.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "402 Recovery Road, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. DHSS Local Public Health Agency Directory lists this agency for Dunklin County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "573-888-9008",
+      "email_address": "ljohnson@dunklincountyhealth.com",
+      "official_website": "https://www.dunklincountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Immunizations; family planning; screenings; communicable disease; environmental health; birth/death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=3",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=3",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/dunklin-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.dunklincountyhealth.com"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-southeast-missouri-health-network--dunklin",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_ids": [
+        "loc-bb-hrsa-southeast-missouri-health-network--dunklin-1",
+        "loc-bb-hrsa-southeast-missouri-health-network--dunklin-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Site county per HRSA data (Dunklin). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Southeast Missouri Health Network",
+      "program_name": "Health Center Sites – Dunklin County",
+      "resource_description": "Federally Qualified Health Center site in Kennett.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "500 Russell St, Kennett, MO 63857; 500 Russell St, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Site county per HRSA data (Dunklin). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.semohealthnetwork.org",
+      "hours_of_operation": "Otto Bean Dental Clinic: 40 hours per week (HRSA-reported); Otto Bean Medical Clinic: 40 hours per week (HRSA-reported)",
+      "services_provided": "Primary medical care; sliding-fee community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-fcc-behavioral-health",
+      "organization_id": "org-bb-fcc-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-fcc-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Pemiscot",
+          "Reynolds",
+          "Ripley",
+          "Wayne"
+        ],
+        "description": "Missouri DMH assigned service area(s) 19; counties served: Reynolds, Carter, Wayne, Ripley, Butler, Dunklin, Pemiscot."
+      },
+      "organization_name": "FCC Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Dunklin County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "925 Highway VV, P.O. Box 71, Kennett, MO 63857",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Pemiscot, Reynolds, Ripley, Wayne counties. Missouri DMH assigned service area(s) 19; counties served: Reynolds, Carter, Wayne, Ripley, Butler, Dunklin, Pemiscot.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-kennett-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-kennett-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Office located in Dunklin County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1100 South Bypass, Suite 1, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Office located in Dunklin County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-duhd-vital",
+      "organization_id": "org-bb-dunklin-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-dunklin-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Dunklin County."
+      },
+      "organization_name": "Dunklin County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Copies of Missouri birth and death certificates at the county health department.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "402 Recovery Road, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Dunklin County.",
+      "telephone_number": "573-888-9008",
+      "email_address": "ljohnson@dunklincountyhealth.com",
+      "official_website": "https://www.dunklincountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.dunklincountyhealth.com",
+      "source_urls": [
+        "https://www.dunklincountyhealth.com"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-duhd-wic",
+      "organization_id": "org-bb-dunklin-county-health-department",
+      "location_ids": [
+        "loc-duhd-wic"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Dunklin County."
+      },
+      "organization_name": "Dunklin County Health Department",
+      "program_name": "WIC (Women, Infants & Children)",
+      "resource_description": "WIC nutrition program for eligible pregnant/postpartum women, infants and children.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1108 N Douglas, Malden, MO 63863",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Dunklin County.",
+      "telephone_number": "WIC 573-888-9441",
+      "email_address": "ljohnson@dunklincountyhealth.com",
+      "official_website": "https://www.dunklincountyhealth.com",
+      "hours_of_operation": "Wednesdays 9:00 AM–3:30 PM",
+      "services_provided": "WIC nutrition benefits and education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.dunklincountyhealth.com",
+      "source_urls": [
+        "https://www.dunklincountyhealth.com"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-du-ema",
+      "location_ids": [
+        "loc-du-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Dunklin County."
+      },
+      "organization_name": "Dunklin County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (John Mallott) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "100 Kennett Court Square, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Dunklin County.",
+      "telephone_number": "(573) 344-5545",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=069",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=069"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-pb",
+      "location_ids": [
+        "loc-mvc-pb"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Wayne",
+          "Carter",
+          "Ripley",
+          "Dunklin",
+          "Pemiscot"
+        ],
+        "description": "Poplar Bluff office serving Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties. Poplar Bluff office serving Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties.",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-cape-ael",
+      "location_ids": [
+        "loc-cape-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "DESE-funded AEL program with a Kennett class site."
+      },
+      "organization_name": "Cape Girardeau Public Schools – Adult Education and Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Kennett site",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Dunklin County. DESE-funded AEL program with a Kennett class site.",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-dunklin-centers",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am-kennett",
+        "loc-am-malden",
+        "loc-am-campbell"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Dunklin County (Kennett, Malden, Campbell)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Aging Matters Nutrition Centers – Dunklin County",
+      "resource_description": "Senior nutrition centers with lunch, activities (bingo, line dancing, exercise, screenings) and home-delivered meals to surrounding communities (Malden center: Malden, Clarkton, Parma; Campbell center: Campbell, Holcomb, Gibson, Glennonville).",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "100 E. Harrison St, Kennett, MO 63857; 117 East Main Street, Malden, MO 63863; 110 South Ash Street, Campbell, MO 63933",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Dunklin County (Kennett, Malden, Campbell).",
+      "telephone_number": "Kennett 573-888-9852; Malden 573-276-3266; Campbell 573-246-2329",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Kennett Nutrition Center: 8 AM–3 PM; lunch 11 AM–12:30 PM; Malden Nutrition Center: 7 AM–2 PM; lunch 11 AM–12:30 PM (carryout from 10:30 AM); Daisy Morris Nutrition Center: 8 AM–1 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Congregate meals; home-delivered meals; activities",
+      "populations_served": "Adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/kennett",
+      "source_urls": [
+        "https://www.agingmatters2u.com/kennett",
+        "https://www.agingmatters2u.com/malden",
+        "https://www.agingmatters2u.com/campbell"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-helpinghand-ken",
+      "organization_id": "org-helpinghand-ken",
+      "location_ids": [
+        "loc-helpinghand-ken"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Southeast Missouri Food Bank partner site in Dunklin County."
+      },
+      "organization_name": "Helping Hand Ministerial Alliance Food Pantry",
+      "program_name": "Helping Hand Ministerial Alliance Food Pantry",
+      "resource_description": "Southeast Missouri Food Bank partner food pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "511 Frisco St, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Southeast Missouri Food Bank partner site in Dunklin County.",
+      "telephone_number": "573-888-9048",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 10 AM–2 PM (USDA & USDA senior distribution)",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-holcomb-aog",
+      "organization_id": "org-holcomb-aog",
+      "location_ids": [
+        "loc-holcomb-aog"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Southeast Missouri Food Bank partner site in Dunklin County."
+      },
+      "organization_name": "Holcomb Assembly of God Soup Kitchen",
+      "program_name": "Holcomb Assembly of God Soup Kitchen",
+      "resource_description": "Southeast Missouri Food Bank partner soup kitchen.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [],
+      "physical_address": "208 Washington, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Southeast Missouri Food Bank partner site in Dunklin County.",
+      "telephone_number": "573-344-1972",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Wednesdays 6–7 PM (USDA soup kitchen)",
+      "services_provided": "Free meals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-opendoor-holcomb",
+      "organization_id": "org-opendoor-holcomb",
+      "location_ids": [
+        "loc-opendoor-holcomb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Southeast Missouri Food Bank partner site in Dunklin County."
+      },
+      "organization_name": "Open Door Food Pantry",
+      "program_name": "Open Door Food Pantry",
+      "resource_description": "Southeast Missouri Food Bank partner food pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "203 Elm St, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Southeast Missouri Food Bank partner site in Dunklin County.",
+      "telephone_number": "573-717-0113",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd Saturday 9 AM–12 PM (USDA & USDA senior distribution)",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-uvz-malden",
+      "organization_id": "org-uvz-malden",
+      "location_ids": [
+        "loc-uvz-malden"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Southeast Missouri Food Bank partner site in Dunklin County."
+      },
+      "organization_name": "United Voice of Zion Food Pantry",
+      "program_name": "United Voice of Zion Food Pantry",
+      "resource_description": "Southeast Missouri Food Bank partner food pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2780 N. Douglas, Malden, MO 63863",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Southeast Missouri Food Bank partner site in Dunklin County.",
+      "telephone_number": "573-276-7626",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "1st Saturday 8–11:30 AM (USDA & USDA senior distribution)",
+      "services_provided": "Groceries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-umos-farmworker",
+      "organization_id": "org-umos",
+      "location_ids": [
+        "loc-umos"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Kennett office."
+      },
+      "organization_name": "UMOS – Kennett Office (Farmworker Programs)",
+      "program_name": "Farmworker Programs",
+      "resource_description": "UMOS farmworker programs office serving migrant and seasonal farmworkers.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Immigration & Multicultural Services",
+      "additional_service_classifications": [
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "812 A Lester Street, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (regional): Dunklin County. Kennett office.",
+      "telephone_number": "(573) 888-5266; toll-free (866) 789-4870",
+      "email_address": null,
+      "official_website": "https://www.umos.org/missouri/",
+      "hours_of_operation": null,
+      "services_provided": "Farmworker program services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.umos.org/missouri/",
+      "source_urls": [
+        "https://www.umos.org/missouri/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-umos-hs",
+      "organization_id": "org-umos",
+      "location_ids": [
+        "loc-umos-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Kennett."
+      },
+      "organization_name": "UMOS – Kennett Office (Farmworker Programs)",
+      "program_name": "Migrant and Seasonal Head Start (Tri-Community)",
+      "resource_description": "Migrant and Seasonal Head Start center for children of farmworker families.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Family & Community > Immigration & Multicultural Services"
+      ],
+      "physical_address": "502 Independence Ave., Kennett, MO 63857-2516",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (regional): Dunklin County. Kennett.",
+      "telephone_number": "(573) 888-5266",
+      "email_address": null,
+      "official_website": "https://www.umos.org/missouri/",
+      "hours_of_operation": null,
+      "services_provided": "Early childhood education for farmworker families",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.umos.org/missouri/",
+      "source_urls": [
+        "https://www.umos.org/missouri/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mwh",
+      "organization_id": "org-mwh",
+      "location_ids": [
+        "loc-mwh"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Kennett."
+      },
+      "organization_name": "Migrant Whole Health, Inc.",
+      "program_name": "ESL, Citizenship & Spanish GED Preparation",
+      "resource_description": "English learning (ESL) program, citizenship program and GED preparation in Spanish.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Immigration & Multicultural Services",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "1513 Saint Francis Street, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Kennett.",
+      "telephone_number": "1-573-888-9044",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "ESL classes; citizenship preparation; Spanish GED prep",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; English",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.daeoc.com/resources-education",
+      "source_urls": [
+        "https://www.daeoc.com/resources-education"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035097",
+      "organization_id": "org-sd-035097",
+      "location_ids": [
+        "loc-sd-035097"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Clarkton C-4 attendance area (Dunklin County)."
+      },
+      "organization_name": "Clarkton C-4",
+      "program_name": "Clarkton C-4 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "Hwy 162, Clarkton, MO 63837",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Clarkton C-4 attendance area (Dunklin County).",
+      "telephone_number": "(573) 448-3712 (liaison: Margaret Shands)",
+      "email_address": "mshands@clarktonschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035094",
+      "organization_id": "org-sd-035094",
+      "location_ids": [
+        "loc-sd-035094"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Holcomb R-III attendance area (Dunklin County)."
+      },
+      "organization_name": "Holcomb R-III",
+      "program_name": "Holcomb R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "102 S Cherry, Holcomb, MO 63852",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Holcomb R-III attendance area (Dunklin County).",
+      "telephone_number": "(573) 792-3550 (liaison: Emily Heuring)",
+      "email_address": "eheuring@holcomb.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035102",
+      "organization_id": "org-sd-035102",
+      "location_ids": [
+        "loc-sd-035102"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Kennett 39 attendance area (Dunklin County)."
+      },
+      "organization_name": "Kennett 39",
+      "program_name": "Kennett 39 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "510 College Ave, Kennett, MO 63857",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Kennett 39 attendance area (Dunklin County).",
+      "telephone_number": "(573) 717-1140 (liaison: Jane Cook)",
+      "email_address": "jcook@kennett.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035092",
+      "organization_id": "org-sd-035092",
+      "location_ids": [
+        "loc-sd-035092"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Malden R-I attendance area (Dunklin County)."
+      },
+      "organization_name": "Malden R-I",
+      "program_name": "Malden R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "601 Burkhart St, Malden, MO 63863",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Malden R-I attendance area (Dunklin County).",
+      "telephone_number": "(573) 276-5794 (liaison: Amanda Lara)",
+      "email_address": "amandalara@maldenmoschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035098",
+      "organization_id": "org-sd-035098",
+      "location_ids": [
+        "loc-sd-035098"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "C-8 attendance area (Dunklin County)."
+      },
+      "organization_name": "C-8",
+      "program_name": "Senath-Hornersville C-8 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "803 S State, Senath, MO 63876",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. C-8 attendance area (Dunklin County).",
+      "telephone_number": "(573) 737-2515 (liaison: Amber Chandler)",
+      "email_address": "achandler@shs.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035099",
+      "organization_id": "org-sd-035099",
+      "location_ids": [
+        "loc-sd-035099"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Southland C-9 attendance area (Dunklin County)."
+      },
+      "organization_name": "Southland C-9",
+      "program_name": "Southland C-9 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "500 S Main, Cardwell, MO 63829",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Southland C-9 attendance area (Dunklin County).",
+      "telephone_number": "(573) 654-3564 (liaison: Tara Crafton)",
+      "email_address": "tcrafton@southland.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-035093",
+      "organization_id": "org-sd-035093",
+      "location_ids": [
+        "loc-sd-035093"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Dunklin"
+        ],
+        "description": "Campbell R-II attendance area (Dunklin County)."
+      },
+      "organization_name": "Campbell R-II",
+      "program_name": "Campbell R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "801 S State Rte 53, Campbell, MO 63933",
+      "county": "Dunklin",
+      "geographic_service_coverage_text": "Physical: Dunklin County. Coverage (county): Dunklin County. Campbell R-II attendance area (Dunklin County).",
+      "telephone_number": "(573) 246-2576 (liaison: Shana Mcbroom)",
+      "email_address": "smcbroom@campbell.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Safe Haven homeless shelter (Kennett)",
+      "program_name": "Homeless drop-in/residential",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "Only Yelp/news references found; no primary source.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Kennett Oaks Center USDA senior distribution",
+      "program_name": "Senior distribution",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "SEMO Food Bank lists 100 Harrison St (Aging Matters Kennett center) for senior distribution; covered by the Aging Matters record.",
+      "partial_contact": "573-888-9852",
+      "partial_url": "https://semofoodbank.org/pantries/"
+    },
+    {
+      "organization_name": "Migrant Whole Health source",
+      "program_name": "Organization website",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Immigration & Multicultural Services",
+      "reason": "Listed on DAEOC's education resource page; no organization website found.",
+      "partial_contact": "1-573-888-9044",
+      "partial_url": "https://www.daeoc.com/resources-education"
+    }
+  ]
+}

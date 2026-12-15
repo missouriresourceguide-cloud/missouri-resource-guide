@@ -1,0 +1,3927 @@
+{
+  "metadata": {
+    "county": "Cass",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 40,
+    "total_programs": 46,
+    "total_service_locations": 49,
+    "programs_physically_in_county": 25,
+    "programs_regional_or_out_of_county": 21,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 34,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "In-Home Care & Caregiver Support"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "1/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Financial",
+      "Adult Education & Learning",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 6,
+    "urgent_same_day_program_count": 4,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "casscounty.com health dept, WIC (included)",
+        "hopehavenmo.org (included)",
+        "heartnhand.org (included)",
+        "harrisonvilleministerialalliance.org (included)",
+        "eaglescommunityoutreach.org (included)",
+        "casscommunityhealth.org (included)",
+        "compasshealthnetwork.org (included)",
+        "themedinaclinic.org (Kansas City – excluded)"
+      ]
+    },
+    "notes": "Phase 4 batch 2 hand-verified file for Cass County (Harrisonville, Belton, Raymore, Peculiar, Pleasant Hill, Archie, Drexel, Garden City, Strasburg, Creighton). Hope Haven shelter address intentionally omitted. Regional records reused from other county files and the backbone keep their IDs and were re-verified live on 2026-12-13.",
+    "phase": "Phase 4 batch 2"
+  },
+  "organizations": [
+    {
+      "id": "org-wc",
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "official_website": "https://wcmcaa.org/",
+      "telephone_number": "(660) 476-2185",
+      "email_address": "info@wcmcaa.org"
+    },
+    {
+      "id": "org-ng",
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "official_website": "https://newgrowthmo.org/",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Nevada District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(417) 448-1332",
+      "email_address": null
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Kansas City Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity",
+      "telephone_number": "(816) 889-3400",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 5 (Nevada)",
+      "official_website": "https://doc.mo.gov/doc-family-district-5",
+      "telephone_number": "(417) 448-1250",
+      "email_address": null
+    },
+    {
+      "id": "org-dss",
+      "organization_name": "Missouri Department of Social Services",
+      "official_website": "https://dss.mo.gov/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-harvesters",
+      "organization_name": "Harvesters",
+      "official_website": "https://www.harvesters.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-belton-police-department-victim-advocate-unit",
+      "organization_name": "Belton Police Department Victim Advocate Unit",
+      "official_website": "https://www.belton.org/Government/Departments/Police-Department/Victim-Services",
+      "telephone_number": "(816) 331-5522",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-hope-haven-of-cass-county",
+      "organization_name": "Hope Haven of Cass County",
+      "official_website": "http://www.hopehavenofcasscounty.org",
+      "telephone_number": "(816) 380-4663",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-hope-house",
+      "organization_name": "Hope House",
+      "official_website": "http://www.hopehouse.net",
+      "telephone_number": "(816) 461-4673",
+      "email_address": "info@hopehouse.net"
+    },
+    {
+      "id": "org-bb-metropolitan-organization-countering-sexual-assault-mocsa",
+      "organization_name": "Metropolitan Organization Countering Sexual Assault (MOCSA)",
+      "official_website": "http://www.mocsa.org",
+      "telephone_number": "(816) 531-0233",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-twp-the-whole-person-inc",
+      "organization_name": "TWP – The Whole Person, Inc.",
+      "official_website": "https://www.thewholeperson.org",
+      "telephone_number": "(816) 561-0304",
+      "email_address": "info@thewholeperson.org"
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "Compass Health Network",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-swope-health-services",
+      "organization_name": "Swope Health",
+      "official_website": "https://www.swopehealth.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-cass-county-health-department",
+      "organization_name": "Cass County Health Department",
+      "official_website": "https://casscounty.com/",
+      "telephone_number": "(816) 380-8425",
+      "email_address": "mathewm@casscounty.com"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-mid-america-regional-council-aaa",
+      "organization_name": "Mid-America Regional Council AAA",
+      "official_website": "https://www.marc.org/aging-and-health",
+      "telephone_number": "(816) 421-4980",
+      "email_address": "marcinfo@marc.org"
+    },
+    {
+      "id": "org-cs-ema",
+      "organization_name": "Cass County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(816) 380-8584",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-wbg",
+      "organization_name": "Missouri Veterans Commission – Warrensburg Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-543-7930",
+      "email_address": "VSOWarrensburg@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-spoe5",
+      "organization_name": "Missouri First Steps – Region 5 SPOE (Greater KC)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "816-363-1078",
+      "email_address": "dperry@firststepsmo.com"
+    },
+    {
+      "id": "org-hma",
+      "organization_name": "Harrisonville Ministerial Alliance – Shepherd's Staff Food Pantry",
+      "official_website": "https://www.harrisonvilleministerialalliance.org/food-pantry",
+      "telephone_number": "(816) 844-0078",
+      "email_address": "harrisonvillema@gmail.com"
+    },
+    {
+      "id": "org-hnh",
+      "organization_name": "Heart-n-Hand Ministries",
+      "official_website": "https://www.heartnhand.org/",
+      "telephone_number": "816-322-1133",
+      "email_address": null
+    },
+    {
+      "id": "org-fbcpec",
+      "organization_name": "First Baptist Church of Peculiar",
+      "official_website": null,
+      "telephone_number": "816-779-5512",
+      "email_address": null
+    },
+    {
+      "id": "org-gtbc",
+      "organization_name": "Grace and Truth Baptist Church",
+      "official_website": null,
+      "telephone_number": "816-560-1412",
+      "email_address": null
+    },
+    {
+      "id": "org-eco",
+      "organization_name": "Eagles Community Outreach (E.C.O.)",
+      "official_website": "https://eaglescommunityoutreach.org/",
+      "telephone_number": "816-400-6409",
+      "email_address": null
+    },
+    {
+      "id": "org-ccdc",
+      "organization_name": "Cass County Dental Clinic (Cass Community Health Foundation)",
+      "official_website": "https://casscommunityhealth.org/ccdc/dental-clinic.html",
+      "telephone_number": "816-322-7600",
+      "email_address": "info@casscountydentalclinic.org"
+    },
+    {
+      "id": "org-compass-bhcc",
+      "organization_name": "Compass Health Network – Raymore Behavioral Health Crisis Center",
+      "official_website": "https://compasshealthnetwork.org/locations/raymore-bhcc/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019139",
+      "organization_name": "Archie R-V",
+      "official_website": null,
+      "telephone_number": "(816) 293-5312",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019152",
+      "organization_name": "Belton 124",
+      "official_website": null,
+      "telephone_number": "(816) 489-7018",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019150",
+      "organization_name": "Drexel R-IV",
+      "official_website": null,
+      "telephone_number": "(816) 652-0401",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019147",
+      "organization_name": "East Lynne 40",
+      "official_website": null,
+      "telephone_number": "(816) 925-2380",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019149",
+      "organization_name": "Harrisonville R-IX",
+      "official_website": null,
+      "telephone_number": "(816) 380-2727",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019151",
+      "organization_name": "Midway R-I",
+      "official_website": null,
+      "telephone_number": "(816) 250-2994",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019148",
+      "organization_name": "Pleasant Hill R-III",
+      "official_website": null,
+      "telephone_number": "(816) 540-3161",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019142",
+      "organization_name": "Raymore-Peculiar R-II",
+      "official_website": null,
+      "telephone_number": "(816) 892-1386",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019144",
+      "organization_name": "Sherwood Cass R-VIII",
+      "official_website": null,
+      "telephone_number": "(660) 499-2239",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-019140",
+      "organization_name": "Strasburg C-3",
+      "official_website": null,
+      "telephone_number": "(816) 680-3333",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-wc-hq",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Central Office / Administrative Headquarters (Appleton City)",
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-south",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Southern Office / Liston Center (El Dorado Springs)",
+      "physical_address": "508 North Main St, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ng",
+      "organization_id": "org-ng",
+      "location_name": "New Growth / New Growth Transit (Liston Center, El Dorado Springs)",
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Nevada District Office",
+      "physical_address": "621 East Highland, Suite 2, Nevada, MO 64772-3971",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Developmental Disabilities – Kansas City Regional Office",
+      "physical_address": "821 E. Admiral Blvd., Kansas City, MO 64106",
+      "county": "Jackson",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 5 – Nevada",
+      "physical_address": "330 South Prewitt Ln., Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dss-oy",
+      "organization_id": "org-dss",
+      "location_name": "Saline County Children's Division (NW Region Older Youth Transition Specialist)",
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-belton-police-department-victim-advocate-unit",
+      "organization_id": "org-bb-belton-police-department-victim-advocate-unit",
+      "location_name": "Belton Police Department Victim Advocate Unit – Main Office",
+      "physical_address": "7001 E. 163rd St., Belton, MO 64012",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-metropolitan-organization-countering-sexual-assa",
+      "organization_id": "org-bb-metropolitan-organization-countering-sexual-assault-mocsa",
+      "location_name": "Metropolitan Organization Countering Sexual Assault (MOCSA) – Main Office",
+      "physical_address": "6500 Euclid Avenue, Kansas City, MO 64132",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-twp-the-whole-person-inc",
+      "organization_id": "org-bb-twp-the-whole-person-inc",
+      "location_name": "TWP – The Whole Person, Inc.",
+      "physical_address": "3710 Main St, Kansas City, MO 64111",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--cass-1",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health Inc.",
+      "physical_address": "1010 Remington Plz, Raymore, MO 64083",
+      "county": "Cass",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--cass-2",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health, Inc.",
+      "physical_address": "501 N Sunset Ln, Raymore, MO 64083",
+      "county": "Cass",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--cass-3",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health, Inc.",
+      "physical_address": "300 Galaxie Ave, Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-swope-health-services--cass",
+      "organization_id": "org-bb-swope-health-services",
+      "location_name": "Swope Health Belton",
+      "physical_address": "204 E North Ave, Belton, MO 64012",
+      "county": "Cass",
+      "hours_of_operation": "45 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-cass-county-health-department",
+      "organization_id": "org-bb-cass-county-health-department",
+      "location_name": "Cass County Health Department",
+      "physical_address": "1411 S. Commercial St., Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-harrisonville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Harrisonville Resource Center",
+      "physical_address": "2500 East Mechanic, Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_name": "Missouri SBDC at State Fair Community College",
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-aaa-region-7",
+      "organization_id": "org-bb-mid-america-regional-council-aaa",
+      "location_name": "Mid-America Regional Council AAA",
+      "physical_address": "600 Broadway, Suite 200, Kansas City, MO 64105-1554",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cass-wic-belton",
+      "organization_id": "org-bb-cass-county-health-department",
+      "location_name": "WIC Belton Clinic (Belton Christian Church)",
+      "physical_address": null,
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cs-ema",
+      "organization_id": "org-cs-ema",
+      "location_name": "Cass County Emergency Management",
+      "physical_address": "2501 W Mechanic, Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-wbg",
+      "organization_id": "org-mvc-wbg",
+      "location_name": "Warrensburg Veteran Service Office",
+      "physical_address": "1300 Veterans Road, Room F-105, Warrensburg, MO",
+      "county": "Johnson",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe5",
+      "organization_id": "org-spoe5",
+      "location_name": "First Steps Region 5 SPOE",
+      "physical_address": "14500 E. 42nd Street, Suite 205, Independence, MO 64055",
+      "county": "Jackson",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hma",
+      "organization_id": "org-hma",
+      "location_name": "Shepherd's Staff Food Pantry",
+      "physical_address": "1311 Sanders Street, Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": "Fridays 2–5:30 PM (closed on fifth Fridays)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hnh",
+      "organization_id": "org-hnh",
+      "location_name": "Heart-n-Hand Program Center",
+      "physical_address": "200 B Street, Belton, MO 64012",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hnh-ba",
+      "organization_id": "org-hnh",
+      "location_name": "Belton Assembly (mobile pantry)",
+      "physical_address": "613 E. North Ave, Belton, MO 64012",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hnh-rb",
+      "organization_id": "org-hnh",
+      "location_name": "Rock Brook Church (mobile pantry)",
+      "physical_address": "1715 E 173rd Street, Belton, MO 64012",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fbcpec",
+      "organization_id": "org-fbcpec",
+      "location_name": "First Baptist Church of Peculiar",
+      "physical_address": "216 E Broadway, Peculiar, MO 64078",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gtbc",
+      "organization_id": "org-gtbc",
+      "location_name": "Grace and Truth Baptist Church",
+      "physical_address": "308 W Commercial Street, Pleasant Hill, MO 64080",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-eco",
+      "organization_id": "org-eco",
+      "location_name": "E.C.O. shop",
+      "physical_address": "406 N. Foxridge, Raymore, MO",
+      "county": "Cass",
+      "hours_of_operation": "Monday–Thursday 10 AM–2 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccdc-bel",
+      "organization_id": "org-ccdc",
+      "location_name": "Cass County Dental Clinic – Belton",
+      "physical_address": "1000 Markey Parkway, Belton, MO 64012",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccdc-har",
+      "organization_id": "org-ccdc",
+      "location_name": "Cass County Dental Clinic – Harrisonville",
+      "physical_address": "103 Oriole Street, Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-compass-bhcc",
+      "organization_id": "org-compass-bhcc",
+      "location_name": "Raymore BHCC",
+      "physical_address": "1010 Remington Plaza, Raymore, MO 64083",
+      "county": "Cass",
+      "hours_of_operation": "24 hours a day, 7 days a week",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019139",
+      "organization_id": "org-sd-019139",
+      "location_name": "Archie R-V – liaison office",
+      "physical_address": "302 W State Rt A, Archie, MO 64725",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019152",
+      "organization_id": "org-sd-019152",
+      "location_name": "Belton 124 – liaison office",
+      "physical_address": "110 W Walnut, Belton, MO 64012",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019150",
+      "organization_id": "org-sd-019150",
+      "location_name": "Drexel R-IV – liaison office",
+      "physical_address": "207 S Fourth St, Drexel, MO 64742",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019147",
+      "organization_id": "org-sd-019147",
+      "location_name": "East Lynne 40 – liaison office",
+      "physical_address": "24706 S State Rte K, East Lynne, MO 64743",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019149",
+      "organization_id": "org-sd-019149",
+      "location_name": "Harrisonville R-IX – liaison office",
+      "physical_address": "503 S Lexington, Harrisonville, MO 64701",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019151",
+      "organization_id": "org-sd-019151",
+      "location_name": "Midway R-I – liaison office",
+      "physical_address": "5801 E State Rte 2, Cleveland, MO 64734",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019148",
+      "organization_id": "org-sd-019148",
+      "location_name": "Pleasant Hill R-III – liaison office",
+      "physical_address": "318 Cedar St, Pleasant Hill, MO 64080",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019142",
+      "organization_id": "org-sd-019142",
+      "location_name": "Raymore-Peculiar R-II – liaison office",
+      "physical_address": "21005 S School Rd, Peculiar, MO 64078",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019144",
+      "organization_id": "org-sd-019144",
+      "location_name": "Sherwood Cass R-VIII – liaison office",
+      "physical_address": "33300 S Sherwood Dr, Creighton, MO 64739",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-019140",
+      "organization_id": "org-sd-019140",
+      "location_name": "Strasburg C-3 – liaison office",
+      "physical_address": "608 W State Rte E, Strasburg, MO 64090",
+      "county": "Cass",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-wc-liheap",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "DSS-designated LIHEAP contractor for Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair and Vernon counties."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Energy Assistance is a one-time payment toward the main heating fuel bill (October–May; no disconnect notice needed). ECIP helps when there is a disconnect notice, a terminated account, a propane tank at or below 20%, or a prepaid electric account about to run out. Allow 30 working days for processing.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. DSS-designated LIHEAP contractor for Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair and Vernon counties.",
+      "telephone_number": "(660) 476-2185 (utility assistance: phone tree option 1); text (660) 466-2134",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "services_provided": "Heating bill assistance; winter and summer energy crisis intervention",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Winter ECIP (November–May) maximum $800; Summer ECIP (June–September) maximum $300",
+      "required_documentation": null,
+      "application_procedures": "Download/print or complete the application online, or text (660) 466-2134 to request a mailed application; submit by mail or electronically, in person at any office, or at the Mobile Action Center (mail: WCMCAA, Attn: Energy Assistance, 112 West 4th Street, Appleton City, MO 64724)",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/ea/",
+      "source_urls": [
+        "https://wcmcaa.org/ea/",
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-wx",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "West Central service region (primary service area includes Bates)."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "Weatherization & HeRO Home Repair",
+      "resource_description": "Weatherization provides insulation and repairs to improve home energy efficiency and reduce heating costs; the HeRO Home Repair Program provides improvements and repairs so the home is healthy and safe for homeowners and their families.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. West Central service region (primary service area includes Bates).",
+      "telephone_number": "(660) 476-2185; text (660) 466-2134",
+      "email_address": "energyconservation@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Weatherization (insulation, energy repairs); HeRO health and safety home repairs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Weatherization: households at or below 200% of the federal poverty level may be eligible (elderly, physically disadvantaged and families with children especially)",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/utilities-turned-off/",
+      "source_urls": [
+        "https://wcmcaa.org/utilities-turned-off/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-faces",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq",
+        "loc-wc-south"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "WCMCAA primary service area includes Bates County."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "FACES – Family & Community Engagement (CSBG Community Services)",
+      "resource_description": "Connects individuals and communities to resources for employment, education, income, housing, health and civic engagement; assistance can be requested by phone, text, email, in person at a hub (Mon–Thu) or at the Mobile Action Center.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial",
+        "Work & Finance > Employment",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724; 508 North Main St, El Dorado Springs, MO 64744",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. WCMCAA primary service area includes Bates County.",
+      "telephone_number": "(660) 476-2185 option 6 (leave a message); text (660) 466-2134",
+      "email_address": "FACES@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM; replies within 24–48 business hours",
+      "services_provided": "Family and community assistance; resource connection; emergency assistance referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/community-services/",
+      "source_urls": [
+        "https://wcmcaa.org/community-services/",
+        "https://wcmcaa.org/service-directory/",
+        "https://wcmcaa.org/mac-schedule/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ngt",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Eligibility is based on where the rider lives (Bates and 11 other west central counties)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Transit (Volunteer Driver Rides)",
+      "resource_description": "Volunteer driver network providing free rides, primarily to medical appointments; with available funding some rides can be for groceries, employment, banking and other community resources. No fixed routes; rides go to local appointments and regional communities such as Springfield, Bolivar, Columbia, Kansas City and Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Bates, Benton, Cass, Cedar, Dallas, Henry, Hickory, Morgan, Pettis, Polk, St. Clair, Vernon counties. Eligibility is based on where the rider lives (Bates and 11 other west central counties).",
+      "telephone_number": "(417) 283-7991",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": "Call Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Free volunteer rides to medical appointments and, as funding allows, other community destinations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Residents of the 12 service counties; Medicaid-eligible rides must be booked through MTM at 866-269-5927",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/transportation/",
+      "source_urls": [
+        "https://wcmcaa.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "VR Nevada District Office serves Bates, Cass, Cedar, Hickory, St. Clair and Vernon counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Nevada District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Missouri Vocational Rehabilitation district office helping people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "621 East Highland, Suite 2, Nevada, MO 64772-3971",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cass, Cedar, Hickory, St. Clair, Vernon counties. VR Nevada District Office serves Bates, Cass, Cedar, Hickory, St. Clair and Vernon counties.",
+      "telephone_number": "(417) 448-1332; toll-free 1-800-598-3471",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services for employment",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "DMH Kansas City Regional Office covers Bates, Cass, Clay, Jackson, Johnson, Lafayette, Platte and Ray counties."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Kansas City Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri Department of Mental Health Division of Developmental Disabilities regional office for Bates County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "821 E. Admiral Blvd., Kansas City, MO 64106",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Bates, Cass, Clay, Jackson, Johnson, Lafayette, Platte, Ray counties. DMH Kansas City Regional Office covers Bates, Cass, Clay, Jackson, Johnson, Lafayette, Platte and Ray counties.",
+      "telephone_number": "(816) 889-3400",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services through the regional office",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Johnson",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Probation & Parole District 5 serves Cass, Johnson, Bates, Henry, Vernon, St. Clair and Cedar counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 5 (Nevada)",
+      "program_name": "Probation & Parole Supervision (District 5)",
+      "resource_description": "Case management and supervision for probation and parole clients, including interstate, felony and misdemeanor probation, board cases, sex offender, lifetime supervision, domestic violence and severe mental illness caseloads.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "330 South Prewitt Ln., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cass, Cedar, Henry, Johnson, St. Clair, Vernon counties. Probation & Parole District 5 serves Cass, Johnson, Bates, Henry, Vernon, St. Clair and Cedar counties.",
+      "telephone_number": "(417) 448-1250",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-5",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-5",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-5",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dss-chafee",
+      "organization_id": "org-dss",
+      "location_ids": [
+        "loc-dss-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Carroll",
+          "Cass",
+          "Chariton",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Howard",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Randolph",
+          "Ray",
+          "Saline",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "DSS Older Youth Program Northwest Region contact lists Andrew County among related locations."
+      },
+      "organization_name": "Missouri Department of Social Services",
+      "program_name": "Older Youth Program (Chafee) – Northwest Region",
+      "resource_description": "Children's Division Older Youth Transition Specialist (Mindy Lent) for current and former foster youth in the Northwest Region.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "geographic_service_coverage_text": "Physical: Saline County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Carroll, Cass, Chariton, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Howard, Johnson, Lafayette, Linn, Livingston, Mercer, Nodaway, Pettis, Platte, Putnam, Randolph, Ray, Saline, Sullivan, Worth counties. DSS Older Youth Program Northwest Region contact lists Andrew County among related locations.",
+      "telephone_number": "(660) 236-7273",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Transition and independent living support for older foster youth.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-northwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-northwest-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-harvesters",
+      "organization_id": "org-bb-harvesters",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray."
+      },
+      "organization_name": "Harvesters",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Regional Feeding America food bank supplying partner pantries and mobile distributions in Cass County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray counties. Feeding Missouri lists this food bank for: Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.harvesters.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries; mobile distributions; food locator",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://www.harvesters.org/get-food-assistance/food-locator",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://www.harvesters.org/get-food-assistance/food-locator",
+        "https://www.harvesters.org/",
+        "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-belton-police-department-victim-advocate-unit",
+      "organization_id": "org-bb-belton-police-department-victim-advocate-unit",
+      "location_ids": [
+        "loc-bb-mocadsv-belton-police-department-victim-advocate-unit"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Jackson"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cass, Jackson."
+      },
+      "organization_name": "Belton Police Department Victim Advocate Unit",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Victim Advocate's Office: (816) 348-4430; Main Office: (816) 331-5522.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "7001 E. 163rd St., Belton, MO 64012",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Jackson counties. MOCADSV public directory lists counties served: Cass, Jackson.",
+      "telephone_number": "(816) 331-5522",
+      "email_address": null,
+      "official_website": "https://www.belton.org/Government/Departments/Police-Department/Victim-Services",
+      "hours_of_operation": null,
+      "services_provided": "Program Services not listed",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; TTY",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-hope-haven-of-cass-county",
+      "organization_id": "org-bb-hope-haven-of-cass-county",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Clay",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray",
+          "Vernon"
+        ],
+        "description": "MOCADSV public directory lists counties served: Bates, Cass, Clay, Henry, Jackson, Johnson, Johnson (KS), Kansas City Metro, Lafayette, Miami (KS), Platte, Ray, Vernon, Wyandotte (KS)."
+      },
+      "organization_name": "Hope Haven of Cass County",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (816) 380-4663; Main Office: (816) 380-2833.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray, Vernon counties. MOCADSV public directory lists counties served: Bates, Cass, Clay, Henry, Jackson, Johnson, Johnson (KS), Kansas City Metro, Lafayette, Miami (KS), Platte, Ray, Vernon, Wyandotte (KS).",
+      "telephone_number": "Crisis hotline (816) 380-4663",
+      "email_address": "hello@hopehavenmo.org",
+      "official_website": "http://www.hopehavenofcasscounty.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Economic education and advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Contracted interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/",
+        "https://hopehavenmo.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-hope-house",
+      "organization_id": "org-bb-hope-house",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cass, Clay, Jackson, Kansas City Metro, Platte."
+      },
+      "organization_name": "Hope House",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, DV Legal Services, Prevention. Phone lines: Hotline: (816) 461-4673; Shelter: (816) 461-4673; Main Office: (816) 461-4188.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte counties. MOCADSV public directory lists counties served: Cass, Clay, Jackson, Kansas City Metro, Platte.",
+      "telephone_number": "(816) 461-4673",
+      "email_address": "info@hopehouse.net",
+      "official_website": "http://www.hopehouse.net",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Transitional housing; Legal representation; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Prevention specific programming",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Contracted interpreting; Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-metropolitan-organization-countering-sexual-assa",
+      "organization_id": "org-bb-metropolitan-organization-countering-sexual-assault-mocsa",
+      "location_ids": [
+        "loc-bb-mocadsv-metropolitan-organization-countering-sexual-assa"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Johnson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cass, Clay, Jackson, Johnson (KS), Platte, Wyandotte (KS)."
+      },
+      "organization_name": "Metropolitan Organization Countering Sexual Assault (MOCSA)",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: SV Advocacy Services, SV Legal Services, Prevention. Phone lines: Hotline: (816) 531-0233; Main Office: (816) 931-4527.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "6500 Euclid Avenue, Kansas City, MO 64132",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Johnson, Platte counties. MOCADSV public directory lists counties served: Cass, Clay, Jackson, Johnson (KS), Platte, Wyandotte (KS).",
+      "telephone_number": "(816) 531-0233",
+      "email_address": null,
+      "official_website": "http://www.mocsa.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Services specific to LGBT survivors/community; Prevention specific programming",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Contracted interpreting; Telephonic interpreting; TTY; American Sign Language fluency",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-twp-the-whole-person-inc",
+      "organization_id": "org-bb-twp-the-whole-person-inc",
+      "location_ids": [
+        "loc-bb-cil-twp-the-whole-person-inc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte"
+        ],
+        "description": "MOSILC directory 'Serves': Cass, Clay, Jackson, and Platte."
+      },
+      "organization_name": "TWP – The Whole Person, Inc.",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Center for Independent Living serving the Kansas City metro including Cass County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3710 Main St, Kansas City, MO 64111",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte counties. MOSILC directory 'Serves': Cass, Clay, Jackson, and Platte.",
+      "telephone_number": "(816) 561-0304",
+      "email_address": "info@thewholeperson.org",
+      "official_website": "https://www.thewholeperson.org",
+      "hours_of_operation": null,
+      "services_provided": "Independent living skills; advocacy; peer support; information and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/pg/2/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/pg/2/",
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--cass",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--cass-1",
+        "loc-bb-hrsa-compass-health-inc--cass-2",
+        "loc-bb-hrsa-compass-health-inc--cass-3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Site county per HRSA data (Cass). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Compass Health Network",
+      "program_name": "Health Center Sites – Cass County",
+      "resource_description": "Federally Qualified Health Center site in Raymore.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1010 Remington Plz, Raymore, MO 64083; 501 N Sunset Ln, Raymore, MO 64083; 300 Galaxie Ave, Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Site county per HRSA data (Cass). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "Compass Health Inc.: 40 hours per week (HRSA-reported); Compass Health, Inc.: 40 hours per week (HRSA-reported); Compass Health, Inc.: 40 hours per week (HRSA-reported)",
+      "services_provided": "Primary care; behavioral health; community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-swope-health-services--cass",
+      "organization_id": "org-bb-swope-health-services",
+      "location_ids": [
+        "loc-bb-hrsa-swope-health-services--cass"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Site county per HRSA data (Cass). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Swope Health",
+      "program_name": "Health Center Sites – Cass County",
+      "resource_description": "Federally Qualified Health Center site in Belton.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "204 E North Ave, Belton, MO 64012",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Site county per HRSA data (Cass). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(816) 923-5800",
+      "email_address": null,
+      "official_website": "https://www.swopehealth.org",
+      "hours_of_operation": "45 hours per week (HRSA-reported)",
+      "services_provided": "Primary medical care; sliding-fee community health center services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-cass-county-health-department",
+      "organization_id": "org-bb-cass-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-cass-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Cass County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Cass County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "County health department offering clinical services, birth and death records, water samples and WIC.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1411 S. Commercial St., Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. DHSS Local Public Health Agency Directory lists this agency for Cass County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(816) 380-8425",
+      "email_address": "HealthDepartment@casscounty.com",
+      "official_website": "https://casscounty.com/",
+      "hours_of_operation": "Monday–Friday 8 AM–4:30 PM",
+      "services_provided": "Clinical services; birth and death records; water testing; WIC",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=1",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=1",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/cass-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.casscounty.com/2158/Health-Department"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Cass County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-harrisonville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-harrisonville-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Office located in Cass County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "2500 East Mechanic, Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Office located in Cass County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Civil legal aid program whose service area includes Cass County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_ids": [
+        "loc-bb-sbdc-at-state-fair-community-college"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "St. Clair",
+          "Saline"
+        ],
+        "description": "Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties."
+      },
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Small Business Development Center serving Cass County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, St. Clair, Saline counties. Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties.",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "hours_of_operation": null,
+      "services_provided": "Free small business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-7",
+      "organization_id": "org-bb-mid-america-regional-council-aaa",
+      "location_ids": [
+        "loc-bb-aaa-region-7"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte",
+          "Ray"
+        ],
+        "description": "ma4 lists AAA Region 7 counties served: Cass, Clay, Jackson, Platte, Ray."
+      },
+      "organization_name": "Mid-America Regional Council AAA",
+      "program_name": "Area Agency on Aging – Aging & Adult Services",
+      "resource_description": "MARC's Area Agency on Aging serving Cass County, including home-delivered meals for homebound older adults and noon meals at MARC-sponsored senior community centers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "600 Broadway, Suite 200, Kansas City, MO 64105-1554",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte, Ray counties. ma4 lists AAA Region 7 counties served: Cass, Clay, Jackson, Platte, Ray.",
+      "telephone_number": "(816) 421-4980",
+      "email_address": "marcinfo@marc.org",
+      "official_website": "https://www.marc.org/aging-and-health",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals; senior center meals; aging services information",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging",
+        "https://www.marc.org/aging-health/food-access"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cass-vital",
+      "organization_id": "org-bb-cass-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-cass-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Cass County."
+      },
+      "organization_name": "Cass County Health Department",
+      "program_name": "Birth & Death Records",
+      "resource_description": "Birth and death records issued by the county health department.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1411 S. Commercial St., Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Cass County.",
+      "telephone_number": "(816) 380-8425",
+      "email_address": "mathewm@casscounty.com",
+      "official_website": "https://casscounty.com/",
+      "hours_of_operation": "Monday–Friday 8 AM–4:30 PM",
+      "services_provided": "Birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.casscounty.com/2158/Health-Department",
+      "source_urls": [
+        "https://www.casscounty.com/2158/Health-Department"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cass-wic",
+      "organization_id": "org-bb-cass-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-cass-county-health-department",
+        "loc-cass-wic-belton"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Cass County."
+      },
+      "organization_name": "Cass County Health Department",
+      "program_name": "WIC (Women, Infants & Children)",
+      "resource_description": "Supplemental food, health care referrals, nutrition education and breastfeeding support for eligible pregnant, breastfeeding and postpartum women, infants and children; WIC now operates at the health department in Harrisonville, with a Belton clinic on the 2nd Wednesday and 3rd Tuesday of the month.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1411 S. Commercial St., Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Cass County.",
+      "telephone_number": "816-380-8430",
+      "email_address": "mathewm@casscounty.com",
+      "official_website": "https://casscounty.com/",
+      "hours_of_operation": "Monday–Thursday 7 AM–5:30 PM (closed 12–1 PM)",
+      "services_provided": "WIC food benefits; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to schedule an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.casscounty.com/2400/WIC",
+      "source_urls": [
+        "https://www.casscounty.com/2400/WIC"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-cs-ema",
+      "location_ids": [
+        "loc-cs-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Cass County."
+      },
+      "organization_name": "Cass County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Justin Crane) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "2501 W Mechanic, Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Cass County.",
+      "telephone_number": "(816) 380-8584",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=037",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=037"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-wbg",
+      "location_ids": [
+        "loc-mvc-wbg"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Johnson",
+          "Cass",
+          "Lafayette",
+          "Henry"
+        ],
+        "description": "Warrensburg office serving Johnson, Cass, Lafayette and Henry counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Warrensburg Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1300 Veterans Road, Room F-105, Warrensburg, MO",
+      "county": "Johnson",
+      "geographic_service_coverage_text": "Physical: Johnson County. Coverage (regional): Johnson, Cass, Lafayette, Henry counties. Warrensburg office serving Johnson, Cass, Lafayette and Henry counties.",
+      "telephone_number": "660-543-7930",
+      "email_address": "VSOWarrensburg@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cass%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cass%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe5",
+      "organization_id": "org-spoe5",
+      "location_ids": [
+        "loc-spoe5"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette"
+        ],
+        "description": "Region 5 (Greater KC): Cass, Henry, Jackson, Johnson and Lafayette counties."
+      },
+      "organization_name": "Missouri First Steps – Region 5 SPOE (Greater KC)",
+      "program_name": "Missouri First Steps Early Intervention – Region 5",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "14500 E. 42nd Street, Suite 205, Independence, MO 64055",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Cass, Henry, Jackson, Johnson, Lafayette counties. Region 5 (Greater KC): Cass, Henry, Jackson, Johnson and Lafayette counties.",
+      "telephone_number": "816-363-1078",
+      "email_address": "dperry@firststepsmo.com",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hma",
+      "organization_id": "org-hma",
+      "location_ids": [
+        "loc-hma"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Serves Cass County residents."
+      },
+      "organization_name": "Harrisonville Ministerial Alliance – Shepherd's Staff Food Pantry",
+      "program_name": "Shepherd's Staff Food Pantry",
+      "resource_description": "Supplemental food pantry for Cass County residents; also a Harvesters mobile distribution site.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "1311 Sanders Street, Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Serves Cass County residents.",
+      "telephone_number": "(816) 844-0078",
+      "email_address": "harrisonvillema@gmail.com",
+      "official_website": "https://www.harrisonvilleministerialalliance.org/food-pantry",
+      "hours_of_operation": "Fridays 2–5:30 PM (closed on fifth Fridays)",
+      "services_provided": "Groceries; mobile distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.harrisonvilleministerialalliance.org/food-pantry",
+      "source_urls": [
+        "https://www.harrisonvilleministerialalliance.org/food-pantry",
+        "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hnh-pantry",
+      "organization_id": "org-hnh",
+      "location_ids": [
+        "loc-hnh"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Belton / Cass County."
+      },
+      "organization_name": "Heart-n-Hand Ministries",
+      "program_name": "Free-Choice Food Pantry",
+      "resource_description": "Choice pantry stocked with produce, dairy, meats, bread, canned goods, grains, hygiene items and pet food; typically a week's worth of food per visit.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "200 B Street, Belton, MO 64012",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Belton / Cass County.",
+      "telephone_number": "816-322-1133",
+      "email_address": null,
+      "official_website": "https://www.heartnhand.org/",
+      "hours_of_operation": "Tuesday 3:30–5:30 PM; Friday 9 AM–12 PM; 2nd & 4th Saturday 9–11 AM",
+      "services_provided": "Groceries; hygiene items; pet food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointment required (call 816-322-1133)",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.heartnhand.org/food-assistance-services.html",
+      "source_urls": [
+        "https://www.heartnhand.org/food-assistance-services.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hnh-mobile",
+      "organization_id": "org-hnh",
+      "location_ids": [
+        "loc-hnh-ba",
+        "loc-hnh-rb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Belton / Cass County."
+      },
+      "organization_name": "Heart-n-Hand Ministries",
+      "program_name": "Mobile Food Pantries – Belton",
+      "resource_description": "Drive-up mobile food distributions (Harvesters partner).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "613 E. North Ave, Belton, MO 64012; 1715 E 173rd Street, Belton, MO 64012",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Belton / Cass County.",
+      "telephone_number": "816-322-1133",
+      "email_address": null,
+      "official_website": "https://www.heartnhand.org/",
+      "hours_of_operation": "2nd Wednesday 2 PM at Belton Assembly (gates open noon); 4th Saturday 12 PM at Rock Brook Church (gates open 10 AM)",
+      "services_provided": "Mobile food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.heartnhand.org/food-assistance-services.html",
+      "source_urls": [
+        "https://www.heartnhand.org/food-assistance-services.html",
+        "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fbcpec",
+      "organization_id": "org-fbcpec",
+      "location_ids": [
+        "loc-fbcpec"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Peculiar / Cass County."
+      },
+      "organization_name": "First Baptist Church of Peculiar",
+      "program_name": "Harvesters Mobile Food Distribution – Peculiar",
+      "resource_description": "Harvesters mobile food distribution (e.g., Saturday, December 12, 2026 at 8:30 AM; see Harvesters' schedule for upcoming dates).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "216 E Broadway, Peculiar, MO 64078",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Peculiar / Cass County.",
+      "telephone_number": "816-779-5512",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mobile food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf",
+      "source_urls": [
+        "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gtbc",
+      "organization_id": "org-gtbc",
+      "location_ids": [
+        "loc-gtbc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Pleasant Hill / Cass County."
+      },
+      "organization_name": "Grace and Truth Baptist Church",
+      "program_name": "Harvesters Mobile Food Distribution – Pleasant Hill",
+      "resource_description": "Harvesters mobile food distribution (Saturdays at 7:30 AM per Harvesters' schedule; the November 28 and December 26, 2026 distributions are cancelled).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "308 W Commercial Street, Pleasant Hill, MO 64080",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Pleasant Hill / Cass County.",
+      "telephone_number": "816-560-1412",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mobile food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf",
+      "source_urls": [
+        "https://www.harvesters.org/wp-content/uploads/agencies/agencies-list-mo.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-eco",
+      "organization_id": "org-eco",
+      "location_ids": [
+        "loc-eco"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Cass County residents."
+      },
+      "organization_name": "Eagles Community Outreach (E.C.O.)",
+      "program_name": "Food Pantry, Dress for Success & Birthday Room",
+      "resource_description": "Volunteer outreach offering a food pantry, 'Dress for Success' interview and work clothing, and a Birthday Room with gifts and party supplies for children.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "406 N. Foxridge, Raymore, MO",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Cass County residents.",
+      "telephone_number": "816-400-6409",
+      "email_address": null,
+      "official_website": "https://eaglescommunityoutreach.org/",
+      "hours_of_operation": "Monday–Thursday 10 AM–2 PM",
+      "services_provided": "Food pantry; work clothing; birthday gifts for children",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": "Proof of Cass County residency",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eaglescommunityoutreach.org/",
+      "source_urls": [
+        "https://eaglescommunityoutreach.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ccdc",
+      "organization_id": "org-ccdc",
+      "location_ids": [
+        "loc-ccdc-bel",
+        "loc-ccdc-har"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Cass County."
+      },
+      "organization_name": "Cass County Dental Clinic (Cass Community Health Foundation)",
+      "program_name": "Safety-Net Dental Clinic for Children & Youth",
+      "resource_description": "Nonprofit safety-net dental clinic serving children and adolescents ages 0–20 who have Missouri Medicaid or are uninsured and financially eligible.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1000 Markey Parkway, Belton, MO 64012; 103 Oriole Street, Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Cass County.",
+      "telephone_number": "Belton 816-322-7600; Harrisonville 816-380-4000",
+      "email_address": "info@casscountydentalclinic.org",
+      "official_website": "https://casscommunityhealth.org/ccdc/dental-clinic.html",
+      "hours_of_operation": null,
+      "services_provided": "Pediatric dental care",
+      "populations_served": null,
+      "age_requirements": "0–20",
+      "eligibility_criteria": "Missouri Medicaid or uninsured and financially eligible",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://casscommunityhealth.org/ccdc/dental-clinic.html",
+      "source_urls": [
+        "https://casscommunityhealth.org/ccdc/dental-clinic.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-compass-bhcc",
+      "organization_id": "org-compass-bhcc",
+      "location_ids": [
+        "loc-compass-bhcc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Behavioral health crisis center in Raymore."
+      },
+      "organization_name": "Compass Health Network – Raymore Behavioral Health Crisis Center",
+      "program_name": "Behavioral Health Crisis Center (24/7)",
+      "resource_description": "Walk-in crisis center providing immediate evaluation and intervention for adults experiencing a behavioral health or substance use-related crisis, 24/7/365.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1010 Remington Plaza, Raymore, MO 64083",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (regional): Cass County. Behavioral health crisis center in Raymore.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://compasshealthnetwork.org/locations/raymore-bhcc/",
+      "hours_of_operation": "24 hours a day, 7 days a week",
+      "services_provided": "Crisis evaluation and intervention",
+      "populations_served": "Adults in behavioral health or substance use crisis",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://compasshealthnetwork.org/locations/raymore-bhcc/",
+      "source_urls": [
+        "https://compasshealthnetwork.org/locations/raymore-bhcc/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-skillup",
+      "organization_id": "org-wc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "SkillUP offered at WCMCAA hubs serving its primary service area."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "SkillUP Employment & Training (for SNAP recipients)",
+      "resource_description": "Free program helping SNAP (food stamp) recipients build skills, get training and connect with employers; a case manager creates an individual plan and can help pay for short-term training, certifications and some daycare, work or training costs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. SkillUP offered at WCMCAA hubs serving its primary service area.",
+      "telephone_number": "(660) 476-2185 option 6",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "WCMCAA Central Office / Administrative Headquarters (Appleton City): Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM; WCMCAA Southern Office / Liston Center (El Dorado Springs): Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Case management; workshops and classes; short-term training and certification costs; resume help; employer connections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "SNAP (food stamp) recipients",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Complete the online SkillUP intake form or call (660) 476-2185, option 6",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/need-jobskills-training/",
+      "source_urls": [
+        "https://wcmcaa.org/need-jobskills-training/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019139",
+      "organization_id": "org-sd-019139",
+      "location_ids": [
+        "loc-sd-019139"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Archie R-V attendance area (Cass County)."
+      },
+      "organization_name": "Archie R-V",
+      "program_name": "Archie R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "302 W State Rt A, Archie, MO 64725",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Archie R-V attendance area (Cass County).",
+      "telephone_number": "(816) 293-5312 (liaison: Lee Harmon)",
+      "email_address": "lharmon@archie.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019152",
+      "organization_id": "org-sd-019152",
+      "location_ids": [
+        "loc-sd-019152"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Belton 124 attendance area (Cass County)."
+      },
+      "organization_name": "Belton 124",
+      "program_name": "Belton 124 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "110 W Walnut, Belton, MO 64012",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Belton 124 attendance area (Cass County).",
+      "telephone_number": "(816) 489-7018 (liaison: Kelly Crumley)",
+      "email_address": "kcrumley@bsd124.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019150",
+      "organization_id": "org-sd-019150",
+      "location_ids": [
+        "loc-sd-019150"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Drexel R-IV attendance area (Cass County)."
+      },
+      "organization_name": "Drexel R-IV",
+      "program_name": "Drexel R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "207 S Fourth St, Drexel, MO 64742",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Drexel R-IV attendance area (Cass County).",
+      "telephone_number": "(816) 652-0401 (liaison: Lindsay Douglas)",
+      "email_address": "lindsay.douglas@drexelbobcats.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019147",
+      "organization_id": "org-sd-019147",
+      "location_ids": [
+        "loc-sd-019147"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "East Lynne 40 attendance area (Cass County)."
+      },
+      "organization_name": "East Lynne 40",
+      "program_name": "East Lynne 40 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "24706 S State Rte K, East Lynne, MO 64743",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. East Lynne 40 attendance area (Cass County).",
+      "telephone_number": "(816) 925-2380 (liaison: Sonja Vaughn)",
+      "email_address": "sonja.vaughn@elynne.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019149",
+      "organization_id": "org-sd-019149",
+      "location_ids": [
+        "loc-sd-019149"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Harrisonville R-IX attendance area (Cass County)."
+      },
+      "organization_name": "Harrisonville R-IX",
+      "program_name": "Harrisonville R-IX – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "503 S Lexington, Harrisonville, MO 64701",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Harrisonville R-IX attendance area (Cass County).",
+      "telephone_number": "(816) 380-2727 (liaison: Joe Parkhurst)",
+      "email_address": "joe.parkhurst@harrisonvilleschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019151",
+      "organization_id": "org-sd-019151",
+      "location_ids": [
+        "loc-sd-019151"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Midway R-I attendance area (Cass County)."
+      },
+      "organization_name": "Midway R-I",
+      "program_name": "Midway R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "5801 E State Rte 2, Cleveland, MO 64734",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Midway R-I attendance area (Cass County).",
+      "telephone_number": "(816) 250-2994 (liaison: Hannah Newkirk)",
+      "email_address": "hnewkirk@midwayk12.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019148",
+      "organization_id": "org-sd-019148",
+      "location_ids": [
+        "loc-sd-019148"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Pleasant Hill R-III attendance area (Cass County)."
+      },
+      "organization_name": "Pleasant Hill R-III",
+      "program_name": "Pleasant Hill R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "318 Cedar St, Pleasant Hill, MO 64080",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Pleasant Hill R-III attendance area (Cass County).",
+      "telephone_number": "(816) 540-3161 (liaison: Sarah Gregory)",
+      "email_address": "sgregory@phr3.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019142",
+      "organization_id": "org-sd-019142",
+      "location_ids": [
+        "loc-sd-019142"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Raymore-Peculiar R-II attendance area (Cass County)."
+      },
+      "organization_name": "Raymore-Peculiar R-II",
+      "program_name": "Raymore-Peculiar R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "21005 S School Rd, Peculiar, MO 64078",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Raymore-Peculiar R-II attendance area (Cass County).",
+      "telephone_number": "(816) 892-1386 (liaison: John Mckinney)",
+      "email_address": "john.mckinney@raypec.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019144",
+      "organization_id": "org-sd-019144",
+      "location_ids": [
+        "loc-sd-019144"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Sherwood Cass R-VIII attendance area (Cass County)."
+      },
+      "organization_name": "Sherwood Cass R-VIII",
+      "program_name": "Sherwood Cass R-VIII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "33300 S Sherwood Dr, Creighton, MO 64739",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Sherwood Cass R-VIII attendance area (Cass County).",
+      "telephone_number": "(660) 499-2239 (liaison: Megan Taylor)",
+      "email_address": "megan.taylor@sherwoodk12.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-019140",
+      "organization_id": "org-sd-019140",
+      "location_ids": [
+        "loc-sd-019140"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Cass"
+        ],
+        "description": "Strasburg C-3 attendance area (Cass County)."
+      },
+      "organization_name": "Strasburg C-3",
+      "program_name": "Strasburg C-3 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "608 W State Rte E, Strasburg, MO 64090",
+      "county": "Cass",
+      "geographic_service_coverage_text": "Physical: Cass County. Coverage (county): Cass County. Strasburg C-3 attendance area (Cass County).",
+      "telephone_number": "(816) 680-3333 (liaison: Pamela Mollenhour)",
+      "email_address": "pmollenhour@strasburg.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Cass County Health Department Resource Guide",
+      "program_name": "County resource list (last updated 04/29/2024)",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Official county guide but last updated 04/29/2024; used only for leads, not verification.",
+      "partial_contact": null,
+      "partial_url": "https://www.casscounty.com/2486/Resource-Guide"
+    },
+    {
+      "organization_name": "Bridge Over Troubled Water Food Pantry (Belton)",
+      "program_name": "Food pantry",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Facebook-only presence; not verified on a primary source.",
+      "partial_contact": "816-425-4169",
+      "partial_url": null
+    },
+    {
+      "organization_name": "Cass County Rescue Mission",
+      "program_name": "Meals",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "reason": "Facebook-only presence; not verified on a primary source.",
+      "partial_contact": "816-392-9494",
+      "partial_url": null
+    },
+    {
+      "organization_name": "Cass County Public Library",
+      "program_name": "Public computers / Wi-Fi",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "reason": "casscolibrary.org pages fetched did not state public computer or Wi-Fi availability.",
+      "partial_contact": null,
+      "partial_url": "https://www.casscolibrary.org/"
+    },
+    {
+      "organization_name": "Adult Education & Literacy",
+      "program_name": "AEL class site",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "reason": "DESE AEL program list shows no Cass County class site.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Journey Home of Johnson County",
+      "program_name": "Homeless shelter intake",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "Search snippet says it serves Cass County; not confirmed on its own site.",
+      "partial_contact": "(660) 238-3114",
+      "partial_url": null
+    }
+  ]
+}

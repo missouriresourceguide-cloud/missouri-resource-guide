@@ -1,0 +1,3704 @@
+{
+  "metadata": {
+    "county": "Livingston",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 29,
+    "total_programs": 42,
+    "total_service_locations": 32,
+    "programs_physically_in_county": 15,
+    "programs_regional_or_out_of_county": 27,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 32,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Emergency & Safety Services",
+      "Child Care",
+      "Foster & Kinship Care Support",
+      "Unemployment",
+      "Education",
+      "Youth Services",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 5,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "livcohealthcenter.com (included)",
+        "yahresources.org (included)",
+        "salvationarmyusa.org (included)",
+        "chillicothecity.org assistance pages (judgment call; not used as sole source)",
+        "capncm.org (leads only)"
+      ]
+    },
+    "notes": "Phase 4 batch 10 hand-verified file for Livingston County (Chillicothe). DV shelter addresses intentionally omitted. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 10"
+  },
+  "organizations": [
+    {
+      "id": "org-yah",
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "official_website": "https://www.yahresources.org/",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org"
+    },
+    {
+      "id": "org-afl",
+      "organization_name": "AFL-CIO Community Services (Help Me Now)",
+      "official_website": "https://www.helpmenow.org/",
+      "telephone_number": "816-364-1131",
+      "email_address": "aflmail@helpmenow.org"
+    },
+    {
+      "id": "org-dss",
+      "organization_name": "Missouri Department of Social Services",
+      "official_website": "https://dss.mo.gov/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-ya",
+      "organization_name": "Youth Alliance",
+      "official_website": "https://youth-alliance.org/",
+      "telephone_number": "(816) 232-0050",
+      "email_address": null
+    },
+    {
+      "id": "org-dmhdd",
+      "organization_name": "Missouri Department of Mental Health – Division of Developmental Disabilities",
+      "official_website": "https://dmh.mo.gov/dev-disabilities",
+      "telephone_number": "660-785-2500",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-chil",
+      "organization_name": "Missouri Vocational Rehabilitation – Chillicothe District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "660-646-1542",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-cc",
+      "organization_name": "Catholic Charities of Kansas City-St. Joseph",
+      "official_website": "https://catholiccharities-kcsj.org/",
+      "telephone_number": "816-221-4377",
+      "email_address": null
+    },
+    {
+      "id": "org-shcfb",
+      "organization_name": "Second Harvest Community Food Bank",
+      "official_website": "https://www.shcfb.org/",
+      "telephone_number": "816-364-3663",
+      "email_address": "info@shcfb.org"
+    },
+    {
+      "id": "org-mvc-chil",
+      "organization_name": "Missouri Veterans Commission – Chillicothe Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-646-5051",
+      "email_address": "VSOChillicothe@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-second-harvest-community-food-bank",
+      "organization_name": "Second Harvest Community Food Bank",
+      "official_website": "https://www.shcfb.org/",
+      "telephone_number": "(816) 364-3663",
+      "email_address": "info@shcfb.org"
+    },
+    {
+      "id": "org-bb-chillicothe-housing-authority",
+      "organization_name": "Chillicothe Housing Authority",
+      "official_website": null,
+      "telephone_number": "(660) 646-3215",
+      "email_address": "chilli1@greenhills.net"
+    },
+    {
+      "id": "org-bb-green-hills-community-action-agency",
+      "organization_name": "Green Hills Community Action Agency",
+      "official_website": null,
+      "telephone_number": "(660) 359-6619",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-green-hills-womens-shelter",
+      "organization_name": "Green Hills Women's Shelter",
+      "official_website": "http://www.greenhillswomensshelter.org",
+      "telephone_number": "(800) 942-0649",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-access-ii-independent-living-center",
+      "organization_name": "Access II Independent Living Center",
+      "official_website": "http://www.accessii.org",
+      "telephone_number": "(660) 663-2423",
+      "email_address": "access@accessii.org"
+    },
+    {
+      "id": "org-bb-livingston-county-health-center",
+      "organization_name": "Livingston County Health Center",
+      "official_website": "https://www.livcohealthcenter.com/",
+      "telephone_number": "(660) 646-5506",
+      "email_address": "katie.stephens@livcohealth.com"
+    },
+    {
+      "id": "org-bb-northwest-health-services-inc",
+      "organization_name": "NORTHWEST HEALTH SERVICES INC",
+      "official_website": "http://www.nwhealth-services.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-north-central-missouri-mental-health-center",
+      "organization_name": "North Central Missouri Mental Health Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-preferred-family-healthcare",
+      "organization_name": "Preferred Family Healthcare",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-chillicothe",
+      "organization_name": "Missouri Job Center – Chillicothe",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(660) 646-0671",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-young-at-heart-resources",
+      "organization_name": "Young at Heart Resources",
+      "official_website": "https://www.yahresources.org",
+      "telephone_number": "(660) 240-9400",
+      "email_address": "info@yahresources.org"
+    },
+    {
+      "id": "org-lv-sa",
+      "organization_name": "The Salvation Army – Chillicothe",
+      "official_website": "https://www.salvationarmyusa.org/mo/chillicothe/w-mohawk-road-corps/contact-us/",
+      "telephone_number": "(660) 646-3538",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-831-9219",
+      "email_address": null
+    },
+    {
+      "id": "org-nmal-ael",
+      "organization_name": "North Missouri Adult Learning",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us"
+    },
+    {
+      "id": "org-sd-059117",
+      "organization_name": "Chillicothe R-II",
+      "official_website": null,
+      "telephone_number": "(660) 646-4566",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-059114",
+      "organization_name": "Livingston County R-III",
+      "official_website": null,
+      "telephone_number": "(660) 639-3135",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-059113",
+      "organization_name": "Livingston County R-I",
+      "official_website": null,
+      "telephone_number": "(660) 738-4433",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-yah",
+      "organization_id": "org-yah",
+      "location_name": "Young at Heart Resources office",
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-afl",
+      "organization_id": "org-afl",
+      "location_name": "AFL-CIO Community Services",
+      "physical_address": "1203 N. 6th Street, St. Joseph, MO 64501",
+      "county": "Buchanan",
+      "hours_of_operation": "Walk-in Mon–Fri 8:00 AM–5:00 PM; Help Me Hotline phones answered 24/7/365",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dss-oy",
+      "organization_id": "org-dss",
+      "location_name": "Saline County Children's Division (NW Region Older Youth Transition Specialist)",
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ya",
+      "organization_id": "org-ya",
+      "location_name": "Youth Alliance",
+      "physical_address": "5223 Mitchell Avenue, St. Joseph, MO 64507",
+      "county": "Buchanan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmhdd",
+      "organization_id": "org-dmhdd",
+      "location_name": "Kirksville Satellite Office (Developmental Disabilities)",
+      "physical_address": "1702 E. LaHarpe, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-chil",
+      "organization_id": "org-vr-chil",
+      "location_name": "Missouri Vocational Rehabilitation – Chillicothe",
+      "physical_address": "603 West Mohawk Road, Chillicothe, MO 64601-3919",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cc",
+      "organization_id": "org-cc",
+      "location_name": "Catholic Charities St. Joseph Office",
+      "physical_address": "1123 S. 10th Street, St. Joseph, MO 64503",
+      "county": "Buchanan",
+      "hours_of_operation": "Mon–Thu 8:30 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-shcfb",
+      "organization_id": "org-shcfb",
+      "location_name": "Second Harvest Community Food Bank",
+      "physical_address": "915 Douglas Street, St. Joseph, MO 64505",
+      "county": "Buchanan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-second-harvest-community-food-bank",
+      "organization_id": "org-bb-second-harvest-community-food-bank",
+      "location_name": "Second Harvest Community Food Bank",
+      "physical_address": "915 Douglas Street, St. Joseph, MO 64505",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo065",
+      "organization_id": "org-bb-chillicothe-housing-authority",
+      "location_name": "Chillicothe Housing Authority",
+      "physical_address": "320 PARK Lane, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-green-hills-community-action-agency",
+      "organization_id": "org-bb-green-hills-community-action-agency",
+      "location_name": "Green Hills Community Action Agency – LIHEAP office",
+      "physical_address": "1506 Oklahoma Ave, Trenton, MO 64683-2587",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-access-ii-independent-living-center",
+      "organization_id": "org-bb-access-ii-independent-living-center",
+      "location_name": "Access II Independent Living Center",
+      "physical_address": "101 Industrial Parkway, Gallatin, MO 64640",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-livingston-county-health-center",
+      "organization_id": "org-bb-livingston-county-health-center",
+      "location_name": "Livingston County Health Center",
+      "physical_address": "800 Adam Drive, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-northwest-health-services-inc--livingston",
+      "organization_id": "org-bb-northwest-health-services-inc",
+      "location_name": "Northwest Health Services - Chillicothe",
+      "physical_address": "300 W Business 36, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-north-central-missouri-mental-health-center",
+      "organization_id": "org-bb-north-central-missouri-mental-health-center",
+      "location_name": "North Central Missouri Mental Health Center – primary address",
+      "physical_address": "1601 East 28th Street, P.O. Box 30, Trenton, MO 64683",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-preferred-family-healthcare",
+      "organization_id": "org-bb-preferred-family-healthcare",
+      "location_name": "Preferred Family Healthcare – primary address",
+      "physical_address": "900 East LaHarpe Street, Kirksville, MO 63501",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-chillicothe-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Chillicothe Resource Center",
+      "physical_address": "601 W Mohawk Road, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-chillicothe",
+      "organization_id": "org-bb-missouri-job-center-chillicothe",
+      "location_name": "Missouri Job Center – Chillicothe",
+      "physical_address": "601 W. Mohawk Road, Chillicothe, MO 64601-3919",
+      "county": "Livingston",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-aaa-region-4",
+      "organization_id": "org-bb-young-at-heart-resources",
+      "location_name": "Young at Heart Resources",
+      "physical_address": "1003 W 4th Street, Cameron, MO 64429",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lv-grmpc",
+      "organization_id": "org-bb-young-at-heart-resources",
+      "location_name": "Grand River Multipurpose Center (Concerned Citizens for the Community)",
+      "physical_address": "607 W Business 36, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lv-sa",
+      "organization_id": "org-lv-sa",
+      "location_name": "The Salvation Army Chillicothe",
+      "physical_address": "621 W. Mohawk Road, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-nmal-ael",
+      "location_name": "North Missouri Adult Learning",
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-059117",
+      "organization_id": "org-sd-059117",
+      "location_name": "Chillicothe R-II – liaison office",
+      "physical_address": "2807 Hornet Road, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-059114",
+      "organization_id": "org-sd-059114",
+      "location_name": "Livingston County R-III – liaison office",
+      "physical_address": "205 Waite St, Chula, MO 64363",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-059113",
+      "organization_id": "org-sd-059113",
+      "location_name": "Livingston County R-I – liaison office",
+      "physical_address": "4944 Hwy Dd, Ludlow, MO 64656",
+      "county": "Livingston",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-yah-transport",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Young at Heart Resources' 18-county NW Missouri area includes Andrew County."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "Senior Transportation (PAR volunteer drivers & OATS vouchers)",
+      "resource_description": "Subsidized transportation for older adults: Provide-a-Ride volunteer drivers to non-emergency medical appointments, client mileage reimbursement, and OATS vouchers for medical, essential business, shopping and senior center trips.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Young at Heart Resources' 18-county NW Missouri area includes Andrew County.",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "PAR volunteer drivers (some counties); driver reimbursement; OATS vouchers.",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Contact Young at Heart Resources to confirm eligibility.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/transportation/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/transportation/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-yah-nutrition",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Young at Heart Resources' 18-county area includes Andrew County (Andrew County nutrition center: Council on Aging, Savannah)."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "Senior Nutrition Program (Congregate & Home-Delivered Meals)",
+      "resource_description": "Older Americans Act Title III-C nutrition program: congregate meals at nutrition sites and home-delivered meals for older adults at risk due to illness, disability or isolation.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Food"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Young at Heart Resources' 18-county area includes Andrew County (Andrew County nutrition center: Council on Aging, Savannah).",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "Congregate meals; home-delivered meals; nutrition screening, assessment and education.",
+      "populations_served": "Adults 60+ in greatest social and economic need",
+      "age_requirements": "60 and older",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/nutrition/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/nutrition/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-yah-benefits",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Young at Heart Resources' 18-county area includes Andrew County."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "Benefits Counseling",
+      "resource_description": "Benefits counseling for older adults, including Medicare Savings Programs, Extra Help/Low-Income Subsidy, Medicaid, SNAP, LIHEAP and Missouri Property Tax Credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food",
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Young at Heart Resources' 18-county area includes Andrew County.",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "Help applying for Medicare Savings Programs, LIS, Medicaid, SNAP, LIHEAP and MO PTC.",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/benefits-counseling/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/benefits-counseling/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-yah-inhome",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Young at Heart Resources' 18-county area includes Andrew County."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "In-Home Services & Case Management",
+      "resource_description": "Contracted in-home services to help Missourians 60+ stay safe and independent at home, plus case management.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Young at Heart Resources' 18-county area includes Andrew County.",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "Personal care; homemaker; in-home respite; case management.",
+      "populations_served": null,
+      "age_requirements": "60 and older",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Medicaid recipients: HCBS referral via 866-835-3505 or the DHSS online HCBS Referral Form.",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/in-home-services-family-caregiver-support-services-respite-services/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/in-home-services-family-caregiver-support-services-respite-services/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-yah-caregiver",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Young at Heart Resources' 18-county area includes Andrew County."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Support & Respite (incl. relatives raising children)",
+      "resource_description": "Support for unpaid family caregivers, including older relatives (55+) raising children under 18: caregiver information and access assistance, limited in-home and personal care services and respite.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Young at Heart Resources' 18-county area includes Andrew County.",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "Caregiver information and access help; respite; limited in-home/personal care and supplemental services.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Unpaid caregivers 18+ caring for someone 60+ or someone of any age with Alzheimer's/related disorders; older relatives (not parents) 55+ caring for children under 18; older relatives incl. parents 55+ caring for adults 18–59 with disabilities.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/in-home-services-family-caregiver-support-services-respite-services/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/in-home-services-family-caregiver-support-services-respite-services/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-yah-ombudsman",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Two regional ombudsmen serve Young at Heart Resources' 18-county area including Andrew County."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Confidential advocacy for residents of nursing homes and assisted living facilities: information on choosing facilities, problem resolution, mediation and abuse/neglect awareness.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Two regional ombudsmen serve Young at Heart Resources' 18-county area including Andrew County.",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "Resident advocacy; complaint resolution; facility information; education.",
+      "populations_served": "Long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/ombudsman/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/ombudsman/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-yah-ia",
+      "organization_id": "org-yah",
+      "location_ids": [
+        "loc-yah"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "Young at Heart Resources' 18-county area includes Andrew County; legal services delivered by Legal Aid of Western Missouri under YAH contract."
+      },
+      "organization_name": "Young at Heart Resources (Northwest Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance and Senior Legal Assistance",
+      "resource_description": "Information and assistance connecting older adults to services; contracted legal services for low-income older adults through Legal Aid of Western Missouri.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "1003 W 4th Street (PO Box 185), Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. Young at Heart Resources' 18-county area includes Andrew County; legal services delivered by Legal Aid of Western Missouri under YAH contract.",
+      "telephone_number": "660-240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–4:30 PM; Fri 8:00 AM–12:00 PM",
+      "services_provided": "Information & referral for older adults; senior legal assistance (LAWMO 816-364-2325 / 800-892-2101).",
+      "populations_served": "Older adults and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/what-we-do/information-assistance/",
+      "source_urls": [
+        "https://www.yahresources.org/what-we-do/information-assistance/",
+        "https://www.yahresources.org/what-we-do/legal-assistance/",
+        "https://www.yahresources.org/who-we-are/",
+        "https://www.ma4web.org/find-local-agency/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-afl-hotline",
+      "organization_id": "org-afl",
+      "location_ids": [
+        "loc-afl"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "AFL-CIO Community Services lists 18 Missouri counties served, including Andrew (also Doniphan County, KS)."
+      },
+      "organization_name": "AFL-CIO Community Services (Help Me Now)",
+      "program_name": "Help Me Hotline (Information & Referral)",
+      "resource_description": "Information and referral hotline answered 24/7/365, partnering with United Way as a landline 2-1-1 provider; walk-in help weekdays.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1203 N. 6th Street, St. Joseph, MO 64501",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. AFL-CIO Community Services lists 18 Missouri counties served, including Andrew (also Doniphan County, KS).",
+      "telephone_number": "816-364-1131",
+      "email_address": "aflmail@helpmenow.org",
+      "official_website": "https://www.helpmenow.org/",
+      "hours_of_operation": "Walk-in Mon–Fri 8:00 AM–5:00 PM; Help Me Hotline phones answered 24/7/365",
+      "services_provided": "24/7 information and referral to community resources; walk-in assistance.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Phone 24/7; walk-in Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://www.helpmenow.org/information-referral",
+      "source_urls": [
+        "https://www.helpmenow.org/information-referral",
+        "https://www.helpmenow.org/about-us/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-afl-emergency",
+      "organization_id": "org-afl",
+      "location_ids": [
+        "loc-afl"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Financial"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "AFL-CIO Community Services lists 18 Missouri counties served, including Andrew."
+      },
+      "organization_name": "AFL-CIO Community Services (Help Me Now)",
+      "program_name": "Emergency Assistance Fund",
+      "resource_description": "One-time emergency financial assistance per household, verified with the creditor.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Financial",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "1203 N. 6th Street, St. Joseph, MO 64501",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. AFL-CIO Community Services lists 18 Missouri counties served, including Andrew.",
+      "telephone_number": "816-364-1131",
+      "email_address": "aflmail@helpmenow.org",
+      "official_website": "https://www.helpmenow.org/",
+      "hours_of_operation": "Walk-in Mon–Fri 8:00 AM–5:00 PM; Help Me Hotline phones answered 24/7/365",
+      "services_provided": "One-time emergency payment to a creditor.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "One time per household.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "May require proof of residency, employment or income.",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.helpmenow.org/emergency-assistance",
+      "source_urls": [
+        "https://www.helpmenow.org/emergency-assistance",
+        "https://www.helpmenow.org/about-us/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dss-chafee",
+      "organization_id": "org-dss",
+      "location_ids": [
+        "loc-dss-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Carroll",
+          "Cass",
+          "Chariton",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Howard",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Randolph",
+          "Ray",
+          "Saline",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "DSS Older Youth Program Northwest Region contact lists Andrew County among related locations."
+      },
+      "organization_name": "Missouri Department of Social Services",
+      "program_name": "Older Youth Program (Chafee) – Northwest Region",
+      "resource_description": "Children's Division Older Youth Transition Specialist (Mindy Lent) for current and former foster youth in the Northwest Region.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "geographic_service_coverage_text": "Physical: Saline County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Carroll, Cass, Chariton, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Howard, Johnson, Lafayette, Linn, Livingston, Mercer, Nodaway, Pettis, Platte, Putnam, Randolph, Ray, Saline, Sullivan, Worth counties. DSS Older Youth Program Northwest Region contact lists Andrew County among related locations.",
+      "telephone_number": "(660) 236-7273",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Transition and independent living support for older foster youth.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-northwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-northwest-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ya-wioa",
+      "organization_id": "org-ya",
+      "location_ids": [
+        "loc-ya"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Worth"
+        ],
+        "description": "Youth Alliance WIOA Adult/Dislocated Worker services cover a 16-county NW Missouri area (WDB North region includes Andrew)."
+      },
+      "organization_name": "Youth Alliance",
+      "program_name": "WIOA Adult & Dislocated Worker Services",
+      "resource_description": "WIOA-funded career services for adults and dislocated workers delivered at Missouri Job Centers.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Work & Finance > Adult Education & Learning",
+        "Basic Need > Transportation",
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "5223 Mitchell Avenue, St. Joseph, MO 64507",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Worth counties. Youth Alliance WIOA Adult/Dislocated Worker services cover a 16-county NW Missouri area (WDB North region includes Andrew).",
+      "telephone_number": "816-236-9731",
+      "email_address": null,
+      "official_website": "https://youth-alliance.org/",
+      "hours_of_operation": null,
+      "services_provided": "Career counseling; job search tools; training, certifications, apprenticeships; paid internships/OJT; supportive services (transportation, childcare).",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://youth-alliance.org/crisis-prevention/",
+      "source_urls": [
+        "https://youth-alliance.org/crisis-prevention/",
+        "https://wdbnorthmo.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmhdd",
+      "organization_id": "org-dmhdd",
+      "location_ids": [
+        "loc-dmhdd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Mercer",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "DMH Division of Developmental Disabilities Kirksville Satellite Office counties."
+      },
+      "organization_name": "Missouri Department of Mental Health – Division of Developmental Disabilities",
+      "program_name": "Developmental Disabilities Regional (Satellite) Office – Eligibility & Service Coordination",
+      "resource_description": "State Division of Developmental Disabilities office serving Adair and 13 other Northeast/North Missouri counties; entry point for DD eligibility and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1702 E. LaHarpe, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Grundy, Knox, Lewis, Linn, Livingston, Macon, Mercer, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. DMH Division of Developmental Disabilities Kirksville Satellite Office counties.",
+      "telephone_number": "660-785-2500",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and access to state DD services.",
+      "populations_served": "Individuals with developmental disabilities and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-chil",
+      "location_ids": [
+        "loc-vr-chil"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Caldwell",
+          "Carroll",
+          "Chariton",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Linn",
+          "Livingston",
+          "Mercer"
+        ],
+        "description": "Chillicothe district office serving Caldwell, Carroll, Chariton, Daviess, Grundy, Harrison, Linn, Livingston and Mercer counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Chillicothe District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "603 West Mohawk Road, Chillicothe, MO 64601-3919",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (regional): Caldwell, Carroll, Chariton, Daviess, Grundy, Harrison, Linn, Livingston, Mercer counties. Chillicothe district office serving Caldwell, Carroll, Chariton, Daviess, Grundy, Harrison, Linn, Livingston and Mercer counties.",
+      "telephone_number": "660-646-1542; toll-free 1-866-572-4049",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-finaid",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Financial"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Carroll",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Worth"
+        ],
+        "description": "St. Joseph-area financial aid application covers 14 counties including Andrew."
+      },
+      "organization_name": "Catholic Charities of Kansas City-St. Joseph",
+      "program_name": "Financial Aid (Rent & Utility Assistance)",
+      "resource_description": "Weekly-reviewed applications for help with rent or utility costs; limited funding.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Financial",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "1123 S. 10th Street, St. Joseph, MO 64503",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Carroll, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Worth counties. St. Joseph-area financial aid application covers 14 counties including Andrew.",
+      "telephone_number": "816-232-2885",
+      "email_address": null,
+      "official_website": "https://catholiccharities-kcsj.org/",
+      "hours_of_operation": "Mon–Thu 8:30 AM–4:00 PM",
+      "services_provided": "Rent and utility assistance.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Residents of the listed counties who have not received Catholic Charities financial aid in the past 12 months; one application per household per week.",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Submit the St. Joseph Area online application; applications reviewed each Monday; selected applicants contacted Mon/Tue and must respond within 12 hours.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://catholiccharities-kcsj.org/i-need-help/life-skills-workforce-development/financial-aid/",
+      "source_urls": [
+        "https://catholiccharities-kcsj.org/i-need-help/life-skills-workforce-development/financial-aid/",
+        "https://catholiccharities-kcsj.org/who-we-are/locations-2/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-shcfb-snap",
+      "organization_id": "org-shcfb",
+      "location_ids": [
+        "loc-shcfb"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Worth"
+        ],
+        "description": "Second Harvest serves 18 counties in NW Missouri and NE Kansas (Missouri counties listed); also Atchison, Brown and Doniphan counties, KS."
+      },
+      "organization_name": "Second Harvest Community Food Bank",
+      "program_name": "SNAP Outreach / Application Assistance",
+      "resource_description": "Second Harvest staff help people apply for SNAP (food stamp) benefits.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "915 Douglas Street, St. Joseph, MO 64505",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Worth counties. Second Harvest serves 18 counties in NW Missouri and NE Kansas (Missouri counties listed); also Atchison, Brown and Doniphan counties, KS.",
+      "telephone_number": "816-364-3663",
+      "email_address": "info@shcfb.org",
+      "official_website": "https://www.shcfb.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application assistance.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Call 816-364-3663 for SNAP application help.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.shcfb.org/snap",
+      "source_urls": [
+        "https://www.shcfb.org/snap",
+        "https://www.shcfb.org/county-impact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-shcfb-csfp",
+      "organization_id": "org-shcfb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Atchison",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Worth"
+        ],
+        "description": "Regional application for Caldwell and 11 other counties; Caldwell pickups in Hamilton and Polo."
+      },
+      "organization_name": "Second Harvest Community Food Bank",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program)",
+      "resource_description": "Monthly 18-pound box of healthy foods for food-insecure seniors. Caldwell pickup sites: Caldwell County Food Pantry (Hamilton) and First Baptist Church of Polo.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Atchison, Caldwell, Clinton, Daviess, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Worth counties. Regional application for Caldwell and 11 other counties; Caldwell pickups in Hamilton and Polo.",
+      "telephone_number": "816-364-3663",
+      "email_address": "info@shcfb.org",
+      "official_website": "https://www.shcfb.org/",
+      "hours_of_operation": "Hamilton (303 N. Davis): Mondays 9 AM–12 PM or by appointment; Polo (110 E Elm St): 2nd and 4th Wednesday 4:30–7:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": "Food-insecure seniors",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Mail the regional application to 915 Douglas Street, St. Joseph, MO 64505 or email scouldry@shcfb.org",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.shcfb.org/senior-boxes",
+      "source_urls": [
+        "https://www.shcfb.org/senior-boxes"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-chil",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Livingston",
+          "Grundy",
+          "Mercer",
+          "Carroll"
+        ],
+        "description": "Chillicothe office serving Livingston, Grundy, Mercer, Carroll counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Chillicothe Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims; virtual/telephone appointments while the office relocates.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Livingston, Grundy, Mercer, Carroll counties. Chillicothe office serving Livingston, Grundy, Mercer, Carroll counties.",
+      "telephone_number": "660-646-5051",
+      "email_address": "VSOChillicothe@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Virtual/telephone appointments",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Grundy%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Grundy%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-second-harvest-community-food-bank",
+      "organization_id": "org-bb-second-harvest-community-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-second-harvest-community-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Worth"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Worth."
+      },
+      "organization_name": "Second Harvest Community Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Second Harvest Community Food Bank supplies partner pantries in Livingston County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "915 Douglas Street, St. Joseph, MO 64505",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Worth counties. Feeding Missouri lists this food bank for: Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Worth.",
+      "telephone_number": "(816) 364-3663",
+      "email_address": "info@shcfb.org",
+      "official_website": "https://www.shcfb.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://www.shcfb.org/find-food",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://www.shcfb.org/find-food",
+        "https://www.shcfb.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo065",
+      "organization_id": "org-bb-chillicothe-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo065"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "HUD lists the PHA's physical address in Livingston County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Chillicothe Housing Authority",
+      "program_name": "Public Housing (Chillicothe)",
+      "resource_description": "Housing authority (HUD PHA MO065) in Chillicothe.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "320 PARK Lane, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. HUD lists the PHA's physical address in Livingston County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 646-3215",
+      "email_address": "chilli1@greenhills.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-green-hills-community-action-agency",
+      "organization_id": "org-bb-green-hills-community-action-agency",
+      "location_ids": [
+        "loc-bb-liheap-green-hills-community-action-agency"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Caldwell",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Putnam",
+          "Sullivan"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Caldwell, Daviess, Grundy, Harrison, Linn, Livingston, Mercer, Putnam, Sullivan."
+      },
+      "organization_name": "Green Hills Community Action Agency",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Green Hills Community Action Agency administers LIHEAP heating/cooling assistance and energy crisis help for Livingston County (core service county).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "1506 Oklahoma Ave, Trenton, MO 64683-2587",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Caldwell, Daviess, Grundy, Harrison, Linn, Livingston, Mercer, Putnam, Sullivan counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Caldwell, Daviess, Grundy, Harrison, Linn, Livingston, Mercer, Putnam, Sullivan.",
+      "telephone_number": "(660) 359-6619",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap",
+        "https://www.capncm.org/locations.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-green-hills-womens-shelter",
+      "organization_id": "org-bb-green-hills-womens-shelter",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Grundy",
+          "Harrison",
+          "Livingston",
+          "Mercer",
+          "Putnam",
+          "Sullivan"
+        ],
+        "description": "MOCADSV public directory lists counties served: Caldwell, Clinton, Daviess, DeKalb, Grundy, Harrison, Livingston, Mercer, Putnam, Sullivan."
+      },
+      "organization_name": "Green Hills Women's Shelter",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (800) 942-0649; Trenton Shelter: (660) 359-3297; Cameron-Main Office: (816) 632-4900.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Caldwell, Clinton, Daviess, DeKalb, Grundy, Harrison, Livingston, Mercer, Putnam, Sullivan counties. MOCADSV public directory lists counties served: Caldwell, Clinton, Daviess, DeKalb, Grundy, Harrison, Livingston, Mercer, Putnam, Sullivan.",
+      "telephone_number": "(800) 942-0649",
+      "email_address": null,
+      "official_website": "http://www.greenhillswomensshelter.org",
+      "hours_of_operation": null,
+      "services_provided": "Economic education and advocacy; Legal representation; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Shelter; Employment services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-access-ii-independent-living-center",
+      "organization_id": "org-bb-access-ii-independent-living-center",
+      "location_ids": [
+        "loc-bb-cil-access-ii-independent-living-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Carroll",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Ray",
+          "Worth"
+        ],
+        "description": "MOSILC directory 'Serves': Andrew, Atchison, Buchanan, Caldwell, Carroll, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Ray, Worth."
+      },
+      "organization_name": "Access II Independent Living Center",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "101 Industrial Parkway, Gallatin, MO 64640",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Carroll, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Ray, Worth counties. MOSILC directory 'Serves': Andrew, Atchison, Buchanan, Caldwell, Carroll, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Livingston, Mercer, Nodaway, Ray, Worth.",
+      "telephone_number": "(660) 663-2423",
+      "email_address": "access@accessii.org",
+      "official_website": "http://www.accessii.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-livingston-county-health-center",
+      "organization_id": "org-bb-livingston-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-livingston-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Livingston County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Livingston County Health Center",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Livingston County Health Center in Chillicothe offers immunizations, WIC, blood draw clinics, a Tuesday walk-in nurse clinic, STD/STI testing, vital records, notary, environmental health and free overdose-prevention supplies.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "800 Adam Drive, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. DHSS Local Public Health Agency Directory lists this agency for Livingston County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(660) 646-5506",
+      "email_address": "katie.stephens@livcohealth.com",
+      "official_website": "https://www.livcohealthcenter.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM (closed over the noon hour)",
+      "services_provided": "Immunizations; WIC; blood draws; walk-in nurse clinic; STI testing; vital records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=6",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=6",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/livingston-county-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://livcohealthcenter.com/",
+        "https://livcohealthcenter.com/health-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lv-wic",
+      "organization_id": "org-bb-livingston-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-livingston-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County."
+      },
+      "organization_name": "Livingston County Health Center",
+      "program_name": "WIC Program & Breastfeeding Support",
+      "resource_description": "WIC food packages, one-on-one nutrition coaching, lactation and peer-counselor breastfeeding support and connections to community care.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "800 Adam Drive, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Livingston County.",
+      "telephone_number": "(660) 646-5506",
+      "email_address": "katie.stephens@livcohealth.com",
+      "official_website": "https://www.livcohealthcenter.com/",
+      "hours_of_operation": null,
+      "services_provided": "WIC foods; nutrition coaching; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://livcohealthcenter.com/wic/",
+      "source_urls": [
+        "https://livcohealthcenter.com/wic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lv-vital",
+      "organization_id": "org-bb-livingston-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-livingston-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County."
+      },
+      "organization_name": "Livingston County Health Center",
+      "program_name": "Birth & Death Certificates; Notary",
+      "resource_description": "Certified Missouri birth and death certificates, usually completed during your visit; no appointment needed; notary public services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "800 Adam Drive, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Livingston County.",
+      "telephone_number": "(660) 646-5506",
+      "email_address": "katie.stephens@livcohealth.com",
+      "official_website": "https://www.livcohealthcenter.com/",
+      "hours_of_operation": null,
+      "services_provided": "Certified birth and death certificates; notary",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Government-issued photo ID",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "No appointment needed",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://livcohealthcenter.com/vital-records/",
+      "source_urls": [
+        "https://livcohealthcenter.com/vital-records/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lv-tnc",
+      "organization_id": "org-bb-livingston-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-livingston-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County."
+      },
+      "organization_name": "Livingston County Health Center",
+      "program_name": "Tuesday Walk-In Nurse Clinic",
+      "resource_description": "Walk-in RN clinic every Tuesday: adult immunizations, blood pressure checks, TB skin tests, INR testing and injections; no ID needed.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "800 Adam Drive, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Livingston County.",
+      "telephone_number": "(660) 646-5506",
+      "email_address": "katie.stephens@livcohealth.com",
+      "official_website": "https://www.livcohealthcenter.com/",
+      "hours_of_operation": null,
+      "services_provided": "Adult immunizations; BP checks; TB tests; INR; injections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Most services no charge; TB skin test $10",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-in Tuesdays",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://livcohealthcenter.com/tuesday-nurse-clinic/",
+      "source_urls": [
+        "https://livcohealthcenter.com/tuesday-nurse-clinic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lv-narcan",
+      "organization_id": "org-bb-livingston-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-livingston-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Substance Use Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County."
+      },
+      "organization_name": "Livingston County Health Center",
+      "program_name": "Free Narcan, Fentanyl Test Strips & Health Supplies",
+      "resource_description": "Free Narcan and fentanyl test strips, condoms, tick removal tools and medication disposal pouches at the health center office.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Substance Use Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "800 Adam Drive, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Livingston County.",
+      "telephone_number": "(660) 646-5506",
+      "email_address": "katie.stephens@livcohealth.com",
+      "official_website": "https://www.livcohealthcenter.com/",
+      "hours_of_operation": null,
+      "services_provided": "Overdose prevention supplies; condoms; medication disposal pouches",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://livcohealthcenter.com/resources/",
+      "source_urls": [
+        "https://livcohealthcenter.com/resources/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-northwest-health-services-inc--livingston",
+      "organization_id": "org-bb-northwest-health-services-inc",
+      "location_ids": [
+        "loc-bb-hrsa-northwest-health-services-inc--livingston"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Site county per HRSA data (Livingston). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "NORTHWEST HEALTH SERVICES INC",
+      "program_name": "Health Center Sites – Livingston County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Livingston County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "300 W Business 36, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Site county per HRSA data (Livingston). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(816) 232-6818",
+      "email_address": null,
+      "official_website": "http://www.nwhealth-services.org/",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-north-central-missouri-mental-health-center",
+      "organization_id": "org-bb-north-central-missouri-mental-health-center",
+      "location_ids": [
+        "loc-bb-ccbhc-north-central-missouri-mental-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Caldwell",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Putnam",
+          "Sullivan"
+        ],
+        "description": "Missouri DMH assigned service area(s) 13; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn."
+      },
+      "organization_name": "North Central Missouri Mental Health Center",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Livingston County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1601 East 28th Street, P.O. Box 30, Trenton, MO 64683",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Caldwell, Daviess, Grundy, Harrison, Linn, Livingston, Mercer, Putnam, Sullivan counties. Missouri DMH assigned service area(s) 13; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-preferred-family-healthcare",
+      "organization_id": "org-bb-preferred-family-healthcare",
+      "location_ids": [
+        "loc-bb-ccbhc-preferred-family-healthcare"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Caldwell",
+          "Clark",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Missouri DMH assigned service area(s) 13 and 14; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn, Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion."
+      },
+      "organization_name": "Preferred Family Healthcare",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Livingston County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "900 East LaHarpe Street, Kirksville, MO 63501",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Caldwell, Clark, Daviess, Grundy, Harrison, Knox, Lewis, Linn, Livingston, Macon, Marion, Mercer, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. Missouri DMH assigned service area(s) 13 and 14; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn, Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-chillicothe-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-chillicothe-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Office located in Livingston County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "601 W Mohawk Road, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Office located in Livingston County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-chillicothe",
+      "organization_id": "org-bb-missouri-job-center-chillicothe",
+      "location_ids": [
+        "loc-bb-jobcenter-chillicothe"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Job center located in Livingston County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Chillicothe",
+      "program_name": "Missouri Job Center (Comprehensive)",
+      "resource_description": "Missouri Job Center (Comprehensive location) of the Missouri Office of Workforce Development network. Statewide line (888) 728-JOBS (5627) rings at the nearest job center.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [],
+      "physical_address": "601 W. Mohawk Road, Chillicothe, MO 64601-3919",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Job center located in Livingston County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(660) 646-0671",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Legal Aid of Western Missouri civil legal help for eligible low-income Livingston County residents.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-4",
+      "organization_id": "org-bb-young-at-heart-resources",
+      "location_ids": [
+        "loc-bb-aaa-region-4"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Putnam",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "ma4 lists AAA Region 4 counties served: Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth."
+      },
+      "organization_name": "Young at Heart Resources",
+      "program_name": "Young at Heart Resources (Area Agency on Aging)",
+      "resource_description": "Area Agency on Aging serving older adults in Livingston County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "1003 W 4th Street, Cameron, MO 64429",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. ma4 lists AAA Region 4 counties served: Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth.",
+      "telephone_number": "(660) 240-9400",
+      "email_address": "info@yahresources.org",
+      "official_website": "https://www.yahresources.org",
+      "hours_of_operation": null,
+      "services_provided": "Senior services information; nutrition; in-home services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lv-grmpc",
+      "organization_id": "org-bb-young-at-heart-resources",
+      "location_ids": [
+        "loc-lv-grmpc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Chillicothe and Livingston County."
+      },
+      "organization_name": "Young at Heart Resources",
+      "program_name": "Grand River Multipurpose Center (Senior Nutrition)",
+      "resource_description": "Young at Heart contracted senior nutrition center in Chillicothe.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "607 W Business 36, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Chillicothe and Livingston County.",
+      "telephone_number": "660-646-1555",
+      "email_address": "admin@grandrivermc.com",
+      "official_website": "https://www.yahresources.org",
+      "hours_of_operation": null,
+      "services_provided": "Senior meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.yahresources.org/who-we-are/our-contracting-partners/",
+      "source_urls": [
+        "https://www.yahresources.org/who-we-are/our-contracting-partners/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lv-sa",
+      "organization_id": "org-lv-sa",
+      "location_ids": [
+        "loc-lv-sa"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Chillicothe area."
+      },
+      "organization_name": "The Salvation Army – Chillicothe",
+      "program_name": "Salvation Army Chillicothe Service Center",
+      "resource_description": "Salvation Army service center in Chillicothe offering social services; call for current assistance and hours.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "621 W. Mohawk Road, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Chillicothe area.",
+      "telephone_number": "(660) 646-3538",
+      "email_address": null,
+      "official_website": "https://www.salvationarmyusa.org/mo/chillicothe/w-mohawk-road-corps/contact-us/",
+      "hours_of_operation": null,
+      "services_provided": "Social services assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.salvationarmyusa.org/mo/chillicothe/w-mohawk-road-corps/contact-us/",
+      "source_urls": [
+        "https://www.salvationarmyusa.org/mo/chillicothe/w-mohawk-road-corps/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Livingston County",
+      "resource_description": "Public transportation open to everyone, including Chillicothe in-town service Monday–Friday and intercity routes to St. Joseph and Kansas City (reserve 24 hours ahead; medical trips prioritized).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Livingston County. Livingston County.",
+      "telephone_number": "816-279-3131",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Chillicothe in-town rides; intercity routes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2.00 each way in town",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/livingston",
+      "source_urls": [
+        "https://www.oatstransit.org/livingston"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-nmal-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "DESE-funded AEL program with a Chillicothe class site."
+      },
+      "organization_name": "North Missouri Adult Learning",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Chillicothe",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "geographic_service_coverage_text": "Physical: Macon County. Coverage (regional): Livingston County. DESE-funded AEL program with a Chillicothe class site.",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-059117",
+      "organization_id": "org-sd-059117",
+      "location_ids": [
+        "loc-sd-059117"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Chillicothe R-II attendance area (Livingston County)."
+      },
+      "organization_name": "Chillicothe R-II",
+      "program_name": "Chillicothe R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "2807 Hornet Road, Chillicothe, MO 64601",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Chillicothe R-II attendance area (Livingston County).",
+      "telephone_number": "(660) 646-4566 (liaison: Keri Rodenberg)",
+      "email_address": "krodenberg@chillicotheschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-059114",
+      "organization_id": "org-sd-059114",
+      "location_ids": [
+        "loc-sd-059114"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County R-III attendance area (Livingston County)."
+      },
+      "organization_name": "Livingston County R-III",
+      "program_name": "Livingston County R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "205 Waite St, Chula, MO 64363",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Livingston County R-III attendance area (Livingston County).",
+      "telephone_number": "(660) 639-3135 (liaison: Emily Schmidt)",
+      "email_address": "eschmidt@chulaschool.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-059113",
+      "organization_id": "org-sd-059113",
+      "location_ids": [
+        "loc-sd-059113"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Livingston"
+        ],
+        "description": "Livingston County R-I attendance area (Livingston County)."
+      },
+      "organization_name": "Livingston County R-I",
+      "program_name": "Livingston County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "4944 Hwy Dd, Ludlow, MO 64656",
+      "county": "Livingston",
+      "geographic_service_coverage_text": "Physical: Livingston County. Coverage (county): Livingston County. Livingston County R-I attendance area (Livingston County).",
+      "telephone_number": "(660) 738-4433 (liaison: Shannon Hein)",
+      "email_address": "shein@southwestr1.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Livingston County Food Pantry (403 Locust St, Chillicothe)",
+      "program_name": "Pantry hours/details",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Described only on a City of Chillicothe page (2019 merger article) and the Green Hills CAA list (leads only); city page not treated as an official county guide without Colten's ruling.",
+      "partial_contact": "660-247-2822",
+      "partial_url": "https://www.chillicothecity.org/1347/Life-Center-Food-Pantry-Livingston-Count"
+    },
+    {
+      "organization_name": "Salvation Army Chillicothe food pantry & Pathway of Hope details",
+      "program_name": "Pantry hours, eligibility",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Hours (Wed/Thu 1–4 PM) and Livingston/Grundy eligibility appear only on a City of Chillicothe page; provider page gives address/phone only.",
+      "partial_contact": "(660) 646-3538",
+      "partial_url": "https://www.chillicothecity.org/1343/Salvation-Army"
+    },
+    {
+      "organization_name": "Helping Hands (House of Prayer) / North Missouri Center for Youth and Families / Bella-Brooke Adult Day Center / PAST re-entry guide",
+      "program_name": "Clothing, youth, adult day, re-entry",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Only city-site news articles (2014–2019) or a city-hosted partnership PDF; not verified on provider sources.",
+      "partial_contact": null,
+      "partial_url": "https://www.chillicothecity.org/1249/Assistance-Programs"
+    },
+    {
+      "organization_name": "Livingston County emergency management director",
+      "program_name": "County EMD",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "reason": "SEMA page lists Chillicothe contacts without a clear county EMD label; not published.",
+      "partial_contact": null,
+      "partial_url": "https://sema.dps.mo.gov/county/search.php?id=117"
+    },
+    {
+      "organization_name": "Missouri Veterans Commission – Chillicothe office",
+      "program_name": "Office address",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "MVC lists the Chillicothe office as relocating (virtual/telephone appointments, 660-646-5051, position vacant); reused Grundy record has no address.",
+      "partial_contact": "660-646-5051",
+      "partial_url": "https://mvc.dps.mo.gov/"
+    }
+  ]
+}
