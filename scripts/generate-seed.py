@@ -239,7 +239,7 @@ def slugify(name: str) -> str:
 def counties() -> list[dict]:
     rows = []
     for name, seat, kind, explicit in RAW_COUNTIES:
-        display = name if kind == "independent-city" else f"{name} County"
+        display = name if kind == "independent-city" or name.endswith(" County") else f"{name} County"
         sid = explicit or slugify(name)
         aliases = []
         if name.startswith("St.") or name.startswith("Ste."):

@@ -13,7 +13,7 @@ export default function CountiesPage() {
   const letters = [...new Set(counties.map((county) => county.name[0]))];
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
-      <h1 className="font-serif text-4xl">All 115 jurisdictions</h1>
+      <h1 className="font-serif text-4xl">All Missouri counties and St. Louis City</h1>
       <p className="mt-3 max-w-3xl text-muted">
         114 counties and the independent City of St. Louis. Open a place to see local and regional programs, plus statewide and federal resources that serve it.
       </p>

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getCounties, getDirectorySummary } from "@/lib/catalog";
 
+const formatCount = (value: number) => value.toLocaleString("en-US");
+
 export default function HomePage() {
   const counties = getCounties();
   const summary = getDirectorySummary();
@@ -30,11 +32,13 @@ export default function HomePage() {
           <button className="min-h-12 rounded-full bg-[#0c4da2] px-6 font-bold text-white" type="submit">Show resources</button>
         </div>
         <p className="mt-3 text-sm text-muted">
-          All 115 jurisdictions are loaded. {summary.publishedPrograms} programs are published after shared regional providers are combined, including {summary.sharedPrograms} statewide and federal programs. {summary.verifiedCounties} counties also have a hand-verified set that replaces overlapping backbone listings: {summary.countyNames.join(", ")}.
+          Covers all {counties.filter((county) => county.kind === "county").length} Missouri counties and{" "}
+          {counties.filter((county) => county.kind === "independent-city").map((county) => county.name).join(", ")}, with{" "}
+          {formatCount(summary.publishedPrograms)} programs, including {formatCount(summary.sharedPrograms)} statewide and federal ones.
         </p>
       </form>
       <p className="mt-6 text-sm">
-        <Link href="/counties" className="font-bold text-[#0c4da2] underline">Browse all 115 places</Link>
+        <Link href="/counties" className="font-bold text-[#0c4da2] underline">Browse all counties and St. Louis City</Link>
       </p>
     </div>
   );
