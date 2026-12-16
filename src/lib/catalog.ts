@@ -56,7 +56,15 @@ type DirectoryRecords = {
   backboneFiles: string[];
 };
 
+let directoryCache: DirectoryRecords | undefined;
+
 function loadDirectory(): DirectoryRecords {
+  if (directoryCache) return directoryCache;
+  directoryCache = buildDirectory();
+  return directoryCache;
+}
+
+function buildDirectory(): DirectoryRecords {
   const imported = readImports();
   const published = loadPublishedDirectory(DATA) as DirectoryRecords;
   const organizations = new Map<string, Organization>();
@@ -99,7 +107,15 @@ export function getDirectorySummary() {
   };
 }
 
+let profilesCache: ResourceProfile[] | undefined;
+
 export function getProfiles(): ResourceProfile[] {
+  if (profilesCache) return profilesCache;
+  profilesCache = buildProfiles();
+  return profilesCache;
+}
+
+function buildProfiles(): ResourceProfile[] {
   const directory = loadDirectory();
   const counties = getCounties();
   const categories = getCategories();
