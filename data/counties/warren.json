@@ -1,0 +1,3226 @@
+{
+  "metadata": {
+    "county": "Warren",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 33,
+    "total_programs": 38,
+    "total_service_locations": 34,
+    "programs_physically_in_county": 21,
+    "programs_regional_or_out_of_county": 17,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 34,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Community Resources",
+      "Parenting Assistance",
+      "Immigration & Multicultural Services",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 2,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "Warren County Community Resource Guide 2025 (Warren County Health Department)",
+        "DHSS LPHA page",
+        "wcseniorcenter.org",
+        "warrencountypathfinders.org resources",
+        "warrenton-mo.org helpful numbers",
+        "nemoaaa.org services by county",
+        "SEMA id 219",
+        "DESE liaison list (109)"
+      ]
+    },
+    "notes": "Phase 4 batch 20 hand-verified file for Warren County (Warrenton, Wright City, Marthasville, Truesdale). DV shelter addresses intentionally omitted. Most local listings come from the 2025 Warren County Community Resource Guide published by the Warren County Health Department (current official county resource guide), plus the WC Senior Center site and SEMA. Regional records reused from Adair, Clark, Jefferson, Marion, Montgomery, St. Charles, Saline and the backbone keep their IDs; St. Louis-based MOCADSV listings, the four flagged SBDC records and the AAA region 5 duplicate were not added. The Warren County R-III liaison address shows 'Memorial Pkwy' without a street number, as on the DESE list.",
+    "phase": "Phase 4 batch 20"
+  },
+  "organizations": [
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-ch-sccael",
+      "organization_name": "St. Charles Community College – Adult Education & ESL",
+      "official_website": "https://www.stchas.edu/workforce-community/adult-education-esl/index.php",
+      "telephone_number": "636-922-8411",
+      "email_address": null
+    },
+    {
+      "id": "org-cacnemo",
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "official_website": "https://www.cacnemo.org/",
+      "telephone_number": "573-221-2256",
+      "email_address": null
+    },
+    {
+      "id": "org-ch-cc",
+      "organization_name": "Community Council of St. Charles County",
+      "official_website": "https://www.communitycouncilstc.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-stpat",
+      "organization_name": "St. Patrick Center – Supportive Services for Veteran Families",
+      "official_website": "https://www.stpatrickcenter.org/",
+      "telephone_number": "636-931-7696",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-warrenton",
+      "organization_name": "Missouri Veterans Commission – Warrenton Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "636-202-6215",
+      "email_address": "VSOWarrenton@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-saline-county-health-department",
+      "organization_name": "Saline County Health Department",
+      "official_website": "https://www.salinecountyhealthdepartment.com",
+      "telephone_number": "(660) 886-3434",
+      "email_address": "Tara.Brewer@lpha.mo.gov"
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-bb-st-louis-area-foodbank",
+      "organization_name": "St. Louis Area Foodbank",
+      "official_website": "https://stlfoodbank.org/",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-northeast-community-action-corporation",
+      "organization_name": "Northeast Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 564-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-turning-point",
+      "organization_name": "Turning Point",
+      "official_website": "http://www.turningpointdvs.com",
+      "telephone_number": "(888) 873-7233",
+      "email_address": "exec.director@turningpointdvs.com"
+    },
+    {
+      "id": "org-bb-dcil-delta-center-for-independent-living",
+      "organization_name": "DCIL – Delta Center for Independent Living",
+      "official_website": "https://www.dcil.org",
+      "telephone_number": "(636) 926-8761",
+      "email_address": "info@dcil.org"
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "COMPASS HEALTH, INC",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-eastern-missouri",
+      "organization_name": "Legal Services of Eastern Missouri",
+      "official_website": "https://www.lsem.org",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-warren-county-health-department",
+      "organization_name": "Warren County Health Department",
+      "official_website": "https://www.warrencountyhealth.com",
+      "telephone_number": "(636) 456-7474",
+      "email_address": "swhite@warrencountymo.gov"
+    },
+    {
+      "id": "org-wa-sc",
+      "organization_name": "Warren County Council on Aging – WC Senior Center",
+      "official_website": "https://wcseniorcenter.org/",
+      "telephone_number": "636-456-3379",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-agape",
+      "organization_name": "Agape Ministry of Warren County, Inc.",
+      "official_website": "https://www.agapemo.org/",
+      "telephone_number": "636-456-4645",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-swcfp",
+      "organization_name": "Southern Warren County Food Pantry",
+      "official_website": null,
+      "telephone_number": "636-433-2077",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-wcfp",
+      "organization_name": "Wright City Community Food Pantry",
+      "official_website": null,
+      "telephone_number": "636-295-0540",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-anchor",
+      "organization_name": "Anchor House of Warren County",
+      "official_website": "https://anchorhouseowc.com/",
+      "telephone_number": "636-357-2900",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-pf",
+      "organization_name": "Warren County Pathfinders",
+      "official_website": "https://www.warrencountypathfinders.org/",
+      "telephone_number": "636-456-7518",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-temco",
+      "organization_name": "TEMCO, Inc.",
+      "official_website": "https://www.temcoworkshop.com/",
+      "telephone_number": "636-433-2335",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-necac",
+      "organization_name": "North East Community Action Corporation (NECAC) – Warrenton",
+      "official_website": "https://www.necac.org/",
+      "telephone_number": "636-456-2933",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-yin",
+      "organization_name": "Youth In Need",
+      "official_website": "https://www.youthinneed.org/",
+      "telephone_number": "888-757-9374",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-lib",
+      "organization_name": "Scenic Regional Library",
+      "official_website": "https://www.scenicregional.org/",
+      "telephone_number": "636-456-3321",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-morides",
+      "organization_name": "MO Rides",
+      "official_website": "https://www.morides.org/",
+      "telephone_number": "636-359-4656",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-654-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-wa-ema",
+      "organization_name": "Warren County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(636) 456-3786",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-109003",
+      "organization_name": "Warren County R-III",
+      "official_website": null,
+      "telephone_number": "(636) 456-6903",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-109002",
+      "organization_name": "Wright City R-II of Warren County",
+      "official_website": null,
+      "telephone_number": "(636) 745-7500",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-ch-sccael",
+      "location_name": "St. Charles Community College",
+      "physical_address": "4601 Mid Rivers Mall Drive, Cottleville, MO 63376",
+      "county": "St. Charles",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_name": "The Child Advocacy Center – Hannibal",
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-warrenton",
+      "organization_id": "org-mvc-warrenton",
+      "location_name": "Warrenton Veteran Service Office",
+      "physical_address": "111 Steinhagen Road, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-hd",
+      "organization_id": "org-bb-saline-county-health-department",
+      "location_name": "Saline County Health Department",
+      "physical_address": "1825 S Atchison Ave, Marshall, MO 65340",
+      "county": "Saline",
+      "hours_of_operation": "Tuesday–Friday 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_name": "St. Louis Area Foodbank",
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "Northeast Community Action Corporation – LIHEAP office",
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-dcil-delta-center-for-independent-living",
+      "organization_id": "org-bb-dcil-delta-center-for-independent-living",
+      "location_name": "DCIL – Delta Center for Independent Living",
+      "physical_address": "3837 McClay Road Suite T, St Peters, MO 63376",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--warren-1",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health Inc.",
+      "physical_address": "19515 Brune Pkwy, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--warren-2",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health, Inc.",
+      "physical_address": "511 Ashland Ave, Suite A, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-1",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Main Office - St. Louis",
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-2",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-3",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Union Office",
+      "physical_address": "20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-warren-county-health-department",
+      "organization_id": "org-bb-warren-county-health-department",
+      "location_name": "Warren County Health Department",
+      "physical_address": "101 Mockingbird Lane, Suite 100, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-hd",
+      "organization_id": "org-bb-warren-county-health-department",
+      "location_name": "Warren County Health Department",
+      "physical_address": "101 Mockingbird Lane, Suite 100, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-sc",
+      "organization_id": "org-wa-sc",
+      "location_name": "Warren County Senior Center",
+      "physical_address": "501 Ashland Ave., Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-agape",
+      "organization_id": "org-wa-agape",
+      "location_name": "Agape Ministry of Warren County",
+      "physical_address": "28855 Legion Trail, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-swcfp",
+      "organization_id": "org-wa-swcfp",
+      "location_name": "Southern Warren County Food Pantry",
+      "physical_address": "16371 Hwy O, Marthasville, MO 63357",
+      "county": "Warren",
+      "hours_of_operation": "2nd Tuesday 6:30–7:30 PM; 3rd Saturday 11:00 AM–12:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-wcfp",
+      "organization_id": "org-wa-wcfp",
+      "location_name": "Wright City Community Food Pantry",
+      "physical_address": "217 E. First Street North, Wright City, MO 63390",
+      "county": "Warren",
+      "hours_of_operation": "Wednesdays 4:00–6:00 PM; 2nd and 4th Saturdays 10:00–11:30 AM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-anchor",
+      "organization_id": "org-wa-anchor",
+      "location_name": "Anchor House of Warren County",
+      "physical_address": "24010 West Veterans Memorial Pkwy, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-pf",
+      "organization_id": "org-wa-pf",
+      "location_name": "Warren County Pathfinders",
+      "physical_address": "26321 Dry Fork Road, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-temco",
+      "organization_id": "org-wa-temco",
+      "location_name": "TEMCO, Inc.",
+      "physical_address": "16950 Rinne Road, Marthasville, MO 63357",
+      "county": "Warren",
+      "hours_of_operation": "8:00 AM–3:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-necac",
+      "organization_id": "org-wa-necac",
+      "location_name": "NECAC Warrenton Office",
+      "physical_address": "120 East Main Street, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-yin",
+      "organization_id": "org-wa-yin",
+      "location_name": "Marvin Marks Child Development Center",
+      "physical_address": "1022 Steinhagen, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-lib-w",
+      "organization_id": "org-wa-lib",
+      "location_name": "Scenic Regional Library – Warrenton",
+      "physical_address": "912 State Hwy 47, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-lib-wc",
+      "organization_id": "org-wa-lib",
+      "location_name": "Scenic Regional Library – Wright City",
+      "physical_address": "60 Wildcat Dr., Wright City, MO 63390",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-morides",
+      "organization_id": "org-wa-morides",
+      "location_name": "MO Rides",
+      "physical_address": "111 Steinhagen Rd., Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-warrenton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Warrenton Resource Center",
+      "physical_address": "513 West Booneslick Road, Suite 1, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wa-ema",
+      "organization_id": "org-wa-ema",
+      "location_name": "Warren County Emergency Management",
+      "physical_address": "101 Mockingbird Lane, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-109003",
+      "organization_id": "org-sd-109003",
+      "location_name": "Warren County R-III – liaison office",
+      "physical_address": "Memorial Pkwy, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-109002",
+      "organization_id": "org-sd-109002",
+      "location_name": "Wright City R-II of Warren County – liaison office",
+      "physical_address": "90 Bell Rd, Wright City, MO 63390",
+      "county": "Warren",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-ch-sccael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren"
+        ],
+        "description": "Adults needing high school equivalency, basic skills or English language classes."
+      },
+      "organization_name": "St. Charles Community College – Adult Education & ESL",
+      "program_name": "Adult Education, HiSET Prep & ESL Classes",
+      "resource_description": "Free adult education, high school equivalency preparation and English as a Second Language classes at the main campus and additional locations.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [
+        "Family & Community > Immigration & Multicultural Services"
+      ],
+      "physical_address": "4601 Mid Rivers Mall Drive, Cottleville, MO 63376",
+      "county": "St. Charles",
+      "geographic_service_coverage_text": "Physical: St. Charles County. Coverage (regional): St. Charles, Lincoln, Warren counties. Adults needing high school equivalency, basic skills or English language classes.",
+      "telephone_number": "636-922-8411",
+      "email_address": null,
+      "official_website": "https://www.stchas.edu/workforce-community/adult-education-esl/index.php",
+      "hours_of_operation": null,
+      "services_provided": "HiSET prep; adult basic education; ESL",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.stchas.edu/workforce-community/adult-education-esl/index.php",
+      "source_urls": [
+        "https://www.stchas.edu/workforce-community/adult-education-esl/index.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_ids": [
+        "loc-cacnemo"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Marion",
+          "Monroe",
+          "Shelby",
+          "Lewis",
+          "Clark",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "14-county service area including Marion County; Hannibal office."
+      },
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews, Advocacy & Therapy)",
+      "resource_description": "Child-friendly forensic interviews, child and family advocacy, mental health therapy and prevention education for children disclosing abuse or neglect.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): St. Charles, Lincoln, Warren, Montgomery, Pike, Ralls, Marion, Monroe, Shelby, Lewis, Clark, Knox, Scotland, Schuyler counties. 14-county service area including Marion County; Hannibal office.",
+      "telephone_number": "573-221-2256",
+      "email_address": null,
+      "official_website": "https://www.cacnemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; therapy; prevention education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cacnemo.org/what-we-do/",
+      "source_urls": [
+        "https://www.cacnemo.org/what-we-do/",
+        "https://www.cacnemo.org/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ch-ce",
+      "organization_id": "org-ch-cc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Homelessness"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren"
+        ],
+        "description": "People experiencing or at risk of homelessness in St. Charles, Lincoln and Warren counties."
+      },
+      "organization_name": "Community Council of St. Charles County",
+      "program_name": "Coordinated Entry for Homeless Services (Tri-County CoC)",
+      "resource_description": "Single entry point for homeless and housing assistance: call 2-1-1 and indicate a housing need to reach a Coordinated Entry case manager.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Homelessness"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): St. Charles, Lincoln, Warren counties. People experiencing or at risk of homelessness in St. Charles, Lincoln and Warren counties.",
+      "telephone_number": "2-1-1",
+      "email_address": null,
+      "official_website": "https://www.communitycouncilstc.org/",
+      "hours_of_operation": null,
+      "services_provided": "Housing needs assessment; referral and placement",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.communitycouncilstc.org/coc/coordinated-entry-for-homeless-services",
+      "source_urls": [
+        "https://www.communitycouncilstc.org/coc/coordinated-entry-for-homeless-services",
+        "https://www.sccmo.org/312/Housing-and-Social-Assistance-Programs",
+        "https://www.sccmo.org/2113/Community-Resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jf-ssvf",
+      "organization_id": "org-stpat",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Franklin",
+          "Jefferson",
+          "Lincoln",
+          "St. Charles",
+          "St. Francois",
+          "St. Louis",
+          "St. Louis City",
+          "Ste. Genevieve",
+          "Warren",
+          "Washington"
+        ],
+        "description": "VA-funded SSVF counties."
+      },
+      "organization_name": "St. Patrick Center – Supportive Services for Veteran Families",
+      "program_name": "Supportive Services for Veteran Families (SSVF)",
+      "resource_description": "Case management, homelessness prevention, rapid rehousing, healthcare navigation, food, rent/utility assistance and limited vehicle repair for veterans and their families; Jefferson County intake via DRA (x145).",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Franklin, Jefferson, Lincoln, St. Charles, St. Francois, St. Louis, St. Louis City, Ste. Genevieve, Warren, Washington counties. VA-funded SSVF counties.",
+      "telephone_number": "636-931-7696",
+      "email_address": null,
+      "official_website": "https://www.stpatrickcenter.org/",
+      "hours_of_operation": "Mon–Fri 8 AM–4:30 PM",
+      "services_provided": "Veteran housing stabilization",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jeffcohealth.org/wp-content/uploads/2026/07/Resource-Guide_Jefferson-County-MO_Updated-June-2026-FINAL.pdf",
+      "source_urls": [
+        "https://jeffcohealth.org/wp-content/uploads/2026/07/Resource-Guide_Jefferson-County-MO_Updated-June-2026-FINAL.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-warrenton",
+      "location_ids": [
+        "loc-mvc-warrenton"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Warren",
+          "Pike",
+          "Montgomery"
+        ],
+        "description": "Warrenton office serving Warren, Pike, Montgomery counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Warrenton Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "111 Steinhagen Road, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (regional): Warren, Pike, Montgomery counties. Warrenton office serving Warren, Pike, Montgomery counties.",
+      "telephone_number": "636-202-6215",
+      "email_address": "VSOWarrenton@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Montgomery%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Montgomery%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-cyshcn",
+      "organization_id": "org-bb-saline-county-health-department",
+      "location_ids": [
+        "loc-sa-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Saline",
+          "Carroll",
+          "Chariton",
+          "Randolph",
+          "Howard",
+          "Boone",
+          "Cooper",
+          "Pettis",
+          "Johnson",
+          "Lafayette",
+          "Audrain",
+          "Callaway",
+          "Montgomery",
+          "Pike",
+          "Lincoln",
+          "Warren"
+        ],
+        "description": "Children and youth from birth to age 21 meeting medical (and for funding, financial) eligibility."
+      },
+      "organization_name": "Saline County Health Department",
+      "program_name": "Children & Youth with Special Health Care Needs Service Coordination",
+      "resource_description": "Service coordination and limited payer-of-last-resort funding for diagnostic and treatment services for children with special health care needs; the department covers 16 counties.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1825 S Atchison Ave, Marshall, MO 65340",
+      "county": "Saline",
+      "geographic_service_coverage_text": "Physical: Saline County. Coverage (regional): Saline, Carroll, Chariton, Randolph, Howard, Boone, Cooper, Pettis, Johnson, Lafayette, Audrain, Callaway, Montgomery, Pike, Lincoln, Warren counties. Children and youth from birth to age 21 meeting medical (and for funding, financial) eligibility.",
+      "telephone_number": "660-886-9091",
+      "email_address": "Tara.Brewer@lpha.mo.gov",
+      "official_website": "https://www.salinecountyhealthdepartment.com",
+      "hours_of_operation": "Tuesday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Service coordination; limited medical funding",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.salinecountyhealthmo.gov/children-and-youth-with-special-hea",
+      "source_urls": [
+        "https://www.salinecountyhealthmo.gov/children-and-youth-with-special-hea",
+        "https://salinecountyhealthdepartment.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_ids": [
+        "loc-bb-foodbank-st-louis-area-foodbank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Lincoln",
+          "Montgomery",
+          "Pike",
+          "St. Charles",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington."
+      },
+      "organization_name": "St. Louis Area Foodbank",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington counties. Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington.",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null,
+      "official_website": "https://stlfoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://stlfoodbank.org/find-food/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://stlfoodbank.org/find-food/",
+        "https://stlfoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-northeast-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "St. Charles",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "LIHEAP Energy Assistance Application Agency",
+      "resource_description": "Local contracted agency for Missouri's Low Income Home Energy Assistance Program (LIHEAP). Missouri DSS directs residents of the listed counties to send their LIHEAP application to this agency.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, St. Charles, Shelby, Warren counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren.",
+      "telephone_number": "(573) 564-4002",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-turning-point",
+      "organization_id": "org-bb-turning-point",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Franklin",
+          "Gasconade",
+          "Lincoln",
+          "Montgomery",
+          "St. Charles",
+          "St. Louis County",
+          "Warren"
+        ],
+        "description": "MOCADSV public directory lists counties served: Franklin, Gasconade, Lincoln, Montgomery, St. Charles, St. Louis County, Warren."
+      },
+      "organization_name": "Turning Point",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Human Trafficking. Phone lines: Hotline (Toll-Free): (888) 873-7233; Shelter: (636) 456-1186; Main Office: (636) 456-1186.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Franklin, Gasconade, Lincoln, Montgomery, St. Charles, St. Louis County, Warren counties. MOCADSV public directory lists counties served: Franklin, Gasconade, Lincoln, Montgomery, St. Charles, St. Louis County, Warren.",
+      "telephone_number": "(888) 873-7233",
+      "email_address": "exec.director@turningpointdvs.com",
+      "official_website": "http://www.turningpointdvs.com",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Economic education and advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-dcil-delta-center-for-independent-living",
+      "organization_id": "org-bb-dcil-delta-center-for-independent-living",
+      "location_ids": [
+        "loc-bb-cil-dcil-delta-center-for-independent-living"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lincoln",
+          "St. Charles",
+          "Warren"
+        ],
+        "description": "MOSILC directory 'Serves': St. Charles, Lincoln, and Warren."
+      },
+      "organization_name": "DCIL – Delta Center for Independent Living",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3837 McClay Road Suite T, St Peters, MO 63376",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lincoln, St. Charles, Warren counties. MOSILC directory 'Serves': St. Charles, Lincoln, and Warren.",
+      "telephone_number": "(636) 926-8761",
+      "email_address": "info@dcil.org",
+      "official_website": "https://www.dcil.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--warren",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--warren-1",
+        "loc-bb-hrsa-compass-health-inc--warren-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Site county per HRSA data (Warren). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "COMPASS HEALTH, INC",
+      "program_name": "Health Center Sites – Warren County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Warren County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "19515 Brune Pkwy, Warrenton, MO 63383; 511 Ashland Ave, Suite A, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Site county per HRSA data (Warren). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "Compass Health Inc.: 40 hours per week (HRSA-reported); Compass Health, Inc.: 40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 7, 8B, 11, 16, 17A, and 22.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lsem",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lsem-1",
+        "loc-bb-legal-lsem-2",
+        "loc-bb-legal-lsem-3"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Franklin",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "St. Charles",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington."
+      },
+      "organization_name": "Legal Services of Eastern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 21-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101; 801 Broadway, Room 200, Hannibal, MO 63401; 20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, St. Charles, St. Louis County, St. Louis City, Schuyler, Scotland, Shelby, Warren, Washington counties. Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington.",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null,
+      "official_website": "https://www.lsem.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/about/faq/",
+      "source_urls": [
+        "https://lsem.org/about/faq/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-warren-county-health-department",
+      "organization_id": "org-bb-warren-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-warren-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Warren County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Warren County Health Department",
+      "program_name": "Warren County Health Department",
+      "resource_description": "Local public health agency in Warrenton: immunizations and TB testing by appointment, blood pressure screening, communicable disease investigation, walk-in STI testing (Tuesday–Friday 9 AM–4 PM), mobile clinic, water testing drop-off and Care Trak; publishes the Warren County Community Resource Guide.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "101 Mockingbird Lane, Suite 100, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. DHSS Local Public Health Agency Directory lists this agency for Warren County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(636) 456-7474",
+      "email_address": "swhite@warrencountymo.gov",
+      "official_website": "https://www.warrencountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; STI testing; TB testing; disease investigation; mobile clinic",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=11",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=11",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/warren-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-vital",
+      "organization_id": "org-bb-warren-county-health-department",
+      "location_ids": [
+        "loc-wa-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "statewide",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Anyone eligible for a Missouri birth or death certificate, with proper identification."
+      },
+      "organization_name": "Warren County Health Department",
+      "program_name": "Missouri Birth & Death Certificates (Warren County Health Department)",
+      "resource_description": "Missouri birth and death certificates issued at the health department.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "101 Mockingbird Lane, Suite 100, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (statewide): Warren County. Anyone eligible for a Missouri birth or death certificate, with proper identification.",
+      "telephone_number": "636-456-7474",
+      "email_address": "swhite@warrencountymo.gov",
+      "official_website": "https://www.warrencountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-sc",
+      "organization_id": "org-wa-sc",
+      "location_ids": [
+        "loc-wa-sc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Older adults across Warren County."
+      },
+      "organization_name": "Warren County Council on Aging – WC Senior Center",
+      "program_name": "WC Senior Center (Congregate Meals & Activities)",
+      "resource_description": "Senior center serving all of Warren County with congregate meals 11:30 AM–12:30 PM; often has gently used medical equipment available.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "501 Ashland Ave., Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Older adults across Warren County.",
+      "telephone_number": "636-456-3379",
+      "email_address": null,
+      "official_website": "https://wcseniorcenter.org/",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "services_provided": "Congregate meals; senior activities; loaner medical equipment",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcseniorcenter.org/about-us/",
+      "source_urls": [
+        "https://wcseniorcenter.org/about-us/",
+        "https://wcseniorcenter.org/",
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-agapefp",
+      "organization_id": "org-wa-agape",
+      "location_ids": [
+        "loc-wa-agape"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Warren County residents."
+      },
+      "organization_name": "Agape Ministry of Warren County, Inc.",
+      "program_name": "Agape Ministry Food Pantry",
+      "resource_description": "Food pantry serving Warren County residents.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "28855 Legion Trail, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Warren County residents.",
+      "telephone_number": "636-456-4645",
+      "email_address": null,
+      "official_website": "https://www.agapemo.org/",
+      "hours_of_operation": "Monday, Tuesday, Thursday 9:00 AM–2:00 PM",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-agapea",
+      "organization_id": "org-wa-agape",
+      "location_ids": [
+        "loc-wa-agape"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Warren County residents; call for an appointment."
+      },
+      "organization_name": "Agape Ministry of Warren County, Inc.",
+      "program_name": "Agape Ministry Emergency Assistance (Utilities, Rent, Clothing & Prescriptions)",
+      "resource_description": "Help with electric, water and propane disconnect notices, delinquent rent with eviction notices, some prescription medications, weatherization, clothing, furniture, household items, school supplies and Christmas programs.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Clothing",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "28855 Legion Trail, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Warren County residents; call for an appointment.",
+      "telephone_number": "636-456-4645",
+      "email_address": null,
+      "official_website": "https://www.agapemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Utility and rent assistance; clothing; prescriptions",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-swcfp",
+      "organization_id": "org-wa-swcfp",
+      "location_ids": [
+        "loc-wa-swcfp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Residents of Augusta, Concord Hill, Dutzow, Femme Osage, Holstein, Hopewell, Marthasville or Treloar."
+      },
+      "organization_name": "Southern Warren County Food Pantry",
+      "program_name": "Southern Warren County Food Pantry",
+      "resource_description": "Food pantry listed in the Warren County Community Resource Guide.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "16371 Hwy O, Marthasville, MO 63357",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Residents of Augusta, Concord Hill, Dutzow, Femme Osage, Holstein, Hopewell, Marthasville or Treloar.",
+      "telephone_number": "636-433-2077",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd Tuesday 6:30–7:30 PM; 3rd Saturday 11:00 AM–12:00 PM",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-wcfp",
+      "organization_id": "org-wa-wcfp",
+      "location_ids": [
+        "loc-wa-wcfp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "First come, first served; proof of address needed for new clients."
+      },
+      "organization_name": "Wright City Community Food Pantry",
+      "program_name": "Wright City Community Food Pantry",
+      "resource_description": "Food pantry listed in the Warren County Community Resource Guide.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "217 E. First Street North, Wright City, MO 63390",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. First come, first served; proof of address needed for new clients.",
+      "telephone_number": "636-295-0540",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Wednesdays 4:00–6:00 PM; 2nd and 4th Saturdays 10:00–11:30 AM",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-anchor",
+      "organization_id": "org-wa-anchor",
+      "location_ids": [
+        "loc-wa-anchor"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "People experiencing homelessness, with priority for homeless veterans."
+      },
+      "organization_name": "Anchor House of Warren County",
+      "program_name": "Anchor House (Homeless Housing, Priority for Veterans)",
+      "resource_description": "Housing for the area homeless with onsite support for Compass clients, shuttle transportation, church outreach, a soup kitchen and a Community Closet.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Special Populations > Veterans Services",
+        "Basic Need > Meal Services",
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "24010 West Veterans Memorial Pkwy, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. People experiencing homelessness, with priority for homeless veterans.",
+      "telephone_number": "636-357-2900",
+      "email_address": null,
+      "official_website": "https://anchorhouseowc.com/",
+      "hours_of_operation": null,
+      "services_provided": "Homeless housing; soup kitchen; clothing closet",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-pf",
+      "organization_id": "org-wa-pf",
+      "location_ids": [
+        "loc-wa-pf"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Residents with developmental disabilities in Warren and surrounding counties."
+      },
+      "organization_name": "Warren County Pathfinders",
+      "program_name": "Warren County Pathfinders (DD Residential, Day, Recreation & Transportation)",
+      "resource_description": "Residential, day and recreation programs, transportation and Special Olympics services for people with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "26321 Dry Fork Road, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Residents with developmental disabilities in Warren and surrounding counties.",
+      "telephone_number": "636-456-7518",
+      "email_address": null,
+      "official_website": "https://www.warrencountypathfinders.org/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "DD residential and day programs; transportation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+        "https://warrencountypathfinders.org/resources/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-temco",
+      "organization_id": "org-wa-temco",
+      "location_ids": [
+        "loc-wa-temco"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Adults with developmental disabilities."
+      },
+      "organization_name": "TEMCO, Inc.",
+      "program_name": "TEMCO Sheltered Employment & Job Skills Training",
+      "resource_description": "Non-profit packaging and assembly company employing people with developmental disabilities, with individualized support and intensive job skills training.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "16950 Rinne Road, Marthasville, MO 63357",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Adults with developmental disabilities.",
+      "telephone_number": "636-433-2335",
+      "email_address": null,
+      "official_website": "https://www.temcoworkshop.com/",
+      "hours_of_operation": "8:00 AM–3:30 PM",
+      "services_provided": "Sheltered employment; job skills training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-necac-wic",
+      "organization_id": "org-wa-necac",
+      "location_ids": [
+        "loc-wa-necac"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Financially eligible women, infants and children under 5 at nutritional risk."
+      },
+      "organization_name": "North East Community Action Corporation (NECAC) – Warrenton",
+      "program_name": "NECAC WIC & Social Services (Warrenton)",
+      "resource_description": "WIC nutrition program and social service programs for low-income households.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "120 East Main Street, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Financially eligible women, infants and children under 5 at nutritional risk.",
+      "telephone_number": "636-456-2933",
+      "email_address": null,
+      "official_website": "https://www.necac.org/",
+      "hours_of_operation": null,
+      "services_provided": "WIC; social services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-necac-ih",
+      "organization_id": "org-wa-necac",
+      "location_ids": [
+        "loc-wa-necac"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Accepts VA, Veterans Home Care, Medicaid, Area Agencies on Aging, private insurance and private pay."
+      },
+      "organization_name": "North East Community Action Corporation (NECAC) – Warrenton",
+      "program_name": "NECAC In-Home Services",
+      "resource_description": "Personal care, housekeeping, meal preparation and shopping, nursing services (medication set-ups, blood draws, diabetic nail care), respite and private duty care.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "120 East Main Street, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Accepts VA, Veterans Home Care, Medicaid, Area Agencies on Aging, private insurance and private pay.",
+      "telephone_number": "636-456-2933",
+      "email_address": null,
+      "official_website": "https://www.necac.org/",
+      "hours_of_operation": null,
+      "services_provided": "Personal care; homemaker; nursing; respite",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-yin",
+      "organization_id": "org-wa-yin",
+      "location_ids": [
+        "loc-wa-yin"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Families with children ages 3–5 and expectant parents meeting federal income guidelines (free)."
+      },
+      "organization_name": "Youth In Need",
+      "program_name": "Youth In Need Head Start, Early Head Start & Marvin Marks Child Development Center",
+      "resource_description": "Center-based preschool at the Marvin Marks Child Development Center (636-456-1761) and Head Start at Daniel Boone Elementary during the school year (636-456-2250); infant, child and family development services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education",
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "1022 Steinhagen, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Families with children ages 3–5 and expectant parents meeting federal income guidelines (free).",
+      "telephone_number": "Marvin Marks CDC 636-456-1761; Head Start 636-456-2250",
+      "email_address": null,
+      "official_website": "https://www.youthinneed.org/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start; preschool",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-lib",
+      "organization_id": "org-wa-lib",
+      "location_ids": [
+        "loc-wa-lib-w",
+        "loc-wa-lib-wc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Warren County residents."
+      },
+      "organization_name": "Scenic Regional Library",
+      "program_name": "Scenic Regional Library (Warrenton & Wright City)",
+      "resource_description": "Library services; the Warrenton location also offers driver's license testing, passports and notary service.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "additional_service_classifications": [
+        "Family & Community > Community Resources"
+      ],
+      "physical_address": "912 State Hwy 47, Warrenton, MO 63383; 60 Wildcat Dr., Wright City, MO 63390",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Warren County residents.",
+      "telephone_number": "Warrenton 636-456-3321; Wright City 636-384-1136",
+      "email_address": null,
+      "official_website": "https://www.scenicregional.org/",
+      "hours_of_operation": null,
+      "services_provided": "Library services; passports; notary",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-morides",
+      "organization_id": "org-wa-morides",
+      "location_ids": [
+        "loc-wa-morides"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "People with transportation challenges."
+      },
+      "organization_name": "MO Rides",
+      "program_name": "MO Rides Transportation Referral",
+      "resource_description": "Referral service coordinating affordable rides with transportation providers.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": "111 Steinhagen Rd., Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. People with transportation challenges.",
+      "telephone_number": "636-359-4656",
+      "email_address": null,
+      "official_website": "https://www.morides.org/",
+      "hours_of_operation": null,
+      "services_provided": "Ride coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wa-oats",
+      "organization_id": "org-wa-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "General public."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Public Transportation",
+      "resource_description": "Door-to-door transportation for the general public.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Warren County. General public.",
+      "telephone_number": "800-654-6287",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Door-to-door public transportation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf",
+      "source_urls": [
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-warrenton-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-warrenton-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Office located in Warren County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "513 West Booneslick Road, Suite 1, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Office located in Warren County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-wa-ema",
+      "location_ids": [
+        "loc-wa-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Warren County."
+      },
+      "organization_name": "Warren County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Mike Thornton) coordinating disaster preparedness, response and recovery. Offers CERT classes, Ready In-3 disaster preparedness, weather spotter training and preparedness talks.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "101 Mockingbird Lane, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Warren County.",
+      "telephone_number": "(636) 456-3786",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=219",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=219",
+        "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-109003",
+      "organization_id": "org-sd-109003",
+      "location_ids": [
+        "loc-sd-109003"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Warren County R-III attendance area (Warren County)."
+      },
+      "organization_name": "Warren County R-III",
+      "program_name": "Warren County R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "Memorial Pkwy, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Warren County R-III attendance area (Warren County).",
+      "telephone_number": "(636) 456-6903 (liaison: Allison Geertz)",
+      "email_address": "geertza@warrencor3.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-109002",
+      "organization_id": "org-sd-109002",
+      "location_ids": [
+        "loc-sd-109002"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Warren"
+        ],
+        "description": "Wright City R-II of Warren County attendance area (Warren County)."
+      },
+      "organization_name": "Wright City R-II of Warren County",
+      "program_name": "Wright City R-II of Warren County – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "90 Bell Rd, Wright City, MO 63390",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (county): Warren County. Wright City R-II of Warren County attendance area (Warren County).",
+      "telephone_number": "(636) 745-7500 (liaison: Abigail Jackson)",
+      "email_address": "abigail.jackson@wrightcity.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Holy Rosary food assistance (Warrenton)",
+      "program_name": "Address and hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Resource guide lists phone and 'by appointment' only.",
+      "partial_contact": "636-456-3698",
+      "partial_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+    },
+    {
+      "organization_name": "Warren County Sheltered Workshop",
+      "program_name": "Full address",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "reason": "Resource guide street line captured without city/ZIP.",
+      "partial_contact": "636-456-4800",
+      "partial_url": "https://cdn.heyzine.com/files/uploaded/b52e391b59f7e21b806299f83d0a789fe31b31f8-1.pdf"
+    }
+  ]
+}

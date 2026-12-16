@@ -1,0 +1,4068 @@
+{
+  "metadata": {
+    "county": "St. Clair",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 32,
+    "total_programs": 49,
+    "total_service_locations": 36,
+    "programs_physically_in_county": 18,
+    "programs_regional_or_out_of_county": 31,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 41,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "10/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Immigration & Multicultural Services",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Financial",
+      "Unemployment",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "scchcmo.net pages",
+        "DHSS LPHA page",
+        "Care Connection Rivers Crossing page",
+        "WCMCAA food pantries page",
+        "OATS St. Clair page",
+        "MVC VSO map (Nevada; Cedar/Bates MVC records flagged so rebuilt fresh)",
+        "SEMA county page (id 185)"
+      ]
+    },
+    "notes": "Phase 4 batch 18 hand-verified file for St. Clair County (Osceola, Appleton City, Lowry City, Collins). DV shelter addresses intentionally omitted. Local listings from the St. Clair County Health Center, Care Connection, WCMCAA and OATS. Regional records reused from Henry, Hickory, Cedar and the backbone keep their IDs. Statewide/out-of-region MOCADSV listings (Kathy J. Weinman Shelter, The Women's Safe House, Healing Action Network, DeafLEAD, Safe at Home) were not included.",
+    "phase": "Phase 4 batch 18"
+  },
+  "organizations": [
+    {
+      "id": "org-cc",
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "official_website": "https://goaging.org/",
+      "telephone_number": "(800) 748-7826",
+      "email_address": "information@goaging.org"
+    },
+    {
+      "id": "org-wc",
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "official_website": "https://wcmcaa.org/",
+      "telephone_number": "(660) 476-2185",
+      "email_address": "info@wcmcaa.org"
+    },
+    {
+      "id": "org-ng",
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "official_website": "https://newgrowthmo.org/",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null
+    },
+    {
+      "id": "org-omo",
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "official_website": "https://www.omoinc.org/",
+      "telephone_number": "(417) 667-7007",
+      "email_address": null
+    },
+    {
+      "id": "org-wdb",
+      "organization_name": "Workforce Development Board of Western Missouri / Missouri Job Centers",
+      "official_website": "https://skillupmissouri.org/",
+      "telephone_number": "(660) 827-3722",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 5 (Nevada)",
+      "official_website": "https://doc.mo.gov/doc-family-district-5",
+      "telephone_number": "(417) 448-1250",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Nevada District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(417) 448-1332",
+      "email_address": null
+    },
+    {
+      "id": "org-moss",
+      "organization_name": "Council on Families in Crisis / Moss House",
+      "official_website": null,
+      "telephone_number": "(417) 667-7171",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe7",
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org"
+    },
+    {
+      "id": "org-crowder",
+      "organization_name": "Crowder College Adult Education & Literacy (AEL)",
+      "official_website": "https://www.crowder.edu/services/ael/",
+      "telephone_number": "(417) 455-5521",
+      "email_address": "AEL@crowder.edu"
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-west-central-missouri-community-action-agency",
+      "organization_name": "West Central Missouri Community Action Agency",
+      "official_website": null,
+      "telephone_number": "(660) 476-2185",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-osceola-housing-authority",
+      "organization_name": "Osceola Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 646-8019",
+      "email_address": "oha@tri-lakes.net"
+    },
+    {
+      "id": "org-bb-st-clair-county-housing-authority",
+      "organization_name": "St. Clair County Housing Authority",
+      "official_website": null,
+      "telephone_number": "(660) 476-2185",
+      "email_address": "jengeman@wcmcaa.org"
+    },
+    {
+      "id": "org-bb-polk-county-house-of-hope",
+      "organization_name": "Polk County House of Hope",
+      "official_website": "https://hopessafehaven.org/",
+      "telephone_number": "(417) 399-6744",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "COMPASS HEALTH, INC",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-st-clair-county-health-center",
+      "organization_name": "St. Clair County Health Center",
+      "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
+      "telephone_number": "(417) 646-8332",
+      "email_address": "Melissa.Cone@lpha.mo.gov"
+    },
+    {
+      "id": "org-cl-cwic",
+      "organization_name": "Compass Health – St. Clair County WIC",
+      "official_website": null,
+      "telephone_number": "(417) 646-1269",
+      "email_address": null
+    },
+    {
+      "id": "org-cl-rclc",
+      "organization_name": "Rivers Crossing Life Center",
+      "official_website": "https://goaging.org/services/local-centers/st-clair-county-senior-center/st-clair-osceola-senior-center/contact-location/",
+      "telephone_number": "417-646-8292",
+      "email_address": "mweaver@goaging.org"
+    },
+    {
+      "id": "org-cl-acfp",
+      "organization_name": "West Central Missouri Community Action Agency – Appleton City Food Pantry",
+      "official_website": "https://wcmcaa.org/",
+      "telephone_number": "660-476-2185",
+      "email_address": "info@wcmcaa.org"
+    },
+    {
+      "id": "org-cl-oats",
+      "organization_name": "OATS Transit (St. Clair County)",
+      "official_website": "https://www.oatstransit.org/st-clair",
+      "telephone_number": "660-827-2611",
+      "email_address": null
+    },
+    {
+      "id": "org-cl-mvc",
+      "organization_name": "Missouri Veterans Commission – Nevada Veteran Service Office",
+      "official_website": null,
+      "telephone_number": "417-448-1133",
+      "email_address": "VSONevada@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-cl-ema",
+      "organization_name": "St. Clair County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 646-2419",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-093120",
+      "organization_name": "Appleton City R-II",
+      "official_website": null,
+      "telephone_number": "(660) 476-2161",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-093123",
+      "organization_name": "Lakeland R-III",
+      "official_website": null,
+      "telephone_number": "(417) 644-2223",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-093124",
+      "organization_name": "Osceola",
+      "official_website": null,
+      "telephone_number": "(417) 646-8144",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-093121",
+      "organization_name": "Roscoe C-1",
+      "official_website": null,
+      "telephone_number": "(417) 646-2376",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-cc-carr",
+      "organization_id": "org-cc",
+      "location_name": "Carrollton Senior Center (Carroll County Area YMCA building)",
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-hq",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Central Office / Administrative Headquarters (Appleton City)",
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-south",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Southern Office / Liston Center (El Dorado Springs)",
+      "physical_address": "508 North Main St, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ng",
+      "organization_id": "org-ng",
+      "location_name": "New Growth / New Growth Transit (Liston Center, El Dorado Springs)",
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-omo",
+      "organization_id": "org-omo",
+      "location_name": "On My Own, Inc. – Nevada Office",
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-nev",
+      "organization_id": "org-wdb",
+      "location_name": "Missouri Job Center – Nevada (Affiliate)",
+      "physical_address": "14230 E. Highway 54, Suite C, Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:30 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-clin",
+      "organization_id": "org-wdb",
+      "location_name": "Missouri Job Center – Clinton (Affiliate, State Fair Community College campus)",
+      "physical_address": "1701 N. 2nd Street, Clinton, MO 64735",
+      "county": "Henry",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 5 – Nevada",
+      "physical_address": "330 South Prewitt Ln., Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Nevada District Office",
+      "physical_address": "621 East Highland, Suite 2, Nevada, MO 64772-3971",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe7",
+      "organization_id": "org-spoe7",
+      "location_name": "First Steps Region 7 SPOE",
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-west-central-missouri-community-action-agency",
+      "organization_id": "org-bb-west-central-missouri-community-action-agency",
+      "location_name": "West Central Missouri Community Action Agency – LIHEAP office",
+      "physical_address": "112 W 4th Street, Appleton City, MO 64724-1402",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo038",
+      "organization_id": "org-bb-osceola-housing-authority",
+      "location_name": "Osceola Housing Authority",
+      "physical_address": "102 Goodrich Dr. - #11, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo197",
+      "organization_id": "org-bb-st-clair-county-housing-authority",
+      "location_name": "St. Clair County Housing Authority",
+      "physical_address": "112 W. 4th St, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-polk-county-house-of-hope",
+      "organization_id": "org-bb-polk-county-house-of-hope",
+      "location_name": "Polk County House of Hope – Main Office",
+      "physical_address": "1913 W. Broadway Suite C, Bolivar, MO 65613",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--st-clair",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health (Osceola, Missouri)",
+      "physical_address": "101 Hospital Dr, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_name": "Missouri SBDC at State Fair Community College",
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-st-clair-county-health-center",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_name": "St. Clair County Health Center",
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cl-hd",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_name": "St. Clair County Health Center",
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cl-rclc",
+      "organization_id": "org-cl-rclc",
+      "location_name": "Rivers Crossing Life Center",
+      "physical_address": "5215 Business Highway 13 NE, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cl-acfp",
+      "organization_id": "org-cl-acfp",
+      "location_name": "Appleton City Food Pantry",
+      "physical_address": "112 W. 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cl-mvc",
+      "organization_id": "org-cl-mvc",
+      "location_name": "Nevada Veteran Service Office",
+      "physical_address": "621 E. Highland Ave., Suite 4, Nevada, MO 64772",
+      "county": "Vernon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-osceola-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Osceola Resource Center",
+      "physical_address": "230 Business Hwy 13, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH, F and 9 am to 5 pm W. Closed 12 pm- 1 pm for lunch. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cl-ema",
+      "organization_id": "org-cl-ema",
+      "location_name": "St. Clair County Emergency Management",
+      "physical_address": "655 2nd St., Courthouse, 1st Fl, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-093120",
+      "organization_id": "org-sd-093120",
+      "location_name": "Appleton City R-II – liaison office",
+      "physical_address": "408 W 4th, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-093123",
+      "organization_id": "org-sd-093123",
+      "location_name": "Lakeland R-III – liaison office",
+      "physical_address": "12530 Lakeland School Dr Deepwater, , MO 64740",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-093124",
+      "organization_id": "org-sd-093124",
+      "location_name": "Osceola – liaison office",
+      "physical_address": "76 SE Hwy Ww, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-093121",
+      "organization_id": "org-sd-093121",
+      "location_name": "Roscoe C-1 – liaison office",
+      "physical_address": "1515 SW 300 Rd, Osceola, MO 64776",
+      "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-cc-ih",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection serves 13 counties including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "In-Home Services (Home Care Assistance) & Care Management",
+      "resource_description": "In-home services including housekeeping, personal care, telephone reassurance and friendly visiting; care managers assess needs, offer safety tips and connect qualified older adults with meals, medical care, transportation and financial help.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection serves 13 counties including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Housekeeping; personal care; telephone reassurance; friendly visiting; care management",
+      "populations_served": "Older adults and their caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/support-services/in-home-services-home-care-assistance/",
+      "source_urls": [
+        "https://goaging.org/services/support-services/in-home-services-home-care-assistance/",
+        "https://goaging.org/services/support-services/senior-care-management/",
+        "https://goaging.org/about-us/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-fcs",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Family Caregiver Support (incl. Grandparents Raising Grandchildren)",
+      "resource_description": "Information and training for family caregivers, respite care coordination, a dementia/Alzheimer's caregiver support group, a support group and information for grandparents raising grandchildren, financial help with dietary supplements and incontinence supplies, and help acquiring aids such as grab bars or bath chairs.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Caregiver information and training; respite coordination; dementia caregiver support group; grandparents raising grandchildren support; incontinence supplies and dietary supplements; grab bars and bath chairs",
+      "populations_served": "Family caregivers of older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/support-services/family-caregiver-support/",
+      "source_urls": [
+        "https://goaging.org/services/support-services/family-caregiver-support/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-bec",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Phone & Internet Access"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Benefits Enrollment Center",
+      "resource_description": "Screening and step-by-step application help for state and federal programs that help older adults pay for food, medicine, health insurance, phone service and energy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Basic Need > Phone & Internet Access",
+        "Basic Need > Utility Assistance",
+        "Basic Need > Food"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Benefits screening; application assistance (food, medicine, health insurance, phone, energy)",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/benefits-enrollment-center/",
+      "source_urls": [
+        "https://goaging.org/services/benefits-enrollment-center/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-ship",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner) & Senior Medicare Patrol",
+      "resource_description": "Certified counselors and care managers help people understand Medicare Parts A, B, C and D and Medigap, run personalized prescription drug plan comparisons, answer Medicare and Medicaid eligibility, benefits and claims questions and offer workshops; Care Connection also directs the statewide Missouri SMP fraud-prevention program.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Medicare plan comparisons; Part D counseling; Medicaid eligibility questions; workshops; Medicare fraud prevention (SMP)",
+      "populations_served": "Medicare beneficiaries, families and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/senior-health-insurance-assistant-program/",
+      "source_urls": [
+        "https://goaging.org/senior-health-insurance-assistant-program/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-mkt",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Health Insurance Marketplace Navigators",
+      "resource_description": "Licensed navigators help people of all ages enroll in the Health Insurance Marketplace, with free, unbiased information on plans, tax credits and costs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Marketplace enrollment help; tax credit and plan cost information",
+      "populations_served": "All ages",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/health-insurance-marketplace/",
+      "source_urls": [
+        "https://goaging.org/health-insurance-marketplace/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-omb",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Regional Long-Term Care Ombudsman Program for Care Connection's 13 counties."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Volunteer ombudsmen advocate for residents' rights in nearly 90 long-term care homes, help resolve complaints, help families compare nursing homes and educate the public about elder abuse.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Regional Long-Term Care Ombudsman Program for Care Connection's 13 counties.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Resident rights advocacy; complaint resolution; nursing home comparison help; elder abuse education",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/elder-care-advocate/",
+      "source_urls": [
+        "https://goaging.org/services/elder-care-advocate/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-vol",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection senior centers including Butler."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Senior Center & Agency Volunteer Opportunities",
+      "resource_description": "Volunteers support senior center day-to-day operations, transportation, education, fundraising, fitness and recreation, and programs such as Tax Counseling for the Elderly, the Ombudsman Program and Missouri SMP.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Volunteer & Civic Engagement",
+      "additional_service_classifications": [],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection senior centers including Butler.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Senior center volunteering; ombudsman, SMP and tax counseling volunteer roles",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/senior-center-volunteer-opportunities/",
+      "source_urls": [
+        "https://goaging.org/senior-center-volunteer-opportunities/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cc-tr",
+      "organization_id": "org-cc",
+      "location_ids": [
+        "loc-cc-carr"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Care Connection 13-county area including Bates."
+      },
+      "organization_name": "Care Connection for Aging Services (Area Agency on Aging)",
+      "program_name": "Senior Transportation (OATS contract, Consumer-Directed Transportation & Provide-A-Ride)",
+      "resource_description": "Contracted OATS and local transportation to senior centers, shopping, pharmacies and medical appointments; Consumer-Directed Transportation reimburses some costs when clients find their own driver for qualified medical appointments; Provide-A-Ride volunteers drive seniors to medical appointments where available.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "315 N. Jefferson St., Carrollton, MO 64633",
+      "county": "Carroll",
+      "geographic_service_coverage_text": "Physical: Carroll County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Care Connection 13-county area including Bates.",
+      "telephone_number": "1-800-748-7826",
+      "email_address": "information@goaging.org",
+      "official_website": "https://goaging.org/",
+      "hours_of_operation": "Mondays & Thursdays 10 AM–2 PM; lunch 11 AM–12:30 PM",
+      "services_provided": "Senior rides; mileage reimbursement for medical trips; volunteer medical rides",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/support-services/senior-transportation/",
+      "source_urls": [
+        "https://goaging.org/services/support-services/senior-transportation/",
+        "https://goaging.org/services/local-centers/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-wx",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "West Central service region (primary service area includes Bates)."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "Weatherization & HeRO Home Repair",
+      "resource_description": "Weatherization provides insulation and repairs to improve home energy efficiency and reduce heating costs; the HeRO Home Repair Program provides improvements and repairs so the home is healthy and safe for homeowners and their families.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. West Central service region (primary service area includes Bates).",
+      "telephone_number": "(660) 476-2185; text (660) 466-2134",
+      "email_address": "energyconservation@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Weatherization (insulation, energy repairs); HeRO health and safety home repairs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Weatherization: households at or below 200% of the federal poverty level may be eligible (elderly, physically disadvantaged and families with children especially)",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/utilities-turned-off/",
+      "source_urls": [
+        "https://wcmcaa.org/utilities-turned-off/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-faces",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq",
+        "loc-wc-south"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "WCMCAA primary service area includes Bates County."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "FACES – Family & Community Engagement (CSBG Community Services)",
+      "resource_description": "Connects individuals and communities to resources for employment, education, income, housing, health and civic engagement; assistance can be requested by phone, text, email, in person at a hub (Mon–Thu) or at the Mobile Action Center.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial",
+        "Work & Finance > Employment",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724; 508 North Main St, El Dorado Springs, MO 64744",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. WCMCAA primary service area includes Bates County.",
+      "telephone_number": "(660) 476-2185 option 6 (leave a message); text (660) 466-2134",
+      "email_address": "FACES@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM; replies within 24–48 business hours",
+      "services_provided": "Family and community assistance; resource connection; emergency assistance referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/community-services/",
+      "source_urls": [
+        "https://wcmcaa.org/community-services/",
+        "https://wcmcaa.org/service-directory/",
+        "https://wcmcaa.org/mac-schedule/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-skillup",
+      "organization_id": "org-wc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "SkillUP offered at WCMCAA hubs serving its primary service area."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "SkillUP Employment & Training (for SNAP recipients)",
+      "resource_description": "Free program helping SNAP (food stamp) recipients build skills, get training and connect with employers; a case manager creates an individual plan and can help pay for short-term training, certifications and some daycare, work or training costs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. SkillUP offered at WCMCAA hubs serving its primary service area.",
+      "telephone_number": "(660) 476-2185 option 6",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "WCMCAA Central Office / Administrative Headquarters (Appleton City): Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM; WCMCAA Southern Office / Liston Center (El Dorado Springs): Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Case management; workshops and classes; short-term training and certification costs; resume help; employer connections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "SNAP (food stamp) recipients",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Complete the online SkillUP intake form or call (660) 476-2185, option 6",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/need-jobskills-training/",
+      "source_urls": [
+        "https://wcmcaa.org/need-jobskills-training/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ngt",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Eligibility is based on where the rider lives (Bates and 11 other west central counties)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Transit (Volunteer Driver Rides)",
+      "resource_description": "Volunteer driver network providing free rides, primarily to medical appointments; with available funding some rides can be for groceries, employment, banking and other community resources. No fixed routes; rides go to local appointments and regional communities such as Springfield, Bolivar, Columbia, Kansas City and Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Bates, Benton, Cass, Cedar, Dallas, Henry, Hickory, Morgan, Pettis, Polk, St. Clair, Vernon counties. Eligibility is based on where the rider lives (Bates and 11 other west central counties).",
+      "telephone_number": "(417) 283-7991",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": "Call Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Free volunteer rides to medical appointments and, as funding allows, other community destinations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Residents of the 12 service counties; Medicaid-eligible rides must be booked through MTM at 866-269-5927",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/transportation/",
+      "source_urls": [
+        "https://wcmcaa.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ng-wbc",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Women's Business Center",
+      "resource_description": "SBA-funded business center coaching rural entrepreneurs at all stages of business development, meeting clients at partner sites; New Growth also offers microloans and credit building. Services are open to men and women.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Barton, Bates, Benton, Camden, Cedar, Dade, Dallas, Henry, Hickory, Morgan, Polk, St. Clair, Vernon counties. New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS).",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Business coaching; resource connection; microloans; credit building",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Generally no cost or low cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Accommodates persons with disabilities",
+      "languages_available": "Accommodates clients who speak other languages",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://newgrowthmo.org/new-growth-womens-business-center/",
+      "source_urls": [
+        "https://newgrowthmo.org/new-growth-womens-business-center/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-omo-ih",
+      "organization_id": "org-omo",
+      "location_ids": [
+        "loc-omo"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Polk",
+          "Henry",
+          "Vernon"
+        ],
+        "description": "Agency-directed in-home care for Bates, Cedar, Hickory, St. Clair, Polk, Henry and Vernon counties."
+      },
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "program_name": "In-Home Care (Agency Directed Services)",
+      "resource_description": "Nursing services (weekly visits, diabetic nail care, medication and insulin set-up, skin monitoring, simple dressing changes) and aide services (bathing, dressing, grooming, housekeeping, laundry, meal preparation, shopping and errands).",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cedar, Hickory, St. Clair, Polk, Henry, Vernon counties. Agency-directed in-home care for Bates, Cedar, Hickory, St. Clair, Polk, Henry and Vernon counties.",
+      "telephone_number": "(417) 667-7007",
+      "email_address": null,
+      "official_website": "https://www.omoinc.org/",
+      "hours_of_operation": null,
+      "services_provided": "In-home nursing; personal care aides; housekeeping; meal preparation; errands",
+      "populations_served": "People with disabilities; older adults; children with special needs",
+      "age_requirements": "All ages",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Payment options: VA payment programs, private pay, Medicaid, long-term care insurance",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.omoinc.org/programs/agency-directed-services-in-home/",
+      "source_urls": [
+        "https://www.omoinc.org/programs/agency-directed-services-in-home/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc",
+      "organization_id": "org-wdb",
+      "location_ids": [
+        "loc-jc-nev",
+        "loc-jc-clin"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Carroll",
+          "Cedar",
+          "Chariton",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Pettis",
+          "Saline",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Workforce Development Board of Western Missouri 13-county region including Bates (Job Centers in Clinton, Nevada and Sedalia)."
+      },
+      "organization_name": "Workforce Development Board of Western Missouri / Missouri Job Centers",
+      "program_name": "Missouri Job Centers – Nevada & Clinton",
+      "resource_description": "Missouri Job Center services matching job seekers with employment opportunities and helping employers find qualified workers.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "14230 E. Highway 54, Suite C, Nevada, MO 64772; 1701 N. 2nd Street, Clinton, MO 64735",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Benton, Carroll, Cedar, Chariton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, Vernon counties. Workforce Development Board of Western Missouri 13-county region including Bates (Job Centers in Clinton, Nevada and Sedalia).",
+      "telephone_number": "Nevada (417) 448-1177; Clinton (660) 383-1613",
+      "email_address": null,
+      "official_website": "https://skillupmissouri.org/",
+      "hours_of_operation": "Missouri Job Center – Nevada (Affiliate): Mon–Thu 8:00 AM–5:00 PM; Fri 8:30 AM–4:00 PM; Missouri Job Center – Clinton (Affiliate, State Fair Community College campus): Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search assistance; employment and training services; employer services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request for individuals with disabilities",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://skillupmissouri.org/info/",
+      "source_urls": [
+        "https://skillupmissouri.org/info/",
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://skillupmissouri.org/wp-content/uploads/2026/02/Board-Member-Orienation.pptx.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Johnson",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Probation & Parole District 5 serves Cass, Johnson, Bates, Henry, Vernon, St. Clair and Cedar counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 5 (Nevada)",
+      "program_name": "Probation & Parole Supervision (District 5)",
+      "resource_description": "Case management and supervision for probation and parole clients, including interstate, felony and misdemeanor probation, board cases, sex offender, lifetime supervision, domestic violence and severe mental illness caseloads.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "330 South Prewitt Ln., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cass, Cedar, Henry, Johnson, St. Clair, Vernon counties. Probation & Parole District 5 serves Cass, Johnson, Bates, Henry, Vernon, St. Clair and Cedar counties.",
+      "telephone_number": "(417) 448-1250",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-5",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-5",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-5",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Bates County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood offering services and financial help with education, independence, finances and life skills.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial Street, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Bates County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; independence and life skills support; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-omo-il",
+      "organization_id": "org-omo",
+      "location_ids": [
+        "loc-omo"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Center for Independent Living for Bates, Cedar, Hickory, St. Clair and Vernon counties."
+      },
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "program_name": "Independent Living Services (Five Core Services)",
+      "resource_description": "Advocacy (self, housing, employment, education, healthcare, transportation, benefits and legal rights), peer support, information and referral, independent living skills training, and transitions for youth with disabilities leaving high school and for people moving from nursing homes back to the community.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Services",
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cedar, Hickory, St. Clair, Vernon counties. Center for Independent Living for Bates, Cedar, Hickory, St. Clair and Vernon counties.",
+      "telephone_number": "(417) 667-7007; toll-free (800) 362-8852",
+      "email_address": null,
+      "official_website": "https://www.omoinc.org/",
+      "hours_of_operation": null,
+      "services_provided": "Advocacy; peer support; information and referral; independent living skills training; youth and nursing-home transitions",
+      "populations_served": "People with a wide variety of disabilities (physical, cognitive, visual, auditory and mental/emotional)",
+      "age_requirements": "All ages",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.omoinc.org/services-for-independent-living/",
+      "source_urls": [
+        "https://www.omoinc.org/services-for-independent-living/",
+        "https://www.omoinc.org/who-we-serve/",
+        "https://mocil.org/locations/on-my-own-inc-omo/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-omo-cds",
+      "organization_id": "org-omo",
+      "location_ids": [
+        "loc-omo"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "On My Own service area including Bates County."
+      },
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "program_name": "Consumer Directed Services (CDS)",
+      "resource_description": "Medicaid-funded program in which adults with disabilities hire, train and manage their own personal care attendant (not a spouse) for daily living tasks such as hygiene, dressing, bathing, housekeeping, meal preparation and errands; On My Own acts as fiscal agent and handles payroll.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cedar, Hickory, St. Clair, Vernon counties. On My Own service area including Bates County.",
+      "telephone_number": "(417) 667-7007",
+      "email_address": null,
+      "official_website": "https://www.omoinc.org/",
+      "hours_of_operation": null,
+      "services_provided": "Self-directed personal care attendant services; payroll/fiscal agent; independent living specialist support",
+      "populations_served": null,
+      "age_requirements": "18 and older",
+      "eligibility_criteria": "Missouri Medicaid/MO HealthNet eligible; disabled and capable of directing own care and employer responsibilities; over 18; score at least 24 points on a DSDS needs assessment",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.omoinc.org/consumer-directed-services/",
+      "source_urls": [
+        "https://www.omoinc.org/consumer-directed-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-omo-dmh",
+      "organization_id": "org-omo",
+      "location_ids": [
+        "loc-omo"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "On My Own service area including Bates County."
+      },
+      "organization_name": "On My Own, Inc. (Center for Independent Living)",
+      "program_name": "DMH Independent Living Services (Developmental Disabilities)",
+      "resource_description": "DMH-funded community integration, individual skills development and personal assistant services for people with developmental disabilities, including independent living skills classes, with transportation available for DMH service participants.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "428 E. Highland Ave., Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cedar, Hickory, St. Clair, Vernon counties. On My Own service area including Bates County.",
+      "telephone_number": "(417) 667-7007",
+      "email_address": null,
+      "official_website": "https://www.omoinc.org/",
+      "hours_of_operation": null,
+      "services_provided": "Community integration; skills development; personal assistant; life skills classes; transportation for participants",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.omoinc.org/dmh-independent-living-services/",
+      "source_urls": [
+        "https://www.omoinc.org/dmh-independent-living-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Cedar",
+          "Hickory",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "VR Nevada District Office serves Bates, Cass, Cedar, Hickory, St. Clair and Vernon counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Nevada District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Missouri Vocational Rehabilitation district office helping people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "621 East Highland, Suite 2, Nevada, MO 64772-3971",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Bates, Cass, Cedar, Hickory, St. Clair, Vernon counties. VR Nevada District Office serves Bates, Cass, Cedar, Hickory, St. Clair and Vernon counties.",
+      "telephone_number": "(417) 448-1332; toll-free 1-800-598-3471",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services for employment",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-moss",
+      "organization_id": "org-moss",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Bates",
+          "Cedar",
+          "Dade",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "DPS victim services directory lists Barton among the counties served."
+      },
+      "organization_name": "Council on Families in Crisis / Moss House",
+      "program_name": "Moss House – Domestic Violence & Sexual Assault Shelter",
+      "resource_description": "Shelter and motel placement, crisis intervention, case management, court advocacy, support groups for women and children, professional therapy for women, children and men, a structured program for children, non-residential services, transitional housing, transportation, and a batterer intervention program.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Mental Health",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Bates, Cedar, Dade, St. Clair, Vernon counties. DPS victim services directory lists Barton among the counties served.",
+      "telephone_number": "Hotline (800) 398-4271; office (417) 667-7171; shelter (417) 667-4272; batterer intervention (417) 321-7576",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Emergency shelter; motel placement; crisis intervention; case management; court advocacy; support groups; therapy; transitional housing; transportation; batterer intervention",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barton.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe7",
+      "organization_id": "org-spoe7",
+      "location_ids": [
+        "loc-spoe7"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bates",
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties."
+      },
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "program_name": "Missouri First Steps Early Intervention – Region 7",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties.",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-crowder",
+      "organization_id": "org-crowder",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Crowder AEL serves 11 counties including Bates; monthly enrollment/testing appointments at Butler Public Library."
+      },
+      "organization_name": "Crowder College Adult Education & Literacy (AEL)",
+      "program_name": "Adult Education & Literacy – HiSET/GED & Career Credentials",
+      "resource_description": "Crowder College Adult Education and Literacy offers free adult education programs (HiSET/GED preparation and career credentials) in eleven counties including Cedar, with classes at sites including El Dorado (Springs).",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Family & Community > Immigration & Multicultural Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Bates, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Crowder AEL serves 11 counties including Bates; monthly enrollment/testing appointments at Butler Public Library.",
+      "telephone_number": "(417) 455-5521",
+      "email_address": "AEL@crowder.edu",
+      "official_website": "https://www.crowder.edu/services/ael/",
+      "hours_of_operation": null,
+      "services_provided": "HSE (GED/HiSET) prep; TEAS and nursing math prep; healthcare and Microsoft Office credential prep; ELL and citizenship prep (from January 2027)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Industry credential programs require a high school diploma or equivalency",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointment required in advance for enrollment and pretesting at the Butler library",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.crowder.edu/uncategorized/crowder-adult-education-literacy-program-brings-free-opportunities-to-butler-and-osceola-libraries/",
+      "source_urls": [
+        "https://www.crowder.edu/uncategorized/crowder-adult-education-literacy-program-brings-free-opportunities-to-butler-and-osceola-libraries/",
+        "https://www.crowder.edu/services/ael/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-west-central-missouri-community-action-agency",
+      "organization_id": "org-bb-west-central-missouri-community-action-agency",
+      "location_ids": [
+        "loc-bb-liheap-west-central-missouri-community-action-agency"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon."
+      },
+      "organization_name": "West Central Missouri Community Action Agency",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "West Central Missouri Community Action Agency (central office in Appleton City) administers LIHEAP heating/cooling and energy crisis assistance for St. Clair County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "112 W 4th Street, Appleton City, MO 64724-1402",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon.",
+      "telephone_number": "(660) 476-2185",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo038",
+      "organization_id": "org-bb-osceola-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo038"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "HUD lists the PHA's physical address in St. Clair County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Osceola Housing Authority",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO038 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "102 Goodrich Dr. - #11, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. HUD lists the PHA's physical address in St. Clair County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 646-8019",
+      "email_address": "oha@tri-lakes.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo197",
+      "organization_id": "org-bb-st-clair-county-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo197"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "HUD lists the PHA's physical address in St. Clair County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "St. Clair County Housing Authority",
+      "program_name": "Housing Choice Voucher (Section 8)",
+      "resource_description": "Public Housing Agency MO197 listed in HUD's PHA Contact Report for Missouri (program type: Section 8).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "112 W. 4th St, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. HUD lists the PHA's physical address in St. Clair County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 476-2185",
+      "email_address": "jengeman@wcmcaa.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-polk-county-house-of-hope",
+      "organization_id": "org-bb-polk-county-house-of-hope",
+      "location_ids": [
+        "loc-bb-mocadsv-polk-county-house-of-hope"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Polk",
+          "St. Clair"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cedar, Dade, Dallas, Greene, Henry, Hickory, Polk, St. Clair."
+      },
+      "organization_name": "Polk County House of Hope",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (417) 399-6744; Shelter: (417) 777-1512; Office: (417) 777-3229; Dallas County Outreach: (417) 383-5023; Stockton: (417) 808-0751.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1913 W. Broadway Suite C, Bolivar, MO 65613",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cedar, Dade, Dallas, Greene, Henry, Hickory, Polk, St. Clair counties. MOCADSV public directory lists counties served: Cedar, Dade, Dallas, Greene, Henry, Hickory, Polk, St. Clair.",
+      "telephone_number": "(417) 399-6744",
+      "email_address": null,
+      "official_website": "https://hopessafehaven.org/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--st-clair",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--st-clair"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Site county per HRSA data (St. Clair). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "COMPASS HEALTH, INC",
+      "program_name": "Health Center Sites – St. Clair County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in St. Clair County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "101 Hospital Dr, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Site county per HRSA data (St. Clair). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(417) 876-5314",
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 40-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-state-fair-community-college",
+      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
+      "location_ids": [
+        "loc-bb-sbdc-at-state-fair-community-college"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "St. Clair",
+          "Saline"
+        ],
+        "description": "Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties."
+      },
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Missouri SBDC at State Fair Community College – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, St. Clair, Saline counties. Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties.",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-st-clair-county-health-center",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-st-clair-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for St. Clair County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "St. Clair County Health Center",
+      "program_name": "Local Public Health Services",
+      "resource_description": "St. Clair County Health Center in Osceola offers public health nurse services (limited lab work, blood pressure, TB tests, some vaccinations, free Narcan), free car seat inspections and safe crib reviews, birth and death certificates and environmental health permits and well water testing.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. DHSS Local Public Health Agency Directory lists this agency for St. Clair County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 646-8332",
+      "email_address": "Melissa.Cone@lpha.mo.gov",
+      "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
+      "hours_of_operation": null,
+      "services_provided": "Nurse clinic; free Narcan; car seat checks; vital records; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=10",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=10",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/st-clair-county-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.scchcmo.net/",
+        "https://www.scchcmo.net/health-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-nurse",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_ids": [
+        "loc-cl-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "St. Clair County residents; call ahead for an appointment."
+      },
+      "organization_name": "St. Clair County Health Center",
+      "program_name": "Public Health Nurse Clinic & Free Narcan",
+      "resource_description": "Limited lab work, blood pressure checks, TB tests and some routine vaccinations; Narcan free of charge.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. St. Clair County residents; call ahead for an appointment.",
+      "telephone_number": "417-646-8332",
+      "email_address": "Melissa.Cone@lpha.mo.gov",
+      "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
+      "hours_of_operation": "Nurse available Mondays and Wednesdays",
+      "services_provided": "Lab work; BP checks; TB tests; vaccinations; free Narcan",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.scchcmo.net/health-services",
+      "source_urls": [
+        "https://www.scchcmo.net/health-services",
+        "https://www.scchcmo.net/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-child",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_ids": [
+        "loc-cl-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Families with young children."
+      },
+      "organization_name": "St. Clair County Health Center",
+      "program_name": "Car Seat Inspection & Safe Crib Review",
+      "resource_description": "Free car seat inspections, safe crib reviews and referrals to other health and safety services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Families with young children.",
+      "telephone_number": "417-646-8332",
+      "email_address": "Melissa.Cone@lpha.mo.gov",
+      "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM",
+      "services_provided": "Car seat inspections; safe crib review",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.scchcmo.net/health-services",
+      "source_urls": [
+        "https://www.scchcmo.net/health-services",
+        "https://www.scchcmo.net/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-vital",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_ids": [
+        "loc-cl-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Registrants, guardians or other legal parties (not the general public)."
+      },
+      "organization_name": "St. Clair County Health Center",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth and death certificates with the state application form.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Registrants, guardians or other legal parties (not the general public).",
+      "telephone_number": "417-646-8332",
+      "email_address": "Melissa.Cone@lpha.mo.gov",
+      "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:15 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first copy",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.scchcmo.net/health-services",
+      "source_urls": [
+        "https://www.scchcmo.net/health-services",
+        "https://www.scchcmo.net/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-env",
+      "organization_id": "org-bb-st-clair-county-health-center",
+      "location_ids": [
+        "loc-cl-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Residents and food businesses."
+      },
+      "organization_name": "St. Clair County Health Center",
+      "program_name": "Environmental Health: Well Water Testing & Permits",
+      "resource_description": "Free well water test kits, wastewater system construction permits and county food permits; specialist available Tuesdays and Thursdays.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "530 Arduser Drive, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Residents and food businesses.",
+      "telephone_number": "417-646-8332",
+      "email_address": "Melissa.Cone@lpha.mo.gov",
+      "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM",
+      "services_provided": "Well water test kits; septic permits; food permits",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Well water kits free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.scchcmo.net/environmental",
+      "source_urls": [
+        "https://www.scchcmo.net/environmental",
+        "https://www.scchcmo.net/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-wic",
+      "organization_id": "org-cl-cwic",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Eligible women, infants and children in St. Clair County."
+      },
+      "organization_name": "Compass Health – St. Clair County WIC",
+      "program_name": "WIC (provided by Compass Health)",
+      "resource_description": "St. Clair County WIC services are provided under contract by Compass Health; contact them directly for appointments.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): St. Clair County. Eligible women, infants and children in St. Clair County.",
+      "telephone_number": "(417) 646-1269",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "WIC foods; nutrition education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.scchcmo.net/wic",
+      "source_urls": [
+        "https://www.scchcmo.net/wic",
+        "https://www.scchcmo.net/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-rclc",
+      "organization_id": "org-cl-rclc",
+      "location_ids": [
+        "loc-cl-rclc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Older adults in St. Clair County."
+      },
+      "organization_name": "Rivers Crossing Life Center",
+      "program_name": "Rivers Crossing Life Center (Senior Center)",
+      "resource_description": "Care Connection for Aging Services senior center in Osceola.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "5215 Business Highway 13 NE, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Older adults in St. Clair County.",
+      "telephone_number": "417-646-8292",
+      "email_address": "mweaver@goaging.org",
+      "official_website": "https://goaging.org/services/local-centers/st-clair-county-senior-center/st-clair-osceola-senior-center/contact-location/",
+      "hours_of_operation": null,
+      "services_provided": "Senior center; meals; activities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://goaging.org/services/local-centers/st-clair-county-senior-center/st-clair-osceola-senior-center/contact-location/",
+      "source_urls": [
+        "https://goaging.org/services/local-centers/st-clair-county-senior-center/st-clair-osceola-senior-center/contact-location/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-acfp",
+      "organization_id": "org-cl-acfp",
+      "location_ids": [
+        "loc-cl-acfp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Anyone in need; proxies may pick up; emergency food available anytime."
+      },
+      "organization_name": "West Central Missouri Community Action Agency – Appleton City Food Pantry",
+      "program_name": "Appleton City Food Pantry",
+      "resource_description": "West Central's pantry at its central office provides monthly groceries; no one is turned away.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "112 W. 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Anyone in need; proxies may pick up; emergency food available anytime.",
+      "telephone_number": "660-476-2185",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "2nd and 4th Wednesday 9:00–11:00 AM and 1:00–4:00 PM",
+      "services_provided": "Food pantry; emergency food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/food-pantries/",
+      "source_urls": [
+        "https://wcmcaa.org/food-pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-oats",
+      "organization_id": "org-cl-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Anyone; riders 60+ or with disabilities under the AAA contract ride by contribution."
+      },
+      "organization_name": "OATS Transit (St. Clair County)",
+      "program_name": "OATS St. Clair County",
+      "resource_description": "Scheduled trips to Versailles, Bolivar and Clinton; call at least 24 hours ahead.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): St. Clair County. Anyone; riders 60+ or with disabilities under the AAA contract ride by contribution.",
+      "telephone_number": "660-827-2611",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/st-clair",
+      "hours_of_operation": null,
+      "services_provided": "Rural demand-response transit",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2.50 in-town; $5.00 county service",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/st-clair",
+      "source_urls": [
+        "https://www.oatstransit.org/st-clair"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cl-mvc",
+      "organization_id": "org-cl-mvc",
+      "location_ids": [
+        "loc-cl-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Vernon",
+          "St. Clair",
+          "Bates",
+          "Cedar"
+        ],
+        "description": "Veterans and families in Vernon, St. Clair, Bates and Cedar counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Nevada Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance) – Nevada",
+      "resource_description": "Free help filing VA disability, pension and survivor claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "621 E. Highland Ave., Suite 4, Nevada, MO 64772",
+      "county": "Vernon",
+      "geographic_service_coverage_text": "Physical: Vernon County. Coverage (regional): Vernon, St. Clair, Bates, Cedar counties. Veterans and families in Vernon, St. Clair, Bates and Cedar counties.",
+      "telephone_number": "417-448-1133",
+      "email_address": "VSONevada@mvc.dps.mo.gov",
+      "official_website": null,
+      "hours_of_operation": "Tuesday–Wednesday 8:00 AM–4:00 PM; Thursday 8:00 AM–12:00 PM",
+      "services_provided": "VA claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25St.%20Clair%25%27&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25St.%20Clair%25%27&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for St. Clair County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-osceola-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-osceola-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Office located in St. Clair County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "230 Business Hwy 13, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Office located in St. Clair County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH, F and 9 am to 5 pm W. Closed 12 pm- 1 pm for lunch. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-cl-ema",
+      "location_ids": [
+        "loc-cl-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "St. Clair County."
+      },
+      "organization_name": "St. Clair County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Michael Dobbs) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "655 2nd St., Courthouse, 1st Fl, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. St. Clair County.",
+      "telephone_number": "(417) 646-2419",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=185",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=185"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-093120",
+      "organization_id": "org-sd-093120",
+      "location_ids": [
+        "loc-sd-093120"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Appleton City R-II attendance area (St. Clair County)."
+      },
+      "organization_name": "Appleton City R-II",
+      "program_name": "Appleton City R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "408 W 4th, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Appleton City R-II attendance area (St. Clair County).",
+      "telephone_number": "(660) 476-2161 (liaison: Sarah Miller)",
+      "email_address": "smiller@appletoncity.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-093123",
+      "organization_id": "org-sd-093123",
+      "location_ids": [
+        "loc-sd-093123"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Lakeland R-III attendance area (St. Clair County)."
+      },
+      "organization_name": "Lakeland R-III",
+      "program_name": "Lakeland R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "12530 Lakeland School Dr Deepwater, , MO 64740",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Lakeland R-III attendance area (St. Clair County).",
+      "telephone_number": "(417) 644-2223 (liaison: Patricia Bauer)",
+      "email_address": "tbauer@lakeland.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-093124",
+      "organization_id": "org-sd-093124",
+      "location_ids": [
+        "loc-sd-093124"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Osceola attendance area (St. Clair County)."
+      },
+      "organization_name": "Osceola",
+      "program_name": "Osceola – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "76 SE Hwy Ww, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Osceola attendance area (St. Clair County).",
+      "telephone_number": "(417) 646-8144 (liaison: Dustin Schubert)",
+      "email_address": "dschubert@osceola.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-093121",
+      "organization_id": "org-sd-093121",
+      "location_ids": [
+        "loc-sd-093121"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Clair"
+        ],
+        "description": "Roscoe C-1 attendance area (St. Clair County)."
+      },
+      "organization_name": "Roscoe C-1",
+      "program_name": "Roscoe C-1 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1515 SW 300 Rd, Osceola, MO 64776",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Roscoe C-1 attendance area (St. Clair County).",
+      "telephone_number": "(417) 646-2376 (liaison: Lexie Wallace)",
+      "email_address": "adminaccount@roscoeschool.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "St. Clair County Food Pantry (Osceola)",
+      "program_name": "Address, hours and phone",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Found only on third-party directories (510 5th St / 5th & Market, 417-646-8305); no official or food bank listing fetched.",
+      "partial_contact": "417-646-8305",
+      "partial_url": null
+    },
+    {
+      "organization_name": "Compass Health WIC (Osceola)",
+      "program_name": "Street address",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "reason": "Health center WIC page gives only 'Osceola' (with a mistyped ZIP) and phone.",
+      "partial_contact": "(417) 646-1269",
+      "partial_url": "https://www.scchcmo.net/wic"
+    },
+    {
+      "organization_name": "Golden Apples Senior Center (Appleton City)",
+      "program_name": "Current status and contact",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Found only on third-party senior directories.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

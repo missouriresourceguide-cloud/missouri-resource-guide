@@ -1,0 +1,3303 @@
+{
+  "metadata": {
+    "county": "Ralls",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 25,
+    "total_programs": 39,
+    "total_service_locations": 26,
+    "programs_physically_in_county": 10,
+    "programs_regional_or_out_of_county": 29,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 36,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Prescription & Medication Assistance",
+      "Unemployment",
+      "Education",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "rallscountyhealth.org pages",
+        "DHSS LPHA page",
+        "necac.org contact page (batch 15 evidence)",
+        "nemoaaa.org services by county (batch 15 evidence)",
+        "Hannibal Regional community resource guides (hospital; leads only)",
+        "OATS Ralls page",
+        "MVC VSO map (Hannibal reuse)",
+        "SEMA county page"
+      ]
+    },
+    "notes": "Phase 4 batch 16 hand-verified file for Ralls County (New London, Perry, Center, Vandalia area). DV shelter addresses intentionally omitted. Local listings from the Ralls County Health Department, NECAC, OATS and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 16"
+  },
+  "organizations": [
+    {
+      "id": "org-avenues",
+      "organization_name": "AVENUES of Northeast Missouri",
+      "official_website": "https://www.avenueshelp.org/",
+      "telephone_number": "573-603-1827",
+      "email_address": null
+    },
+    {
+      "id": "org-lsem",
+      "organization_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "official_website": "https://lsem.org/hannibal-branch-office/",
+      "telephone_number": "800-444-0514",
+      "email_address": null
+    },
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-han",
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-248-2410",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-mvc-hannibal",
+      "organization_name": "Missouri Veterans Commission – Hannibal Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-248-2550",
+      "email_address": "john.simpson@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-dcs",
+      "organization_name": "Douglass Community Services",
+      "official_website": "https://www.douglassonline.org/",
+      "telephone_number": "(573) 221-3892",
+      "email_address": null
+    },
+    {
+      "id": "org-hfc",
+      "organization_name": "Hannibal Free Clinic",
+      "official_website": "https://www.hannibalfreeclinic.org/",
+      "telephone_number": "573-248-8307",
+      "email_address": null
+    },
+    {
+      "id": "org-cacnemo",
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "official_website": "https://www.cacnemo.org/",
+      "telephone_number": "573-221-2256",
+      "email_address": null
+    },
+    {
+      "id": "org-mcsnc",
+      "organization_name": "Monroe City Senior Nutrition Center, Inc.",
+      "official_website": "http://www.monroecitynutritioncenter.com",
+      "telephone_number": "1-573-735-2131",
+      "email_address": null
+    },
+    {
+      "id": "org-arthur",
+      "organization_name": "Arthur Center Community Health",
+      "official_website": "https://arthurcenter.com/",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-northeast-community-action-corporation",
+      "organization_name": "Northeast Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 564-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-neils-north-east-independent-living-services",
+      "organization_name": "NEILS – North East Independent Living Services",
+      "official_website": "https://www.neilscenter.org",
+      "telephone_number": "(573) 221-8282",
+      "email_address": "neils@neilscenter.org"
+    },
+    {
+      "id": "org-bb-ralls-county-health-department",
+      "organization_name": "Ralls County Health Department",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "telephone_number": "(573) 985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov"
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-654-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-nmal-ael",
+      "organization_name": "North Missouri Adult Learning",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us"
+    },
+    {
+      "id": "org-bb-east-central-missouri-behavioral-health",
+      "organization_name": "East Central Missouri Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-hannibal-regional-economic-development-coun",
+      "organization_name": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+      "telephone_number": "(573) 221-1033",
+      "email_address": null
+    },
+    {
+      "id": "org-ra-ema",
+      "organization_name": "Ralls County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(217) 779-0370",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-087083",
+      "organization_name": "Ralls County R-II",
+      "official_website": null,
+      "telephone_number": "(573) 267-3341",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-avenues",
+      "organization_id": "org-avenues",
+      "location_name": "AVENUES (mailing address – confidential shelter location)",
+      "physical_address": "P.O. Box 284, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "24 hours a day, 7 days a week (hotline)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lsem",
+      "organization_id": "org-lsem",
+      "location_name": "LSEM Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, PO Box 1276, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Interpreter services available for non-English speaking and hearing-impaired applicants (request at first intake call).",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-han",
+      "organization_id": "org-vr-han",
+      "location_name": "Missouri Vocational Rehabilitation – Hannibal",
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-hannibal",
+      "organization_id": "org-mvc-hannibal",
+      "location_name": "Hannibal Veteran Service Office",
+      "physical_address": "203 North 6th St., Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dcs",
+      "organization_id": "org-dcs",
+      "location_name": "Douglass Community Services",
+      "physical_address": "711 Grand Ave., Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_name": "Douglass Community Services Head Start",
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mn-hfc",
+      "organization_id": "org-hfc",
+      "location_name": "Hannibal Free Clinic",
+      "physical_address": "160 Progress Road, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_name": "The Child Advocacy Center – Hannibal",
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mn-mcsnc",
+      "organization_id": "org-mcsnc",
+      "location_name": "Monroe City Senior Nutrition Center",
+      "physical_address": "314 S. Main Street, Monroe City, MO 63456",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ac-mex",
+      "organization_id": "org-arthur",
+      "location_name": "Arthur Center Community Health – Mexico (Kelley Parkway)",
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "Northeast Community Action Corporation – LIHEAP office",
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-neils-north-east-independent-living-services",
+      "organization_id": "org-bb-neils-north-east-independent-living-services",
+      "location_name": "NEILS – North East Independent Living Services",
+      "physical_address": "909 Broadway Ste 350, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-ralls-county-health-department",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_name": "Ralls County Health Department",
+      "physical_address": "16369 Business 61, P.O. Box 434, New London, MO 63459",
+      "county": "Ralls",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ra-hd",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_name": "Ralls County Health Department",
+      "physical_address": "16369 Business 61, New London, MO 63459",
+      "county": "Ralls",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ra-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "NECAC Ralls County Service Center",
+      "physical_address": "411 Main St., New London, MO 63459",
+      "county": "Ralls",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-nmal-ael",
+      "location_name": "North Missouri Adult Learning",
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-east-central-missouri-behavioral-health",
+      "organization_id": "org-bb-east-central-missouri-behavioral-health",
+      "location_name": "East Central Missouri Behavioral Health – primary address",
+      "physical_address": "340 Kelley Parkway, Mexico, MO 65265",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-monroe-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Monroe City Resource Center",
+      "physical_address": "1110 Hwy 24, Monroe City, MO 63456",
+      "county": "Ralls",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-hannibal-regional-economic-development-counci",
+      "organization_id": "org-bb-missouri-sbdc-at-hannibal-regional-economic-development-coun",
+      "location_name": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC)",
+      "physical_address": "3817 McMasters Ave, Suite D, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ra-ema",
+      "organization_id": "org-ra-ema",
+      "location_name": "Ralls County Emergency Management",
+      "physical_address": "304 W. 6th Street, New London, MO 63459",
+      "county": "Ralls",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-087083",
+      "organization_id": "org-sd-087083",
+      "location_name": "Ralls County R-II – liaison office",
+      "physical_address": "21622 Hwy 19, Center, MO 63436",
+      "county": "Ralls",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-avenues",
+      "organization_id": "org-avenues",
+      "location_ids": [
+        "loc-avenues"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Clark",
+          "Lewis",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Shelby",
+          "Adair",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "Missouri DPS Crime Victim Services directory lists AVENUES as serving Adair County among 11 Northeast Missouri counties; physically based in Hannibal (Marion County)."
+      },
+      "organization_name": "AVENUES of Northeast Missouri",
+      "program_name": "Domestic Violence & Sexual Assault Shelter, Hotline and Advocacy",
+      "resource_description": "Free, confidential domestic violence and sexual assault program for Northeast Missouri offering a 24-hour toll-free hotline, safe shelter, court and medical advocacy, crisis intervention, case management and referrals.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "P.O. Box 284, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Marion, Clark, Lewis, Monroe, Pike, Ralls, Shelby, Adair, Knox, Scotland, Schuyler counties. Missouri DPS Crime Victim Services directory lists AVENUES as serving Adair County among 11 Northeast Missouri counties; physically based in Hannibal (Marion County).",
+      "telephone_number": "Hotline (833) 243-6366 (1-833-AID-NEMO); Shelter (573) 221-4280; Main office (573) 603-1827",
+      "email_address": null,
+      "official_website": "https://www.avenueshelp.org/",
+      "hours_of_operation": "24 hours a day, 7 days a week",
+      "services_provided": "24-hour hotline; emergency shelter; court advocacy; hospital/medical advocacy; crisis intervention; case management; support groups; outreach; referrals.",
+      "populations_served": "Individuals traumatized by domestic or sexual violence",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free and confidential",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "No referral required",
+      "appointment_or_walk_in_availability": "24/7 hotline",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://www.avenueshelp.org/contact-avenues",
+      "source_urls": [
+        "https://www.avenueshelp.org/",
+        "https://www.avenueshelp.org/contact-avenues",
+        "https://dps.mo.gov/dir/programs/cvsu/counties/adair.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lsem",
+      "organization_id": "org-lsem",
+      "location_ids": [
+        "loc-lsem"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "Hannibal Office represents residents of 13 Northeast Missouri counties including Adair (plus Randolph and Warren for persons 60+ under NEMO AAA)."
+      },
+      "organization_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "program_name": "Free Civil Legal Services – Hannibal Office",
+      "resource_description": "Free civil legal representation for qualified low-income residents and older adults in Northeast Missouri, including benefits, family law involving abuse, housing and consumer matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Senior Resources > Elder Protection & Ombudsman",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "801 Broadway, Room 200, PO Box 1276, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby counties. Hannibal Office represents residents of 13 Northeast Missouri counties including Adair (plus Randolph and Warren for persons 60+ under NEMO AAA).",
+      "telephone_number": "800-444-0514 or 314-534-4200",
+      "email_address": null,
+      "official_website": "https://lsem.org/hannibal-branch-office/",
+      "hours_of_operation": null,
+      "services_provided": "Representation in Medicare/Medicaid/SSA/VA benefits, income maintenance, family law with adult or child abuse, durable powers of attorney, certain employment/unemployment matters; Advocates for Older Adults program; interpreters available.",
+      "populations_served": "Qualified low-income residents; persons age 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Qualified low-income residents of the listed counties; persons 60+ served under NEMO AAA contract.",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Interpreter services available for non-English speaking and hearing-impaired applicants (request at first intake call).",
+      "languages_available": "English; interpreter services available for non-English speakers and hearing-impaired applicants (request at intake)",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/hannibal-branch-office/",
+      "source_urls": [
+        "https://lsem.org/hannibal-branch-office/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-han",
+      "location_ids": [
+        "loc-vr-han"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Lincoln",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties. Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties.",
+      "telephone_number": "573-248-2410; toll-free 1-877-222-8960",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-hannibal",
+      "location_ids": [
+        "loc-mvc-hannibal"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Ralls",
+          "Lewis",
+          "Clark",
+          "Shelby"
+        ],
+        "description": "Hannibal office serving Marion, Ralls, Lewis, Clark, Shelby counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Hannibal Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "203 North 6th St., Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Marion, Ralls, Lewis, Clark, Shelby counties. Hannibal office serving Marion, Ralls, Lewis, Clark, Shelby counties.",
+      "telephone_number": "573-248-2550",
+      "email_address": "john.simpson@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Lewis%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Lewis%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dcs-csfp",
+      "organization_id": "org-dcs",
+      "location_ids": [
+        "loc-dcs"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Ralls"
+        ],
+        "description": "Marion and Ralls counties."
+      },
+      "organization_name": "Douglass Community Services",
+      "program_name": "USDA Senior Food Boxes (CSFP)",
+      "resource_description": "Once-a-month box of shelf-stable food for income-eligible adults over 60, in partnership with the Food Bank for Central & Northeast Missouri and USDA.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "711 Grand Ave., Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Marion, Ralls counties. Marion and Ralls counties.",
+      "telephone_number": "(573) 221-3892",
+      "email_address": null,
+      "official_website": "https://www.douglassonline.org/",
+      "hours_of_operation": null,
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Age 60+ and income eligible",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.douglassonline.org/community-outreach",
+      "source_urls": [
+        "https://www.douglassonline.org/community-outreach"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_ids": [
+        "loc-dcs-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Ralls",
+          "Pike",
+          "Monroe",
+          "Shelby",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties."
+      },
+      "organization_name": "Douglass Community Services",
+      "program_name": "Head Start / Early Head Start & Child Care Partnership",
+      "resource_description": "Child development and school-readiness program for eligible children ages 0–5 and pregnant women/teens, offered in homes, centers and partner locations; before/after care for center-based children for a fee.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care",
+        "Youth & Education > Education"
+      ],
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon, Randolph counties. Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties.",
+      "telephone_number": "573-221-3890",
+      "email_address": null,
+      "official_website": "https://www.douglassonline.org/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start; prenatal support; child care partnership",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Eligible families with children 0–5 and pregnant women/teens",
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible families; before/after care fee",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.douglassonline.org/head-start",
+      "source_urls": [
+        "https://www.douglassonline.org/head-start"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mn-hfc",
+      "organization_id": "org-hfc",
+      "location_ids": [
+        "loc-mn-hfc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Dental/Vision"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Uninsured low-income adults in Lewis, Marion, Monroe, Pike, Ralls and Shelby counties."
+      },
+      "organization_name": "Hannibal Free Clinic",
+      "program_name": "Free Primary Care, Medication Assistance & Dental Extractions",
+      "resource_description": "Free, non-emergency scheduled primary care by volunteer physicians and nurse practitioners for uninsured adults with stable chronic conditions, plus medication assistance, dental extractions and patient-centered medical home support. Not a walk-in clinic.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Dental/Vision"
+      ],
+      "physical_address": "160 Progress Road, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Monroe, Pike, Ralls, Shelby counties. Uninsured low-income adults in Lewis, Marion, Monroe, Pike, Ralls and Shelby counties.",
+      "telephone_number": "573-248-8307",
+      "email_address": null,
+      "official_website": "https://www.hannibalfreeclinic.org/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Basic healthcare; medication assistance; dental extractions; PCMH",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "No health insurance (incl. Medicaid/Medicare), income under 150% of poverty, live in a served county; ages 18–65",
+      "income_requirements": null,
+      "cost_of_services": "Free (donations invited)",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointment only after eligibility application",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hannibalfreeclinic.org/services",
+      "source_urls": [
+        "https://www.hannibalfreeclinic.org/services",
+        "https://www.hannibalfreeclinic.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_ids": [
+        "loc-cacnemo"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Marion",
+          "Monroe",
+          "Shelby",
+          "Lewis",
+          "Clark",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "14-county service area including Marion County; Hannibal office."
+      },
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews, Advocacy & Therapy)",
+      "resource_description": "Child-friendly forensic interviews, child and family advocacy, mental health therapy and prevention education for children disclosing abuse or neglect.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): St. Charles, Lincoln, Warren, Montgomery, Pike, Ralls, Marion, Monroe, Shelby, Lewis, Clark, Knox, Scotland, Schuyler counties. 14-county service area including Marion County; Hannibal office.",
+      "telephone_number": "573-221-2256",
+      "email_address": null,
+      "official_website": "https://www.cacnemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; therapy; prevention education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cacnemo.org/what-we-do/",
+      "source_urls": [
+        "https://www.cacnemo.org/what-we-do/",
+        "https://www.cacnemo.org/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mn-mcsnc",
+      "organization_id": "org-mcsnc",
+      "location_ids": [
+        "loc-mn-mcsnc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Monroe",
+          "Ralls"
+        ],
+        "description": "Marion, Monroe and Ralls counties."
+      },
+      "organization_name": "Monroe City Senior Nutrition Center, Inc.",
+      "program_name": "In-Home Services (NEMO AAA Contractor)",
+      "resource_description": "Northeast Missouri Area Agency on Aging in-home service contractor providing services to older adults in Marion, Monroe and Ralls counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [],
+      "physical_address": "314 S. Main Street, Monroe City, MO 63456",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (regional): Marion, Monroe, Ralls counties. Marion, Monroe and Ralls counties.",
+      "telephone_number": "1-573-735-2131",
+      "email_address": null,
+      "official_website": "http://www.monroecitynutritioncenter.com",
+      "hours_of_operation": null,
+      "services_provided": "In-home services for older adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-primary",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "FQHC with sites in Mexico, Fulton and Montgomery City."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Primary Care (Federally Qualified Health Center)",
+      "resource_description": "Federally qualified health center providing primary care for all ages, including physicals, regardless of immigration status or ability to pay.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. FQHC with sites in Mexico, Fulton and Montgomery City.",
+      "telephone_number": "(573) 582-1234; toll-free (866) 401-6661 (after hours press 5)",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Primary care; physicals; chronic disease management; preventive care",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/primary-care/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/primary-care/",
+        "https://arthurcenter.com/fees-explained/",
+        "https://arthurcenter.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-dental",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Dental services offered only at the Mexico (340 Kelley Parkway) site."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Community Health Dental Clinic",
+      "resource_description": "Dental care for all ages at the Mexico location with sliding fee discounts.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Dental services offered only at the Mexico (340 Kelley Parkway) site.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Preventive dental care; restorative dental care",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/dental/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/dental/",
+        "https://arthurcenter.com/fees-explained/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-mh",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "DMH-designated community mental health center for Audrain, Callaway, Monroe, Montgomery, Pike and Ralls counties."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Outpatient Behavioral Health Services",
+      "resource_description": "Community mental health center services including psychiatry, psychotherapy, community support, case management and health care home.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. DMH-designated community mental health center for Audrain, Callaway, Monroe, Montgomery, Pike and Ralls counties.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Psychiatric evaluation and medication management; individual and family psychotherapy; community support; case management; health care home; supported employment",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/mental-health/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/mental-health/",
+        "https://arthurcenter.com/contact-us/",
+        "https://dmh.mo.gov/mental-illness/help-information/community-mental-health-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-crisis",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Crisis services for the Arthur Center service area."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Crisis Intervention (24/7)",
+      "resource_description": "24-hour, 365-day behavioral health crisis access: walk-in crisis services during office hours and phone crisis response after hours.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Crisis services for the Arthur Center service area.",
+      "telephone_number": "(573) 582-1234; after hours (866) 401-6661 press 1, or call/text 988",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "24/7 crisis line; walk-in crisis assessment during office hours; crisis stabilization and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-in during office hours; phone 24/7",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://arthurcenter.com/services/adult-services/crisis-intervention/",
+      "source_urls": [
+        "https://arthurcenter.com/services/adult-services/crisis-intervention/",
+        "https://arthurcenter.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-sud",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Substance Use Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Arthur Center service area."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Substance Use Disorder Treatment & MAT",
+      "resource_description": "Substance use disorder counseling and medication-assisted treatment (Suboxone, Vivitrol, Campral). Self-referrals welcome.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Substance Use Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Rehabilitation",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Arthur Center service area.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "SUD assessment; individual and group counseling; medication-assisted treatment (Suboxone, Vivitrol, Campral)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Self-referral welcome",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/substance-use-disorder/",
+      "source_urls": [
+        "https://arthurcenter.com/substance-use-disorder/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "The Food Bank for Central & Northeast Missouri supplies partner pantries and programs in Ralls County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-northeast-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "St. Charles",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "North East Community Action Corporation (NECAC) administers LIHEAP heating/cooling assistance and energy crisis help for Ralls County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, St. Charles, Shelby, Warren counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren.",
+      "telephone_number": "(573) 564-4002",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-neils-north-east-independent-living-services",
+      "organization_id": "org-bb-neils-north-east-independent-living-services",
+      "location_ids": [
+        "loc-bb-cil-neils-north-east-independent-living-services"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "MOSILC directory 'Serves': Clark, Lewis, Marion, Monroe, Pike, and Ralls."
+      },
+      "organization_name": "NEILS – North East Independent Living Services",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "909 Broadway Ste 350, Hannibal, MO 63401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clark, Lewis, Marion, Monroe, Pike, Ralls counties. MOSILC directory 'Serves': Clark, Lewis, Marion, Monroe, Pike, and Ralls.",
+      "telephone_number": "(573) 221-8282",
+      "email_address": "neils@neilscenter.org",
+      "official_website": "https://www.neilscenter.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-ralls-county-health-department",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-ralls-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Ralls County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Ralls County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Ralls County Health Department in New London provides childhood immunizations, walk-in health screenings and STD testing, TB tests, WIC, car seat safety, maternal and child health services, vital records and environmental health.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "16369 Business 61, P.O. Box 434, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. DHSS Local Public Health Agency Directory lists this agency for Ralls County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; screenings; STD/TB testing; WIC; car seats; vital records; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/ralls-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.rallscountyhealth.org/",
+        "https://www.rallscountyhealth.org/public-health.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-scr",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_ids": [
+        "loc-ra-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Ralls County residents; childhood vaccines for uninsured, underinsured and Medicaid-eligible children."
+      },
+      "organization_name": "Ralls County Health Department",
+      "program_name": "Immunizations, Walk-In Screenings & Testing",
+      "resource_description": "Childhood (VFC) and some adult vaccines; walk-in blood sugar, cholesterol, hemoglobin, blood pressure, pregnancy, lead, STD/STI and hepatitis C testing; TB skin tests Mondays and Tuesdays (no appointment); lab draws, PT/INR and nail care with a physician's order.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "16369 Business 61, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Ralls County residents; childhood vaccines for uninsured, underinsured and Medicaid-eligible children.",
+      "telephone_number": "573-985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "hours_of_operation": "Office Monday–Thursday 8:00 AM–5:00 PM; lab Monday–Thursday 8:00 AM–4:30 PM; TB tests Mondays and Tuesdays",
+      "services_provided": "Vaccines; health screenings; STD/hepatitis C testing; TB tests; lab draws",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Reduced cost or free for many services",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.rallscountyhealth.org/public-health.html",
+      "source_urls": [
+        "https://www.rallscountyhealth.org/public-health.html",
+        "https://www.rallscountyhealth.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-wic",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_ids": [
+        "loc-ra-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Pregnant, breastfeeding and postpartum women, infants and children under 5 meeting income guidelines."
+      },
+      "organization_name": "Ralls County Health Department",
+      "program_name": "WIC Program",
+      "resource_description": "Breastfeeding support, nutrition education, referrals and nutritious foods; certifications and card loads twice a month by appointment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "16369 Business 61, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Pregnant, breastfeeding and postpartum women, infants and children under 5 meeting income guidelines.",
+      "telephone_number": "573-985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–5:00 PM",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.rallscountyhealth.org/wic.html",
+      "source_urls": [
+        "https://www.rallscountyhealth.org/wic.html",
+        "https://www.rallscountyhealth.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-mch",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_ids": [
+        "loc-ra-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Ralls County families with infants and children; child care providers."
+      },
+      "organization_name": "Ralls County Health Department",
+      "program_name": "Maternal & Child Health, Car Seat Safety & Free Diapers",
+      "resource_description": "Certified child passenger safety technician help selecting and installing car seats, safe-crib education, free diapers, child lead follow-up, child care health consultation and VFC immunizations.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "16369 Business 61, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Ralls County families with infants and children; child care providers.",
+      "telephone_number": "573-985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–5:00 PM",
+      "services_provided": "Car seat checks; safe sleep; free diapers; child care health consultation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.rallscountyhealth.org/mch.html",
+      "source_urls": [
+        "https://www.rallscountyhealth.org/mch.html",
+        "https://www.rallscountyhealth.org/",
+        "https://www.rallscountyhealth.org/car-seat-safety.html",
+        "https://www.rallscountyhealth.org/public-health.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-vital",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_ids": [
+        "loc-ra-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Eligible relatives with photo ID."
+      },
+      "organization_name": "Ralls County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified copies of Missouri birth (born after 1920) and death (after 1980) certificates.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "16369 Business 61, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Eligible relatives with photo ID.",
+      "telephone_number": "573-985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–5:00 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.rallscountyhealth.org/public-health.html",
+      "source_urls": [
+        "https://www.rallscountyhealth.org/public-health.html",
+        "https://www.rallscountyhealth.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-cpr",
+      "organization_id": "org-bb-ralls-county-health-department",
+      "location_ids": [
+        "loc-ra-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Community members and health care providers."
+      },
+      "organization_name": "Ralls County Health Department",
+      "program_name": "CPR, First Aid & AED Training",
+      "resource_description": "HeartSaver CPR and First Aid, AED training and BLS for health care providers.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Volunteer & Civic Engagement",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "16369 Business 61, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Community members and health care providers.",
+      "telephone_number": "573-985-7121",
+      "email_address": "maekayla.wiler@lpha.mo.gov",
+      "official_website": "https://www.rallscountyhealth.org/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–5:00 PM",
+      "services_provided": "CPR/First Aid; AED; BLS",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.rallscountyhealth.org/public-health.html",
+      "source_urls": [
+        "https://www.rallscountyhealth.org/public-health.html",
+        "https://www.rallscountyhealth.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-ra-necac"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Ralls County residents."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "NECAC Ralls County Service Center",
+      "resource_description": "North East Community Action Corporation county service center for energy assistance, housing and community services applications; NECAC's in-home services office is also at 411 Main St. (573-875-1107).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "411 Main St., New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Ralls County residents.",
+      "telephone_number": "(573) 985-2411",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Energy assistance; housing assistance; community services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://necac.org/contact-us",
+      "source_urls": [
+        "https://necac.org/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ra-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Ralls County; open to anyone."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Ralls County",
+      "resource_description": "InterCity routes along Highways 54 and 61 to Quincy, IL (2nd & 4th Thursday) and to St. Louis (Wednesdays and Fridays); New London pickup at Jct. 61 & 1st Street (Abel's Quick Stop); next-day rides requested by 1:00 PM.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Ralls County. Ralls County; open to anyone.",
+      "telephone_number": "660-415-0901",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": "Reservations 7:00 AM–4:00 PM",
+      "services_provided": "InterCity routes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$10.00 round trip; $1.00 per en route stop",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/ralls",
+      "source_urls": [
+        "https://www.oatstransit.org/ralls"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-nmal-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "DESE-funded AEL program with a Hannibal class site."
+      },
+      "organization_name": "North Missouri Adult Learning",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Hannibal",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "geographic_service_coverage_text": "Physical: Macon County. Coverage (regional): Ralls County. DESE-funded AEL program with a Hannibal class site.",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-east-central-missouri-behavioral-health",
+      "organization_id": "org-bb-east-central-missouri-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-east-central-missouri-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Missouri DMH assigned service area(s) 15; counties served: Monroe, Ralls, Pike, Audrain, Montgomery, Callaway."
+      },
+      "organization_name": "East Central Missouri Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Ralls County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO 65265",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Missouri DMH assigned service area(s) 15; counties served: Monroe, Ralls, Pike, Audrain, Montgomery, Callaway.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-monroe-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-monroe-city-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Office located in Ralls County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1110 Hwy 24, Monroe City, MO 63456",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Office located in Ralls County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-hannibal-regional-economic-development-counci",
+      "organization_id": "org-bb-missouri-sbdc-at-hannibal-regional-economic-development-coun",
+      "location_ids": [
+        "loc-bb-sbdc-at-hannibal-regional-economic-development-counci"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Marion",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Location page: Serving Clark, Lewis, Marion, Pike, Ralls, and Shelby counties."
+      },
+      "organization_name": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC) – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3817 McMasters Ave, Suite D, Hannibal, MO 63401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clark, Lewis, Marion, Pike, Ralls, Shelby counties. Location page: Serving Clark, Lewis, Marion, Pike, Ralls, and Shelby counties.",
+      "telephone_number": "(573) 221-1033",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-ra-ema",
+      "location_ids": [
+        "loc-ra-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Ralls County."
+      },
+      "organization_name": "Ralls County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Eric Murfin) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "304 W. 6th Street, New London, MO 63459",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Ralls County.",
+      "telephone_number": "(217) 779-0370",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=173",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=173"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-087083",
+      "organization_id": "org-sd-087083",
+      "location_ids": [
+        "loc-sd-087083"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ralls"
+        ],
+        "description": "Ralls County R-II attendance area (Ralls County)."
+      },
+      "organization_name": "Ralls County R-II",
+      "program_name": "Ralls County R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "21622 Hwy 19, Center, MO 63436",
+      "county": "Ralls",
+      "geographic_service_coverage_text": "Physical: Ralls County. Coverage (county): Ralls County. Ralls County R-II attendance area (Ralls County).",
+      "telephone_number": "(573) 267-3341 (liaison: David Koogler)",
+      "email_address": "dkoogler@rallsr2.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Ralls County food pantries (incl. NECAC New London pantry)",
+      "program_name": "Location, hours and status",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Only news articles (2021–2026) and Hannibal Regional's hospital resource guide mention Ralls pantries; no provider or official page with current details.",
+      "partial_contact": null,
+      "partial_url": "https://www.hannibalregional.org/community-health/resource-guides/"
+    },
+    {
+      "organization_name": "Ralls County senior center",
+      "program_name": "Existence and location",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "NEMO AAA lists no Ralls County senior center contractor; Monroe City Senior Nutrition Center provides Ralls in-home services.",
+      "partial_contact": null,
+      "partial_url": "https://nemoaaa.org/services-by-county/"
+    },
+    {
+      "organization_name": "Ralls County Health Department Adult Brain Injury Program",
+      "program_name": "Program details",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "reason": "Page lists only a service coordinator name; no service details or contact number.",
+      "partial_contact": "573-985-7121",
+      "partial_url": "https://www.rallscountyhealth.org/abi.html"
+    },
+    {
+      "organization_name": "Adult education class site",
+      "program_name": "In-county class site",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "reason": "DESE lists no Ralls County class site; North Missouri Adult Learning's nearest site is Hannibal.",
+      "partial_contact": "660-385-2158",
+      "partial_url": null
+    }
+  ]
+}

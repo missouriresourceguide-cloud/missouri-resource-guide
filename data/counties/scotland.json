@@ -1,0 +1,3709 @@
+{
+  "metadata": {
+    "county": "Scotland",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 31,
+    "total_programs": 44,
+    "total_service_locations": 33,
+    "programs_physically_in_county": 14,
+    "programs_regional_or_out_of_county": 30,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 36,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Financial",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "scotlandcountyhealth.com service pages",
+        "DHSS LPHA page",
+        "NEMO AAA services-by-county",
+        "OATS Scotland page",
+        "MVC VSO map (Kirksville)",
+        "SEMA county page (id 199)",
+        "AVENUES Scotland page (navigation only)"
+      ]
+    },
+    "notes": "Phase 4 batch 17 hand-verified file for Scotland County (Memphis, Gorin, Rutledge, Arbela). DV shelter addresses intentionally omitted. Local listings from the Scotland County Health Department, NEMO AAA and OATS. Regional records reused from Adair, Clark, Knox and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 17"
+  },
+  "organizations": [
+    {
+      "id": "org-capnemo",
+      "organization_name": "Community Action Partnership of Northeast Missouri (CAPNEMO)",
+      "official_website": "https://www.capnemo.org/",
+      "telephone_number": "660-665-9855",
+      "email_address": "helpingpeople@capnemo.org"
+    },
+    {
+      "id": "org-lifeline",
+      "organization_name": "Lifeline Services (Lifeline Pregnancy Help Clinic)",
+      "official_website": "https://lifelinemo.org/",
+      "telephone_number": "660-665-5688",
+      "email_address": null
+    },
+    {
+      "id": "org-dss",
+      "organization_name": "Missouri Department of Social Services",
+      "official_website": "https://dss.mo.gov/",
+      "telephone_number": "855-373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-dmhdd",
+      "organization_name": "Missouri Department of Mental Health – Division of Developmental Disabilities",
+      "official_website": "https://dmh.mo.gov/dev-disabilities",
+      "telephone_number": "660-785-2500",
+      "email_address": null
+    },
+    {
+      "id": "org-hospice",
+      "organization_name": "Hospice of Northeast Missouri",
+      "official_website": "https://www.hospiceofnortheastmissouri.org/",
+      "telephone_number": "660-627-9711",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc",
+      "organization_name": "Missouri Veterans Commission – Veterans Service Program",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "telephone_number": "660-785-2460",
+      "email_address": null
+    },
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-mvr",
+      "organization_name": "Missouri Vocational Rehabilitation (DESE)",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation",
+      "telephone_number": "660-785-2550",
+      "email_address": "scott.evanoski@vr.dese.mo.gov"
+    },
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-community-action-partnership-northeast-missouri",
+      "organization_name": "Community Action Partnership Northeast Missouri",
+      "official_website": null,
+      "telephone_number": "(660) 665-9855",
+      "email_address": "LIHEAP@capnemo.org"
+    },
+    {
+      "id": "org-bb-avenues-for-northeast-missouri-inc",
+      "organization_name": "AVENUES for Northeast Missouri, Inc.",
+      "official_website": "http://www.avenueshelp.org",
+      "telephone_number": "(833) 243-6366",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-rail-rural-advocates-for-independent-living",
+      "organization_name": "RAIL – Rural Advocates for Independent Living",
+      "official_website": "https://www.railkv.org",
+      "telephone_number": "(660) 627-7245",
+      "email_address": "info@railkv.org"
+    },
+    {
+      "id": "org-bb-legal-services-of-eastern-missouri",
+      "organization_name": "Legal Services of Eastern Missouri",
+      "official_website": "https://www.lsem.org",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-in-northeast-region",
+      "organization_name": "Missouri SBDC in Northeast Region",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-in-northeast-region",
+      "telephone_number": "(660) 665-3348",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-memphis",
+      "organization_name": "Housing Authority of the City of Memphis",
+      "official_website": null,
+      "telephone_number": "(660) 465-2261",
+      "email_address": "mha@nemr.net"
+    },
+    {
+      "id": "org-bb-scotland-county-public-housing-agency",
+      "organization_name": "Scotland County Public Housing Agency",
+      "official_website": null,
+      "telephone_number": "(660) 465-7281",
+      "email_address": "courtneyholton@nemorpc.org"
+    },
+    {
+      "id": "org-bb-northeast-missouri-health-council-inc",
+      "organization_name": "NORTHEAST MISSOURI HEALTH COUNCIL, INC.",
+      "official_website": "https://www.nemohealthcouncil.com",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-kn-heartland",
+      "organization_name": "Heartland Resources",
+      "official_website": null,
+      "telephone_number": "1-573-209-3600",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-scotland-county-health-department",
+      "organization_name": "Scotland County Health Department",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "telephone_number": "(660) 465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov"
+    },
+    {
+      "id": "org-st-scc",
+      "organization_name": "Scotland County Senior Citizens Center, Inc.",
+      "official_website": null,
+      "telephone_number": "660-465-7011",
+      "email_address": null
+    },
+    {
+      "id": "org-st-oats",
+      "organization_name": "OATS Transit (Scotland County)",
+      "official_website": "https://www.oatstransit.org/scotland",
+      "telephone_number": "660-415-0901",
+      "email_address": null
+    },
+    {
+      "id": "org-nmal-ael",
+      "organization_name": "North Missouri Adult Learning",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us"
+    },
+    {
+      "id": "org-bb-mark-twain-association-for-mental-health",
+      "organization_name": "Mark Twain Association for Mental Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-preferred-family-healthcare",
+      "organization_name": "Preferred Family Healthcare",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-st-ema",
+      "organization_name": "Scotland County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(660) 465-7027",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-099082",
+      "organization_name": "Scotland County R-I",
+      "official_website": null,
+      "telephone_number": "(660) 465-8532",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-capnemo",
+      "organization_id": "org-capnemo",
+      "location_name": "CAPNEMO Central Office",
+      "physical_address": "215 N. Elson St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-capnemo-jamison",
+      "organization_id": "org-capnemo",
+      "location_name": "Jamison Street Head Start/Early Head Start",
+      "physical_address": "1011 S. Jamison, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Full day 7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-capnemo-pfeiffer",
+      "organization_id": "org-capnemo",
+      "location_name": "Pfeiffer Head Start",
+      "physical_address": "202 Pfeiffer Ave., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "8:00 AM–3:30 PM (AM and PM sessions; September–May)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-capnemo-pfeiffer-ehs",
+      "organization_id": "org-capnemo",
+      "location_name": "Pfeiffer Avenue Early Head Start",
+      "physical_address": "200 Pfeiffer Ave., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-capnemo-eclc",
+      "organization_id": "org-capnemo",
+      "location_name": "Early Childhood Learning Center (Head Start site)",
+      "physical_address": "1405 S. Cottage Grove, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lifeline",
+      "organization_id": "org-lifeline",
+      "location_name": "Lifeline Clinic",
+      "physical_address": "1515 N. New St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Thu 9:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dss-oyp",
+      "organization_id": "org-dss",
+      "location_name": "DSS Older Youth Program – Northeast Region",
+      "physical_address": "1 Liberty Plaza, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmhdd",
+      "organization_id": "org-dmhdd",
+      "location_name": "Kirksville Satellite Office (Developmental Disabilities)",
+      "physical_address": "1702 E. LaHarpe, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hospice",
+      "organization_id": "org-hospice",
+      "location_name": "Hospice of Northeast Missouri",
+      "physical_address": null,
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc",
+      "organization_id": "org-mvc",
+      "location_name": "MVC Veterans Service Office – Kirksville",
+      "physical_address": "2105 E. Normal St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvr",
+      "organization_id": "org-mvr",
+      "location_name": "Missouri Vocational Rehabilitation – Kirksville District Office",
+      "physical_address": "1100 South Jamison, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri: 711; video phone 816-527-8807 (listed on DSS Adair contacts page).",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-rail-rural-advocates-for-independent-living",
+      "organization_id": "org-bb-rail-rural-advocates-for-independent-living",
+      "location_name": "RAIL – Rural Advocates for Independent Living",
+      "physical_address": "1100 S Jamison St, Kirksville, MO 63501",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-1",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Main Office - St. Louis",
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-2",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-3",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Union Office",
+      "physical_address": "20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-in-northeast-region",
+      "organization_id": "org-bb-missouri-sbdc-in-northeast-region",
+      "location_name": "Missouri SBDC in Northeast Region",
+      "physical_address": "315 S. Franklin Street, Kirksville, MO 63501",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo146",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-memphis",
+      "location_name": "Housing Authority of the City of Memphis",
+      "physical_address": "# 31 CORNELIUS, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo200",
+      "organization_id": "org-bb-scotland-county-public-housing-agency",
+      "location_name": "Scotland County Public Housing Agency",
+      "physical_address": "121 South Cecil Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-northeast-missouri-health-council-inc--scotland",
+      "organization_id": "org-bb-northeast-missouri-health-council-inc",
+      "location_name": "Memphis Community Health Center",
+      "physical_address": "118 E Grand Ave, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-scotland-county-health-department",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_name": "Scotland County Health Department",
+      "physical_address": "214 W. Madison, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-hd",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_name": "Scotland County Health Department",
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-scc",
+      "organization_id": "org-st-scc",
+      "location_name": "Scotland County Senior Citizens Center",
+      "physical_address": "301 West Monroe, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-nmal-ael",
+      "location_name": "North Missouri Adult Learning",
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-mark-twain-association-for-mental-health",
+      "organization_id": "org-bb-mark-twain-association-for-mental-health",
+      "location_name": "Mark Twain Association for Mental Health – primary address",
+      "physical_address": "154 Forrest Drive, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-preferred-family-healthcare",
+      "organization_id": "org-bb-preferred-family-healthcare",
+      "location_name": "Preferred Family Healthcare – primary address",
+      "physical_address": "900 East LaHarpe Street, Kirksville, MO 63501",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-memphis-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Memphis Resource Center",
+      "physical_address": "2 Child Support Ln, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M - F. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-ema",
+      "organization_id": "org-st-ema",
+      "location_name": "Scotland County Emergency Management",
+      "physical_address": "117 S. Market St., Ste 100, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-099082",
+      "organization_id": "org-sd-099082",
+      "location_name": "Scotland County R-I – liaison office",
+      "physical_address": "438 West Lovers Lane, Memphis, MO 63555",
+      "county": "Scotland",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-cap-wx",
+      "organization_id": "org-capnemo",
+      "location_ids": [
+        "loc-capnemo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "CAPNEMO service area: Adair, Clark, Knox, Schuyler and Scotland counties."
+      },
+      "organization_name": "Community Action Partnership of Northeast Missouri (CAPNEMO)",
+      "program_name": "Weatherization Assistance Program",
+      "resource_description": "Free home energy-efficiency improvements (energy audit, insulation, caulking, heating-equipment efficiency) to reduce energy costs for low-income owners and renters.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "215 N. Elson St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Schuyler, Scotland counties. CAPNEMO service area: Adair, Clark, Knox, Schuyler and Scotland counties.",
+      "telephone_number": "660-665-9855",
+      "email_address": "helpingpeople@capnemo.org",
+      "official_website": "https://www.capnemo.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:30 PM",
+      "services_provided": "Energy audit; installation of approved energy conservation measures; final inspection.",
+      "populations_served": "Low-income homeowners and renters (single-family, multi-family, mobile homes)",
+      "age_requirements": null,
+      "eligibility_criteria": "Owners or renters; renters need written landlord permission. Clients selected from a waiting list by priority.",
+      "income_requirements": "Total household income cannot exceed 200% of federal poverty guidelines.",
+      "cost_of_services": "Free",
+      "required_documentation": "Proof of ALL household income for previous three months (not including month of application); utility bill with account number; homeowners: proof of ownership; renters: landlord name, address and phone.",
+      "application_procedures": "Call 660-665-9855 to make an appointment and apply.",
+      "referral_requirements": "No referral required",
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capnemo.org/weatherization.php",
+      "source_urls": [
+        "https://www.capnemo.org/weatherization.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cap-csbg",
+      "organization_id": "org-capnemo",
+      "location_ids": [
+        "loc-capnemo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "CAPNEMO service area: Adair, Clark, Knox, Schuyler and Scotland counties."
+      },
+      "organization_name": "Community Action Partnership of Northeast Missouri (CAPNEMO)",
+      "program_name": "CSBG Emergency Services & Case Management",
+      "resource_description": "Temporary assistance for eligible households facing a financial crisis, designed to prevent homelessness and stabilize households, paired with one-on-one case management toward self-sufficiency.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Work & Finance > Financial",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "215 N. Elson St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Schuyler, Scotland counties. CAPNEMO service area: Adair, Clark, Knox, Schuyler and Scotland counties.",
+      "telephone_number": "660-665-9855",
+      "email_address": "helpingpeople@capnemo.org",
+      "official_website": "https://www.capnemo.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:30 PM",
+      "services_provided": "Utility assistance to prevent/restore disconnection; rental assistance to prevent eviction; emergency lodging when no safe housing is available; essential household needs during a verified crisis; referrals; goal-setting, budgeting education and employment connections.",
+      "populations_served": "Low-income individuals and families experiencing a crisis",
+      "age_requirements": null,
+      "eligibility_criteria": "Based on household income, available funding, program guidelines and verification of the emergency need.",
+      "income_requirements": "Household income guidelines apply (amount not published).",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-9855 or visit the Central Office Mon–Thu 8:00 AM–5:30 PM.",
+      "referral_requirements": "No referral required",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capnemo.org/community-servicesDetail.php?Emergency-Service-13=",
+      "source_urls": [
+        "https://www.capnemo.org/community-servicesDetail.php?Emergency-Service-13=",
+        "https://www.capnemo.org/community-services.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cap-housing",
+      "organization_id": "org-capnemo",
+      "location_ids": [
+        "loc-capnemo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "Apartments located in Adair, Clark, Knox, Schuyler and Scotland counties."
+      },
+      "organization_name": "Community Action Partnership of Northeast Missouri (CAPNEMO)",
+      "program_name": "Affordable Rental Housing",
+      "resource_description": "CAPNEMO-owned multi-family affordable rental housing (HOME-financed) for low- to moderate-income households; all units are 3-bedroom, 2-bath.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "215 N. Elson St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Schuyler, Scotland counties. Apartments located in Adair, Clark, Knox, Schuyler and Scotland counties.",
+      "telephone_number": "660-665-9855",
+      "email_address": "rentals@capnemo.org",
+      "official_website": "https://www.capnemo.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:30 PM",
+      "services_provided": "Affordable 3-bedroom/2-bath rental units; rental application; VAWA protections.",
+      "populations_served": "Low- to moderate-income families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Low to moderate income (county housing guidelines posted by CAPNEMO).",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Contact the Housing Director at 660-665-9855 or rentals@capnemo.org; rental housing application available on the website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capnemo.org/housing-development.php",
+      "source_urls": [
+        "https://www.capnemo.org/housing-development.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-capnemo-hs",
+      "organization_id": "org-capnemo",
+      "location_ids": [
+        "loc-capnemo-jamison",
+        "loc-capnemo-pfeiffer",
+        "loc-capnemo-pfeiffer-ehs",
+        "loc-capnemo-eclc"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "Head Start sites in Adair County (Kirksville) plus Clark and Schuyler counties."
+      },
+      "organization_name": "Community Action Partnership of Northeast Missouri (CAPNEMO)",
+      "program_name": "Head Start & Early Head Start",
+      "resource_description": "Federally funded early childhood education for children ages 0–5. Early Head Start (birth–3) is a 12-month program; Head Start (ages 3–5) runs September–May. The Pfeiffer Avenue EHS center also houses a Prenatal Family Advocate serving expectant mothers.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education",
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "1011 S. Jamison, Kirksville, MO 63501; 202 Pfeiffer Ave., Kirksville, MO 63501; 200 Pfeiffer Ave., Kirksville, MO 63501; 1405 S. Cottage Grove, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Schuyler, Scotland counties. Head Start sites in Adair County (Kirksville) plus Clark and Schuyler counties.",
+      "telephone_number": "660-665-9855 (Central Office); Jamison 660-665-7780; Pfeiffer HS 660-665-6284; Pfeiffer EHS 660-349-4046; ECLC 660-626-1459",
+      "email_address": "helpingpeople@capnemo.org",
+      "official_website": "https://www.capnemo.org/",
+      "hours_of_operation": "Core program hours 8:00 AM–2:00 PM; EHS Mon–Fri (12-month); Head Start Tue–Fri (9-month, Sept–May). Site hours vary (see locations).",
+      "services_provided": "Early Head Start (birth–3); Head Start preschool (3–5); full-day and part-day options; prenatal education for expectant mothers.",
+      "populations_served": "Young children and families; expectant mothers",
+      "age_requirements": "Birth–5 (Early Head Start birth–3; Head Start 3–5)",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capnemo.org/head-start-locations.php",
+      "source_urls": [
+        "https://www.capnemo.org/head-start-locations.php",
+        "https://www.capnemo.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cap-steps",
+      "organization_id": "org-capnemo",
+      "location_ids": [
+        "loc-capnemo"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "CAPNEMO community programs serve Adair, Clark, Knox, Scotland and Schuyler counties; Jamison Street Community Garden is in Adair County."
+      },
+      "organization_name": "Community Action Partnership of Northeast Missouri (CAPNEMO)",
+      "program_name": "Steps-to-Success Youth Leadership & Jamison Street Community Garden",
+      "resource_description": "12-week Steps-to-Success program building leadership, public speaking, goal-setting and civic engagement for youth 14–18, plus the Jamison Street Community Garden providing plots, supplies and support to lower-income gardeners.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement",
+        "Basic Need > Food"
+      ],
+      "physical_address": "215 N. Elson St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Schuyler, Scotland counties. CAPNEMO community programs serve Adair, Clark, Knox, Scotland and Schuyler counties; Jamison Street Community Garden is in Adair County.",
+      "telephone_number": "660-665-9855",
+      "email_address": "helpingpeople@capnemo.org",
+      "official_website": "https://www.capnemo.org/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:30 PM",
+      "services_provided": "Youth leadership program (ages 14–18); community volunteering; garden plots and gardening supplies/support.",
+      "populations_served": "Youth 14–18; lower-income individuals, older adults, people with disabilities, children (garden)",
+      "age_requirements": "14–18 (Steps-to-Success)",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capnemo.org/community-services.php",
+      "source_urls": [
+        "https://www.capnemo.org/community-services.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lifeline",
+      "organization_id": "org-lifeline",
+      "location_ids": [
+        "loc-lifeline"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Knox",
+          "Lewis",
+          "Putnam",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "Missouri DSS lists Lifeline Pregnancy Help Clinic (A2A provider) for Adair, Knox, Lewis, Putnam, Schuyler and Scotland counties."
+      },
+      "organization_name": "Lifeline Services (Lifeline Pregnancy Help Clinic)",
+      "program_name": "Pregnancy Help, Parenting Education & Support",
+      "resource_description": "No-cost pregnancy-related medical services, parenting and fatherhood education, and pregnancy-loss support. Parenting program participants earn points to 'buy' baby supplies in Lifeline's boutique. Lifeline does not provide or refer for abortions.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "1515 N. New St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Knox, Lewis, Putnam, Schuyler, Scotland counties. Missouri DSS lists Lifeline Pregnancy Help Clinic (A2A provider) for Adair, Knox, Lewis, Putnam, Schuyler and Scotland counties.",
+      "telephone_number": "(660) 665-5688 (clinic); text (660) 207-5340; (660) 665-3059 (administration)",
+      "email_address": null,
+      "official_website": "https://lifelinemo.org/",
+      "hours_of_operation": "Clinic Mon–Thu 9:00 AM–5:00 PM",
+      "services_provided": "Pregnancy tests and ultrasounds; STI testing (30-minute results) and treatment; prenatal, infant-feeding, safe-sleep and parenting classes; fatherhood program; childbirth classes; car seat installation; baby-supply boutique (earned points); grief/pregnancy-loss support; professional counseling.",
+      "populations_served": "Women, expectant and new parents (moms and dads)",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lifelinemo.org/",
+      "source_urls": [
+        "https://lifelinemo.org/",
+        "https://dss.mo.gov/a2a-lifeline-pregnancy-help-clinic"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dss-oyp",
+      "organization_id": "org-dss",
+      "location_ids": [
+        "loc-dss-oyp"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Macon",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "DSS Older Youth Program – Northeast Region contact covers Adair County; staff office located in Union, MO."
+      },
+      "organization_name": "Missouri Department of Social Services",
+      "program_name": "Older Youth Program (Chafee) – Northeast Region Transition Specialist",
+      "resource_description": "Missouri Children's Division Older Youth Program contact for the Northeast Region, supporting older youth in/transitioning from foster care with independent-living transition services.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "1 Liberty Plaza, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Adair, Clark, Knox, Lewis, Macon, Schuyler, Scotland, Shelby counties. DSS Older Youth Program – Northeast Region contact covers Adair County; staff office located in Union, MO.",
+      "telephone_number": "636-583-2861 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Older youth transition specialist contact for independent living/transition planning.",
+      "populations_served": "Older youth in or exiting foster care",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-northeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-northeast-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmhdd",
+      "organization_id": "org-dmhdd",
+      "location_ids": [
+        "loc-dmhdd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Mercer",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "DMH Division of Developmental Disabilities Kirksville Satellite Office counties."
+      },
+      "organization_name": "Missouri Department of Mental Health – Division of Developmental Disabilities",
+      "program_name": "Developmental Disabilities Regional (Satellite) Office – Eligibility & Service Coordination",
+      "resource_description": "State Division of Developmental Disabilities office serving Adair and 13 other Northeast/North Missouri counties; entry point for DD eligibility and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1702 E. LaHarpe, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Grundy, Knox, Lewis, Linn, Livingston, Macon, Mercer, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. DMH Division of Developmental Disabilities Kirksville Satellite Office counties.",
+      "telephone_number": "660-785-2500",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and access to state DD services.",
+      "populations_served": "Individuals with developmental disabilities and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hospice",
+      "organization_id": "org-hospice",
+      "location_ids": [
+        "loc-hospice"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Macon",
+          "Putnam",
+          "Schuyler",
+          "Sullivan",
+          "Lewis",
+          "Shelby",
+          "Scotland"
+        ],
+        "description": "Hospice of Northeast Missouri lists a 10-county service area including Adair."
+      },
+      "organization_name": "Hospice of Northeast Missouri",
+      "program_name": "Hospice & Bereavement Care",
+      "resource_description": "Nonprofit hospice providing compassionate physical, spiritual and emotional end-of-life care wherever the patient lives, plus bereavement support for families.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": null,
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Macon, Putnam, Schuyler, Sullivan, Lewis, Shelby, Scotland counties. Hospice of Northeast Missouri lists a 10-county service area including Adair.",
+      "telephone_number": "660-627-9711",
+      "email_address": null,
+      "official_website": "https://www.hospiceofnortheastmissouri.org/",
+      "hours_of_operation": null,
+      "services_provided": "End-of-life hospice care in private homes, family homes, nursing homes, senior apartments or assisted living; bereavement/after-death support.",
+      "populations_served": "Patients with life-limiting illness and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Covered by Medicare, Medicaid and many private insurances",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hospiceofnortheastmissouri.org/",
+      "source_urls": [
+        "https://www.hospiceofnortheastmissouri.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc",
+      "location_ids": [
+        "loc-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Knox",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Sullivan"
+        ],
+        "description": "MVC Northeast Region VSO office in Kirksville serving Adair, Knox, Putnam, Schuyler, Scotland and Sullivan counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Veterans Service Program",
+      "program_name": "Veterans Service Officer – Benefits & Claims Assistance",
+      "resource_description": "Accredited Missouri Veterans Commission Veterans Service Officers counsel Veterans and dependents on VA and state benefits and complete and submit claims (compensation, pension, education, burial, survivor, health care eligibility, home loan).",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2105 E. Normal St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Knox, Putnam, Schuyler, Scotland, Sullivan counties. MVC Northeast Region VSO office in Kirksville serving Adair, Knox, Putnam, Schuyler, Scotland and Sullivan counties.",
+      "telephone_number": "660-785-2460",
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "hours_of_operation": null,
+      "services_provided": "Benefits counseling; VA claims preparation and submission; representation before the Veterans Benefits Administration.",
+      "populations_served": "Veterans and their dependents/survivors",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+      "source_urls": [
+        "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+        "https://mvc.dps.mo.gov/service/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvr",
+      "organization_id": "org-mvr",
+      "location_ids": [
+        "loc-mvr"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Knox",
+          "Macon",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Sullivan"
+        ],
+        "description": "Kirksville District Office serving Adair, Knox, Macon, Putnam, Schuyler, Scotland and Sullivan counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation (DESE)",
+      "program_name": "Vocational Rehabilitation – Kirksville District Office",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Health & Wellbeing > Rehabilitation"
+      ],
+      "physical_address": "1100 South Jamison, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Knox, Macon, Putnam, Schuyler, Scotland, Sullivan counties. Kirksville District Office serving Adair, Knox, Macon, Putnam, Schuyler, Scotland and Sullivan counties.",
+      "telephone_number": "660-785-2550; toll-free 1-877-222-8962",
+      "email_address": "scott.evanoski@vr.dese.mo.gov",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation counseling and employment services for people with disabilities.",
+      "populations_served": "People with disabilities seeking employment",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri: 711; video phone 816-527-8807 (listed on DSS Adair contacts page).",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/fsd-offices-adair-county-contacts",
+      "source_urls": [
+        "https://dss.mo.gov/fsd-offices-adair-county-contacts",
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-community-action-partnership-northeast-missouri",
+      "organization_id": "org-bb-community-action-partnership-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Schuyler",
+          "Scotland"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Adair, Clark, Knox, Schuyler, Scotland."
+      },
+      "organization_name": "Community Action Partnership Northeast Missouri",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Community Action Partnership of Northeast Missouri administers LIHEAP heating/cooling and energy crisis assistance for Scotland County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Knox, Schuyler, Scotland counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Adair, Clark, Knox, Schuyler, Scotland.",
+      "telephone_number": "(660) 665-9855",
+      "email_address": "LIHEAP@capnemo.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-avenues-for-northeast-missouri-inc",
+      "organization_id": "org-bb-avenues-for-northeast-missouri-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "MOCADSV public directory lists counties served: Adair, Clark, Knox, Lewis, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby."
+      },
+      "organization_name": "AVENUES for Northeast Missouri, Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (833) 243-6366; Main Office: (573) 603-1827.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Knox, Lewis, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby counties. MOCADSV public directory lists counties served: Adair, Clark, Knox, Lewis, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby.",
+      "telephone_number": "(833) 243-6366",
+      "email_address": null,
+      "official_website": "http://www.avenueshelp.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-rail-rural-advocates-for-independent-living",
+      "organization_id": "org-bb-rail-rural-advocates-for-independent-living",
+      "location_ids": [
+        "loc-bb-cil-rail-rural-advocates-for-independent-living"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Chariton",
+          "Knox",
+          "Linn",
+          "Macon",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "MOSILC directory 'Serves': Adair, Chariton, Knox, Linn, Macon, Putnam, Schuyler, Scotland, Shelby, and Sullivan."
+      },
+      "organization_name": "RAIL – Rural Advocates for Independent Living",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1100 S Jamison St, Kirksville, MO 63501",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Chariton, Knox, Linn, Macon, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. MOSILC directory 'Serves': Adair, Chariton, Knox, Linn, Macon, Putnam, Schuyler, Scotland, Shelby, and Sullivan.",
+      "telephone_number": "(660) 627-7245",
+      "email_address": "info@railkv.org",
+      "official_website": "https://www.railkv.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lsem",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lsem-1",
+        "loc-bb-legal-lsem-2",
+        "loc-bb-legal-lsem-3"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Franklin",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "St. Charles",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington."
+      },
+      "organization_name": "Legal Services of Eastern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 21-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101; 801 Broadway, Room 200, Hannibal, MO 63401; 20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, St. Charles, St. Louis County, St. Louis City, Schuyler, Scotland, Shelby, Warren, Washington counties. Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington.",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null,
+      "official_website": "https://www.lsem.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/about/faq/",
+      "source_urls": [
+        "https://lsem.org/about/faq/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-in-northeast-region",
+      "organization_id": "org-bb-missouri-sbdc-in-northeast-region",
+      "location_ids": [
+        "loc-bb-sbdc-in-northeast-region"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Sullivan"
+        ],
+        "description": "Location page: Serving Adair, Clark, Knox, Lewis, Putnam, Schuyler, Scotland and Sullivan counties."
+      },
+      "organization_name": "Missouri SBDC in Northeast Region",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Missouri SBDC in Northeast Region – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "315 S. Franklin Street, Kirksville, MO 63501",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Knox, Lewis, Putnam, Schuyler, Scotland, Sullivan counties. Location page: Serving Adair, Clark, Knox, Lewis, Putnam, Schuyler, Scotland and Sullivan counties.",
+      "telephone_number": "(660) 665-3348",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-in-northeast-region",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-in-northeast-region",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-in-northeast-region",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo146",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-memphis",
+      "location_ids": [
+        "loc-bb-pha-mo146"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "HUD lists the PHA's physical address in Scotland County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Memphis",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO146 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "# 31 CORNELIUS, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. HUD lists the PHA's physical address in Scotland County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 465-2261",
+      "email_address": "mha@nemr.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo200",
+      "organization_id": "org-bb-scotland-county-public-housing-agency",
+      "location_ids": [
+        "loc-bb-pha-mo200"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "HUD lists the PHA's physical address in Scotland County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Scotland County Public Housing Agency",
+      "program_name": "Housing Choice Voucher (Section 8)",
+      "resource_description": "Public Housing Agency MO200 listed in HUD's PHA Contact Report for Missouri (program type: Section 8).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "121 South Cecil Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. HUD lists the PHA's physical address in Scotland County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 465-7281",
+      "email_address": "courtneyholton@nemorpc.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-northeast-missouri-health-council-inc--scotland",
+      "organization_id": "org-bb-northeast-missouri-health-council-inc",
+      "location_ids": [
+        "loc-bb-hrsa-northeast-missouri-health-council-inc--scotland"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Site county per HRSA data (Scotland). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "NORTHEAST MISSOURI HEALTH COUNCIL, INC.",
+      "program_name": "Health Center Sites – Scotland County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Scotland County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "118 E Grand Ave, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Site county per HRSA data (Scotland). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(660) 627-5757",
+      "email_address": null,
+      "official_website": "https://www.nemohealthcouncil.com",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-kn-heartland",
+      "organization_id": "org-kn-heartland",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Scotland"
+        ],
+        "description": "Clark, Knox, Lewis and Scotland counties."
+      },
+      "organization_name": "Heartland Resources",
+      "program_name": "In-Home Services (Heartland Resources)",
+      "resource_description": "NEMO AAA in-home service contractor providing in-home services in Clark, Knox, Lewis and Scotland counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clark, Knox, Lewis, Scotland counties. Clark, Knox, Lewis and Scotland counties.",
+      "telephone_number": "1-573-209-3600",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "In-home services for older adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-scotland-county-health-department",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-scotland-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Scotland County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Scotland County Health Department in Memphis provides immunizations, STD/HIV, TB and lead testing, laboratory services, WIC, Medicare-certified home health care, vital records and environmental health.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "214 W. Madison, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. DHSS Local Public Health Agency Directory lists this agency for Scotland County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(660) 465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; STD/HIV/TB/lead testing; lab services; WIC; home health; vital records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/scotland-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://scotlandcountyhealth.com/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-imm",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-st-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Children birth–18 and adults; call for costs and availability."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "Immunizations (Child, Adult & Travel)",
+      "resource_description": "Childhood vaccines (DTaP, Hib, hepatitis A/B, HPV, MMR, meningococcal, pneumococcal, polio, rotavirus, varicella, flu, COVID, RSV), adult vaccines and overseas travel immunization guidance.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Children birth–18 and adults; call for costs and availability.",
+      "telephone_number": "660-465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Childhood and adult immunizations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://scotlandcountyhealth.com/testing-and-immunizations/immunizations/",
+      "source_urls": [
+        "https://scotlandcountyhealth.com/testing-and-immunizations/immunizations/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-std",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-st-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Women and men (HIV and syphilis testing for males; referrals for other male STD testing)."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "STD/HIV, TB & Lead Testing",
+      "resource_description": "Testing for gonorrhea, chlamydia, trichomonas, HIV and syphilis with free counseling and treatment for positives, TB skin testing and childhood lead testing.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Women and men (HIV and syphilis testing for males; referrals for other male STD testing).",
+      "telephone_number": "660-465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "STD/HIV testing and treatment; TB skin tests; lead testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "STD counseling and treatment for positives free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://scotlandcountyhealth.com/testing-and-immunizations/stdhiv-testing/",
+      "source_urls": [
+        "https://scotlandcountyhealth.com/testing-and-immunizations/stdhiv-testing/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/",
+        "https://scotlandcountyhealth.com/testing-and-immunizations/tb-testing/",
+        "https://scotlandcountyhealth.com/testing-and-immunizations/lead-testing/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-lab",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-st-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Patients with a provider's order."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "Laboratory Services",
+      "resource_description": "Blood and urine lab draws with a provider order, sent to Labcorp or Quest; results generally in 3–5 days.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Patients with a provider's order.",
+      "telephone_number": "660-465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": "Monday–Friday 8:00–11:00 AM by appointment",
+      "services_provided": "Lab draws with provider order",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://scotlandcountyhealth.com/laboratory-screening/",
+      "source_urls": [
+        "https://scotlandcountyhealth.com/laboratory-screening/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-wic",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-st-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Pregnant, breastfeeding and postpartum women, infants and children under 5."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "WIC",
+      "resource_description": "Supplemental foods, nutrition and breastfeeding education, health assessments and referrals.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Pregnant, breastfeeding and postpartum women, infants and children under 5.",
+      "telephone_number": "660-465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "WIC foods; nutrition and breastfeeding education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://scotlandcountyhealth.com/wic/",
+      "source_urls": [
+        "https://scotlandcountyhealth.com/wic/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-hh",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-st-hd"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Patients with a doctor's order; Medicare, Medicaid, private insurance, VA and private pay."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "Home Health Care",
+      "resource_description": "Medicare- and Medicaid-certified home health agency providing skilled nursing and physical, occupational and speech therapy at home.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > Rehabilitation"
+      ],
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Patients with a doctor's order; Medicare, Medicaid, private insurance, VA and private pay.",
+      "telephone_number": "660-465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Skilled nursing; PT/OT/speech therapy at home",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://scotlandcountyhealth.com/home-health-care/",
+      "source_urls": [
+        "https://scotlandcountyhealth.com/home-health-care/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-vital",
+      "organization_id": "org-bb-scotland-county-health-department",
+      "location_ids": [
+        "loc-st-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Missouri births 1920–present and deaths; ID required."
+      },
+      "organization_name": "Scotland County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth and death certificates from the administration office.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "214 West Madison Street, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Missouri births 1920–present and deaths; ID required.",
+      "telephone_number": "660-465-7275",
+      "email_address": "Sarah.Krouse@lpha.mo.gov",
+      "official_website": "https://www.scotlandcountyhealth.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://scotlandcountyhealth.com/other-services/vital-records/",
+      "source_urls": [
+        "https://scotlandcountyhealth.com/other-services/vital-records/",
+        "https://scotlandcountyhealth.com/general-public-health-clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-scc",
+      "organization_id": "org-st-scc",
+      "location_ids": [
+        "loc-st-scc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Older adults in Scotland County."
+      },
+      "organization_name": "Scotland County Senior Citizens Center, Inc.",
+      "program_name": "Scotland County Senior Citizens Center",
+      "resource_description": "Northeast Missouri Area Agency on Aging contractor serving Scotland County seniors.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "301 West Monroe, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Older adults in Scotland County.",
+      "telephone_number": "660-465-7011",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Senior center; senior nutrition",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-oats",
+      "organization_id": "org-st-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "General public; riders 60+ or with disabilities under the AAA contract ride by contribution."
+      },
+      "organization_name": "OATS Transit (Scotland County)",
+      "program_name": "OATS Scotland County & InterCity Route",
+      "resource_description": "Scheduled trips to Kahoka and Memphis and an InterCity route along Highways 136 and 61 to Kirksville (Memphis pickup); reserve 7 AM–4 PM, next-day by 1 PM.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Scotland County. General public; riders 60+ or with disabilities under the AAA contract ride by contribution.",
+      "telephone_number": "660-415-0901",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/scotland",
+      "hours_of_operation": null,
+      "services_provided": "Rural demand-response and intercity transit",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2 in-town; $3 county; $10 intercity round trip",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/scotland",
+      "source_urls": [
+        "https://www.oatstransit.org/scotland"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-nmal-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "DESE-funded AEL program with a Kirksville class site."
+      },
+      "organization_name": "North Missouri Adult Learning",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Kirksville",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "geographic_service_coverage_text": "Physical: Macon County. Coverage (regional): Scotland County. DESE-funded AEL program with a Kirksville class site.",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-mark-twain-association-for-mental-health",
+      "organization_id": "org-bb-mark-twain-association-for-mental-health",
+      "location_ids": [
+        "loc-bb-ccbhc-mark-twain-association-for-mental-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Macon",
+          "Marion",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "Missouri DMH assigned service area(s) 14; counties served: Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion."
+      },
+      "organization_name": "Mark Twain Association for Mental Health",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 14.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "154 Forrest Drive, Hannibal, MO 63401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Knox, Lewis, Macon, Marion, Schuyler, Scotland, Shelby counties. Missouri DMH assigned service area(s) 14; counties served: Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-preferred-family-healthcare",
+      "organization_id": "org-bb-preferred-family-healthcare",
+      "location_ids": [
+        "loc-bb-ccbhc-preferred-family-healthcare"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Caldwell",
+          "Clark",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Missouri DMH assigned service area(s) 13 and 14; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn, Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion."
+      },
+      "organization_name": "Preferred Family Healthcare",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 13 and 14.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "900 East LaHarpe Street, Kirksville, MO 63501",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Caldwell, Clark, Daviess, Grundy, Harrison, Knox, Lewis, Linn, Livingston, Macon, Marion, Mercer, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. Missouri DMH assigned service area(s) 13 and 14; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn, Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-memphis-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-memphis-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Office located in Scotland County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "2 Child Support Ln, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Office located in Scotland County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M - F. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-st-ema",
+      "location_ids": [
+        "loc-st-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Scotland County."
+      },
+      "organization_name": "Scotland County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Duane Ebeling) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "117 S. Market St., Ste 100, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Scotland County.",
+      "telephone_number": "(660) 465-7027",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=199",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=199"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-099082",
+      "organization_id": "org-sd-099082",
+      "location_ids": [
+        "loc-sd-099082"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Scotland"
+        ],
+        "description": "Scotland County R-I attendance area (Scotland County)."
+      },
+      "organization_name": "Scotland County R-I",
+      "program_name": "Scotland County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "438 West Lovers Lane, Memphis, MO 63555",
+      "county": "Scotland",
+      "geographic_service_coverage_text": "Physical: Scotland County. Coverage (county): Scotland County. Scotland County R-I attendance area (Scotland County).",
+      "telephone_number": "(660) 465-8532 (liaison: Erin Tallman)",
+      "email_address": "byardley@scotland.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Scotland County food pantries",
+      "program_name": "Pantry names, addresses and hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "No current official or food bank partner listing for Scotland County pantries was fetched.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "AVENUES Scotland County outreach",
+      "program_name": "Local Scotland County office/outreach details",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "reason": "AVENUES' Scotland County page rendered only navigation; regional AVENUES record used.",
+      "partial_contact": null,
+      "partial_url": "https://www.avenueshelp.org/scotland-county-programs"
+    },
+    {
+      "organization_name": "Scotland County Health Department website",
+      "program_name": "Site integrity",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "reason": "The department's site navigation links to an unrelated essay-writing page (possible spam injection); published fields were taken only from the department's own service pages.",
+      "partial_contact": "660-465-7275",
+      "partial_url": "https://scotlandcountyhealth.com/"
+    }
+  ]
+}

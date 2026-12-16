@@ -1,0 +1,3769 @@
+{
+  "metadata": {
+    "county": "Platte",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 40,
+    "total_programs": 46,
+    "total_service_locations": 41,
+    "programs_physically_in_county": 22,
+    "programs_regional_or_out_of_county": 24,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 31,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "3/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Financial",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Transportation",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Child Care",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 6,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "plattecountyhealthdept.com pages (included; fetched via web fetch tool after direct fetch errors)",
+        "DHSS LPHA page",
+        "platteseniorservices.org (included; pantry list leads only)",
+        "sttheresenorth.org, speacpantry.com, mimispantrykc.org (included)",
+        "caagkc.org pantry list (leads only)",
+        "harvesters.org City of Weston page (no local details)",
+        "MVC VSO map (St. Joseph reuse)",
+        "SEMA county page",
+        "Northland Community Services Coalition directory 2025 (fetch failed)"
+      ]
+    },
+    "notes": "Phase 4 batch 15 hand-verified file for Platte County (Platte City, Parkville, Riverside, Weston, Kansas City North, Tracy, Dearborn, Edgerton). DV shelter addresses intentionally omitted. Normal thorough county fill-in (Platte is not on the large-urban deep-dive list). Local listings come from the Platte County Health Department (including its current food pantry list), Platte Senior Services, pantry providers' own pages and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 15"
+  },
+  "organizations": [
+    {
+      "id": "org-spoe4",
+      "organization_name": "Missouri First Steps – Region 4 (Northwest) SPOE",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "816-363-1078",
+      "email_address": "ameade@firststepsmo.com"
+    },
+    {
+      "id": "org-dss",
+      "organization_name": "Missouri Department of Social Services",
+      "official_website": "https://dss.mo.gov/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Kansas City Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity",
+      "telephone_number": "(816) 889-3400",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-kcn",
+      "organization_name": "Missouri Vocational Rehabilitation – Kansas City North District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "816-467-7900",
+      "email_address": null
+    },
+    {
+      "id": "org-fpn",
+      "organization_name": "Family Promise of the Northland",
+      "official_website": "https://familypromisenorthland.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-mid-america-regional-council-aaa",
+      "organization_name": "Mid-America Regional Council AAA",
+      "official_website": "https://www.marc.org/aging-and-health",
+      "telephone_number": "(816) 421-4980",
+      "email_address": "marcinfo@marc.org"
+    },
+    {
+      "id": "org-mvc",
+      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "telephone_number": "816-387-2841",
+      "email_address": null
+    },
+    {
+      "id": "org-ya",
+      "organization_name": "Youth Alliance",
+      "official_website": "https://youth-alliance.org/",
+      "telephone_number": "(816) 232-0050",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-harvesters",
+      "organization_name": "Harvesters",
+      "official_website": "https://www.harvesters.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-weston-housing-authority",
+      "organization_name": "Weston Housing Authority",
+      "official_website": null,
+      "telephone_number": "(816) 640-5711",
+      "email_address": "westonhsg@kc.rr.com"
+    },
+    {
+      "id": "org-bb-mid-america-assistance-coalition",
+      "organization_name": "Mid America Assistance Coalition",
+      "official_website": null,
+      "telephone_number": "(816) 768-8900",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-hope-haven-of-cass-county",
+      "organization_name": "Hope Haven of Cass County",
+      "official_website": "http://www.hopehavenofcasscounty.org",
+      "telephone_number": "(816) 380-4663",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-hope-house",
+      "organization_name": "Hope House",
+      "official_website": "http://www.hopehouse.net",
+      "telephone_number": "(816) 461-4673",
+      "email_address": "info@hopehouse.net"
+    },
+    {
+      "id": "org-bb-mattie-rhodes-center",
+      "organization_name": "Mattie Rhodes Center",
+      "official_website": "http://www.mattierhodes.org",
+      "telephone_number": "(816) 241-3780",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-metropolitan-organization-countering-sexual-assault-mocsa",
+      "organization_name": "Metropolitan Organization Countering Sexual Assault (MOCSA)",
+      "official_website": "http://www.mocsa.org",
+      "telephone_number": "(816) 531-0233",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-newhouse-shelter",
+      "organization_name": "Newhouse Shelter",
+      "official_website": "http://www.newhousekc.org",
+      "telephone_number": "(816) 471-5800",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-rose-brooks-center-inc",
+      "organization_name": "Rose Brooks Center Inc.",
+      "official_website": "http://www.rosebrooks.org",
+      "telephone_number": "(816) 861-6100",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-synergy-services-inc",
+      "organization_name": "Synergy Services Inc.",
+      "official_website": "http://www.synergyservices.org",
+      "telephone_number": "(816) 321-7050",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-twp-the-whole-person-inc",
+      "organization_name": "TWP – The Whole Person, Inc.",
+      "official_website": "https://www.thewholeperson.org",
+      "telephone_number": "(816) 561-0304",
+      "email_address": "info@thewholeperson.org"
+    },
+    {
+      "id": "org-bb-swope-health-services",
+      "organization_name": "Swope Health Services",
+      "official_website": "https://www.swopehealth.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-platte-county-health-department",
+      "organization_name": "Platte County Health Department",
+      "official_website": "https://www.plattecountyhealthdept.com",
+      "telephone_number": "(816) 858-2412",
+      "email_address": "andrew.warlen@plattehealth.com"
+    },
+    {
+      "id": "org-pl-pssi",
+      "organization_name": "Platte Senior Services, Inc. (PSSI)",
+      "official_website": "https://www.platteseniorservices.org/",
+      "telephone_number": "(816) 270-4100",
+      "email_address": "info@platteseniorservices.org"
+    },
+    {
+      "id": "org-pl-svdp",
+      "organization_name": "St. Vincent de Paul – North (St. Therese)",
+      "official_website": "https://www.sttheresenorth.org/svdp-foodpantry",
+      "telephone_number": "(816) 741-8661",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-speac",
+      "organization_name": "SPEAC (Southern Platte Emergency Assistance Center)",
+      "official_website": "https://www.speacpantry.com/",
+      "telephone_number": "816-746-1057",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-mimi",
+      "organization_name": "Mimi's Pantry",
+      "official_website": "https://mimispantrykc.org/",
+      "telephone_number": "(816) 746-1057",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-caagkc",
+      "organization_name": "Community Action Agency of Greater Kansas City (Tracy)",
+      "official_website": null,
+      "telephone_number": "(816) 858-5153",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-weston",
+      "organization_name": "City of Weston Food Pantry",
+      "official_website": null,
+      "telephone_number": "(816) 225-1046",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-gd",
+      "organization_name": "Gloria Dei Lutheran Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "(816) 741-3150",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-rock",
+      "organization_name": "The Rock of KC Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "(816) 307-1611",
+      "email_address": null
+    },
+    {
+      "id": "org-nkc-ael",
+      "organization_name": "North Kansas City AEL",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "816-321-5011",
+      "email_address": "marty.athey@nkcschools.org"
+    },
+    {
+      "id": "org-bb-beacon-mental-health-services",
+      "organization_name": "Beacon Mental Health Services",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-platte-county-resource-center",
+      "organization_name": "Missouri Job Center – Platte County Resource Center",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(816) 270-3979",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "organization_name": "Missouri SBDC at University of Missouri-Kansas City (UMKC)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "telephone_number": "(816) 235-6063",
+      "email_address": null
+    },
+    {
+      "id": "org-pl-ema",
+      "organization_name": "Platte County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(816) 826-9620",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-083001",
+      "organization_name": "North Platte County R-I",
+      "official_website": null,
+      "telephone_number": "(816) 280-3422",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-083005",
+      "organization_name": "Park Hill",
+      "official_website": null,
+      "telephone_number": "(816) 359-6615",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-083003",
+      "organization_name": "Platte County R-III",
+      "official_website": null,
+      "telephone_number": "(816) 858-7001",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-083002",
+      "organization_name": "West Platte County R-II",
+      "official_website": null,
+      "telephone_number": "(816) 640-2236",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-spoe4",
+      "organization_id": "org-spoe4",
+      "location_name": "Region 4 SPOE office",
+      "physical_address": "14500 E. 42nd Street, Suite 205, Independence, MO 64055",
+      "county": "Jackson",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dss-oy",
+      "organization_id": "org-dss",
+      "location_name": "Saline County Children's Division (NW Region Older Youth Transition Specialist)",
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Developmental Disabilities – Kansas City Regional Office",
+      "physical_address": "821 E. Admiral Blvd., Kansas City, MO 64106",
+      "county": "Jackson",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-kcn",
+      "organization_id": "org-vr-kcn",
+      "location_name": "Missouri Vocational Rehabilitation – Kansas City North",
+      "physical_address": "8030 N. Oak Trafficway, Kansas City, MO 64118-1209",
+      "county": "Clay",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc",
+      "organization_id": "org-mvc",
+      "location_name": "Veterans Service Officer – St. Joseph",
+      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
+      "county": "Buchanan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ya",
+      "organization_id": "org-ya",
+      "location_name": "Youth Alliance",
+      "physical_address": "5223 Mitchell Avenue, St. Joseph, MO 64507",
+      "county": "Buchanan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo193",
+      "organization_id": "org-bb-weston-housing-authority",
+      "location_name": "Weston Housing Authority",
+      "physical_address": "526-1/2 Main Street, Weston, MO 64098",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-mid-america-assistance-coalition",
+      "organization_id": "org-bb-mid-america-assistance-coalition",
+      "location_name": "Mid America Assistance Coalition – LIHEAP office",
+      "physical_address": "4001 Dr. Martin Luther King JR. Blvd., Suite 270, Kansas City, MO 64130-2350",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-hope-haven-of-cass-county",
+      "organization_id": "org-bb-hope-haven-of-cass-county",
+      "location_name": "Hope Haven of Cass County – Main Office",
+      "physical_address": "200 N. Oakland St, Harrisonville, MO 64701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-mattie-rhodes-center",
+      "organization_id": "org-bb-mattie-rhodes-center",
+      "location_name": "Mattie Rhodes Center – Mattie Rhodes Center",
+      "physical_address": "148 N. Topping Ave., Kansas City, MO 64123",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-metropolitan-organization-countering-sexual-assa",
+      "organization_id": "org-bb-metropolitan-organization-countering-sexual-assault-mocsa",
+      "location_name": "Metropolitan Organization Countering Sexual Assault (MOCSA) – Main Office",
+      "physical_address": "6500 Euclid Avenue, Kansas City, MO 64132",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-synergy-services-inc",
+      "organization_id": "org-bb-synergy-services-inc",
+      "location_name": "Synergy Services Inc. – Main Office",
+      "physical_address": "400 E. Sixth St., Parkville, MO 64152",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-twp-the-whole-person-inc",
+      "organization_id": "org-bb-twp-the-whole-person-inc",
+      "location_name": "TWP – The Whole Person, Inc.",
+      "physical_address": "3710 Main St, Kansas City, MO 64111",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-swope-health-services--platte-1",
+      "organization_id": "org-bb-swope-health-services",
+      "location_name": "Swope Health - Platte County",
+      "physical_address": "7925 NW 110th St, Kansas City, MO 64153",
+      "county": "Platte",
+      "hours_of_operation": "24 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-swope-health-services--platte-2",
+      "organization_id": "org-bb-swope-health-services",
+      "location_name": "Swope Health Services - Northland",
+      "physical_address": "2908 NW Vivion Rd, Riverside, MO 64150",
+      "county": "Platte",
+      "hours_of_operation": "45 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-platte-county-health-department",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_name": "Platte County Health Department",
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-hd",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_name": "Platte County Health Department",
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-pssi",
+      "organization_id": "org-pl-pssi",
+      "location_name": "Platte Senior Services",
+      "physical_address": "12200 N. Ambassador Drive, Suite 104, Kansas City, MO 64163",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-svdp",
+      "organization_id": "org-pl-svdp",
+      "location_name": "St. Therese North (St. Vincent de Paul–North)",
+      "physical_address": "7207 NW 9 Highway, Kansas City, MO 64152",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-speac",
+      "organization_id": "org-pl-speac",
+      "location_name": "SPEAC Food Pantry",
+      "physical_address": "812 Main Street, Parkville, MO 64152",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-mimi",
+      "organization_id": "org-pl-mimi",
+      "location_name": "Mimi's Pantry",
+      "physical_address": "2255 NW Vivion Road, Riverside, MO 64150",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-caa",
+      "organization_id": "org-pl-caagkc",
+      "location_name": "Community Action Agency of Greater Kansas City (Tracy)",
+      "physical_address": "412 Aller Street, Tracy, MO 64079",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-weston",
+      "organization_id": "org-pl-weston",
+      "location_name": "City of Weston Food Pantry",
+      "physical_address": "300 Main Street, Weston, MO 64098",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-gd",
+      "organization_id": "org-pl-gd",
+      "location_name": "Gloria Dei Lutheran Church Food Pantry",
+      "physical_address": "5409 NW 72nd Street, Kansas City, MO 64151",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-rock",
+      "organization_id": "org-pl-rock",
+      "location_name": "The Rock of KC Church Food Pantry",
+      "physical_address": "12750 N Winan Road, Kansas City, MO 64163",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-nkc-ael",
+      "location_name": "North Kansas City AEL",
+      "physical_address": "6449 N. Prospect Ave., Kansas City, MO 64119",
+      "county": "Clay",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-beacon-mental-health-services",
+      "organization_id": "org-bb-beacon-mental-health-services",
+      "location_name": "Beacon Mental Health Services – primary address",
+      "physical_address": "3100 NE 83rd Street, Suite 1001, Kansas City, MO 64119",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-platte-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Platte City Resource Center",
+      "physical_address": "233 Marshall Road, Platte City, MO 64079",
+      "county": "Platte",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-platte-county-resource-center",
+      "organization_id": "org-bb-missouri-job-center-platte-county-resource-center",
+      "location_name": "Missouri Job Center – Platte County Resource Center",
+      "physical_address": "11724 NW Plaza Circle, Ste. 500, Kansas City, MO",
+      "county": "Platte",
+      "hours_of_operation": "Wed 8 a.m. - 5 p.m..",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "organization_id": "org-bb-missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "location_name": "Missouri SBDC at University of Missouri-Kansas City (UMKC)",
+      "physical_address": "4747 Troost Ave., Room 103, Kansas City, MO 64110-1727",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pl-ema",
+      "organization_id": "org-pl-ema",
+      "location_name": "Platte County Emergency Management",
+      "physical_address": "11724 NW Plaza Circle, Kansas City, MO 64153",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-083001",
+      "organization_id": "org-sd-083001",
+      "location_name": "North Platte County R-I – liaison office",
+      "physical_address": "212 W Sixth St, Dearborn, MO 64439",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-083005",
+      "organization_id": "org-sd-083005",
+      "location_name": "Park Hill – liaison office",
+      "physical_address": "7703 NW Barry Rd, Kansas City, MO 64153",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-083003",
+      "organization_id": "org-sd-083003",
+      "location_name": "Platte County R-III – liaison office",
+      "physical_address": "998 Platte Falls Rd, Platte City, MO 64079",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-083002",
+      "organization_id": "org-sd-083002",
+      "location_name": "West Platte County R-II – liaison office",
+      "physical_address": "1103 Washington, Weston, MO 64098",
+      "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-spoe4",
+      "organization_id": "org-spoe4",
+      "location_ids": [
+        "loc-spoe4"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Harrison",
+          "Holt",
+          "Nodaway",
+          "Platte",
+          "Ray",
+          "Worth"
+        ],
+        "description": "First Steps Region 4 (Northwest) counties."
+      },
+      "organization_name": "Missouri First Steps – Region 4 (Northwest) SPOE",
+      "program_name": "Missouri First Steps Early Intervention – Region 4 SPOE",
+      "resource_description": "Early intervention for infants and toddlers (birth to 3) with developmental delays or disabilities; the System Point of Entry takes referrals.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "14500 E. 42nd Street, Suite 205, Independence, MO 64055",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clay, Clinton, Daviess, DeKalb, Gentry, Harrison, Holt, Nodaway, Platte, Ray, Worth counties. First Steps Region 4 (Northwest) counties.",
+      "telephone_number": "816-363-1078",
+      "email_address": "ameade@firststepsmo.com",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and service coordination",
+      "populations_served": "Infants and toddlers with developmental delays or disabilities and their families",
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dss-chafee",
+      "organization_id": "org-dss",
+      "location_ids": [
+        "loc-dss-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Carroll",
+          "Cass",
+          "Chariton",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Howard",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Randolph",
+          "Ray",
+          "Saline",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "DSS Older Youth Program Northwest Region contact lists Andrew County among related locations."
+      },
+      "organization_name": "Missouri Department of Social Services",
+      "program_name": "Older Youth Program (Chafee) – Northwest Region",
+      "resource_description": "Children's Division Older Youth Transition Specialist (Mindy Lent) for current and former foster youth in the Northwest Region.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "geographic_service_coverage_text": "Physical: Saline County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Carroll, Cass, Chariton, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Howard, Johnson, Lafayette, Linn, Livingston, Mercer, Nodaway, Pettis, Platte, Putnam, Randolph, Ray, Saline, Sullivan, Worth counties. DSS Older Youth Program Northwest Region contact lists Andrew County among related locations.",
+      "telephone_number": "(660) 236-7273",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Transition and independent living support for older foster youth.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-northwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-northwest-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "DMH Kansas City Regional Office covers Bates, Cass, Clay, Jackson, Johnson, Lafayette, Platte and Ray counties."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Kansas City Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri Department of Mental Health Division of Developmental Disabilities regional office for Bates County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "821 E. Admiral Blvd., Kansas City, MO 64106",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Bates, Cass, Clay, Jackson, Johnson, Lafayette, Platte, Ray counties. DMH Kansas City Regional Office covers Bates, Cass, Clay, Jackson, Johnson, Lafayette, Platte and Ray counties.",
+      "telephone_number": "(816) 889-3400",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services through the regional office",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/kansascity"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-kcn",
+      "location_ids": [
+        "loc-vr-kcn"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Kansas City North district office serving Clay, Platte, Ray counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Kansas City North District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "8030 N. Oak Trafficway, Kansas City, MO 64118-1209",
+      "county": "Clay",
+      "geographic_service_coverage_text": "Physical: Clay County. Coverage (regional): Clay, Platte, Ray counties. Kansas City North district office serving Clay, Platte, Ray counties.",
+      "telephone_number": "816-467-7900; toll-free 1-877-270-0198",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fpn",
+      "organization_id": "org-fpn",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Platte"
+        ],
+        "description": "Clay and Platte counties."
+      },
+      "organization_name": "Family Promise of the Northland",
+      "program_name": "Family Homelessness Support",
+      "resource_description": "Nonprofit helping unhoused and housing-insecure families and individuals in Clay and Platte counties reach self-sufficiency.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Platte counties. Clay and Platte counties.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://familypromisenorthland.org/",
+      "hours_of_operation": null,
+      "services_provided": "Housing support for families",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://familypromisenorthland.org/",
+      "source_urls": [
+        "https://familypromisenorthland.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jk-marc-hdm",
+      "organization_id": "org-bb-mid-america-regional-council-aaa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte",
+          "Ray"
+        ],
+        "description": "MARC Area Agency on Aging region."
+      },
+      "organization_name": "Mid-America Regional Council AAA",
+      "program_name": "MARC Home-Delivered Meals & Senior Community Center Meals",
+      "resource_description": "Dietitian-planned meals delivered to eligible homebound older adults, plus meals at MARC-sponsored senior community centers.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte, Ray counties. MARC Area Agency on Aging region.",
+      "telephone_number": "816-421-4980",
+      "email_address": "marcinfo@marc.org",
+      "official_website": "https://www.marc.org/aging-and-health",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals; congregate meals",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.marc.org/aging-health/food-access",
+      "source_urls": [
+        "https://www.marc.org/aging-health/food-access",
+        "https://www.marc.org/aging/aging-and-adult-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jk-marc-omb",
+      "organization_id": "org-bb-mid-america-regional-council-aaa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte",
+          "Ray"
+        ],
+        "description": "MARC region."
+      },
+      "organization_name": "Mid-America Regional Council AAA",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Trained volunteer ombudsmen assigned to long-term care facilities get to know residents and work to resolve their concerns; volunteers recruited.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte, Ray counties. MARC region.",
+      "telephone_number": "816-421-4980",
+      "email_address": "marcinfo@marc.org",
+      "official_website": "https://www.marc.org/aging-and-health",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy in long-term care facilities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.marc.org/aging-health/aging-and-adult-services/long-term-care-ombudsman",
+      "source_urls": [
+        "https://www.marc.org/aging-health/aging-and-adult-services/long-term-care-ombudsman"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jk-marc-cg",
+      "organization_id": "org-bb-mid-america-regional-council-aaa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte",
+          "Ray"
+        ],
+        "description": "MARC region."
+      },
+      "organization_name": "Mid-America Regional Council AAA",
+      "program_name": "Caregiver Support",
+      "resource_description": "Advocates help family caregivers develop a care plan and connect to transportation, home-delivered meals, home repairs, legal help and other services.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte, Ray counties. MARC region.",
+      "telephone_number": "816-421-4980",
+      "email_address": "marcinfo@marc.org",
+      "official_website": "https://www.marc.org/aging-and-health",
+      "hours_of_operation": null,
+      "services_provided": "Care planning; caregiver resources",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.marc.org/aging/aging-and-adult-services/caregiver-support",
+      "source_urls": [
+        "https://www.marc.org/aging/aging-and-adult-services/caregiver-support"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc",
+      "location_ids": [
+        "loc-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Holt",
+          "Nodaway",
+          "Platte",
+          "Worth"
+        ],
+        "description": "St. Joseph Veterans Service Officer covers 7 counties including Andrew."
+      },
+      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State Veterans Service Officer assisting veterans and families with VA benefits claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Holt, Nodaway, Platte, Worth counties. St. Joseph Veterans Service Officer covers 7 counties including Andrew.",
+      "telephone_number": "816-387-2841",
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "hours_of_operation": null,
+      "services_provided": "VA claims and benefits assistance.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+      "source_urls": [
+        "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+        "https://mvc.dps.mo.gov/service/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ya-power",
+      "organization_id": "org-ya",
+      "location_ids": [
+        "loc-ya"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Clay",
+          "Clinton",
+          "DeKalb",
+          "Nodaway",
+          "Platte"
+        ],
+        "description": "POWER Project offers services in 8 counties including Andrew."
+      },
+      "organization_name": "Youth Alliance",
+      "program_name": "POWER Project (Parents Owing Child Support)",
+      "resource_description": "Employment/job readiness program for noncustodial parents who owe child support.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "5223 Mitchell Avenue, St. Joseph, MO 64507",
+      "county": "Buchanan",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Clay, Clinton, DeKalb, Nodaway, Platte counties. POWER Project offers services in 8 counties including Andrew.",
+      "telephone_number": "(816) 232-0050",
+      "email_address": null,
+      "official_website": "https://youth-alliance.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resume writing, job applications, interviewing, budgeting/life skills, help understanding child support case.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Current Missouri child support case.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://youth-alliance.org/crisis-prevention/",
+      "source_urls": [
+        "https://youth-alliance.org/crisis-prevention/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-harvesters",
+      "organization_id": "org-bb-harvesters",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray."
+      },
+      "organization_name": "Harvesters",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Harvesters – The Community Network supplies partner pantries and programs in Platte County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray counties. Feeding Missouri lists this food bank for: Bates, Carroll, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.harvesters.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://www.harvesters.org/get-food-assistance/food-locator",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://www.harvesters.org/get-food-assistance/food-locator",
+        "https://www.harvesters.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo193",
+      "organization_id": "org-bb-weston-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo193"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "HUD lists the PHA's physical address in Platte County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Weston Housing Authority",
+      "program_name": "Housing Choice Voucher (Section 8)",
+      "resource_description": "Public Housing Agency MO193 listed in HUD's PHA Contact Report for Missouri (program type: Section 8).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "526-1/2 Main Street, Weston, MO 64098",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. HUD lists the PHA's physical address in Platte County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(816) 640-5711",
+      "email_address": "westonhsg@kc.rr.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-mid-america-assistance-coalition",
+      "organization_id": "org-bb-mid-america-assistance-coalition",
+      "location_ids": [
+        "loc-bb-liheap-mid-america-assistance-coalition"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Jackson",
+          "Platte"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Jackson, Clay, Platte."
+      },
+      "organization_name": "Mid America Assistance Coalition",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Mid-America Assistance Coalition administers LIHEAP heating/cooling assistance and energy crisis help for Platte County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King JR. Blvd., Suite 270, Kansas City, MO 64130-2350",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Jackson, Clay, Platte.",
+      "telephone_number": "(816) 768-8900",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-hope-haven-of-cass-county",
+      "organization_id": "org-bb-hope-haven-of-cass-county",
+      "location_ids": [
+        "loc-bb-mocadsv-hope-haven-of-cass-county"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Cass",
+          "Clay",
+          "Henry",
+          "Jackson",
+          "Johnson",
+          "Lafayette",
+          "Platte",
+          "Ray",
+          "Vernon"
+        ],
+        "description": "MOCADSV public directory lists counties served: Bates, Cass, Clay, Henry, Jackson, Johnson, Johnson (KS), Kansas City Metro, Lafayette, Miami (KS), Platte, Ray, Vernon, Wyandotte (KS)."
+      },
+      "organization_name": "Hope Haven of Cass County",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (816) 380-4663; Main Office: (816) 380-2833.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "200 N. Oakland St, Harrisonville, MO 64701",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Cass, Clay, Henry, Jackson, Johnson, Lafayette, Platte, Ray, Vernon counties. MOCADSV public directory lists counties served: Bates, Cass, Clay, Henry, Jackson, Johnson, Johnson (KS), Kansas City Metro, Lafayette, Miami (KS), Platte, Ray, Vernon, Wyandotte (KS).",
+      "telephone_number": "(816) 380-4663",
+      "email_address": null,
+      "official_website": "http://www.hopehavenofcasscounty.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Economic education and advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Contracted interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-hope-house",
+      "organization_id": "org-bb-hope-house",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cass, Clay, Jackson, Kansas City Metro, Platte."
+      },
+      "organization_name": "Hope House",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, DV Legal Services, Prevention. Phone lines: Hotline: (816) 461-4673; Shelter: (816) 461-4673; Main Office: (816) 461-4188.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte counties. MOCADSV public directory lists counties served: Cass, Clay, Jackson, Kansas City Metro, Platte.",
+      "telephone_number": "(816) 461-4673",
+      "email_address": "info@hopehouse.net",
+      "official_website": "http://www.hopehouse.net",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Transitional housing; Legal representation; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Prevention specific programming",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Contracted interpreting; Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-mattie-rhodes-center",
+      "organization_id": "org-bb-mattie-rhodes-center",
+      "location_ids": [
+        "loc-bb-mocadsv-mattie-rhodes-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Jackson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Clay, Jackson, Kansas City Metro, Platte."
+      },
+      "organization_name": "Mattie Rhodes Center",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services. Phone lines: KC Office: (816) 241-3780.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "148 N. Topping Ave., Kansas City, MO 64123",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. MOCADSV public directory lists counties served: Clay, Jackson, Kansas City Metro, Platte.",
+      "telephone_number": "(816) 241-3780",
+      "email_address": null,
+      "official_website": "http://www.mattierhodes.org",
+      "hours_of_operation": null,
+      "services_provided": "Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Prevention specific programming; Economic education and advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Contracted interpreting; Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-metropolitan-organization-countering-sexual-assa",
+      "organization_id": "org-bb-metropolitan-organization-countering-sexual-assault-mocsa",
+      "location_ids": [
+        "loc-bb-mocadsv-metropolitan-organization-countering-sexual-assa"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Johnson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cass, Clay, Jackson, Johnson (KS), Platte, Wyandotte (KS)."
+      },
+      "organization_name": "Metropolitan Organization Countering Sexual Assault (MOCSA)",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: SV Advocacy Services, SV Legal Services, Prevention. Phone lines: Hotline: (816) 531-0233; Main Office: (816) 931-4527.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "6500 Euclid Avenue, Kansas City, MO 64132",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Johnson, Platte counties. MOCADSV public directory lists counties served: Cass, Clay, Jackson, Johnson (KS), Platte, Wyandotte (KS).",
+      "telephone_number": "(816) 531-0233",
+      "email_address": null,
+      "official_website": "http://www.mocsa.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Services specific to LGBT survivors/community; Prevention specific programming",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Contracted interpreting; Telephonic interpreting; TTY; American Sign Language fluency",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-newhouse-shelter",
+      "organization_id": "org-bb-newhouse-shelter",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Jackson",
+          "Johnson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Clay, Jackson, Johnson (KS), Platte, Wyandotte (KS)."
+      },
+      "organization_name": "Newhouse Shelter",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (816) 471-5800; Metro Hotline: (816) 468-5463; Shelter: (816) 474-6446; Main Office: (816) 474-6446.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Johnson, Platte counties. MOCADSV public directory lists counties served: Clay, Jackson, Johnson (KS), Platte, Wyandotte (KS).",
+      "telephone_number": "(816) 471-5800",
+      "email_address": null,
+      "official_website": "http://www.newhousekc.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Economic education and advocacy; Transitional housing; Services specific to LGBT survivors/community",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; TTY; Telephonic interpreting; American Sign Language fluency; Contracted interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-rose-brooks-center-inc",
+      "organization_id": "org-bb-rose-brooks-center-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Jackson",
+          "Johnson",
+          "Platte"
+        ],
+        "description": "MOCADSV public directory lists counties served: Clay, Jackson, Johnson (KS), Kansas City Metro, Platte."
+      },
+      "organization_name": "Rose Brooks Center Inc.",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services. Phone lines: Hotline: (816) 861-6100; Shelter: (816) 861-3460; Office: (816) 523-5550.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Johnson, Platte counties. MOCADSV public directory lists counties served: Clay, Jackson, Johnson (KS), Kansas City Metro, Platte.",
+      "telephone_number": "(816) 861-6100",
+      "email_address": null,
+      "official_website": "http://www.rosebrooks.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for children; Professional therapy for teens; Professional therapy for adults; Economic education and advocacy; Employment services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Telephonic interpreting; Contracted interpreting; American Sign Language fluency; TTY; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-synergy-services-inc",
+      "organization_id": "org-bb-synergy-services-inc",
+      "location_ids": [
+        "loc-bb-mocadsv-synergy-services-inc"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Jackson",
+          "Platte",
+          "Ray"
+        ],
+        "description": "MOCADSV public directory lists counties served: Clay, Jackson, Platte, Ray."
+      },
+      "organization_name": "Synergy Services Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Services for Batterers, Services for Sex Offenders. Phone lines: Hotline: (816) 321-7050; Hotline (Toll-Free): (800) 491-1114; Main Office: (816) 587-4100.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "400 E. Sixth St., Parkville, MO 64152",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte, Ray counties. MOCADSV public directory lists counties served: Clay, Jackson, Platte, Ray.",
+      "telephone_number": "(816) 321-7050",
+      "email_address": null,
+      "official_website": "http://www.synergyservices.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Transitional housing; Services for batterers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Telephonic interpreting; Spanish; Contracted interpreting; Videophone availability for deaf and hard of hearing individuals; Portuguese",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-twp-the-whole-person-inc",
+      "organization_id": "org-bb-twp-the-whole-person-inc",
+      "location_ids": [
+        "loc-bb-cil-twp-the-whole-person-inc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Jackson",
+          "Platte"
+        ],
+        "description": "MOSILC directory 'Serves': Cass, Clay, Jackson, and Platte."
+      },
+      "organization_name": "TWP – The Whole Person, Inc.",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3710 Main St, Kansas City, MO 64111",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cass, Clay, Jackson, Platte counties. MOSILC directory 'Serves': Cass, Clay, Jackson, and Platte.",
+      "telephone_number": "(816) 561-0304",
+      "email_address": "info@thewholeperson.org",
+      "official_website": "https://www.thewholeperson.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/pg/2/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/pg/2/",
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-swope-health-services--platte",
+      "organization_id": "org-bb-swope-health-services",
+      "location_ids": [
+        "loc-bb-hrsa-swope-health-services--platte-1",
+        "loc-bb-hrsa-swope-health-services--platte-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Site county per HRSA data (Platte). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "Swope Health Services",
+      "program_name": "Health Center Sites – Platte County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Platte County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "7925 NW 110th St, Kansas City, MO 64153; 2908 NW Vivion Rd, Riverside, MO 64150",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Site county per HRSA data (Platte). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.swopehealth.org",
+      "hours_of_operation": "Swope Health - Platte County: 24 hours per week (HRSA-reported); Swope Health Services - Northland: 45 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-platte-county-health-department",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-platte-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Platte County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Platte County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Platte County Health Department in Kansas City North offers child, adult and travel vaccines, free STI testing, pregnancy testing and free prenatal vitamins, WIC, TB and lead services, Swope Health primary care on site, food safety and septic programs.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. DHSS Local Public Health Agency Directory lists this agency for Platte County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(816) 858-2412",
+      "email_address": "andrew.warlen@plattehealth.com",
+      "official_website": "https://www.plattecountyhealthdept.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; travel vaccines; STI testing; pregnancy testing; WIC; TB/lead; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/platte-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.plattecountyhealthdept.com/clinic-services",
+        "https://www.plattecountyhealthdept.com/about/page/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-vax",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_ids": [
+        "loc-pl-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Children and adults; VFC for uninsured/underinsured children."
+      },
+      "organization_name": "Platte County Health Department",
+      "program_name": "Immunizations & Travel Vaccine Clinic",
+      "resource_description": "Routine childhood and adult vaccines (flu, pneumococcal, hepatitis A/B, HPV), travel vaccines (Japanese encephalitis, typhoid, yellow fever) with free nurse consults; major insurance, Missouri Medicaid plans and Medicare B (flu, pneumonia, COVID) accepted.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Children and adults; VFC for uninsured/underinsured children.",
+      "telephone_number": "(816) 762-4196",
+      "email_address": "andrew.warlen@plattehealth.com",
+      "official_website": "https://www.plattecountyhealthdept.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM by appointment (last appointment 3:45 PM)",
+      "services_provided": "Child, adult and travel vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Medicaid clients no cost for federal vaccines; VFC $10 fee for non-Medicaid; minimal admin fee for uninsured/underinsured adults",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/vaccines",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/vaccines",
+        "https://www.plattecountyhealthdept.com/about/page/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-sti",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_ids": [
+        "loc-pl-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Anyone; no parental consent needed under 18."
+      },
+      "organization_name": "Platte County Health Department",
+      "program_name": "STI Clinic",
+      "resource_description": "Confidential testing for chlamydia, gonorrhea, syphilis and HIV with nurse follow-up and treatment; photo ID required.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Anyone; no parental consent needed under 18.",
+      "telephone_number": "(816) 858-2412",
+      "email_address": "andrew.warlen@plattehealth.com",
+      "official_website": "https://www.plattecountyhealthdept.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM by appointment",
+      "services_provided": "STI testing and treatment",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "No cost for testing",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/sti-clinic",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/sti-clinic",
+        "https://www.plattecountyhealthdept.com/about/page/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-preg",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_ids": [
+        "loc-pl-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Pregnant and planning women."
+      },
+      "organization_name": "Platte County Health Department",
+      "program_name": "Pregnancy Testing & Prenatal Vitamins",
+      "resource_description": "Urine (same-day) and blood pregnancy tests, confirmation of pregnancy letters, free prenatal vitamins through Vitamin Angels and prenatal immunization guidance.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Pregnant and planning women.",
+      "telephone_number": "(816) 858-2412",
+      "email_address": "andrew.warlen@plattehealth.com",
+      "official_website": "https://www.plattecountyhealthdept.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Pregnancy tests; pregnancy letters; free prenatal vitamins",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/pregnancy",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/pregnancy",
+        "https://www.plattecountyhealthdept.com/about/page/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-wic",
+      "organization_id": "org-bb-platte-county-health-department",
+      "location_ids": [
+        "loc-pl-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Pregnant, breastfeeding and postpartum women, infants and children under 5 meeting income guidelines."
+      },
+      "organization_name": "Platte County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Nutrition education and counseling, breastfeeding support, free supplemental food on an eWIC card, health screenings and referrals; online interest form available.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "7925 NW 110th Street, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Pregnant, breastfeeding and postpartum women, infants and children under 5 meeting income guidelines.",
+      "telephone_number": "(816) 858-2412",
+      "email_address": "andrew.warlen@plattehealth.com",
+      "official_website": "https://www.plattecountyhealthdept.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/wic",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/wic",
+        "https://www.plattecountyhealthdept.com/about/page/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-pssi",
+      "organization_id": "org-pl-pssi",
+      "location_ids": [
+        "loc-pl-pssi"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County adults 60+ or 59 and disabled."
+      },
+      "organization_name": "Platte Senior Services, Inc. (PSSI)",
+      "program_name": "Platte Senior Services Activity Center, Home-Delivered Meals & CSFP Boxes",
+      "resource_description": "Senior activity center (music, art, exercise, games, education) with free exercise classes, home-delivered meals and Commodity Supplemental Food Program box delivery across Platte County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Food"
+      ],
+      "physical_address": "12200 N. Ambassador Drive, Suite 104, Kansas City, MO 64163",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County adults 60+ or 59 and disabled.",
+      "telephone_number": "(816) 270-4100",
+      "email_address": "info@platteseniorservices.org",
+      "official_website": "https://www.platteseniorservices.org/",
+      "hours_of_operation": "Center activities 8:00 AM–2:00 PM; office 7:30 AM–3:30 PM",
+      "services_provided": "Senior center; home-delivered meals; CSFP boxes; exercise",
+      "populations_served": "Older adults; adults 59+ with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "No membership fee; home-delivered meals $4",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.platteseniorservices.org/faqs",
+      "source_urls": [
+        "https://www.platteseniorservices.org/faqs",
+        "https://www.platteseniorservices.org/",
+        "https://www.platteseniorservices.org/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-svdp",
+      "organization_id": "org-pl-svdp",
+      "location_ids": [
+        "loc-pl-svdp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County residents."
+      },
+      "organization_name": "St. Vincent de Paul – North (St. Therese)",
+      "program_name": "St. Vincent de Paul–North Food Pantry & Emergency Assistance",
+      "resource_description": "Appointment-only pantry with non-perishables, produce, baked goods, dairy, meat and hygiene items, plus limited emergency financial assistance.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "7207 NW 9 Highway, Kansas City, MO 64152",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County residents.",
+      "telephone_number": "(816) 741-8661",
+      "email_address": null,
+      "official_website": "https://www.sttheresenorth.org/svdp-foodpantry",
+      "hours_of_operation": "Call Monday–Friday 8:30 AM–12:00 PM; appointments Monday–Friday 9:30–11:30 AM and 3rd Thursday 4:30–6:30 PM",
+      "services_provided": "Food pantry; emergency financial assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.sttheresenorth.org/svdp-foodpantry",
+      "source_urls": [
+        "https://www.sttheresenorth.org/svdp-foodpantry",
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-speac",
+      "organization_id": "org-pl-speac",
+      "location_ids": [
+        "loc-pl-speac"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Southern Platte County."
+      },
+      "organization_name": "SPEAC (Southern Platte Emergency Assistance Center)",
+      "program_name": "SPEAC Food Pantry",
+      "resource_description": "Appointment-based food pantry serving southern Platte County since 1989; closed when Park Hill Schools close for weather.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "812 Main Street, Parkville, MO 64152",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Southern Platte County.",
+      "telephone_number": "816-746-1057",
+      "email_address": null,
+      "official_website": "https://www.speacpantry.com/",
+      "hours_of_operation": "Mon, Wed, Thu 1:00–3:00 PM; Tue & Fri 10:00 AM–12:00 PM; 4th Tue and 3rd Thu 5:30–7:30 PM; 2nd Sat 10:00 AM–12:00 PM (call Mondays 9 AM–3 PM for appointments)",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.speacpantry.com/",
+      "source_urls": [
+        "https://www.speacpantry.com/",
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-mimi",
+      "organization_id": "org-pl-mimi",
+      "location_ids": [
+        "loc-pl-mimi"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte or Clay County residents; once a month."
+      },
+      "organization_name": "Mimi's Pantry",
+      "program_name": "Mimi's Pantry",
+      "resource_description": "Appointment-only shopping pantry; bring ID and proof of Platte or Clay County residency to intake.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2255 NW Vivion Road, Riverside, MO 64150",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte or Clay County residents; once a month.",
+      "telephone_number": "(816) 746-1057",
+      "email_address": null,
+      "official_website": "https://mimispantrykc.org/",
+      "hours_of_operation": "Monday 4:00–6:00 PM; Wednesday 10:00 AM–12:00 PM; Thursday 1:00–3:00 PM (appointment only)",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mimispantrykc.org/foodpantry",
+      "source_urls": [
+        "https://mimispantrykc.org/foodpantry",
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-caa",
+      "organization_id": "org-pl-caagkc",
+      "location_ids": [
+        "loc-pl-caa"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County area."
+      },
+      "organization_name": "Community Action Agency of Greater Kansas City (Tracy)",
+      "program_name": "Community Action Agency of Greater Kansas City (Tracy)",
+      "resource_description": "Food pantry on the Platte County Health Department's current food pantry list. Call to make an appointment.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "412 Aller Street, Tracy, MO 64079",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County area.",
+      "telephone_number": "(816) 858-5153",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-weston",
+      "organization_id": "org-pl-weston",
+      "location_ids": [
+        "loc-pl-weston"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County area."
+      },
+      "organization_name": "City of Weston Food Pantry",
+      "program_name": "City of Weston Food Pantry",
+      "resource_description": "Food pantry on the Platte County Health Department's current food pantry list. Harvesters partner pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "300 Main Street, Weston, MO 64098",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County area.",
+      "telephone_number": "(816) 225-1046",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-gd",
+      "organization_id": "org-pl-gd",
+      "location_ids": [
+        "loc-pl-gd"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County area."
+      },
+      "organization_name": "Gloria Dei Lutheran Church Food Pantry",
+      "program_name": "Gloria Dei Lutheran Church Food Pantry",
+      "resource_description": "Food pantry on the Platte County Health Department's current food pantry list. Church food pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "5409 NW 72nd Street, Kansas City, MO 64151",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County area.",
+      "telephone_number": "(816) 741-3150",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pl-rock",
+      "organization_id": "org-pl-rock",
+      "location_ids": [
+        "loc-pl-rock"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County area."
+      },
+      "organization_name": "The Rock of KC Church Food Pantry",
+      "program_name": "The Rock of KC Church Food Pantry",
+      "resource_description": "Food pantry on the Platte County Health Department's current food pantry list. Church food pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "12750 N Winan Road, Kansas City, MO 64163",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County area.",
+      "telephone_number": "(816) 307-1611",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you",
+      "source_urls": [
+        "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-nkc-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "DESE-funded AEL program with a Kansas City class site."
+      },
+      "organization_name": "North Kansas City AEL",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Kansas City",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "6449 N. Prospect Ave., Kansas City, MO 64119",
+      "county": "Clay",
+      "geographic_service_coverage_text": "Physical: Clay County. Coverage (regional): Platte County. DESE-funded AEL program with a Kansas City class site.",
+      "telephone_number": "816-321-5011",
+      "email_address": "marty.athey@nkcschools.org",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-beacon-mental-health-services",
+      "organization_id": "org-bb-beacon-mental-health-services",
+      "location_ids": [
+        "loc-bb-ccbhc-beacon-mental-health-services"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clay",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Missouri DMH assigned service area(s) 6; counties served: Platte, Clay, Ray."
+      },
+      "organization_name": "Beacon Mental Health Services",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Platte County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "3100 NE 83rd Street, Suite 1001, Kansas City, MO 64119",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Platte, Ray counties. Missouri DMH assigned service area(s) 6; counties served: Platte, Clay, Ray.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-platte-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-platte-city-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Office located in Platte County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "233 Marshall Road, Platte City, MO 64079",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Office located in Platte County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-platte-county-resource-center",
+      "organization_id": "org-bb-missouri-job-center-platte-county-resource-center",
+      "location_ids": [
+        "loc-bb-jobcenter-platte-county-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Job center located in Platte County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Platte County Resource Center",
+      "program_name": "Missouri Job Center (Affiliate)",
+      "resource_description": "Missouri Job Center (Affiliate location) of the Missouri Office of Workforce Development network. Statewide line (888) 728-JOBS (5627) rings at the nearest job center.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [],
+      "physical_address": "11724 NW Plaza Circle, Ste. 500, Kansas City, MO",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Job center located in Platte County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(816) 270-3979",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Wed 8 a.m. - 5 p.m..",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 40-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "organization_id": "org-bb-missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "location_ids": [
+        "loc-bb-sbdc-at-university-of-missouri-kansas-city-umkc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Caldwell",
+          "Carroll",
+          "Clay",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Jackson",
+          "Livingston",
+          "Mercer",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Location page: Serving Caldwell, Carroll, Clay, Daviess, Grundy, Harrison, Jackson, Livingston, Mercer, Platte and Ray counties."
+      },
+      "organization_name": "Missouri SBDC at University of Missouri-Kansas City (UMKC)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Missouri SBDC at University of Missouri-Kansas City (UMKC) – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "4747 Troost Ave., Room 103, Kansas City, MO 64110-1727",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Caldwell, Carroll, Clay, Daviess, Grundy, Harrison, Jackson, Livingston, Mercer, Platte, Ray counties. Location page: Serving Caldwell, Carroll, Clay, Daviess, Grundy, Harrison, Jackson, Livingston, Mercer, Platte and Ray counties.",
+      "telephone_number": "(816) 235-6063",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-kansas-city-umkc",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-pl-ema",
+      "location_ids": [
+        "loc-pl-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County."
+      },
+      "organization_name": "Platte County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Daniel G. Gates) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "11724 NW Plaza Circle, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County.",
+      "telephone_number": "(816) 826-9620",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=165",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=165"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-083001",
+      "organization_id": "org-sd-083001",
+      "location_ids": [
+        "loc-sd-083001"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "North Platte County R-I attendance area (Platte County)."
+      },
+      "organization_name": "North Platte County R-I",
+      "program_name": "North Platte County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "212 W Sixth St, Dearborn, MO 64439",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. North Platte County R-I attendance area (Platte County).",
+      "telephone_number": "(816) 280-3422 (liaison: Kellie Goodlet)",
+      "email_address": "kellie.goodlet@nppanthers.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-083005",
+      "organization_id": "org-sd-083005",
+      "location_ids": [
+        "loc-sd-083005"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Park Hill attendance area (Platte County)."
+      },
+      "organization_name": "Park Hill",
+      "program_name": "Park Hill – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "7703 NW Barry Rd, Kansas City, MO 64153",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Park Hill attendance area (Platte County).",
+      "telephone_number": "(816) 359-6615 (liaison: Melissa Falk)",
+      "email_address": "falkm@parkhill.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-083003",
+      "organization_id": "org-sd-083003",
+      "location_ids": [
+        "loc-sd-083003"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "Platte County R-III attendance area (Platte County)."
+      },
+      "organization_name": "Platte County R-III",
+      "program_name": "Platte County R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "998 Platte Falls Rd, Platte City, MO 64079",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. Platte County R-III attendance area (Platte County).",
+      "telephone_number": "(816) 858-7001 (liaison: Tim Leffert)",
+      "email_address": "leffert.tim@pcr3schools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-083002",
+      "organization_id": "org-sd-083002",
+      "location_ids": [
+        "loc-sd-083002"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Platte"
+        ],
+        "description": "West Platte County R-II attendance area (Platte County)."
+      },
+      "organization_name": "West Platte County R-II",
+      "program_name": "West Platte County R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1103 Washington, Weston, MO 64098",
+      "county": "Platte",
+      "geographic_service_coverage_text": "Physical: Platte County. Coverage (county): Platte County. West Platte County R-II attendance area (Platte County).",
+      "telephone_number": "(816) 640-2236 (liaison: Brittany Delameter)",
+      "email_address": "delameterb@wpsd.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Platte County Senior Fund",
+      "program_name": "Program details",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Referred by PSSI's FAQ for medical transportation, in-home care, home repairs and safety monitoring (816-270-2800); no Senior Fund page was fetched.",
+      "partial_contact": "816-270-2800",
+      "partial_url": "https://www.platteseniorservices.org/faqs"
+    },
+    {
+      "organization_name": "Platte County Health Department food pantry list (Clay County entries)",
+      "program_name": "Pantries outside Platte County",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "The health department's 10/27/2025 list also includes North Kansas City, Gladstone and Kansas City North pantries in Clay County; only Platte County locations were published here.",
+      "partial_contact": "(816) 858-2412",
+      "partial_url": "https://www.plattecountyhealthdept.com/clinic-services/page/food-pantries-near-you"
+    },
+    {
+      "organization_name": "CAAGKC and PSSI pantry lists",
+      "program_name": "Pantry hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Hours listed by CAAGKC and Platte Senior Services for other agencies' pantries (e.g., The Rock of KC, Wednesday 5:30–6:30 PM) were treated as leads; hours published only from providers' own pages.",
+      "partial_contact": null,
+      "partial_url": "https://caagkc.org/programs/food-toiletry-pantries/"
+    },
+    {
+      "organization_name": "Platte County public transportation",
+      "program_name": "Countywide transit provider",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "reason": "No county-specific public transit page verified this batch.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

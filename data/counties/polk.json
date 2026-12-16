@@ -1,0 +1,3954 @@
+{
+  "metadata": {
+    "county": "Polk",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 33,
+    "total_programs": 49,
+    "total_service_locations": 33,
+    "programs_physically_in_county": 24,
+    "programs_regional_or_out_of_county": 25,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 35,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Hygiene, Diapers & Household Essentials",
+      "Volunteer & Civic Engagement",
+      "Substance Use Support",
+      "Employment",
+      "Financial",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "polkcountyhealthcenter.org pages and its Community Resource Directory PDF (Live Well referral guide 2024; linked from the health center's directory page)",
+        "DHSS LPHA page",
+        "oac.ac Head Start and CSBG center pages",
+        "bolivarcom.org",
+        "OATS Polk County page",
+        "MVC VSO map (Springfield reuse)",
+        "SEMA county page",
+        "polkcountyhouseofhope.org (fetch failed)",
+        "seniorage.org senior centers (empty fetch)"
+      ]
+    },
+    "notes": "Phase 4 batch 15 hand-verified file for Polk County (Bolivar, Humansville, Fair Play, Pleasant Hope, Aldrich, Halfway, Morrisville). DV shelter addresses intentionally omitted. Local listings from the Polk County Health Center (including its official community resource directory), OACAC, Community Outreach Ministries, OATS and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 15"
+  },
+  "organizations": [
+    {
+      "id": "org-oacac",
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "official_website": "https://oac.ac/",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null
+    },
+    {
+      "id": "org-sa",
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "official_website": "https://www.senioragemo.org/",
+      "telephone_number": "(417) 862-0762",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "telephone_number": "(417) 837-2617",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe8",
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net"
+    },
+    {
+      "id": "org-vr-sgfn",
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield North District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "417-895-5863",
+      "email_address": null
+    },
+    {
+      "id": "org-ng",
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "official_website": "https://newgrowthmo.org/",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-harmony",
+      "organization_name": "Harmony House",
+      "official_website": "https://www.myharmonyhouse.org/",
+      "telephone_number": "(417) 837-7700",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-sgf",
+      "organization_name": "Missouri Veterans Commission – Springfield Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "417-895-6534",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-harbor-house-domestic-violence-center",
+      "organization_name": "Harbor House Domestic Violence Center",
+      "official_website": "http://www.harborhousecenter.org",
+      "telephone_number": "(877) 507-7233",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-polk-county-house-of-hope",
+      "organization_name": "Polk County House of Hope",
+      "official_website": "https://hopessafehaven.org/",
+      "telephone_number": "(417) 399-6744",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "organization_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "official_website": "https://www.empowerabilities.org",
+      "telephone_number": "(417) 886-1188",
+      "email_address": "sporter@empowerabilities.org"
+    },
+    {
+      "id": "org-bb-ozarks-resource-group",
+      "organization_name": "OZARKS RESOURCE GROUP",
+      "official_website": "https://www.ozarkschc.com",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-polk-county-health-center",
+      "organization_name": "Polk County Health Center",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG"
+    },
+    {
+      "id": "org-oac-hs",
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC) Head Start",
+      "official_website": "https://oac.ac/head-start/",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null
+    },
+    {
+      "id": "org-oac-csbg-polk",
+      "organization_name": "OACAC Northern Outreach Center (Polk County Community Center)",
+      "official_website": "https://oac.ac/",
+      "telephone_number": "417-326-6276",
+      "email_address": null
+    },
+    {
+      "id": "org-po-com",
+      "organization_name": "Community Outreach Ministries (COM)",
+      "official_website": "https://www.bolivarcom.org/pantry",
+      "telephone_number": "417-326-2769",
+      "email_address": "INFO@bolivarcom.org"
+    },
+    {
+      "id": "org-po-sc",
+      "organization_name": "Polk County Senior Center",
+      "official_website": null,
+      "telephone_number": "417-326-5570",
+      "email_address": null
+    },
+    {
+      "id": "org-po-cares",
+      "organization_name": "Polk County Cares / Warming & Cooling Center",
+      "official_website": null,
+      "telephone_number": "417-942-0531",
+      "email_address": null
+    },
+    {
+      "id": "org-po-alpha",
+      "organization_name": "Alpha House Crisis Pregnancy Center",
+      "official_website": null,
+      "telephone_number": "417-777-2273",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-770-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-otc-ael",
+      "organization_name": "Ozarks Technical Community College Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "417-447-8860",
+      "email_address": "whipplel@otc.edu"
+    },
+    {
+      "id": "org-bb-burrell-behavioral-health",
+      "organization_name": "Burrell Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-po-ema",
+      "organization_name": "Polk County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 839-4791",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-084001",
+      "organization_name": "Bolivar R-I",
+      "official_website": null,
+      "telephone_number": "(417) 326-5291",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-084002",
+      "organization_name": "Fair Play R-II",
+      "official_website": null,
+      "telephone_number": "(417) 654-2231",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-084003",
+      "organization_name": "Halfway R-III",
+      "official_website": null,
+      "telephone_number": "(417) 445-2215",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-084004",
+      "organization_name": "Humansville R-IV",
+      "official_website": null,
+      "telephone_number": "(417) 754-2221",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-084005",
+      "organization_name": "Marion C. Early R-V",
+      "official_website": null,
+      "telephone_number": "(417) 376-2255",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-084006",
+      "organization_name": "Pleasant Hope R-VI",
+      "official_website": null,
+      "telephone_number": "(417) 267-2850",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-oac-sgf",
+      "organization_id": "org-oacac",
+      "location_name": "OACAC Central Office (Springfield)",
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-sgf",
+      "organization_id": "org-sa",
+      "location_name": "SeniorAge Main Office (Springfield)",
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at Missouri State University (Springfield)",
+      "physical_address": "405 N. Jefferson Ave., Springfield, MO 65806",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe8",
+      "organization_id": "org-spoe8",
+      "location_name": "First Steps Region 8 SPOE",
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-sgfn",
+      "organization_id": "org-vr-sgfn",
+      "location_name": "Missouri Vocational Rehabilitation – Springfield North",
+      "physical_address": "613 East Kearney, Springfield, MO 65803",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ng",
+      "organization_id": "org-ng",
+      "location_name": "New Growth / New Growth Transit (Liston Center, El Dorado Springs)",
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Springfield Office",
+      "physical_address": "3130 South Delaware Ave., Springfield, MO 65804",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-sgf",
+      "organization_id": "org-mvc-sgf",
+      "location_name": "Springfield Veteran Service Office",
+      "physical_address": "1515 East Pythian St, Springfield, MO",
+      "county": "Greene",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-harbor-house-domestic-violence-center",
+      "organization_id": "org-bb-harbor-house-domestic-violence-center",
+      "location_name": "Harbor House Domestic Violence Center – Main Office",
+      "physical_address": "14788 Business 13, Branson West, MO 65737",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-polk-county-house-of-hope",
+      "organization_id": "org-bb-polk-county-house-of-hope",
+      "location_name": "Polk County House of Hope – Main Office",
+      "physical_address": "1913 W. Broadway Suite C, Bolivar, MO 65613",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-empower-abilities-formerly-known-as-scil-southwe",
+      "organization_id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "location_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "physical_address": "1450 W Cambridge St., Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-ozarks-resource-group--polk",
+      "organization_id": "org-bb-ozarks-resource-group",
+      "location_name": "OCHC - Bolivar Dental Clinic",
+      "physical_address": "203 E Broadway St, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": "36 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-polk-county-health-center",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_name": "Polk County Health Center",
+      "physical_address": "1317 W Broadway, P.O. Box 124, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-hd",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_name": "Polk County Health Center",
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-hs-bw",
+      "organization_id": "org-oac-hs",
+      "location_name": "Bolivar Broadway Head Start",
+      "physical_address": "1500 East Broadway St, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-hs-kl",
+      "organization_id": "org-oac-hs",
+      "location_name": "Bolivar Karlin Ln Head Start",
+      "physical_address": "4765 South 131st Road, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-oac-center",
+      "organization_id": "org-oac-csbg-polk",
+      "location_name": "OACAC Northern Outreach Center",
+      "physical_address": "2110 S. Springfield Ave, BLDG 2 UNIT B, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-com",
+      "organization_id": "org-po-com",
+      "location_name": "Community Outreach Ministries",
+      "physical_address": "320 S. Market Ave., Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-sc",
+      "organization_id": "org-po-sc",
+      "location_name": "Polk County Senior Center",
+      "physical_address": "1850 W. Broadway St., Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-cares",
+      "organization_id": "org-po-cares",
+      "location_name": "Polk County Cares / Warming & Cooling Center",
+      "physical_address": "404 W. South St., Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-alpha",
+      "organization_id": "org-po-alpha",
+      "location_name": "Alpha House Crisis Pregnancy Center",
+      "physical_address": "419 W. Broadway St., Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-otc-ael",
+      "location_name": "Ozarks Technical Community College Adult Education & Literacy",
+      "physical_address": "1001 East Chestnut Expressway, Springfield, MO 65802",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_name": "Burrell Behavioral Health – primary address",
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-bolivar-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Bolivar Resource Center",
+      "physical_address": "2110 South Springfield, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M,T,TH,F and 9am to 5pm on W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-po-ema",
+      "organization_id": "org-po-ema",
+      "location_name": "Polk County Emergency Management",
+      "physical_address": "102 E Broadway, Rm. 11, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-084001",
+      "organization_id": "org-sd-084001",
+      "location_name": "Bolivar R-I – liaison office",
+      "physical_address": "524 W Madison, Bolivar, MO 65613",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-084002",
+      "organization_id": "org-sd-084002",
+      "location_name": "Fair Play R-II – liaison office",
+      "physical_address": "301 N Walnut, Fair Play, MO 65649",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-084003",
+      "organization_id": "org-sd-084003",
+      "location_name": "Halfway R-III – liaison office",
+      "physical_address": "2150 Highway 32, Half Way, MO 65663",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-084004",
+      "organization_id": "org-sd-084004",
+      "location_name": "Humansville R-IV – liaison office",
+      "physical_address": "300 N Oak St, Humansville, MO 65674",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-084005",
+      "organization_id": "org-sd-084005",
+      "location_name": "Marion C. Early R-V – liaison office",
+      "physical_address": "5309 South Main, Morrisville, MO 65710",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-084006",
+      "organization_id": "org-sd-084006",
+      "location_name": "Pleasant Hope R-VI – liaison office",
+      "physical_address": "100 W. Cowden, Pleasant Hope, MO 65725",
+      "county": "Polk",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-oac-csbg",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "OACAC service area: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney and Webster counties."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Community Services (CSBG): Case Management & Emergency Assistance",
+      "resource_description": "Community Services Block Grant programs offering case management, emergency assistance, school readiness fairs and life skills classes. Appointments can be scheduled in person, virtually or by phone.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. OACAC service area: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney and Webster counties.",
+      "telephone_number": "(417) 350-5544",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Case management; emergency assistance; school readiness fairs; life skills classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Schedule an appointment in person, virtually or by phone at (417) 350-5544",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/csbg/",
+      "source_urls": [
+        "https://oac.ac/csbg/",
+        "https://oac.ac/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-hcv",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Housing Choice Voucher program covering OACAC's 10 counties including Barry."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Housing Choice Voucher (Section 8) Program",
+      "resource_description": "Rental assistance vouchers for eligible low-income households. OACAC also lists the Balance of State Coordinated Entry line for Barry County households experiencing homelessness: 1-833-329-1812.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. Housing Choice Voucher program covering OACAC's 10 counties including Barry.",
+      "telephone_number": "Housing Department (417) 864-3444; waitlist status (501) 404-4133; Coordinated Entry 1-833-329-1812",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": "Housing Department Mon–Thu 8:00 AM–5:00 PM",
+      "services_provided": "Housing Choice Vouchers; waitlist management; coordinated entry referral for homelessness",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply online (active email address required) or call for a paper application",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/housing-assistance/",
+      "source_urls": [
+        "https://oac.ac/housing-assistance/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-liheap",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "DSS-designated LIHEAP contractor for Barry County."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Energy Assistance helps with winter heating costs; the Energy Crisis Intervention Program helps households facing disconnection. Winter program runs November–May; summer cooling assistance June–September.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. DSS-designated LIHEAP contractor for Barry County.",
+      "telephone_number": "Application status (417) 864-3460",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Winter heating assistance; summer cooling assistance; energy crisis intervention",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Disconnect notice required for ECIP",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/liheap-energy-programs/",
+      "source_urls": [
+        "https://oac.ac/liheap-energy-programs/",
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-wx",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "OACAC service area including Barry County."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Weatherization Assistance Program",
+      "resource_description": "Free home energy-efficiency improvements for income-eligible households to lower utility costs; homes weatherized more than 15 years ago may be re-weatherized.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. OACAC service area including Barry County.",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Home energy audits; weatherization improvements",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Household income at or below 200% FPL",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Apply by mail, by appointment, or online through DocuSign",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/weatherization/",
+      "source_urls": [
+        "https://oac.ac/weatherization/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-hdm",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Home-Delivered Meals",
+      "resource_description": "Volunteers deliver meals and check on the well-being of homebound older adults.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals; well-being checks",
+      "populations_served": "Homebound older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services",
+        "https://www.senioragemo.org/counties-we-serve"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-care",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Care Coordination, Caregiver Support & Telephone Reassurance",
+      "resource_description": "One-on-one care coordination connecting older adults and families with home- and community-based and in-home services and benefits; caregiver education, guidance and support groups; regular telephone reassurance calls for seniors living alone; help signing up for public benefits.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Care coordination; caregiver education and support groups; telephone reassurance; information and assistance; benefits sign-up help",
+      "populations_served": null,
+      "age_requirements": "Care coordination: age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/care-coordination",
+      "source_urls": [
+        "https://www.senioragemo.org/care-coordination",
+        "https://www.senioragemo.org/caregiver-support",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-medicare",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Medicare Help & Insurance Counseling (Navigator)",
+      "resource_description": "Help understanding Medicare enrollment and options, plus trained Navigators who help people enroll in health insurance plans.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare enrollment guidance; insurance counseling; Health Insurance Marketplace navigation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/medicare",
+      "source_urls": [
+        "https://www.senioragemo.org/medicare",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-tax",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Tax Counseling for the Elderly & Property Tax/Renters Rebates",
+      "resource_description": "IRS-certified volunteers complete federal and state tax forms and the MO-PTC property tax/renters rebate at no charge; help finding money-saving programs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Free tax preparation; MO-PTC property tax/renters rebate filing; money-saving program referrals",
+      "populations_served": null,
+      "age_requirements": "Age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/tax-assistance",
+      "source_urls": [
+        "https://www.senioragemo.org/tax-assistance",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-omb",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Trained volunteers regularly visit nursing home residents to help address concerns and protect residents' rights, as part of SeniorAge's elder abuse prevention work.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Nursing home resident advocacy; elder abuse prevention; ombudsman volunteer opportunities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Serves Barry and 14 other southwest/south-central Missouri counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri State University",
+      "program_name": "Small Business Development Center (MSU)",
+      "resource_description": "Business advising and training for small business owners and entrepreneurs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "405 N. Jefferson Ave., Springfield, MO 65806",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dallas, Douglas, Greene, Howell, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. Serves Barry and 14 other southwest/south-central Missouri counties.",
+      "telephone_number": "(417) 837-2617",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training; startup assistance",
+      "populations_served": "Legal residents and citizens of the US",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe8",
+      "organization_id": "org-spoe8",
+      "location_ids": [
+        "loc-spoe8"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Laclede",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties."
+      },
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 8",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties. Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties.",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-sgfn",
+      "location_ids": [
+        "loc-vr-sgfn"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Laclede",
+          "Polk",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Springfield North district office serving Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield North District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "613 East Kearney, Springfield, MO 65803",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties. Springfield North district office serving Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties.",
+      "telephone_number": "417-895-5863; toll-free 1-877-222-8965",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ngt",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Eligibility is based on where the rider lives (Bates and 11 other west central counties)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Transit (Volunteer Driver Rides)",
+      "resource_description": "Volunteer driver network providing free rides, primarily to medical appointments; with available funding some rides can be for groceries, employment, banking and other community resources. No fixed routes; rides go to local appointments and regional communities such as Springfield, Bolivar, Columbia, Kansas City and Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Bates, Benton, Cass, Cedar, Dallas, Henry, Hickory, Morgan, Pettis, Polk, St. Clair, Vernon counties. Eligibility is based on where the rider lives (Bates and 11 other west central counties).",
+      "telephone_number": "(417) 283-7991",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": "Call Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Free volunteer rides to medical appointments and, as funding allows, other community destinations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Residents of the 12 service counties; Medicaid-eligible rides must be booked through MTM at 866-269-5927",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/transportation/",
+      "source_urls": [
+        "https://wcmcaa.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ng-wbc",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Women's Business Center",
+      "resource_description": "SBA-funded business center coaching rural entrepreneurs at all stages of business development, meeting clients at partner sites; New Growth also offers microloans and credit building. Services are open to men and women.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Barton, Bates, Benton, Camden, Cedar, Dade, Dallas, Henry, Hickory, Morgan, Polk, St. Clair, Vernon counties. New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS).",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Business coaching; resource connection; microloans; credit building",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Generally no cost or low cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Accommodates persons with disabilities",
+      "languages_available": "Accommodates clients who speak other languages",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://newgrowthmo.org/new-growth-womens-business-center/",
+      "source_urls": [
+        "https://newgrowthmo.org/new-growth-womens-business-center/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Lawrence",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "LSSM Springfield office serves Barry and 14 other counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Free Civil Legal Aid",
+      "resource_description": "Free civil legal help for low-income and elderly clients in domestic violence, family, consumer, housing, public benefits and elder law matters. SeniorAge provides senior legal services through LSSM.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "3130 South Delaware Ave., Springfield, MO 65804",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Cedar, Christian, Dade, Dallas, Douglas, Greene, Laclede, Lawrence, Ozark, Polk, Stone, Taney, Webster, Wright counties. LSSM Springfield office serves Barry and 14 other counties.",
+      "telephone_number": "(417) 881-1397; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal representation and advice: domestic violence, family, consumer, housing, public benefits, elder law",
+      "populations_served": "Low-income and elderly clients",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free (court costs may apply)",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by phone or online",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish via 1-800-444-4863",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf",
+        "https://www.senioragemo.org/legal-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-harmony",
+      "organization_id": "org-harmony",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Lawrence",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "DPS directory lists Barry among the counties served."
+      },
+      "organization_name": "Harmony House",
+      "program_name": "Harmony House – Emergency Shelter & Domestic Violence Services",
+      "resource_description": "41-room emergency shelter for individuals and their children escaping domestic abuse, with meals, clothing and personal hygiene needs provided free; 24-hour SAFEline, crisis intervention, case management, court advocacy, support groups, life skills and non-residential services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Clothing",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Laclede, Lawrence, Ozark, Polk, Stone, Taney, Webster, Wright counties. DPS directory lists Barry among the counties served.",
+      "telephone_number": "24-hour SAFEline (417) 864-7233; hotline (800) 831-6863; office (417) 837-7700",
+      "email_address": null,
+      "official_website": "https://www.myharmonyhouse.org/",
+      "hours_of_operation": "SAFEline 24 hours",
+      "services_provided": "Emergency shelter; free meals, clothing and hygiene items for residents; 24-hour SAFEline; crisis intervention; case management; court advocacy; support groups",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+        "https://www.myharmonyhouse.org/how-we-help/shelter-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-sgf",
+      "location_ids": [
+        "loc-mvc-sgf"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Greene",
+          "Dade",
+          "Polk",
+          "Hickory"
+        ],
+        "description": "Springfield office serving Greene, Dade, Polk, Hickory counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Springfield Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1515 East Pythian St, Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Greene, Dade, Polk, Hickory counties. Springfield office serving Greene, Dade, Polk, Hickory counties.",
+      "telephone_number": "417-895-6534",
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dade%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dade%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Ozarks Food Harvest supplies partner pantries in Polk County, including Community Outreach Ministries in Bolivar.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-harbor-house-domestic-violence-center",
+      "organization_id": "org-bb-harbor-house-domestic-violence-center",
+      "location_ids": [
+        "loc-bb-mocadsv-harbor-house-domestic-violence-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Greene",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright."
+      },
+      "organization_name": "Harbor House Domestic Violence Center",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (877) 507-7233; Shelter: (417) 739-1846.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "14788 Business 13, Branson West, MO 65737",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright counties. MOCADSV public directory lists counties served: Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright.",
+      "telephone_number": "(877) 507-7233",
+      "email_address": null,
+      "official_website": "http://www.harborhousecenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-polk-county-house-of-hope",
+      "organization_id": "org-bb-polk-county-house-of-hope",
+      "location_ids": [
+        "loc-bb-mocadsv-polk-county-house-of-hope"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Polk",
+          "St. Clair"
+        ],
+        "description": "MOCADSV public directory lists counties served: Cedar, Dade, Dallas, Greene, Henry, Hickory, Polk, St. Clair."
+      },
+      "organization_name": "Polk County House of Hope",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (417) 399-6744; Shelter: (417) 777-1512; Office: (417) 777-3229; Dallas County Outreach: (417) 383-5023; Stockton: (417) 808-0751.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1913 W. Broadway Suite C, Bolivar, MO 65613",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Cedar, Dade, Dallas, Greene, Henry, Hickory, Polk, St. Clair counties. MOCADSV public directory lists counties served: Cedar, Dade, Dallas, Greene, Henry, Hickory, Polk, St. Clair.",
+      "telephone_number": "(417) 399-6744",
+      "email_address": null,
+      "official_website": "https://hopessafehaven.org/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-empower-abilities-formerly-known-as-scil-southwe",
+      "organization_id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "location_ids": [
+        "loc-bb-cil-empower-abilities-formerly-known-as-scil-southwe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "MOSILC directory 'Serves': Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, and Webster."
+      },
+      "organization_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1450 W Cambridge St., Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. MOSILC directory 'Serves': Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, and Webster.",
+      "telephone_number": "(417) 886-1188",
+      "email_address": "sporter@empowerabilities.org",
+      "official_website": "https://www.empowerabilities.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-ozarks-resource-group--polk",
+      "organization_id": "org-bb-ozarks-resource-group",
+      "location_ids": [
+        "loc-bb-hrsa-ozarks-resource-group--polk"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Site county per HRSA data (Polk). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "OZARKS RESOURCE GROUP",
+      "program_name": "Health Center Sites – Polk County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Polk County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "203 E Broadway St, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Site county per HRSA data (Polk). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(417) 328-6334",
+      "email_address": null,
+      "official_website": "https://www.ozarkschc.com",
+      "hours_of_operation": "36 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-polk-county-health-center",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-polk-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Polk County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Polk County Health Center in Bolivar provides immunizations, WIC, women's health and Show Me Healthy Women screenings, STD/HIV and TB testing, low-cost lab draws, car seat checks, birth and death certificates and environmental health services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway, P.O. Box 124, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. DHSS Local Public Health Agency Directory lists this agency for Polk County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; WIC; women's health; STD/TB testing; lab services; vital records; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/polk-county-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://polkcountyhealthcenter.org/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-wh",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Women of childbearing age; Show Me Healthy Women free for uninsured women 21–64; WISEWOMAN screenings for women 35–64."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Women's Health, Family Planning & Show Me Healthy Women",
+      "resource_description": "Pap smears (21+), breast exams, birth control, prenatal counseling, pregnancy testing, confidential HIV/STD testing, free Show Me Healthy Women Pap smears and mammograms for eligible uninsured women, and WISEWOMAN heart-health screenings.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Women of childbearing age; Show Me Healthy Women free for uninsured women 21–64; WISEWOMAN screenings for women 35–64.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Women's health exams; family planning; cancer screenings; WISEWOMAN",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/family-health-2/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/family-health-2/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-std",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "All ages."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "STD/HIV Testing & Treatment",
+      "resource_description": "Testing for HIV, syphilis, gonorrhea and chlamydia with pre- and post-test counseling; treatment for syphilis, gonorrhea, chlamydia and genital warts. Appointments preferred; walk-ins welcome.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. All ages.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "STD/HIV testing, counseling and treatment",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Some charges may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/std-hiv-testing/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/std-hiv-testing/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-tb",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Anyone; free for people with symptoms or exposure to a confirmed case."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Tuberculosis Testing",
+      "resource_description": "TB skin tests, two-step tests and TB blood tests, with follow-up care for positive TB infection and disease.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Anyone; free for people with symptoms or exposure to a confirmed case.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "TB testing and follow-up",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Skin test $40; two-step $80; blood test $60; free for symptomatic/exposed people",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/tuberculosis-tb-testing/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/tuberculosis-tb-testing/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-lab",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "People with high-deductible insurance or no insurance; signed orders required 48 hours ahead."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Low-Cost Laboratory Services",
+      "resource_description": "Low-cost blood draws and lab tests by appointment with a provider's signed order; results faxed to the ordering facility within 72 hours.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. People with high-deductible insurance or no insurance; signed orders required 48 hours ahead.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": "Tuesday and Thursday 8:00–11:00 AM by appointment",
+      "services_provided": "Lab tests by appointment",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Posted per-test prices (e.g., CBC $15, lipid panel $14, A1C $15)",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/family-health/lab-services-2/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/family-health/lab-services-2/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-car",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Polk County families meeting WIC income guidelines (free seats); one seat per child per lifetime."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Car Seat Checks & Free Car Seats",
+      "resource_description": "Certified child passenger safety technicians check and install car seats; free car seats for eligible Polk County families.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Polk County families meeting WIC income guidelines (free seats); one seat per child per lifetime.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Car seat checks/installation; free car seats",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/car-seat-checks/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/car-seat-checks/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-vital",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Anyone eligible; photo ID required."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Same-day certified copies of Missouri birth (born after 1920) and death (after 1980) certificates; the health center is the local registrar for Polk County.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Anyone eligible; photo ID required.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first copy, $11 each additional",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/birth-death-certificates/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/birth-death-certificates/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-preg",
+      "organization_id": "org-bb-polk-county-health-center",
+      "location_ids": [
+        "loc-po-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Anyone needing a pregnancy test."
+      },
+      "organization_name": "Polk County Health Center",
+      "program_name": "Pregnancy Testing",
+      "resource_description": "Pregnancy testing by appointment with referrals for further medical evaluation.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "1317 W Broadway Street, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Anyone needing a pregnancy test.",
+      "telephone_number": "(417) 326-7250",
+      "email_address": "MICHELLE.MORRIS@POLKCOUNTYHEALTH.ORG",
+      "official_website": "https://www.polkcountyhealthcenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Pregnancy testing; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/pregnancy-testing/",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/pregnancy-testing/",
+        "https://polkcountyhealthcenter.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-hs-bw",
+      "organization_id": "org-oac-hs",
+      "location_ids": [
+        "loc-po-hs-bw"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Income-eligible Polk County children."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC) Head Start",
+      "program_name": "Bolivar Broadway Head Start",
+      "resource_description": "OACAC Head Start center offering early childhood education and family services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1500 East Broadway St, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Income-eligible Polk County children.",
+      "telephone_number": "417-777-8932",
+      "email_address": null,
+      "official_website": "https://oac.ac/head-start/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/head-start/",
+      "source_urls": [
+        "https://oac.ac/head-start/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-hs-kl",
+      "organization_id": "org-oac-hs",
+      "location_ids": [
+        "loc-po-hs-kl"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Income-eligible Polk County children."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC) Head Start",
+      "program_name": "Bolivar Karlin Ln Head Start",
+      "resource_description": "OACAC Head Start center offering early childhood education and family services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "4765 South 131st Road, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Income-eligible Polk County children.",
+      "telephone_number": "417-777-4343",
+      "email_address": null,
+      "official_website": "https://oac.ac/head-start/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/head-start/",
+      "source_urls": [
+        "https://oac.ac/head-start/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-oac-center",
+      "organization_id": "org-oac-csbg-polk",
+      "location_ids": [
+        "loc-po-oac-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Low-income Polk County residents; by appointment."
+      },
+      "organization_name": "OACAC Northern Outreach Center (Polk County Community Center)",
+      "program_name": "OACAC Northern Outreach Center (Bolivar)",
+      "resource_description": "OACAC community services outreach center in Bolivar serving Polk County by appointment for case management and referrals to OACAC programs.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "2110 S. Springfield Ave, BLDG 2 UNIT B, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Low-income Polk County residents; by appointment.",
+      "telephone_number": "417-326-6276",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "CSBG case management; program referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/csbg-center-hours-of-operation/",
+      "source_urls": [
+        "https://oac.ac/csbg-center-hours-of-operation/",
+        "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-com",
+      "organization_id": "org-po-com",
+      "location_ids": [
+        "loc-po-com"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Polk County households; pantry once a month."
+      },
+      "organization_name": "Community Outreach Ministries (COM)",
+      "program_name": "COM Food Pantry & Pathways",
+      "resource_description": "Shopper's-choice pantry (USDA/TEFAP foods, senior boxes, donated food) serving about 450 families a month, plus a monthly Humansville distribution, life-skills classes, Pathways case management and Compassion Thrift.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Work & Finance > Financial",
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "320 S. Market Ave., Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Polk County households; pantry once a month.",
+      "telephone_number": "417-326-2769",
+      "email_address": "INFO@bolivarcom.org",
+      "official_website": "https://www.bolivarcom.org/pantry",
+      "hours_of_operation": "Pantry Tue 5:00–6:30 PM, Thu & Sat 9:00–10:45 AM; Humansville (LIFE Church, 506 W. Mill St) 2nd Tue 8:30–9:30 AM; office Tue–Fri 9 AM–4 PM, Sat 9–11 AM",
+      "services_provided": "Food pantry; life skills classes; case management; thrift store",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.bolivarcom.org/pantry",
+      "source_urls": [
+        "https://www.bolivarcom.org/pantry",
+        "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-sc",
+      "organization_id": "org-po-sc",
+      "location_ids": [
+        "loc-po-sc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Polk County residents."
+      },
+      "organization_name": "Polk County Senior Center",
+      "program_name": "Polk County Senior Center",
+      "resource_description": "Senior center serving a noon meal Monday–Friday 11:30 AM–12:30 PM.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "1850 W. Broadway St., Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Polk County residents.",
+      "telephone_number": "417-326-5570",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Noon meal Monday–Friday 11:30 AM–12:30 PM",
+      "services_provided": "Polk County Senior Center",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-cares",
+      "organization_id": "org-po-cares",
+      "location_ids": [
+        "loc-po-cares"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Polk County residents."
+      },
+      "organization_name": "Polk County Cares / Warming & Cooling Center",
+      "program_name": "Polk County Cares / Warming & Cooling Center",
+      "resource_description": "Warming and cooling center listed in the Polk County Health Center's community resource directory.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "404 W. South St., Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Polk County residents.",
+      "telephone_number": "417-942-0531",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Polk County Cares / Warming & Cooling Center",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-alpha",
+      "organization_id": "org-po-alpha",
+      "location_ids": [
+        "loc-po-alpha"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Polk County residents."
+      },
+      "organization_name": "Alpha House Crisis Pregnancy Center",
+      "program_name": "Alpha House Crisis Pregnancy Center",
+      "resource_description": "Crisis pregnancy center listed in the Polk County Health Center's community resource directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "419 W. Broadway St., Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Polk County residents.",
+      "telephone_number": "417-777-2273",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Alpha House Crisis Pregnancy Center",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf",
+      "source_urls": [
+        "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-po-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Open to the public in Polk County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Polk County",
+      "resource_description": "Scheduled public transportation: Bolivar in-town Monday–Friday, rural routes into Bolivar (Mon: Halfway/Fair Play/Aldrich/Morrisville/Pleasant Hope; Tue: county; Wed: Dunnegan/Humansville/Huron), Springfield trips Thursdays and special contract service.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Polk County. Open to the public in Polk County.",
+      "telephone_number": "417-887-9272",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Public transit",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "One way: in-town $2; in-county $3; adjacent county $4; long distance $6",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/polk",
+      "source_urls": [
+        "https://www.oatstransit.org/polk"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-otc-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "DESE-funded AEL program with a Bolivar class site."
+      },
+      "organization_name": "Ozarks Technical Community College Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Bolivar",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "1001 East Chestnut Expressway, Springfield, MO 65802",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Polk County. DESE-funded AEL program with a Bolivar class site.",
+      "telephone_number": "417-447-8860",
+      "email_address": "whipplel@otc.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-burrell-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Carroll",
+          "Chariton",
+          "Christian",
+          "Cooper",
+          "Dallas",
+          "Greene",
+          "Howard",
+          "Jackson",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "Randolph",
+          "Saline",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson."
+      },
+      "organization_name": "Burrell Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Polk County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Carroll, Chariton, Christian, Cooper, Dallas, Greene, Howard, Jackson, Moniteau, Morgan, Pettis, Polk, Randolph, Saline, Stone, Taney, Webster counties. Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-bolivar-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-bolivar-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Office located in Polk County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "2110 South Springfield, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Office located in Polk County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M,T,TH,F and 9am to 5pm on W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-po-ema",
+      "location_ids": [
+        "loc-po-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Polk County."
+      },
+      "organization_name": "Polk County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Rick Davis) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "102 E Broadway, Rm. 11, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Polk County.",
+      "telephone_number": "(417) 839-4791",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=167",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=167"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-084001",
+      "organization_id": "org-sd-084001",
+      "location_ids": [
+        "loc-sd-084001"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Bolivar R-I attendance area (Polk County)."
+      },
+      "organization_name": "Bolivar R-I",
+      "program_name": "Bolivar R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "524 W Madison, Bolivar, MO 65613",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Bolivar R-I attendance area (Polk County).",
+      "telephone_number": "(417) 326-5291 (liaison: Jason Hines)",
+      "email_address": "jhines@bolivarschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-084002",
+      "organization_id": "org-sd-084002",
+      "location_ids": [
+        "loc-sd-084002"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Fair Play R-II attendance area (Polk County)."
+      },
+      "organization_name": "Fair Play R-II",
+      "program_name": "Fair Play R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "301 N Walnut, Fair Play, MO 65649",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Fair Play R-II attendance area (Polk County).",
+      "telephone_number": "(417) 654-2231 (liaison: Buck Shockley)",
+      "email_address": "bshockley@fairplay.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-084003",
+      "organization_id": "org-sd-084003",
+      "location_ids": [
+        "loc-sd-084003"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Halfway R-III attendance area (Polk County)."
+      },
+      "organization_name": "Halfway R-III",
+      "program_name": "Halfway R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "2150 Highway 32, Half Way, MO 65663",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Halfway R-III attendance area (Polk County).",
+      "telephone_number": "(417) 445-2215 (liaison: Erin Butler)",
+      "email_address": "ebutler@halfwayschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-084004",
+      "organization_id": "org-sd-084004",
+      "location_ids": [
+        "loc-sd-084004"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Humansville R-IV attendance area (Polk County)."
+      },
+      "organization_name": "Humansville R-IV",
+      "program_name": "Humansville R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "300 N Oak St, Humansville, MO 65674",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Humansville R-IV attendance area (Polk County).",
+      "telephone_number": "(417) 754-2221 (liaison: Victoria Perry)",
+      "email_address": "victoria.perry@humansville.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-084005",
+      "organization_id": "org-sd-084005",
+      "location_ids": [
+        "loc-sd-084005"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Marion C. Early R-V attendance area (Polk County)."
+      },
+      "organization_name": "Marion C. Early R-V",
+      "program_name": "Marion C. Early R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "5309 South Main, Morrisville, MO 65710",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Marion C. Early R-V attendance area (Polk County).",
+      "telephone_number": "(417) 376-2255 (liaison: Kayla Wilson)",
+      "email_address": "kwilson@mcestaff.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-084006",
+      "organization_id": "org-sd-084006",
+      "location_ids": [
+        "loc-sd-084006"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Polk"
+        ],
+        "description": "Pleasant Hope R-VI attendance area (Polk County)."
+      },
+      "organization_name": "Pleasant Hope R-VI",
+      "program_name": "Pleasant Hope R-VI – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "100 W. Cowden, Pleasant Hope, MO 65725",
+      "county": "Polk",
+      "geographic_service_coverage_text": "Physical: Polk County. Coverage (county): Polk County. Pleasant Hope R-VI attendance area (Polk County).",
+      "telephone_number": "(417) 267-2850 (liaison: Steve Gallivan)",
+      "email_address": "sgallivan@phr6.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Polk County Christian Social Ministries",
+      "program_name": "Services",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Listed in the health center's directory (327 S. Springfield Ave., Bolivar, 417-326-7179) without a service description.",
+      "partial_contact": "417-326-7179",
+      "partial_url": "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+    },
+    {
+      "organization_name": "Polk County Health Center",
+      "program_name": "Clinic hours; WIC and immunization schedule",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "reason": "Health center pages give no general hours or WIC clinic schedule.",
+      "partial_contact": "(417) 326-7250",
+      "partial_url": "https://polkcountyhealthcenter.org/"
+    },
+    {
+      "organization_name": "Adult education/HSE class (407 W. Broadway, Bolivar)",
+      "program_name": "Current class site",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Education",
+      "reason": "Directory lists an Aug–May HSE class at 407 W. Broadway (417-955-1944); DESE lists OTC's Bolivar site without an address.",
+      "partial_contact": "417-955-1944",
+      "partial_url": "https://polkcountyhealthcenter.org/wp-content/uploads/2026/01/PCHC-Live-Well-referral-guide-2024.pdf"
+    }
+  ]
+}

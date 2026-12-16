@@ -1,0 +1,4398 @@
+{
+  "metadata": {
+    "county": "Stone",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 43,
+    "total_programs": 54,
+    "total_service_locations": 44,
+    "programs_physically_in_county": 32,
+    "programs_regional_or_out_of_county": 22,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 38,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "8/8",
+      "Family & Community": "9/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Employment",
+      "Financial",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 2,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "stonecountyhealthdepartment.com pages",
+        "Stone County Navigator (Stone County Health Department, Oct 2026)",
+        "kimberlingseniorcenter.com",
+        "SeniorAge senior centers page",
+        "oac.ac Head Start page",
+        "stonecountylibrary.org branch and hours pages",
+        "SEMA county page (id 209)"
+      ]
+    },
+    "notes": "Phase 4 batch 19 hand-verified file for Stone County (Galena, Reeds Spring, Kimberling City, Crane, Branson West, Blue Eye). DV shelter addresses intentionally omitted. Local listings come from the Stone County Health Department's website and its October 2026 Stone County Navigator resource guide (accepted as a current official county resource guide), plus provider sites. Regional records reused from Barry, Christian, Ozark and the backbone keep their IDs. Statewide MOCADSV listings (DeafLEAD, Safe at Home, LSSM DV listing) were not included; Harbor House and Harmony House come from the Barry file.",
+    "phase": "Phase 4 batch 19"
+  },
+  "organizations": [
+    {
+      "id": "org-oacac",
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "official_website": "https://oac.ac/",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null
+    },
+    {
+      "id": "org-sa",
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "official_website": "https://www.senioragemo.org/",
+      "telephone_number": "(417) 862-0762",
+      "email_address": null
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-harbor",
+      "organization_name": "Harbor House Domestic Violence Center",
+      "official_website": "https://harborhousecenter.org/",
+      "telephone_number": "(417) 739-3200",
+      "email_address": null
+    },
+    {
+      "id": "org-harmony",
+      "organization_name": "Harmony House",
+      "official_website": "https://www.myharmonyhouse.org/",
+      "telephone_number": "(417) 837-7700",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "telephone_number": "(417) 837-2617",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-sgfs",
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield South District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "417-895-5720",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe8",
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net"
+    },
+    {
+      "id": "org-oz-mvc",
+      "organization_name": "Missouri Veterans Commission – Branson Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "417-297-6099",
+      "email_address": "VSOBranson@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-crisis-center-of-taney-county",
+      "organization_name": "The Crisis Center of Taney County",
+      "official_website": "http://www.taneycrisiscenter.org",
+      "telephone_number": "(866) 379-0074",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "organization_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "official_website": "https://www.empowerabilities.org",
+      "telephone_number": "(417) 886-1188",
+      "email_address": "sporter@empowerabilities.org"
+    },
+    {
+      "id": "org-bb-fordland-clinic-inc",
+      "organization_name": "FORDLAND CLINIC, INC.",
+      "official_website": "http://www.fordlandclinic.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-burrell-behavioral-health",
+      "organization_name": "Burrell Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-stone-county-health-department",
+      "organization_name": "Stone County Health Department",
+      "official_website": "https://www.stonecountyhealthdepartment.com",
+      "telephone_number": "(417) 272-0050",
+      "email_address": "Dawn.Davis@lpha.mo.gov"
+    },
+    {
+      "id": "org-st-ksc",
+      "organization_name": "Kimberling Area Senior Center",
+      "official_website": "https://www.kimberlingseniorcenter.com/",
+      "telephone_number": "(417) 739-5242",
+      "email_address": null
+    },
+    {
+      "id": "org-st-nscfp",
+      "organization_name": "North Stone County Food Pantry (Crane Food Bank)",
+      "official_website": null,
+      "telephone_number": "417-723-5636",
+      "email_address": null
+    },
+    {
+      "id": "org-st-sscfp",
+      "organization_name": "Southern Stone County Food Pantry / Our Lady of the Cove",
+      "official_website": null,
+      "telephone_number": "417-739-4700",
+      "email_address": null
+    },
+    {
+      "id": "org-st-cam",
+      "organization_name": "Christian Action Ministries",
+      "official_website": "https://christianactionministries.org",
+      "telephone_number": "417-334-1157",
+      "email_address": null
+    },
+    {
+      "id": "org-st-lifesong",
+      "organization_name": "LifeSong UMC – Faith & Food / Loaves and Fishes",
+      "official_website": null,
+      "telephone_number": "417-272-0440",
+      "email_address": null
+    },
+    {
+      "id": "org-st-mccord",
+      "organization_name": "McCord Bend Baptist Church Food Pantry",
+      "official_website": null,
+      "telephone_number": "417-239-7557",
+      "email_address": null
+    },
+    {
+      "id": "org-st-diaper",
+      "organization_name": "Family Diaper Bank of Stone & Taney County",
+      "official_website": null,
+      "telephone_number": "417-260-3042",
+      "email_address": null
+    },
+    {
+      "id": "org-st-anh",
+      "organization_name": "Arising-N-Hope",
+      "official_website": "https://arisingnhope.com",
+      "telephone_number": "417-294-7624",
+      "email_address": null
+    },
+    {
+      "id": "org-st-oachs",
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "official_website": "https://oac.ac/",
+      "telephone_number": "417-272-1002",
+      "email_address": null
+    },
+    {
+      "id": "org-st-lacac",
+      "organization_name": "Lakes Area Child Advocacy Center",
+      "official_website": "https://lacac.com",
+      "telephone_number": "417-272-8410",
+      "email_address": null
+    },
+    {
+      "id": "org-st-cd",
+      "organization_name": "Children's Division – Stone County",
+      "official_website": null,
+      "telephone_number": "417-336-5255",
+      "email_address": null
+    },
+    {
+      "id": "org-st-pll",
+      "organization_name": "Pregnancy Life Line – Branson West",
+      "official_website": "http://pregnancylifeline.com",
+      "telephone_number": "417-272-5210",
+      "email_address": null
+    },
+    {
+      "id": "org-st-ddb",
+      "organization_name": "Stone County Developmental Disability Board",
+      "official_website": "https://stoneddboard.com",
+      "telephone_number": "417-272-0444",
+      "email_address": null
+    },
+    {
+      "id": "org-st-chances",
+      "organization_name": "CHANCES of the Ozarks",
+      "official_website": "https://chancesofstonecounty.org",
+      "telephone_number": "417-272-0695",
+      "email_address": null
+    },
+    {
+      "id": "org-st-scrc",
+      "organization_name": "Stone County Recovery Center",
+      "official_website": "https://www.stonecountyrecovery.com",
+      "telephone_number": "(417)-230-7628",
+      "email_address": null
+    },
+    {
+      "id": "org-st-4os",
+      "organization_name": "4 Ozark Seniors",
+      "official_website": null,
+      "telephone_number": "417-559-3099",
+      "email_address": null
+    },
+    {
+      "id": "org-st-ext",
+      "organization_name": "University of Missouri Extension – Stone County",
+      "official_website": null,
+      "telephone_number": "417-357-6812",
+      "email_address": null
+    },
+    {
+      "id": "org-st-lib",
+      "organization_name": "Stone County Library",
+      "official_website": "https://www.stonecountylibrary.org/",
+      "telephone_number": "417-357-6410",
+      "email_address": null
+    },
+    {
+      "id": "org-st-kal",
+      "organization_name": "Kimberling Area Library",
+      "official_website": null,
+      "telephone_number": "417-739-2525",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-st-ema",
+      "organization_name": "Stone County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 739-2181",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-104045",
+      "organization_name": "Blue Eye R-V",
+      "official_website": null,
+      "telephone_number": "(417) 779-4318",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-104043",
+      "organization_name": "Crane R-III",
+      "official_website": null,
+      "telephone_number": "(417) 723-5300",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-104042",
+      "organization_name": "Galena R-II",
+      "official_website": null,
+      "telephone_number": "(417) 357-6618",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-104041",
+      "organization_name": "Hurley R-I",
+      "official_website": null,
+      "telephone_number": "(417) 369-3271",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-104044",
+      "organization_name": "Reeds Spring R-IV",
+      "official_website": null,
+      "telephone_number": "(417) 272-8173",
+      "email_address": null
+    },
+    {
+      "id": "org-st-oats",
+      "organization_name": "OATS Transit (Stone County)",
+      "official_website": "https://www.oatstransit.org/stone",
+      "telephone_number": "417-887-9272",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-oac-sgf",
+      "organization_id": "org-oacac",
+      "location_name": "OACAC Central Office (Springfield)",
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-sgf",
+      "organization_id": "org-sa",
+      "location_name": "SeniorAge Main Office (Springfield)",
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Springfield Office",
+      "physical_address": "3130 South Delaware Ave., Springfield, MO 65804",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at Missouri State University (Springfield)",
+      "physical_address": "405 N. Jefferson Ave., Springfield, MO 65806",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-sgfs",
+      "organization_id": "org-vr-sgfs",
+      "location_name": "Missouri Vocational Rehabilitation – Springfield South",
+      "physical_address": "1735 W. Catalpa, Suite C, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe8",
+      "organization_id": "org-spoe8",
+      "location_name": "First Steps Region 8 SPOE",
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-oz-mvc",
+      "organization_id": "org-oz-mvc",
+      "location_name": "Branson Veteran Service Office",
+      "physical_address": "2720 Shepherd of the Hills Exwy, Branson, MO 65616",
+      "county": "Taney",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-empower-abilities-formerly-known-as-scil-southwe",
+      "organization_id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "location_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "physical_address": "1450 W Cambridge St., Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-fordland-clinic-inc--stone",
+      "organization_id": "org-bb-fordland-clinic-inc",
+      "location_name": "Fordland Clinic",
+      "physical_address": "11863 State Highway 13, Kimberling City, MO 65686",
+      "county": "Stone",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_name": "Burrell Behavioral Health – primary address",
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-stone-county-health-department",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_name": "Stone County Health Department",
+      "physical_address": "701 Old Widerness Road, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-hdn",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_name": "Stone County Health Department – North Office (Galena)",
+      "physical_address": "109 East 4th Street, Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": "Monday–Wednesday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-hds",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_name": "Stone County Health Department – South Office (Reeds Spring)",
+      "physical_address": "701 Old Wilderness Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": "Monday–Thursday 7:00 AM–5:30 PM; Friday 7:00 AM–12:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-ksc",
+      "organization_id": "org-st-ksc",
+      "location_name": "Kimberling Area Senior Center",
+      "physical_address": "63 Kimberling Boulevard, Kimberling City, MO 65686",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-nscfp",
+      "organization_id": "org-st-nscfp",
+      "location_name": "North Stone County Food Pantry (Crane Food Bank)",
+      "physical_address": "215 Main St., Crane, MO 65633",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-sscfp",
+      "organization_id": "org-st-sscfp",
+      "location_name": "Southern Stone County Food Pantry / Our Lady of the Cove",
+      "physical_address": "20 Kimberling Blvd, Kimberling City, MO 65686",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-cam",
+      "organization_id": "org-st-cam",
+      "location_name": "Christian Action Ministries",
+      "physical_address": "385 St. Hwy 76, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-lifesong",
+      "organization_id": "org-st-lifesong",
+      "location_name": "LifeSong UMC – Faith & Food / Loaves and Fishes",
+      "physical_address": "353 State Hwy. 76, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-mccord",
+      "organization_id": "org-st-mccord",
+      "location_name": "McCord Bend Baptist Church Food Pantry",
+      "physical_address": "30 Gibson St., Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-diaper",
+      "organization_id": "org-st-diaper",
+      "location_name": "Family Diaper Bank of Stone & Taney County",
+      "physical_address": "19585 MO 13, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-anh",
+      "organization_id": "org-st-anh",
+      "location_name": "Arising-N-Hope",
+      "physical_address": "21016 Main St, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-oachs",
+      "organization_id": "org-st-oachs",
+      "location_name": "Reeds Spring Head Start",
+      "physical_address": "22601 Main Street, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-lacac",
+      "organization_id": "org-st-lacac",
+      "location_name": "Lakes Area Child Advocacy Center",
+      "physical_address": "11016 St Hwy 76, Branson West, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-cd",
+      "organization_id": "org-st-cd",
+      "location_name": "Children's Division – Stone County",
+      "physical_address": "30832 State Hwy 413 Suite A, Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-pll",
+      "organization_id": "org-st-pll",
+      "location_name": "Pregnancy Life Line – Branson West",
+      "physical_address": "19621 State Hwy 413, Branson West, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-ddb",
+      "organization_id": "org-st-ddb",
+      "location_name": "Stone County Developmental Disability Board",
+      "physical_address": "449 Emerson Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-chances",
+      "organization_id": "org-st-chances",
+      "location_name": "CHANCES of the Ozarks",
+      "physical_address": "21016 Main St., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-scrc",
+      "organization_id": "org-st-scrc",
+      "location_name": "Stone County Recovery Center",
+      "physical_address": "150 Keystone Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-4os",
+      "organization_id": "org-st-4os",
+      "location_name": "4 Ozark Seniors",
+      "physical_address": "22188 Main St., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-ext",
+      "organization_id": "org-st-ext",
+      "location_name": "University of Missouri Extension – Stone County",
+      "physical_address": "108 East 4th St., 2nd Floor Courthouse, Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-libg",
+      "organization_id": "org-st-lib",
+      "location_name": "Stone County Library – Galena",
+      "physical_address": "322 West State Highway 248, Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-libc",
+      "organization_id": "org-st-lib",
+      "location_name": "Stone County Library – Crane",
+      "physical_address": "201 Main Street, Crane, MO 65633",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-libb",
+      "organization_id": "org-st-lib",
+      "location_name": "Stone County Library – Blue Eye",
+      "physical_address": "138 State Hwy EE, Blue Eye, MO 65611",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-libr",
+      "organization_id": "org-st-lib",
+      "location_name": "Stone County Library – Reeds Spring",
+      "physical_address": "21016 Main St, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-kal",
+      "organization_id": "org-st-kal",
+      "location_name": "Kimberling Area Library",
+      "physical_address": "45 Kimberling Blvd., Kimberling City, MO 65686",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-galena-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Galena Resource Center",
+      "physical_address": "30832 State Highway 413, Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-st-ema",
+      "organization_id": "org-st-ema",
+      "location_name": "Stone County Emergency Management",
+      "physical_address": "PO Box 161, Kimberling City, MO 65686",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-104045",
+      "organization_id": "org-sd-104045",
+      "location_name": "Blue Eye R-V – liaison office",
+      "physical_address": "658 State Hwy Ee, Blue Eye, MO 65611",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-104043",
+      "organization_id": "org-sd-104043",
+      "location_name": "Crane R-III – liaison office",
+      "physical_address": "209 Pirate Lane, Crane, MO 65633",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-104042",
+      "organization_id": "org-sd-104042",
+      "location_name": "Galena R-II – liaison office",
+      "physical_address": "30925 State Hwy 413, Galena, MO 65656",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-104041",
+      "organization_id": "org-sd-104041",
+      "location_name": "Hurley R-I – liaison office",
+      "physical_address": "86 Holt Spring Rd, Hurley, MO 65675",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-104044",
+      "organization_id": "org-sd-104044",
+      "location_name": "Reeds Spring R-IV – liaison office",
+      "physical_address": "20281 State Hwy 413, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-oac-csbg",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "OACAC service area: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney and Webster counties."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Community Services (CSBG): Case Management & Emergency Assistance",
+      "resource_description": "Community Services Block Grant programs offering case management, emergency assistance, school readiness fairs and life skills classes. Appointments can be scheduled in person, virtually or by phone.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. OACAC service area: Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney and Webster counties.",
+      "telephone_number": "(417) 350-5544",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Case management; emergency assistance; school readiness fairs; life skills classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Schedule an appointment in person, virtually or by phone at (417) 350-5544",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/csbg/",
+      "source_urls": [
+        "https://oac.ac/csbg/",
+        "https://oac.ac/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-hcv",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Housing Choice Voucher program covering OACAC's 10 counties including Barry."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Housing Choice Voucher (Section 8) Program",
+      "resource_description": "Rental assistance vouchers for eligible low-income households. OACAC also lists the Balance of State Coordinated Entry line for Barry County households experiencing homelessness: 1-833-329-1812.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. Housing Choice Voucher program covering OACAC's 10 counties including Barry.",
+      "telephone_number": "Housing Department (417) 864-3444; waitlist status (501) 404-4133; Coordinated Entry 1-833-329-1812",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": "Housing Department Mon–Thu 8:00 AM–5:00 PM",
+      "services_provided": "Housing Choice Vouchers; waitlist management; coordinated entry referral for homelessness",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply online (active email address required) or call for a paper application",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/housing-assistance/",
+      "source_urls": [
+        "https://oac.ac/housing-assistance/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-liheap",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "DSS-designated LIHEAP contractor for Barry County."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Energy Assistance helps with winter heating costs; the Energy Crisis Intervention Program helps households facing disconnection. Winter program runs November–May; summer cooling assistance June–September.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. DSS-designated LIHEAP contractor for Barry County.",
+      "telephone_number": "Application status (417) 864-3460",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Winter heating assistance; summer cooling assistance; energy crisis intervention",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Disconnect notice required for ECIP",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/liheap-energy-programs/",
+      "source_urls": [
+        "https://oac.ac/liheap-energy-programs/",
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oac-wx",
+      "organization_id": "org-oacac",
+      "location_ids": [
+        "loc-oac-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "OACAC service area including Barry County."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Weatherization Assistance Program",
+      "resource_description": "Free home energy-efficiency improvements for income-eligible households to lower utility costs; homes weatherized more than 15 years ago may be re-weatherized.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "215 S. Barnes Ave., Springfield, MO",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. OACAC service area including Barry County.",
+      "telephone_number": "(417) 862-4314",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Home energy audits; weatherization improvements",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Household income at or below 200% FPL",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Apply by mail, by appointment, or online through DocuSign",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/weatherization/",
+      "source_urls": [
+        "https://oac.ac/weatherization/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-hdm",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Home-Delivered Meals",
+      "resource_description": "Volunteers deliver meals and check on the well-being of homebound older adults.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals; well-being checks",
+      "populations_served": "Homebound older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services",
+        "https://www.senioragemo.org/counties-we-serve"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-care",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Care Coordination, Caregiver Support & Telephone Reassurance",
+      "resource_description": "One-on-one care coordination connecting older adults and families with home- and community-based and in-home services and benefits; caregiver education, guidance and support groups; regular telephone reassurance calls for seniors living alone; help signing up for public benefits.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Care coordination; caregiver education and support groups; telephone reassurance; information and assistance; benefits sign-up help",
+      "populations_served": null,
+      "age_requirements": "Care coordination: age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/care-coordination",
+      "source_urls": [
+        "https://www.senioragemo.org/care-coordination",
+        "https://www.senioragemo.org/caregiver-support",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-medicare",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Medicare Help & Insurance Counseling (Navigator)",
+      "resource_description": "Help understanding Medicare enrollment and options, plus trained Navigators who help people enroll in health insurance plans.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare enrollment guidance; insurance counseling; Health Insurance Marketplace navigation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/medicare",
+      "source_urls": [
+        "https://www.senioragemo.org/medicare",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-tax",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Tax Counseling for the Elderly & Property Tax/Renters Rebates",
+      "resource_description": "IRS-certified volunteers complete federal and state tax forms and the MO-PTC property tax/renters rebate at no charge; help finding money-saving programs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Free tax preparation; MO-PTC property tax/renters rebate filing; money-saving program referrals",
+      "populations_served": null,
+      "age_requirements": "Age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/tax-assistance",
+      "source_urls": [
+        "https://www.senioragemo.org/tax-assistance",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-omb",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Trained volunteers regularly visit nursing home residents to help address concerns and protect residents' rights, as part of SeniorAge's elder abuse prevention work.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Nursing home resident advocacy; elder abuse prevention; ombudsman volunteer opportunities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Lawrence",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "LSSM Springfield office serves Barry and 14 other counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Free Civil Legal Aid",
+      "resource_description": "Free civil legal help for low-income and elderly clients in domestic violence, family, consumer, housing, public benefits and elder law matters. SeniorAge provides senior legal services through LSSM.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "3130 South Delaware Ave., Springfield, MO 65804",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Cedar, Christian, Dade, Dallas, Douglas, Greene, Laclede, Lawrence, Ozark, Polk, Stone, Taney, Webster, Wright counties. LSSM Springfield office serves Barry and 14 other counties.",
+      "telephone_number": "(417) 881-1397; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal representation and advice: domestic violence, family, consumer, housing, public benefits, elder law",
+      "populations_served": "Low-income and elderly clients",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free (court costs may apply)",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by phone or online",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish via 1-800-444-4863",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf",
+        "https://www.senioragemo.org/legal-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-harbor",
+      "organization_id": "org-harbor",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Greene",
+          "Lawrence",
+          "McDonald",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "DPS directory lists Barry among the counties served."
+      },
+      "organization_name": "Harbor House Domestic Violence Center",
+      "program_name": "Harbor House – Domestic Violence & Sexual Assault Services",
+      "resource_description": "24/7 hotline, safehomes and motel placement, domestic violence and sexual assault crisis intervention, case management, court advocacy, therapy for women and children, and non-residential services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Greene, Lawrence, McDonald, Stone, Taney, Webster counties. DPS directory lists Barry among the counties served.",
+      "telephone_number": "24/7 hotline (877) 507-7233; office (417) 739-3200",
+      "email_address": null,
+      "official_website": "https://harborhousecenter.org/",
+      "hours_of_operation": "Hotline 24/7",
+      "services_provided": "24/7 hotline; safehomes and motel placement; crisis intervention; case management; court advocacy; therapy; non-residential services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+        "https://harborhousecenter.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-harmony",
+      "organization_id": "org-harmony",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Lawrence",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "DPS directory lists Barry among the counties served."
+      },
+      "organization_name": "Harmony House",
+      "program_name": "Harmony House – Emergency Shelter & Domestic Violence Services",
+      "resource_description": "41-room emergency shelter for individuals and their children escaping domestic abuse, with meals, clothing and personal hygiene needs provided free; 24-hour SAFEline, crisis intervention, case management, court advocacy, support groups, life skills and non-residential services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Clothing",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Laclede, Lawrence, Ozark, Polk, Stone, Taney, Webster, Wright counties. DPS directory lists Barry among the counties served.",
+      "telephone_number": "24-hour SAFEline (417) 864-7233; hotline (800) 831-6863; office (417) 837-7700",
+      "email_address": null,
+      "official_website": "https://www.myharmonyhouse.org/",
+      "hours_of_operation": "SAFEline 24 hours",
+      "services_provided": "Emergency shelter; free meals, clothing and hygiene items for residents; 24-hour SAFEline; crisis intervention; case management; court advocacy; support groups",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+        "https://www.myharmonyhouse.org/how-we-help/shelter-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Serves Barry and 14 other southwest/south-central Missouri counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri State University",
+      "program_name": "Small Business Development Center (MSU)",
+      "resource_description": "Business advising and training for small business owners and entrepreneurs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "405 N. Jefferson Ave., Springfield, MO 65806",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dallas, Douglas, Greene, Howell, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. Serves Barry and 14 other southwest/south-central Missouri counties.",
+      "telephone_number": "(417) 837-2617",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training; startup assistance",
+      "populations_served": "Legal residents and citizens of the US",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-sgfs",
+      "location_ids": [
+        "loc-vr-sgfs"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Stone",
+          "Taney",
+          "Greene"
+        ],
+        "description": "Springfield South district office serving Christian, Stone, Taney, Greene counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield South District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "1735 W. Catalpa, Suite C, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Christian, Stone, Taney, Greene counties. Springfield South district office serving Christian, Stone, Taney, Greene counties.",
+      "telephone_number": "417-895-5720; toll-free 1-877-222-8967",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe8",
+      "organization_id": "org-spoe8",
+      "location_ids": [
+        "loc-spoe8"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Laclede",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties."
+      },
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 8",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties. Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties.",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-oz-mvc",
+      "location_ids": [
+        "loc-oz-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Stone",
+          "Douglas",
+          "Taney",
+          "Christian",
+          "Ozark"
+        ],
+        "description": "Branson office serving Stone, Douglas, Taney, Christian, Ozark counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Branson Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "2720 Shepherd of the Hills Exwy, Branson, MO 65616",
+      "county": "Taney",
+      "geographic_service_coverage_text": "Physical: Taney County. Coverage (regional): Stone, Douglas, Taney, Christian, Ozark counties. Branson office serving Stone, Douglas, Taney, Christian, Ozark counties.",
+      "telephone_number": "417-297-6099",
+      "email_address": "VSOBranson@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Ozark%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Ozark%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-crisis-center-of-taney-county",
+      "organization_id": "org-bb-the-crisis-center-of-taney-county",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Douglas",
+          "Greene",
+          "Ozark",
+          "Stone",
+          "Taney"
+        ],
+        "description": "MOCADSV public directory lists counties served: Christian, Douglas, Greene, Ozark, Stone, Taney."
+      },
+      "organization_name": "The Crisis Center of Taney County",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (866) 379-0074; Text Line: (717) 744-8398; Shelter: (417) 561-5084; Main Office: (417) 561-5105.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Christian, Douglas, Greene, Ozark, Stone, Taney counties. MOCADSV public directory lists counties served: Christian, Douglas, Greene, Ozark, Stone, Taney.",
+      "telephone_number": "(866) 379-0074",
+      "email_address": null,
+      "official_website": "http://www.taneycrisiscenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Transitional housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-empower-abilities-formerly-known-as-scil-southwe",
+      "organization_id": "org-bb-empower-abilities-formerly-known-as-scil-southwest-center-fo",
+      "location_ids": [
+        "loc-bb-cil-empower-abilities-formerly-known-as-scil-southwe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Greene",
+          "Lawrence",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "MOSILC directory 'Serves': Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, and Webster."
+      },
+      "organization_name": "Empower Abilities formerly known as SCIL – Southwest Center for IL",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1450 W Cambridge St., Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, Webster counties. MOSILC directory 'Serves': Christian, Dallas, Greene, Lawrence, Polk, Stone, Taney, and Webster.",
+      "telephone_number": "(417) 886-1188",
+      "email_address": "sporter@empowerabilities.org",
+      "official_website": "https://www.empowerabilities.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-fordland-clinic-inc--stone",
+      "organization_id": "org-bb-fordland-clinic-inc",
+      "location_ids": [
+        "loc-bb-hrsa-fordland-clinic-inc--stone"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Site county per HRSA data (Stone). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "FORDLAND CLINIC, INC.",
+      "program_name": "Health Center Sites – Stone County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Stone County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "11863 State Highway 13, Kimberling City, MO 65686",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Site county per HRSA data (Stone). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(417) 739-1995",
+      "email_address": null,
+      "official_website": "http://www.fordlandclinic.org",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-burrell-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Carroll",
+          "Chariton",
+          "Christian",
+          "Cooper",
+          "Dallas",
+          "Greene",
+          "Howard",
+          "Jackson",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "Randolph",
+          "Saline",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson."
+      },
+      "organization_name": "Burrell Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Stone County (Burrell Behavioral Health/Centerstone).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Carroll, Chariton, Christian, Cooper, Dallas, Greene, Howard, Jackson, Moniteau, Morgan, Pettis, Polk, Randolph, Saline, Stone, Taney, Webster counties. Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-stone-county-health-department",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-stone-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Stone County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Stone County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Stone County Health Department (North Office in Galena, South Office in Reeds Spring) provides women's, maternal and child health services, child and adult immunizations, STI testing and treatment, wellness screenings, WIC, birth and death certificates, environmental health and the Stone County Navigator resource guide.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "701 Old Widerness Road, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. DHSS Local Public Health Agency Directory lists this agency for Stone County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 272-0050",
+      "email_address": "Dawn.Davis@lpha.mo.gov",
+      "official_website": "https://www.stonecountyhealthdepartment.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; STI testing; women's and child health; WIC; vital records; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=10",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=10",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/stone-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://stonecountyhealthdepartment.com/",
+        "https://stonecountyhealthdepartment.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-med",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_ids": [
+        "loc-st-hdn",
+        "loc-st-hds"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County residents."
+      },
+      "organization_name": "Stone County Health Department",
+      "program_name": "Public Health Medical Services (Immunizations, STI Testing, Women's & Child Health)",
+      "resource_description": "Women's health, maternal and child health programs, child and adult immunizations, sexually transmitted infection testing and treatment, and preventive wellness screenings.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "109 East 4th Street, Galena, MO 65656; 701 Old Wilderness Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County residents.",
+      "telephone_number": "Galena (417) 357-6134; Reeds Spring (417) 272-0050",
+      "email_address": "Dawn.Davis@lpha.mo.gov",
+      "official_website": "https://www.stonecountyhealthdepartment.com",
+      "hours_of_operation": "Stone County Health Department – North Office (Galena): Monday–Wednesday 8:00 AM–4:30 PM; Stone County Health Department – South Office (Reeds Spring): Monday–Thursday 7:00 AM–5:30 PM; Friday 7:00 AM–12:00 PM",
+      "services_provided": "Immunizations; STI testing and treatment; women's health; wellness screenings",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/services/medical-services/",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/services/medical-services/",
+        "https://stonecountyhealthdepartment.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-wic",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_ids": [
+        "loc-st-hdn",
+        "loc-st-hds"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Pregnant, postpartum and breastfeeding women, infants and children under 5 who qualify."
+      },
+      "organization_name": "Stone County Health Department",
+      "program_name": "WIC (Women, Infants & Children)",
+      "resource_description": "WIC nutritious foods, nutrition education, breastfeeding education and support, and referrals; call ext. 1 at either office.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "109 East 4th Street, Galena, MO 65656; 701 Old Wilderness Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Pregnant, postpartum and breastfeeding women, infants and children under 5 who qualify.",
+      "telephone_number": "Galena (417) 357-6134; Reeds Spring (417) 272-0050",
+      "email_address": "Dawn.Davis@lpha.mo.gov",
+      "official_website": "https://www.stonecountyhealthdepartment.com",
+      "hours_of_operation": "Stone County Health Department – North Office (Galena): Monday–Wednesday 8:00 AM–4:30 PM; Stone County Health Department – South Office (Reeds Spring): Monday–Thursday 7:00 AM–5:30 PM; Friday 7:00 AM–12:00 PM",
+      "services_provided": "WIC foods; nutrition and breastfeeding education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/services/wic/",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/services/wic/",
+        "https://stonecountyhealthdepartment.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-vital",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_ids": [
+        "loc-st-hdn",
+        "loc-st-hds"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Eligible requesters with photo ID."
+      },
+      "organization_name": "Stone County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth records (1920–present) and death records (1980–present).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "109 East 4th Street, Galena, MO 65656; 701 Old Wilderness Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Eligible requesters with photo ID.",
+      "telephone_number": "Galena (417) 357-6134; Reeds Spring (417) 272-0050",
+      "email_address": "Dawn.Davis@lpha.mo.gov",
+      "official_website": "https://www.stonecountyhealthdepartment.com",
+      "hours_of_operation": "Stone County Health Department – North Office (Galena): Monday–Wednesday 8:00 AM–4:30 PM; Stone County Health Department – South Office (Reeds Spring): Monday–Thursday 7:00 AM–5:30 PM; Friday 7:00 AM–12:00 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first copy, $11 additional",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/services/birth-death-certificates/",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/services/birth-death-certificates/",
+        "https://stonecountyhealthdepartment.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-water",
+      "organization_id": "org-bb-stone-county-health-department",
+      "location_ids": [
+        "loc-st-hdn",
+        "loc-st-hds"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Private well owners."
+      },
+      "organization_name": "Stone County Health Department",
+      "program_name": "Residential Well Water Testing",
+      "resource_description": "Guidance and testing for nitrate and bacterial contamination of private water supplies.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "109 East 4th Street, Galena, MO 65656; 701 Old Wilderness Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Private well owners.",
+      "telephone_number": "Galena (417) 357-6134; Reeds Spring (417) 272-0050",
+      "email_address": "Dawn.Davis@lpha.mo.gov",
+      "official_website": "https://www.stonecountyhealthdepartment.com",
+      "hours_of_operation": "Stone County Health Department – North Office (Galena): Monday–Wednesday 8:00 AM–4:30 PM; Stone County Health Department – South Office (Reeds Spring): Monday–Thursday 7:00 AM–5:30 PM; Friday 7:00 AM–12:00 PM",
+      "services_provided": "Well water testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/services/environmental-services/residential-water-testing/",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/services/environmental-services/residential-water-testing/",
+        "https://stonecountyhealthdepartment.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-ksc",
+      "organization_id": "org-st-ksc",
+      "location_ids": [
+        "loc-st-ksc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Seniors in Stone County."
+      },
+      "organization_name": "Kimberling Area Senior Center",
+      "program_name": "Kimberling Area Senior Center (Meals, Meal Delivery, Ride Assist)",
+      "resource_description": "Senior center partnering with SeniorAge for hot weekday lunches (11:30 AM–12:30 PM), meal delivery to homebound seniors, in-home services, Ride Assist and activities.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Senior Resources > In-Home Care & Caregiver Support"
+      ],
+      "physical_address": "63 Kimberling Boulevard, Kimberling City, MO 65686",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Seniors in Stone County.",
+      "telephone_number": "(417) 739-5242",
+      "email_address": null,
+      "official_website": "https://www.kimberlingseniorcenter.com/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–3:00 PM",
+      "services_provided": "Congregate lunch; home-delivered meals; activities; Ride Assist",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+        "https://www.kimberlingseniorcenter.com/",
+        "https://www.senioragemo.org/senior-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-nscfp",
+      "organization_id": "org-st-nscfp",
+      "location_ids": [
+        "loc-st-nscfp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County residents; bring photo ID and proof of residency."
+      },
+      "organization_name": "North Stone County Food Pantry (Crane Food Bank)",
+      "program_name": "North Stone County Food Pantry",
+      "resource_description": "Food pantry behind the Second Season thrift store; emergency resources during pantry hours.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "215 Main St., Crane, MO 65633",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County residents; bring photo ID and proof of residency.",
+      "telephone_number": "417-723-5636",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Wednesday 8:00 AM–12:00 PM",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-sscfp",
+      "organization_id": "org-st-sscfp",
+      "location_ids": [
+        "loc-st-sscfp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Southern Stone County residents."
+      },
+      "organization_name": "Southern Stone County Food Pantry / Our Lady of the Cove",
+      "program_name": "Southern Stone County Food Pantry",
+      "resource_description": "Food pantry with free meals at Our Lady of the Cove.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "20 Kimberling Blvd, Kimberling City, MO 65686",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Southern Stone County residents.",
+      "telephone_number": "417-739-4700",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "1st & 2nd Wednesday 9:00 AM–12:00 PM and 1:00–3:00 PM; 3rd Wednesday 9:00–11:00 AM",
+      "services_provided": "Food pantry; free meals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-cam",
+      "organization_id": "org-st-cam",
+      "location_ids": [
+        "loc-st-cam"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Anyone in need; additional distributions in Hurley, Cape Fair and Blue Eye."
+      },
+      "organization_name": "Christian Action Ministries",
+      "program_name": "Christian Action Ministries Food Pantry & Clothing Vouchers",
+      "resource_description": "Food pantry that also partners with area thrift stores to provide clothing vouchers; satellite distributions at Hurley–Wright Church, Cape Fair Community Center and Blue Eye–Ozark Mountain Community Church.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "385 St. Hwy 76, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Anyone in need; additional distributions in Hurley, Cape Fair and Blue Eye.",
+      "telephone_number": "417-334-1157",
+      "email_address": null,
+      "official_website": "https://christianactionministries.org",
+      "hours_of_operation": "Monday 10:00 AM–1:00 PM; 3rd Wednesday 4:30–6:15 PM; 1st Saturday 10:30 AM–12:00 PM",
+      "services_provided": "Food pantry; clothing vouchers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-lifesong",
+      "organization_id": "org-st-lifesong",
+      "location_ids": [
+        "loc-st-lifesong"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Anyone in the community."
+      },
+      "organization_name": "LifeSong UMC – Faith & Food / Loaves and Fishes",
+      "program_name": "Faith & Food Free Friday Hot Meal",
+      "resource_description": "Free hot community meal every Friday; part of the Loaves and Fishes cooperative in the Branson, Branson West, Kimberling City and Reeds Spring area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [],
+      "physical_address": "353 State Hwy. 76, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Anyone in the community.",
+      "telephone_number": "417-272-0440",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Friday 5:00–6:00 PM",
+      "services_provided": "Free hot meal",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-mccord",
+      "organization_id": "org-st-mccord",
+      "location_ids": [
+        "loc-st-mccord"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Residents in need."
+      },
+      "organization_name": "McCord Bend Baptist Church Food Pantry",
+      "program_name": "McCord Bend Baptist Church Food Pantry",
+      "resource_description": "Church food pantry listed by the Stone County Health Department.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "30 Gibson St., Galena, MO 65656",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Residents in need.",
+      "telephone_number": "417-239-7557",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Saturday 10:00 AM–12:00 PM",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-diaper",
+      "organization_id": "org-st-diaper",
+      "location_ids": [
+        "loc-st-diaper"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Families in Stone and Taney counties; no referral needed."
+      },
+      "organization_name": "Family Diaper Bank of Stone & Taney County",
+      "program_name": "Family Diaper Bank",
+      "resource_description": "Free diapers for families in need.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Hygiene, Diapers & Household Essentials",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "19585 MO 13, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Families in Stone and Taney counties; no referral needed.",
+      "telephone_number": "417-260-3042",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "3rd Monday of the month 5:00–7:00 PM",
+      "services_provided": "Diaper distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-anh",
+      "organization_id": "org-st-anh",
+      "location_ids": [
+        "loc-st-anh"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Clothing"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Children and families in need; no referral needed."
+      },
+      "organization_name": "Arising-N-Hope",
+      "program_name": "Arising-N-Hope Clothing Ministry",
+      "resource_description": "Provides formal, career and casual clothing to children and families in need.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Clothing",
+      "additional_service_classifications": [],
+      "physical_address": "21016 Main St, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Children and families in need; no referral needed.",
+      "telephone_number": "417-294-7624",
+      "email_address": null,
+      "official_website": "https://arisingnhope.com",
+      "hours_of_operation": null,
+      "services_provided": "Clothing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-oachs",
+      "organization_id": "org-st-oachs",
+      "location_ids": [
+        "loc-st-oachs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Families below poverty guidelines, homeless families, children in foster care and families receiving public assistance."
+      },
+      "organization_name": "Ozarks Area Community Action Corporation (OACAC)",
+      "program_name": "Reeds Spring Head Start",
+      "resource_description": "OACAC Head Start early childhood education and development for eligible children and families.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "22601 Main Street, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Families below poverty guidelines, homeless families, children in foster care and families receiving public assistance.",
+      "telephone_number": "417-272-1002",
+      "email_address": null,
+      "official_website": "https://oac.ac/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oac.ac/head-start/",
+      "source_urls": [
+        "https://oac.ac/head-start/",
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-lacac",
+      "organization_id": "org-st-lacac",
+      "location_ids": [
+        "loc-st-lacac"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Children in Stone, Taney and surrounding counties; referral required."
+      },
+      "organization_name": "Lakes Area Child Advocacy Center",
+      "program_name": "Child Advocacy Center (Forensic Interviews)",
+      "resource_description": "Child-friendly setting for the investigation of child abuse (sexual or physical abuse, drug-endangered environments, neglect, internet exploitation or witnessing a serious crime).",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "11016 St Hwy 76, Branson West, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Children in Stone, Taney and surrounding counties; referral required.",
+      "telephone_number": "417-272-8410",
+      "email_address": null,
+      "official_website": "https://lacac.com",
+      "hours_of_operation": "Monday–Friday 9:00 AM–5:00 PM",
+      "services_provided": "Forensic interviews; child abuse investigation support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-cd",
+      "organization_id": "org-st-cd",
+      "location_ids": [
+        "loc-st-cd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County children and families; report child abuse 24/7 at 1-800-392-3738."
+      },
+      "organization_name": "Children's Division – Stone County",
+      "program_name": "Children's Division (Child Welfare & Foster Care)",
+      "resource_description": "State child welfare office working with families, courts and communities on child safety, permanency and well-being.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Foster & Kinship Care Support",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "30832 State Hwy 413 Suite A, Galena, MO 65656",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County children and families; report child abuse 24/7 at 1-800-392-3738.",
+      "telephone_number": "417-336-5255",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Child welfare services; foster care; abuse hotline",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-pll",
+      "organization_id": "org-st-pll",
+      "location_ids": [
+        "loc-st-pll"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Currently pregnant or with a child under one; no referral needed."
+      },
+      "organization_name": "Pregnancy Life Line – Branson West",
+      "program_name": "Pregnancy Testing, Ultrasound & Parenting Education",
+      "resource_description": "Pregnancy testing, ultrasound, and prenatal and parenting education.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "19621 State Hwy 413, Branson West, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Currently pregnant or with a child under one; no referral needed.",
+      "telephone_number": "417-272-5210",
+      "email_address": null,
+      "official_website": "http://pregnancylifeline.com",
+      "hours_of_operation": "Monday–Thursday 10:00 AM–4:00 PM",
+      "services_provided": "Pregnancy tests; ultrasound; parenting classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-ddb",
+      "organization_id": "org-st-ddb",
+      "location_ids": [
+        "loc-st-ddb"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County individuals with developmental disabilities."
+      },
+      "organization_name": "Stone County Developmental Disability Board",
+      "program_name": "Developmental Disability Services & Day Activity Center",
+      "resource_description": "Resources for Stone County individuals with developmental disabilities; day services activity center at 15767 State Highway 13, Reeds Spring (not a public office).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "449 Emerson Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County individuals with developmental disabilities.",
+      "telephone_number": "417-272-0444",
+      "email_address": null,
+      "official_website": "https://stoneddboard.com",
+      "hours_of_operation": null,
+      "services_provided": "DD resources; day services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-chances",
+      "organization_id": "org-st-chances",
+      "location_ids": [
+        "loc-st-chances"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Residents with developmental disabilities; no referral needed."
+      },
+      "organization_name": "CHANCES of the Ozarks",
+      "program_name": "CHANCES of the Ozarks (Developmental Disability Programs)",
+      "resource_description": "Serves people with intellectual disabilities, cerebral palsy, head injuries, autism, epilepsy and certain learning disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "21016 Main St., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Residents with developmental disabilities; no referral needed.",
+      "telephone_number": "417-272-0695",
+      "email_address": null,
+      "official_website": "https://chancesofstonecounty.org",
+      "hours_of_operation": "Tuesday–Thursday 10:00 AM–4:00 PM",
+      "services_provided": "Day programming for adults with developmental disabilities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-scrc",
+      "organization_id": "org-st-scrc",
+      "location_ids": [
+        "loc-st-scrc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Substance Use Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Open to anyone; no referral needed."
+      },
+      "organization_name": "Stone County Recovery Center",
+      "program_name": "Stone County Recovery Center (Recovery Housing & Winter Warming Space)",
+      "resource_description": "Warm and safe space to escape harsh winter weather and recovery housing ($3.50 fee).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Substance Use Support",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "150 Keystone Rd., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Open to anyone; no referral needed.",
+      "telephone_number": "(417)-230-7628",
+      "email_address": null,
+      "official_website": "https://www.stonecountyrecovery.com",
+      "hours_of_operation": "Monday–Friday 9:00 AM–5:00 PM; Saturday 9:00 AM–1:00 PM",
+      "services_provided": "Recovery housing; warming space",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-4os",
+      "organization_id": "org-st-4os",
+      "location_ids": [
+        "loc-st-4os"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Seniors (food assistance for seniors and veterans only)."
+      },
+      "organization_name": "4 Ozark Seniors",
+      "program_name": "4 Ozark Seniors (Senior Support, Activities & Food Assistance)",
+      "resource_description": "Support, activities, technology help and resources for seniors, with food assistance for seniors and veterans.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Food",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "22188 Main St., Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Seniors (food assistance for seniors and veterans only).",
+      "telephone_number": "417-559-3099",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Senior activities; technology help; food for seniors/veterans",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-ext",
+      "organization_id": "org-st-ext",
+      "location_ids": [
+        "loc-st-ext"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County residents."
+      },
+      "organization_name": "University of Missouri Extension – Stone County",
+      "program_name": "MU Extension – Stone County",
+      "resource_description": "University of Missouri Extension educational programs for Stone County.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "108 East 4th St., 2nd Floor Courthouse, Galena, MO 65656",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County residents.",
+      "telephone_number": "417-357-6812",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Extension education programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-lib",
+      "organization_id": "org-st-lib",
+      "location_ids": [
+        "loc-st-libg",
+        "loc-st-libc",
+        "loc-st-libb",
+        "loc-st-libr"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Phone & Internet Access"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County residents."
+      },
+      "organization_name": "Stone County Library",
+      "program_name": "Stone County Library (Galena, Crane, Blue Eye & Reeds Spring Branches)",
+      "resource_description": "County library system with four branches.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Phone & Internet Access"
+      ],
+      "physical_address": "322 West State Highway 248, Galena, MO 65656; 201 Main Street, Crane, MO 65633; 138 State Hwy EE, Blue Eye, MO 65611; 21016 Main St, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County residents.",
+      "telephone_number": "Galena 417-357-6410; Crane 417-723-8261; Blue Eye 417-779-3500; Reeds Spring (417) 524-9222",
+      "email_address": null,
+      "official_website": "https://www.stonecountylibrary.org/",
+      "hours_of_operation": null,
+      "services_provided": "Library services; public computers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.stonecountylibrary.org/about-us/branch-locations/",
+      "source_urls": [
+        "https://www.stonecountylibrary.org/about-us/branch-locations/",
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-kal",
+      "organization_id": "org-st-kal",
+      "location_ids": [
+        "loc-st-kal"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Phone & Internet Access"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Residents within about 25 miles."
+      },
+      "organization_name": "Kimberling Area Library",
+      "program_name": "Kimberling Area Library",
+      "resource_description": "Public library with free WiFi and ebooks.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Phone & Internet Access"
+      ],
+      "physical_address": "45 Kimberling Blvd., Kimberling City, MO 65686",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Residents within about 25 miles.",
+      "telephone_number": "417-739-2525",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Library services; free WiFi",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf",
+      "source_urls": [
+        "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-galena-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-galena-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Office located in Stone County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "30832 State Highway 413, Galena, MO 65656",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Office located in Stone County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-st-ema",
+      "location_ids": [
+        "loc-st-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Stone County."
+      },
+      "organization_name": "Stone County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Tom Martin) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "PO Box 161, Kimberling City, MO 65686",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Stone County.",
+      "telephone_number": "(417) 739-2181",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=209",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=209"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-104045",
+      "organization_id": "org-sd-104045",
+      "location_ids": [
+        "loc-sd-104045"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Blue Eye R-V attendance area (Stone County)."
+      },
+      "organization_name": "Blue Eye R-V",
+      "program_name": "Blue Eye R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "658 State Hwy Ee, Blue Eye, MO 65611",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Blue Eye R-V attendance area (Stone County).",
+      "telephone_number": "(417) 779-4318 (liaison: Christine Butler)",
+      "email_address": "cbutler@blueeye.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-104043",
+      "organization_id": "org-sd-104043",
+      "location_ids": [
+        "loc-sd-104043"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Crane R-III attendance area (Stone County)."
+      },
+      "organization_name": "Crane R-III",
+      "program_name": "Crane R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "209 Pirate Lane, Crane, MO 65633",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Crane R-III attendance area (Stone County).",
+      "telephone_number": "(417) 723-5300 (liaison: Amber Cox)",
+      "email_address": "coxa@crane.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-104042",
+      "organization_id": "org-sd-104042",
+      "location_ids": [
+        "loc-sd-104042"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Galena R-II attendance area (Stone County)."
+      },
+      "organization_name": "Galena R-II",
+      "program_name": "Galena R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "30925 State Hwy 413, Galena, MO 65656",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Galena R-II attendance area (Stone County).",
+      "telephone_number": "(417) 357-6618 (liaison: Loni Eutsler)",
+      "email_address": "eutslerl@galena.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-104041",
+      "organization_id": "org-sd-104041",
+      "location_ids": [
+        "loc-sd-104041"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Hurley R-I attendance area (Stone County)."
+      },
+      "organization_name": "Hurley R-I",
+      "program_name": "Hurley R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "86 Holt Spring Rd, Hurley, MO 65675",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Hurley R-I attendance area (Stone County).",
+      "telephone_number": "(417) 369-3271 (liaison: Christina Martin)",
+      "email_address": "cmartin@hurleytigers.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-104044",
+      "organization_id": "org-sd-104044",
+      "location_ids": [
+        "loc-sd-104044"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Reeds Spring R-IV attendance area (Stone County)."
+      },
+      "organization_name": "Reeds Spring R-IV",
+      "program_name": "Reeds Spring R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "20281 State Hwy 413, Reeds Spring, MO 65737",
+      "county": "Stone",
+      "geographic_service_coverage_text": "Physical: Stone County. Coverage (county): Stone County. Reeds Spring R-IV attendance area (Stone County).",
+      "telephone_number": "(417) 272-8173 (liaison: Garet Nunan)",
+      "email_address": "gnunan@wolves.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-st-oats",
+      "organization_id": "org-st-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Stone"
+        ],
+        "description": "Anyone, regardless of age, income or disability."
+      },
+      "organization_name": "OATS Transit (Stone County)",
+      "program_name": "OATS Stone County (Scheduled Trips & Employment Transportation)",
+      "resource_description": "Scheduled trips to Branson West (1st & 3rd Wednesdays from Crane, Galena, Cape Fair, Reeds Spring; 2nd Thursday from Reeds Spring, Kimberling City, Blue Eye, Lampe), Shell Knob area Tuesdays and Thursdays, and weekday employment transportation to Nixa and the Branson area; call 417-887-9272 or 800-770-6287.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Stone County. Anyone, regardless of age, income or disability.",
+      "telephone_number": "417-887-9272",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/stone",
+      "hours_of_operation": null,
+      "services_provided": "Rural public transit; employment transportation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2.00 in-town; $3.00 in-county; $4.00 adjacent county; $6.00 long-distance",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/stone",
+      "source_urls": [
+        "https://www.oatstransit.org/stone"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Veterans & Military Coalition of the Ozarks (VMCO)",
+      "program_name": "Phone and hours",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "Navigator lists a Branson West mailing address and website only.",
+      "partial_contact": null,
+      "partial_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+    },
+    {
+      "organization_name": "Central Crossing Senior Center (Shell Knob)",
+      "program_name": "County placement",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Listed in the Navigator but Shell Knob address is on the Barry/Stone line; not published for Stone.",
+      "partial_contact": "417-858-6952",
+      "partial_url": "https://stonecountyhealthdepartment.com/wp-content/uploads/2026/10/Stone-County-Navigator-presented-by-SCHD.pdf"
+    }
+  ]
+}

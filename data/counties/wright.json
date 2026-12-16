@@ -1,0 +1,3036 @@
+{
+  "metadata": {
+    "county": "Wright",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 28,
+    "total_programs": 35,
+    "total_service_locations": 29,
+    "programs_physically_in_county": 14,
+    "programs_regional_or_out_of_county": 21,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 31,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Substance Use Support",
+      "Employment",
+      "Financial",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Transportation",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 2,
+    "urgent_same_day_program_count": 5,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "wrightcohealth.com (home, locations)",
+        "DHSS LPHA page",
+        "mountaingrovemo.gov senior center",
+        "senioragemo.org senior centers",
+        "aggregator pantry listings (not used)",
+        "SEMA id 229",
+        "DESE liaison list (114)"
+      ]
+    },
+    "notes": "Phase 4 batch 21 hand-verified file for Wright County (Hartville, Mountain Grove, Mansfield, Norwood). DV shelter addresses intentionally omitted. Local listings from the Wright County Health Department, the City of Mountain Grove senior center page, SeniorAge and SEMA. Regional records reused from Barry, Christian, Dade, Howell, Pulaski and the backbone keep their IDs; backbone duplicates (Harmony House, LSSM, SBDC, AAA region 1), the eFactory record (flagged in batch 20) and statewide MOCADSV listings were not added.",
+    "phase": "Phase 4 batch 21"
+  },
+  "organizations": [
+    {
+      "id": "org-harmony",
+      "organization_name": "Harmony House",
+      "official_website": "https://www.myharmonyhouse.org/",
+      "telephone_number": "(417) 837-7700",
+      "email_address": null
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe8",
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net"
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "telephone_number": "(417) 837-2617",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-strobert",
+      "organization_name": "Missouri Veterans Commission – St. Robert Veterans Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-451-2533",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-sgfn",
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield North District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "417-895-5863",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozark-action-inc",
+      "organization_name": "Ozark Action, Inc.",
+      "official_website": null,
+      "telephone_number": "(417) 256-6147",
+      "email_address": null
+    },
+    {
+      "id": "org-sa",
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "official_website": "https://www.senioragemo.org/",
+      "telephone_number": "(417) 862-0762",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-mansfield",
+      "organization_name": "Housing Authority of the City of Mansfield",
+      "official_website": null,
+      "telephone_number": "(417) 924-8316",
+      "email_address": "mhousing@mchsi.com"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-mountain-grove",
+      "organization_name": "Housing Authority of the City of Mountain Grove",
+      "official_website": null,
+      "telephone_number": "(417) 926-3142",
+      "email_address": "bfmgha@yahoo.com"
+    },
+    {
+      "id": "org-bb-agape-house-inc-of-mountain-view",
+      "organization_name": "Agape House Inc. of Mountain View",
+      "official_website": null,
+      "telephone_number": "(417) 934-1811",
+      "email_address": "agapeadvocates@gmail.com"
+    },
+    {
+      "id": "org-bb-cope",
+      "organization_name": "COPE",
+      "official_website": "http://www.copeoflebanon.com",
+      "telephone_number": "(417) 532-2885",
+      "email_address": "copeshelter@gmail.com"
+    },
+    {
+      "id": "org-bb-christos-house-inc",
+      "organization_name": "Christos House Inc.",
+      "official_website": "http://www.christoshousemo.org",
+      "telephone_number": "(800) 611-5853",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-harbor-house-domestic-violence-center",
+      "organization_name": "Harbor House Domestic Violence Center",
+      "official_website": "http://www.harborhousecenter.org",
+      "telephone_number": "(877) 507-7233",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-oil-ozark-independent-living",
+      "organization_name": "OIL – Ozark Independent Living",
+      "official_website": "https://www.ozarkcil.com",
+      "telephone_number": "(417) 257-0038",
+      "email_address": "ozark@townsqr.com"
+    },
+    {
+      "id": "org-bb-douglas-county-public-health-services-group-inc",
+      "organization_name": "DOUGLAS COUNTY PUBLIC HEALTH SERVICES GROUP INC",
+      "official_website": "https://WWW.MO-ozarks.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozarks-healthcare-behavioral-health-center",
+      "organization_name": "Ozarks Healthcare Behavioral Health Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-wright-county-health-department",
+      "organization_name": "Wright County Health Department",
+      "official_website": "https://wrightcohealth.com/",
+      "telephone_number": "(417) 741-7791",
+      "email_address": "dpiper@wrightcountyhealth.com"
+    },
+    {
+      "id": "org-wr-mgsc",
+      "organization_name": "Mountain Grove Senior Center",
+      "official_website": null,
+      "telephone_number": "417-926-5867",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-wr-ema",
+      "organization_name": "Wright County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 741-7181",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-114113",
+      "organization_name": "Hartville R-II",
+      "official_website": null,
+      "telephone_number": "(417) 741-7676",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-114116",
+      "organization_name": "Manes R-V",
+      "official_website": null,
+      "telephone_number": "(417) 668-5313",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-114115",
+      "organization_name": "Mansfield R-IV",
+      "official_website": null,
+      "telephone_number": "(417) 924-8014",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-114114",
+      "organization_name": "Mountain Grove R-III",
+      "official_website": null,
+      "telephone_number": "(417) 926-3177",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-114112",
+      "organization_name": "Norwood R-I",
+      "official_website": null,
+      "telephone_number": "(417) 746-4101",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Springfield Office",
+      "physical_address": "3130 South Delaware Ave., Springfield, MO 65804",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe8",
+      "organization_id": "org-spoe8",
+      "location_name": "First Steps Region 8 SPOE",
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at Missouri State University (Springfield)",
+      "physical_address": "405 N. Jefferson Ave., Springfield, MO 65806",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pu-mvc",
+      "organization_id": "org-mvc-strobert",
+      "location_name": "St. Robert Veterans Service Office",
+      "physical_address": "194 Eastlawn Ave Ste E, St. Robert, MO 65584",
+      "county": "Pulaski",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-sgfn",
+      "organization_id": "org-vr-sgfn",
+      "location_name": "Missouri Vocational Rehabilitation – Springfield North",
+      "physical_address": "613 East Kearney, Springfield, MO 65803",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sa-sgf",
+      "organization_id": "org-sa",
+      "location_name": "SeniorAge Main Office (Springfield)",
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo090",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-mansfield",
+      "location_name": "Housing Authority of the City of Mansfield",
+      "physical_address": "100 E MAPLE, Mansfield, MO 65704",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo060",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-mountain-grove",
+      "location_name": "Housing Authority of the City of Mountain Grove",
+      "physical_address": "301 West 1st Street, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-ozark-action-inc",
+      "organization_id": "org-bb-ozark-action-inc",
+      "location_name": "Ozark Action, Inc. – LIHEAP office",
+      "physical_address": "710 E Main St, West Plains, MO 65775-3307",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-cope",
+      "organization_id": "org-bb-cope",
+      "location_name": "COPE – Main Office",
+      "physical_address": "201 Lawson Ave., Lebanon, MO 65536",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-harbor-house-domestic-violence-center",
+      "organization_id": "org-bb-harbor-house-domestic-violence-center",
+      "location_name": "Harbor House Domestic Violence Center – Main Office",
+      "physical_address": "14788 Business 13, Branson West, MO 65737",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-oil-ozark-independent-living",
+      "organization_id": "org-bb-oil-ozark-independent-living",
+      "location_name": "OIL – Ozark Independent Living",
+      "physical_address": "109 Aid Ave, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-douglas-county-public-health-services-group-inc--wright-1",
+      "organization_id": "org-bb-douglas-county-public-health-services-group-inc",
+      "location_name": "MISSOURI OZARKS COMMUNITY HEALTH",
+      "physical_address": "804 Highway 5, Mansfield, MO 65704",
+      "county": "Wright",
+      "hours_of_operation": "60 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-douglas-county-public-health-services-group-inc--wright-2",
+      "organization_id": "org-bb-douglas-county-public-health-services-group-inc",
+      "location_name": "Missouri Ozarks Community Health",
+      "physical_address": "1604 N Main St, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": "47.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-ozarks-healthcare-behavioral-health-center",
+      "organization_id": "org-bb-ozarks-healthcare-behavioral-health-center",
+      "location_name": "Ozarks Healthcare Behavioral Health Center – primary address",
+      "physical_address": "1211 Porter Wagoner Boulevard, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-wright-county-health-department",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_name": "Wright County Health Department",
+      "physical_address": "300 South Main, Suite C, P.O. Box 97, Hartville, MO 65667",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wr-hv",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_name": "Wright County Health Department – Hartville",
+      "physical_address": "300 South Main Suite C, Hartville, MO 65667",
+      "county": "Wright",
+      "hours_of_operation": "Tuesday–Friday 8 AM–4:30 PM (closed 12–1 PM)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wr-mg",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_name": "Wright County Health Department – Mountain Grove",
+      "physical_address": "602 East State Street, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": "Monday–Thursday 8 AM–4:30 PM (closed 12–1 PM)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wr-mf",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_name": "Wright County Health Department – Mansfield Community Center (WIC)",
+      "physical_address": "205 N. Missouri Ave., Mansfield, MO 65704",
+      "county": "Wright",
+      "hours_of_operation": "Second Monday of each month (WIC only)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wr-mgsc",
+      "organization_id": "org-wr-mgsc",
+      "location_name": "Mountain Grove Senior Center",
+      "physical_address": "700 East State, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-mountain-grove-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Mountain Grove Resource Center",
+      "physical_address": "1801 North Talcott Avenue, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wr-ema",
+      "organization_id": "org-wr-ema",
+      "location_name": "Wright County Emergency Management",
+      "physical_address": "1550 Highway CC, Hartville, MO 65667",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-114113",
+      "organization_id": "org-sd-114113",
+      "location_name": "Hartville R-II – liaison office",
+      "physical_address": "175 N. School Ave, Hartville, MO 65667",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-114116",
+      "organization_id": "org-sd-114116",
+      "location_name": "Manes R-V – liaison office",
+      "physical_address": "8939 Hwy 95, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-114115",
+      "organization_id": "org-sd-114115",
+      "location_name": "Mansfield R-IV – liaison office",
+      "physical_address": "316 W Ohio St., Mansfield, MO 65704",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-114114",
+      "organization_id": "org-sd-114114",
+      "location_name": "Mountain Grove R-III – liaison office",
+      "physical_address": "207 E Fifth, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-114112",
+      "organization_id": "org-sd-114112",
+      "location_name": "Norwood R-I – liaison office",
+      "physical_address": "675 N Hawk St, Norwood, MO 65717",
+      "county": "Wright",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-harmony",
+      "organization_id": "org-harmony",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Lawrence",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "DPS directory lists Barry among the counties served."
+      },
+      "organization_name": "Harmony House",
+      "program_name": "Harmony House – Emergency Shelter & Domestic Violence Services",
+      "resource_description": "41-room emergency shelter for individuals and their children escaping domestic abuse, with meals, clothing and personal hygiene needs provided free; 24-hour SAFEline, crisis intervention, case management, court advocacy, support groups, life skills and non-residential services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Clothing",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Laclede, Lawrence, Ozark, Polk, Stone, Taney, Webster, Wright counties. DPS directory lists Barry among the counties served.",
+      "telephone_number": "24-hour SAFEline (417) 864-7233; hotline (800) 831-6863; office (417) 837-7700",
+      "email_address": null,
+      "official_website": "https://www.myharmonyhouse.org/",
+      "hours_of_operation": "SAFEline 24 hours",
+      "services_provided": "Emergency shelter; free meals, clothing and hygiene items for residents; 24-hour SAFEline; crisis intervention; case management; court advocacy; support groups",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+        "https://www.myharmonyhouse.org/how-we-help/shelter-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Laclede",
+          "Lawrence",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "LSSM Springfield office serves Barry and 14 other counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Free Civil Legal Aid",
+      "resource_description": "Free civil legal help for low-income and elderly clients in domestic violence, family, consumer, housing, public benefits and elder law matters. SeniorAge provides senior legal services through LSSM.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "3130 South Delaware Ave., Springfield, MO 65804",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Cedar, Christian, Dade, Dallas, Douglas, Greene, Laclede, Lawrence, Ozark, Polk, Stone, Taney, Webster, Wright counties. LSSM Springfield office serves Barry and 14 other counties.",
+      "telephone_number": "(417) 881-1397; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal representation and advice: domestic violence, family, consumer, housing, public benefits, elder law",
+      "populations_served": "Low-income and elderly clients",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free (court costs may apply)",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by phone or online",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish via 1-800-444-4863",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf",
+        "https://www.senioragemo.org/legal-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe8",
+      "organization_id": "org-spoe8",
+      "location_ids": [
+        "loc-spoe8"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Laclede",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties."
+      },
+      "organization_name": "Missouri First Steps – Region 8 SPOE (South Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 8",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "3216 S. National Ave, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties. Region 8 (South Central): Christian, Dallas, Douglas, Greene, Hickory, Laclede, Ozark, Polk, Stone, Taney, Texas, Webster, Wright counties.",
+      "telephone_number": "417-886-0404",
+      "email_address": "davondet@abilitiesfirst.net",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Serves Barry and 14 other southwest/south-central Missouri counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri State University",
+      "program_name": "Small Business Development Center (MSU)",
+      "resource_description": "Business advising and training for small business owners and entrepreneurs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "405 N. Jefferson Ave., Springfield, MO 65806",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dallas, Douglas, Greene, Howell, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. Serves Barry and 14 other southwest/south-central Missouri counties.",
+      "telephone_number": "(417) 837-2617",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training; startup assistance",
+      "populations_served": "Legal residents and citizens of the US",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-state-university-msu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pu-mvc",
+      "organization_id": "org-mvc-strobert",
+      "location_ids": [
+        "loc-pu-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Pulaski",
+          "Texas",
+          "Wright"
+        ],
+        "description": "Veterans and families in Pulaski, Texas and Wright counties."
+      },
+      "organization_name": "Missouri Veterans Commission – St. Robert Veterans Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "Accredited veterans service officers help file VA disability, pension and survivor claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "194 Eastlawn Ave Ste E, St. Robert, MO 65584",
+      "county": "Pulaski",
+      "geographic_service_coverage_text": "Physical: Pulaski County. Coverage (regional): Pulaski, Texas, Wright counties. Veterans and families in Pulaski, Texas and Wright counties.",
+      "telephone_number": "573-451-2533",
+      "email_address": null,
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "VA claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Pulaski%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Pulaski%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-sgfn",
+      "location_ids": [
+        "loc-vr-sgfn"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Laclede",
+          "Polk",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Springfield North district office serving Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Springfield North District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "613 East Kearney, Springfield, MO 65803",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties. Springfield North district office serving Dade, Dallas, Douglas, Laclede, Polk, Webster, Wright counties.",
+      "telephone_number": "417-895-5863; toll-free 1-877-222-8965",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ho-oai-ce",
+      "organization_id": "org-bb-ozark-action-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dent",
+          "Douglas",
+          "Howell",
+          "Laclede",
+          "Oregon",
+          "Ozark",
+          "Shannon",
+          "Texas",
+          "Wright"
+        ],
+        "description": "Region 8 Coordinated Entry counties."
+      },
+      "organization_name": "Ozark Action, Inc.",
+      "program_name": "Homeless Assistance – Region 8 Coordinated Entry",
+      "resource_description": "Coordinated Entry is the entry point for homeless services for anyone experiencing homelessness in the Region 8 counties.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dent, Douglas, Howell, Laclede, Oregon, Ozark, Shannon, Texas, Wright counties. Region 8 Coordinated Entry counties.",
+      "telephone_number": "844-554-6635",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Homeless assessment and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://oaiwp.org/homeless-assistance/",
+      "source_urls": [
+        "https://oaiwp.org/homeless-assistance/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-hdm",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Home-Delivered Meals",
+      "resource_description": "Volunteers deliver meals and check on the well-being of homebound older adults.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals; well-being checks",
+      "populations_served": "Homebound older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services",
+        "https://www.senioragemo.org/counties-we-serve"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-care",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Care Coordination, Caregiver Support & Telephone Reassurance",
+      "resource_description": "One-on-one care coordination connecting older adults and families with home- and community-based and in-home services and benefits; caregiver education, guidance and support groups; regular telephone reassurance calls for seniors living alone; help signing up for public benefits.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Care coordination; caregiver education and support groups; telephone reassurance; information and assistance; benefits sign-up help",
+      "populations_served": null,
+      "age_requirements": "Care coordination: age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/care-coordination",
+      "source_urls": [
+        "https://www.senioragemo.org/care-coordination",
+        "https://www.senioragemo.org/caregiver-support",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-medicare",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Medicare Help & Insurance Counseling (Navigator)",
+      "resource_description": "Help understanding Medicare enrollment and options, plus trained Navigators who help people enroll in health insurance plans.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare enrollment guidance; insurance counseling; Health Insurance Marketplace navigation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/medicare",
+      "source_urls": [
+        "https://www.senioragemo.org/medicare",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-tax",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Tax Counseling for the Elderly & Property Tax/Renters Rebates",
+      "resource_description": "IRS-certified volunteers complete federal and state tax forms and the MO-PTC property tax/renters rebate at no charge; help finding money-saving programs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Free tax preparation; MO-PTC property tax/renters rebate filing; money-saving program referrals",
+      "populations_served": null,
+      "age_requirements": "Age 60+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/tax-assistance",
+      "source_urls": [
+        "https://www.senioragemo.org/tax-assistance",
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sa-omb",
+      "organization_id": "org-sa",
+      "location_ids": [
+        "loc-sa-sgf"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Howell",
+          "Lawrence",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "SeniorAge 17-county service area including Barry."
+      },
+      "organization_name": "SeniorAge Area Agency on Aging",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Trained volunteers regularly visit nursing home residents to help address concerns and protect residents' rights, as part of SeniorAge's elder abuse prevention work.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "1735 S. Fort Avenue, Springfield, MO 65807",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Christian, Dade, Dallas, Douglas, Greene, Howell, Lawrence, Oregon, Ozark, Polk, Shannon, Stone, Taney, Texas, Webster, Wright counties. SeniorAge 17-county service area including Barry.",
+      "telephone_number": "(417) 862-0762; toll-free (800) 497-0822",
+      "email_address": null,
+      "official_website": "https://www.senioragemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Nursing home resident advocacy; elder abuse prevention; ombudsman volunteer opportunities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.senioragemo.org/programs---services",
+      "source_urls": [
+        "https://www.senioragemo.org/programs---services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo090",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-mansfield",
+      "location_ids": [
+        "loc-bb-pha-mo090"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "HUD lists the PHA's physical address in Wright County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Mansfield",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO090 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "100 E MAPLE, Mansfield, MO 65704",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. HUD lists the PHA's physical address in Wright County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 924-8316",
+      "email_address": "mhousing@mchsi.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo060",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-mountain-grove",
+      "location_ids": [
+        "loc-bb-pha-mo060"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "HUD lists the PHA's physical address in Wright County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Mountain Grove",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO060 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "301 West 1st Street, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. HUD lists the PHA's physical address in Wright County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 926-3142",
+      "email_address": "bfmgha@yahoo.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-ozark-action-inc",
+      "organization_id": "org-bb-ozark-action-inc",
+      "location_ids": [
+        "loc-bb-liheap-ozark-action-inc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Douglas",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Texas",
+          "Wright"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Douglas, Howell, Oregon, Ozark, Texas, Wright."
+      },
+      "organization_name": "Ozark Action, Inc.",
+      "program_name": "LIHEAP Energy Assistance Application Agency",
+      "resource_description": "Local contracted agency for Missouri's Low Income Home Energy Assistance Program (LIHEAP). Missouri DSS directs residents of the listed counties to send their LIHEAP application to this agency.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "710 E Main St, West Plains, MO 65775-3307",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Douglas, Howell, Oregon, Ozark, Texas, Wright counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Douglas, Howell, Oregon, Ozark, Texas, Wright.",
+      "telephone_number": "(417) 256-6147",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-agape-house-inc-of-mountain-view",
+      "organization_id": "org-bb-agape-house-inc-of-mountain-view",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Carter",
+          "Douglas",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Reynolds",
+          "Shannon",
+          "Texas",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Carter, Douglas, Howell, Oregon, Ozark, Reynolds, Shannon, Texas, Webster, Wright."
+      },
+      "organization_name": "Agape House Inc. of Mountain View",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services. Phone lines: Hotline: (417) 934-1811; Shelter: (417) 934-1811; Office: (417) 934-5721; Information, Resources, Referrals, Support Groups, Parenting and Basic Lifeskills Classes for victims of Domestic Violence and their children: (417) 934-5721.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Carter, Douglas, Howell, Oregon, Ozark, Reynolds, Shannon, Texas, Webster, Wright counties. MOCADSV public directory lists counties served: Carter, Douglas, Howell, Oregon, Ozark, Reynolds, Shannon, Texas, Webster, Wright.",
+      "telephone_number": "(417) 934-1811",
+      "email_address": "agapeadvocates@gmail.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish; Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-cope",
+      "organization_id": "org-bb-cope",
+      "location_ids": [
+        "loc-bb-mocadsv-cope"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dallas",
+          "Laclede",
+          "Texas",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Dallas, Laclede, Texas, Wright."
+      },
+      "organization_name": "COPE",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (417) 532-2885; Office: (417) 533-5201.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "201 Lawson Ave., Lebanon, MO 65536",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dallas, Laclede, Texas, Wright counties. MOCADSV public directory lists counties served: Dallas, Laclede, Texas, Wright.",
+      "telephone_number": "(417) 532-2885",
+      "email_address": "copeshelter@gmail.com",
+      "official_website": "http://www.copeoflebanon.com",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for teens; Domestic violence hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-christos-house-inc",
+      "organization_id": "org-bb-christos-house-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Carter",
+          "Douglas",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Shannon",
+          "Texas",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Carter, Douglas, Howell, Oregon, Ozark, Shannon, Texas, Wright."
+      },
+      "organization_name": "Christos House Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (800) 611-5853; Shelter: (417) 469-1190; Office: (417) 256-3408.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Carter, Douglas, Howell, Oregon, Ozark, Shannon, Texas, Wright counties. MOCADSV public directory lists counties served: Carter, Douglas, Howell, Oregon, Ozark, Shannon, Texas, Wright.",
+      "telephone_number": "(800) 611-5853",
+      "email_address": null,
+      "official_website": "http://www.christoshousemo.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Services specific to LGBT survivors/community; Services specific to human trafficking survivors; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-harbor-house-domestic-violence-center",
+      "organization_id": "org-bb-harbor-house-domestic-violence-center",
+      "location_ids": [
+        "loc-bb-mocadsv-harbor-house-domestic-violence-center"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Greene",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Ozark",
+          "Polk",
+          "Stone",
+          "Taney",
+          "Webster",
+          "Wright"
+        ],
+        "description": "MOCADSV public directory lists counties served: Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright."
+      },
+      "organization_name": "Harbor House Domestic Violence Center",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (877) 507-7233; Shelter: (417) 739-1846.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "14788 Business 13, Branson West, MO 65737",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright counties. MOCADSV public directory lists counties served: Barry, Christian, Greene, Jasper, Lawrence, McDonald, Ozark, Polk, Stone, Taney, Webster, Wright.",
+      "telephone_number": "(877) 507-7233",
+      "email_address": null,
+      "official_website": "http://www.harborhousecenter.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-oil-ozark-independent-living",
+      "organization_id": "org-bb-oil-ozark-independent-living",
+      "location_ids": [
+        "loc-bb-cil-oil-ozark-independent-living"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Douglas",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Shannon",
+          "Texas",
+          "Wright"
+        ],
+        "description": "MOSILC directory 'Serves': Douglas, Howell, Oregon, Ozark, Shannon, Texas, and Wright."
+      },
+      "organization_name": "OIL – Ozark Independent Living",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "109 Aid Ave, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Douglas, Howell, Oregon, Ozark, Shannon, Texas, Wright counties. MOSILC directory 'Serves': Douglas, Howell, Oregon, Ozark, Shannon, Texas, and Wright.",
+      "telephone_number": "(417) 257-0038",
+      "email_address": "ozark@townsqr.com",
+      "official_website": "https://www.ozarkcil.com",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-douglas-county-public-health-services-group-inc--wright",
+      "organization_id": "org-bb-douglas-county-public-health-services-group-inc",
+      "location_ids": [
+        "loc-bb-hrsa-douglas-county-public-health-services-group-inc--wright-1",
+        "loc-bb-hrsa-douglas-county-public-health-services-group-inc--wright-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Site county per HRSA data (Wright). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "DOUGLAS COUNTY PUBLIC HEALTH SERVICES GROUP INC",
+      "program_name": "Health Center Sites – Wright County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Wright County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "804 Highway 5, Mansfield, MO 65704; 1604 N Main St, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Site county per HRSA data (Wright). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://WWW.MO-ozarks.org",
+      "hours_of_operation": "MISSOURI OZARKS COMMUNITY HEALTH: 60 hours per week (HRSA-reported); Missouri Ozarks Community Health: 47.5 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-ozarks-healthcare-behavioral-health-center",
+      "organization_id": "org-bb-ozarks-healthcare-behavioral-health-center",
+      "location_ids": [
+        "loc-bb-ccbhc-ozarks-healthcare-behavioral-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Douglas",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Shannon",
+          "Texas",
+          "Wright"
+        ],
+        "description": "Missouri DMH assigned service area(s) 18; counties served: Wright, Texas, Shannon, Douglas, Ozark, Howell, Oregon."
+      },
+      "organization_name": "Ozarks Healthcare Behavioral Health Center",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 18. Legal name: Ozarks Medical Center (DBA Ozarks Healthcare Behavioral Health Center).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1211 Porter Wagoner Boulevard, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Douglas, Howell, Oregon, Ozark, Shannon, Texas, Wright counties. Missouri DMH assigned service area(s) 18; counties served: Wright, Texas, Shannon, Douglas, Ozark, Howell, Oregon.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-wright-county-health-department",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-wright-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Wright County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Wright County Health Department",
+      "program_name": "Local Public Health Agency Services",
+      "resource_description": "Local public health agency (city/county health department) listed in the Missouri DHSS Local Public Health Agency Directory. Missouri's local public health agencies operate independently and contract with DHSS to deliver public health services in the communities they serve; contact the agency for its specific clinic services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "300 South Main, Suite C, P.O. Box 97, Hartville, MO 65667",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. DHSS Local Public Health Agency Directory lists this agency for Wright County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 741-7791",
+      "email_address": "dpiper@wrightcountyhealth.com",
+      "official_website": "https://wrightcohealth.com/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=11",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=11",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/wright-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://wrightcohealth.com/locations/",
+        "https://wrightcohealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wr-clin",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_ids": [
+        "loc-wr-hv",
+        "loc-wr-mg"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Vital Records"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Wright County residents."
+      },
+      "organization_name": "Wright County Health Department",
+      "program_name": "Wright County Health Department Clinic Services & Vital Records",
+      "resource_description": "Immunizations and clinic services at the Hartville and Mountain Grove offices; vital records (birth and death certificates) at Hartville.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Family & Community > Vital Records"
+      ],
+      "physical_address": "300 South Main Suite C, Hartville, MO 65667; 602 East State Street, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Wright County residents.",
+      "telephone_number": "Hartville 417-741-7791; Mountain Grove 417-926-0009",
+      "email_address": "dpiper@wrightcountyhealth.com",
+      "official_website": "https://wrightcohealth.com/",
+      "hours_of_operation": "Wright County Health Department – Hartville: Tuesday–Friday 8 AM–4:30 PM (closed 12–1 PM); Wright County Health Department – Mountain Grove: Monday–Thursday 8 AM–4:30 PM (closed 12–1 PM)",
+      "services_provided": "Immunizations; clinic services; birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wrightcohealth.com/locations/",
+      "source_urls": [
+        "https://wrightcohealth.com/locations/",
+        "https://wrightcohealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wr-wic",
+      "organization_id": "org-bb-wright-county-health-department",
+      "location_ids": [
+        "loc-wr-hv",
+        "loc-wr-mg",
+        "loc-wr-mf"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Eligible women, infants and children."
+      },
+      "organization_name": "Wright County Health Department",
+      "program_name": "Wright County WIC (Hartville, Mountain Grove & Mansfield)",
+      "resource_description": "WIC at the Hartville and Mountain Grove offices and monthly at the Mansfield Community Center.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "300 South Main Suite C, Hartville, MO 65667; 602 East State Street, Mountain Grove, MO 65711; 205 N. Missouri Ave., Mansfield, MO 65704",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Eligible women, infants and children.",
+      "telephone_number": "417-926-0009",
+      "email_address": "dpiper@wrightcountyhealth.com",
+      "official_website": "https://wrightcohealth.com/",
+      "hours_of_operation": "Wright County Health Department – Hartville: Tuesday–Friday 8 AM–4:30 PM (closed 12–1 PM); Wright County Health Department – Mountain Grove: Monday–Thursday 8 AM–4:30 PM (closed 12–1 PM); Wright County Health Department – Mansfield Community Center (WIC): Second Monday of each month (WIC only)",
+      "services_provided": "WIC food benefits; nutrition education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wrightcohealth.com/locations/",
+      "source_urls": [
+        "https://wrightcohealth.com/locations/",
+        "https://wrightcohealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wr-mgsc",
+      "organization_id": "org-wr-mgsc",
+      "location_ids": [
+        "loc-wr-mgsc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Older adults."
+      },
+      "organization_name": "Mountain Grove Senior Center",
+      "program_name": "Mountain Grove Senior Center (Daily Meals)",
+      "resource_description": "City of Mountain Grove senior center serving daily meals 11:30 AM–12:30 PM Monday–Friday.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "700 East State, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Older adults.",
+      "telephone_number": "417-926-5867",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "services_provided": "Senior center; congregate meals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mountaingrovemo.gov/senior-center/",
+      "source_urls": [
+        "https://mountaingrovemo.gov/senior-center/",
+        "https://www.senioragemo.org/senior-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-mountain-grove-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-mountain-grove-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Office located in Wright County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1801 North Talcott Avenue, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Office located in Wright County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-wr-ema",
+      "location_ids": [
+        "loc-wr-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Wright County."
+      },
+      "organization_name": "Wright County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Rick Thompson) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1550 Highway CC, Hartville, MO 65667",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Wright County.",
+      "telephone_number": "(417) 741-7181",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=229",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=229"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-114113",
+      "organization_id": "org-sd-114113",
+      "location_ids": [
+        "loc-sd-114113"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Hartville R-II attendance area (Wright County)."
+      },
+      "organization_name": "Hartville R-II",
+      "program_name": "Hartville R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "175 N. School Ave, Hartville, MO 65667",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Hartville R-II attendance area (Wright County).",
+      "telephone_number": "(417) 741-7676 (liaison: Brett Reed)",
+      "email_address": "reedb@hartville.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-114116",
+      "organization_id": "org-sd-114116",
+      "location_ids": [
+        "loc-sd-114116"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Manes R-V attendance area (Wright County)."
+      },
+      "organization_name": "Manes R-V",
+      "program_name": "Manes R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "8939 Hwy 95, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Manes R-V attendance area (Wright County).",
+      "telephone_number": "(417) 668-5313 (liaison: Sabrina Francis)",
+      "email_address": "sfrancis@manes.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-114115",
+      "organization_id": "org-sd-114115",
+      "location_ids": [
+        "loc-sd-114115"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Mansfield R-IV attendance area (Wright County)."
+      },
+      "organization_name": "Mansfield R-IV",
+      "program_name": "Mansfield R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "316 W Ohio St., Mansfield, MO 65704",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Mansfield R-IV attendance area (Wright County).",
+      "telephone_number": "(417) 924-8014 (liaison: Zachery Konyha)",
+      "email_address": "zkonyha@mansfieldschool.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-114114",
+      "organization_id": "org-sd-114114",
+      "location_ids": [
+        "loc-sd-114114"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Mountain Grove R-III attendance area (Wright County)."
+      },
+      "organization_name": "Mountain Grove R-III",
+      "program_name": "Mountain Grove R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "207 E Fifth, Mountain Grove, MO 65711",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Mountain Grove R-III attendance area (Wright County).",
+      "telephone_number": "(417) 926-3177 (liaison: Sartor Sarah)",
+      "email_address": "ssartor@mg.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-114112",
+      "organization_id": "org-sd-114112",
+      "location_ids": [
+        "loc-sd-114112"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Wright"
+        ],
+        "description": "Norwood R-I attendance area (Wright County)."
+      },
+      "organization_name": "Norwood R-I",
+      "program_name": "Norwood R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "675 N Hawk St, Norwood, MO 65717",
+      "county": "Wright",
+      "geographic_service_coverage_text": "Physical: Wright County. Coverage (county): Wright County. Norwood R-I attendance area (Wright County).",
+      "telephone_number": "(417) 746-4101 (liaison: Christy Chadwell)",
+      "email_address": "cchadwell@norwood.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Wright County food pantries (Hartville Area Ministerial Alliance, Mountain Grove Love Center, others)",
+      "program_name": "Addresses, hours and contacts",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Found only on aggregator listings; no provider or official page verified.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Hartville Senior Citizens Center",
+      "program_name": "Address, phone and hours",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Found only on aggregator listings.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

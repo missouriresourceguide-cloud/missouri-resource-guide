@@ -1,0 +1,3663 @@
+{
+  "metadata": {
+    "county": "Mississippi",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 30,
+    "total_programs": 46,
+    "total_service_locations": 32,
+    "programs_physically_in_county": 24,
+    "programs_regional_or_out_of_county": 22,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 33,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Employment",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 5,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "misscohealth.com (included)",
+        "Aging Matters Charleston/East Prairie + county resource guide (included)",
+        "SEMO Food Bank pantry list (included)",
+        "ridesmts.org / MO Rides (included)",
+        "daeoc.com (included)",
+        "SEMA county page (included)",
+        "OATS Mississippi page (404; OATS not in county)"
+      ]
+    },
+    "notes": "Phase 4 batch 12 hand-verified file for Mississippi County (Charleston, East Prairie). DV shelter addresses intentionally omitted. Local listings come from the Mississippi County Health Department, Aging Matters, SEMO Food Bank, SMTS and DAEOC. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 12"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-sadi",
+      "organization_name": "SEMO Alliance for Disability Independence (SADI)",
+      "official_website": "https://sadi.org/",
+      "telephone_number": "(573) 651-6464",
+      "email_address": null
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "telephone_number": "573-472-5300",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-nasv",
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "official_website": "https://semonasv.org/",
+      "telephone_number": "(573) 332-1900",
+      "email_address": "info@semonasv.org"
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(573) 651-4806",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-290-5788",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-charleston",
+      "organization_name": "Housing Authority of the City of Charleston",
+      "official_website": null,
+      "telephone_number": "(573) 683-2172",
+      "email_address": "sthompson@charlestonhousing.org"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-east-prairie",
+      "organization_name": "Housing Authority of the City of East Prairie",
+      "official_website": null,
+      "telephone_number": "(573) 649-3010",
+      "email_address": "eastprairiehousing@gmail.com"
+    },
+    {
+      "id": "org-bb-delta-area-economic-opportunity-corporation",
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 931-8400",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-house-of-refuge",
+      "organization_name": "House of Refuge",
+      "official_website": "http://www.sikestonhouseofrefuge.org/",
+      "telephone_number": "(877) 633-3843",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-susanna-wesley-family-learning-center-inc",
+      "organization_name": "Susanna Wesley Family Learning Center Inc.",
+      "official_website": "http://www.swflc.com",
+      "telephone_number": "(800) 382-7294",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-rail-branch-office",
+      "organization_name": "RAIL Branch Office",
+      "official_website": "https://www.railkv.org",
+      "telephone_number": "(660) 385-6789",
+      "email_address": "info@railkv.org"
+    },
+    {
+      "id": "org-bb-mississippi-county-health-department",
+      "organization_name": "Mississippi County Health Department",
+      "official_website": "https://www.misscohealth.com",
+      "telephone_number": "(573) 683-2191",
+      "email_address": "rjohnson@misscohealth.com"
+    },
+    {
+      "id": "org-smts",
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "official_website": "https://ridesmts.org/",
+      "telephone_number": "573-649-3166",
+      "email_address": null
+    },
+    {
+      "id": "org-ms-slo",
+      "organization_name": "Shining Light Outreach Center",
+      "official_website": "https://www.shininglightoutreach.org/",
+      "telephone_number": "573-683-2555",
+      "email_address": null
+    },
+    {
+      "id": "org-ms-flame",
+      "organization_name": "Flame of Hope",
+      "official_website": null,
+      "telephone_number": "573-427-8571",
+      "email_address": null
+    },
+    {
+      "id": "org-ms-fresh",
+      "organization_name": "Fresh Start Self Improvement Center",
+      "official_website": null,
+      "telephone_number": "573-233-5070",
+      "email_address": null
+    },
+    {
+      "id": "org-ms-cc",
+      "organization_name": "Caring Communities (East Prairie)",
+      "official_website": null,
+      "telephone_number": "573-683-7551",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-bootheel-behavioral-health",
+      "organization_name": "Bootheel Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-health-network",
+      "organization_name": "SOUTHEAST MISSOURI HEALTH NETWORK",
+      "official_website": "https://www.semohealthnetwork.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-ms-ema",
+      "organization_name": "Mississippi County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 683-2146",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-sikeston",
+      "organization_name": "Missouri Veterans Commission – Sikeston Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-472-5350",
+      "email_address": "VSOSikeston@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-cgps-ael",
+      "organization_name": "Cape Girardeau Adult Education and Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com"
+    },
+    {
+      "id": "org-sd-067061",
+      "organization_name": "Charleston R-I",
+      "official_website": null,
+      "telephone_number": "(573) 683-3761",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-067055",
+      "organization_name": "East Prairie R-II",
+      "official_website": null,
+      "telephone_number": "(573) 649-8229",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sadi",
+      "organization_id": "org-sadi",
+      "location_name": "SADI",
+      "physical_address": "755 S Kingshighway, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:30 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Sikeston Regional Office",
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nasv",
+      "organization_id": "org-nasv",
+      "location_name": "SEMO-NASV Main Office",
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Cape Girardeau District Office",
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo012",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-charleston",
+      "location_name": "Housing Authority of the City of Charleston",
+      "physical_address": "700 S ELM STREET, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo076",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-east-prairie",
+      "location_name": "Housing Authority of the City of East Prairie",
+      "physical_address": "529 N LINCOLN Street, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-delta-area-economic-opportunity-corporation",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "Delta Area Economic Opportunity Corporation – LIHEAP office",
+      "physical_address": "104 W Center St, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-susanna-wesley-family-learning-center-inc",
+      "organization_id": "org-bb-susanna-wesley-family-learning-center-inc",
+      "location_name": "Susanna Wesley Family Learning Center Inc. – Main Office",
+      "physical_address": "601 W Marshall Street, Charleston, MO 63834",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-rail-branch-office",
+      "organization_id": "org-bb-rail-branch-office",
+      "location_name": "RAIL Branch Office",
+      "physical_address": "203 E 2nd St, Macon, MO 63552",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-mississippi-county-health-department",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_name": "Mississippi County Health Department",
+      "physical_address": "1200 East Marshall, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-hd-ch",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_name": "Mississippi County Health Department – Charleston",
+      "physical_address": "1200 East Marshall, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–5:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-hd-ep",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_name": "Mississippi County Health Department – East Prairie",
+      "physical_address": "202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": "Monday & Tuesday 8:00 AM–5:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-chnc",
+      "organization_id": "org-am",
+      "location_name": "Charleston Nutrition Center",
+      "physical_address": "205 West Commercial, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": "7:30 AM–4:00 PM; lunch 11:30 AM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-epnc",
+      "organization_id": "org-am",
+      "location_name": "East Prairie Nutrition Center",
+      "physical_address": "304 East Main, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": "7:00 AM–2:00 PM; lunch 11:30 AM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-daeoc-hs",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "DAEOC Charleston Head Start",
+      "physical_address": "711 East Commercial, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-slo",
+      "organization_id": "org-ms-slo",
+      "location_name": "Shining Light Food Pantry",
+      "physical_address": "721 W. Marshall, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-flame",
+      "organization_id": "org-ms-flame",
+      "location_name": "Flame of Hope",
+      "physical_address": "604 W. Washington, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-fresh",
+      "organization_id": "org-ms-fresh",
+      "location_name": "Fresh Start Self Improvement Center",
+      "physical_address": "700 Sy Williams Blvd, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ms-cc",
+      "organization_id": "org-ms-cc",
+      "location_name": "Caring Communities",
+      "physical_address": "603 N. Garfield, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-bootheel-behavioral-health",
+      "organization_id": "org-bb-bootheel-behavioral-health",
+      "location_name": "Bootheel Behavioral Health – primary address",
+      "physical_address": "760 Plantation Boulevard, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-southeast-missouri-health-network--mississippi",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_name": "East Prairie Dental Center",
+      "physical_address": "111 Prairie Dr, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-east-prairie-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "East Prairie Resource Center",
+      "physical_address": "413 North Martin Ave, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-sikeston",
+      "organization_id": "org-mvc-sikeston",
+      "location_name": "Sikeston Veteran Service Office",
+      "physical_address": "2401 North Main Street, Suite C, Sikeston, MO 63801",
+      "county": "Scott",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-cgps-ael",
+      "location_name": "Cape Girardeau Adult Education and Literacy",
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-067061",
+      "organization_id": "org-sd-067061",
+      "location_name": "Charleston R-I – liaison office",
+      "physical_address": "311 E. Tom Brown, Charleston, MO 63834",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-067055",
+      "organization_id": "org-sd-067055",
+      "location_name": "East Prairie R-II – liaison office",
+      "physical_address": "304 E Walnut, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sadi",
+      "organization_id": "org-sadi",
+      "location_ids": [
+        "loc-sadi"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "Perry",
+          "Scott"
+        ],
+        "description": "SADI serves Bollinger, Cape Girardeau, Perry, Scott and Mississippi counties."
+      },
+      "organization_name": "SEMO Alliance for Disability Independence (SADI)",
+      "program_name": "Independent Living & Personal Care Services",
+      "resource_description": "Center for independent living: information and referral, peer support, life skills training, advocacy, assistive technology (donated equipment free to those unable to afford it), employment mentoring and transition services; personal care including consumer-directed services, in-home services, veteran personal care and respite.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support",
+        "Health & Wellbeing > Rehabilitation",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "755 S Kingshighway, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, Perry, Scott counties. SADI serves Bollinger, Cape Girardeau, Perry, Scott and Mississippi counties.",
+      "telephone_number": "(573) 651-6464",
+      "email_address": null,
+      "official_website": "https://sadi.org/",
+      "hours_of_operation": "Mon–Fri 8:30 AM–4:30 PM",
+      "services_provided": "Independent living services; assistive technology; personal care; transition services",
+      "populations_served": "People with disabilities and older adults needing support to remain at home",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sadi.org/about/",
+      "source_urls": [
+        "https://sadi.org/about/",
+        "https://sadi.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Ste. Genevieve"
+        ],
+        "description": "DMH Sikeston Regional Office covers Bollinger County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Bollinger County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "geographic_service_coverage_text": "Physical: Scott County. Coverage (regional): Bollinger, Cape Girardeau, Madison, Mississippi, New Madrid, Pemiscot, Perry, Scott, Ste. Genevieve counties. DMH Sikeston Regional Office covers Bollinger County.",
+      "telephone_number": "573-472-5300",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nasv",
+      "organization_id": "org-nasv",
+      "location_ids": [
+        "loc-nasv"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties."
+      },
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "program_name": "Sexual Violence Crisis Line, Advocacy, Forensic Exams & Counseling",
+      "resource_description": "24/7 crisis hotline; advocacy including after-hours emergency response, medical and legal advocacy and safety planning; forensic interviews; child and adult medical exams; free trauma-informed counseling on site or by telehealth.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties.",
+      "telephone_number": "Crisis hotline 877-820-6278 (24/7); office (573) 332-1900",
+      "email_address": "info@semonasv.org",
+      "official_website": "https://semonasv.org/",
+      "hours_of_operation": null,
+      "services_provided": "Crisis hotline; advocacy; forensic interviews; medical exams; counseling",
+      "populations_served": "Adult and child survivors of sexual assault and abuse and their non-offending caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Counseling free of charge",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Counseling by appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://semonasv.org/history-mission/",
+      "source_urls": [
+        "https://semonasv.org/history-mission/",
+        "https://semonasv.org/advocacy/",
+        "https://semonasv.org/counseling/",
+        "https://semonasv.org/medical-exams/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard"
+        ],
+        "description": "LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal representation for low-income and elderly residents in domestic/sexual violence (orders of protection), family, consumer, housing, public benefits and elder law matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Domestic Violence Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard counties. LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties.",
+      "telephone_number": "(573) 651-4806; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income and elderly; based on household income, assets and the legal problem; no criminal, municipal, personal injury or workers' compensation cases",
+      "income_requirements": null,
+      "cost_of_services": "Free; clients may be responsible for court costs",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by telephone or online; contact the office serving your county",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish application information available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "VR Cape Girardeau District Office serves Bollinger and 9 other counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Dunklin, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. VR Cape Girardeau District Office serves Bollinger and 9 other counties.",
+      "telephone_number": "573-290-5788; toll-free 1-877-702-9883",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood: education, independence, finances and life skills support.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office.",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; life skills; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Southeast Missouri Food Bank supplies partner pantries and programs in Mississippi County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo012",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-charleston",
+      "location_ids": [
+        "loc-bb-pha-mo012"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "HUD lists the PHA's physical address in Mississippi County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Charleston",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO012 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "700 S ELM STREET, Charleston, MO 63834",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. HUD lists the PHA's physical address in Mississippi County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 683-2172",
+      "email_address": "sthompson@charlestonhousing.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo076",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-east-prairie",
+      "location_ids": [
+        "loc-bb-pha-mo076"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "HUD lists the PHA's physical address in Mississippi County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of East Prairie",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO076 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "529 N LINCOLN Street, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. HUD lists the PHA's physical address in Mississippi County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 649-3010",
+      "email_address": "eastprairiehousing@gmail.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-delta-area-economic-opportunity-corporation",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_ids": [
+        "loc-bb-liheap-delta-area-economic-opportunity-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard."
+      },
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Delta Area Economic Opportunity Corporation (DAEOC) administers LIHEAP heating/cooling assistance and energy crisis help for Mississippi County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "104 W Center St, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard.",
+      "telephone_number": "(573) 931-8400",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-house-of-refuge",
+      "organization_id": "org-bb-house-of-refuge",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "MOCADSV public directory lists counties served: Mississippi, New Madrid, Pemiscot, Scott, Stoddard."
+      },
+      "organization_name": "House of Refuge",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (877) 633-3843; Hotline: (573) 472-3843; Shelter: (573) 472-4499.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Mississippi, New Madrid, Pemiscot, Scott, Stoddard counties. MOCADSV public directory lists counties served: Mississippi, New Madrid, Pemiscot, Scott, Stoddard.",
+      "telephone_number": "(877) 633-3843",
+      "email_address": null,
+      "official_website": "http://www.sikestonhouseofrefuge.org/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-susanna-wesley-family-learning-center-inc",
+      "organization_id": "org-bb-susanna-wesley-family-learning-center-inc",
+      "location_ids": [
+        "loc-bb-mocadsv-susanna-wesley-family-learning-center-inc"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi",
+          "New Madrid",
+          "Scott"
+        ],
+        "description": "MOCADSV public directory lists counties served: Mississippi, New Madrid, Scott."
+      },
+      "organization_name": "Susanna Wesley Family Learning Center Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Services for Batterers. Phone lines: Hotline (Toll-Free): (800) 382-7294; Shelter: (573) 649-3731; Main Office: (573) 233-8391.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "601 W Marshall Street, Charleston, MO 63834",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Mississippi, New Madrid, Scott counties. MOCADSV public directory lists counties served: Mississippi, New Madrid, Scott.",
+      "telephone_number": "(800) 382-7294",
+      "email_address": null,
+      "official_website": "http://www.swflc.com",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Services for batterers; Professional therapy for adults; Professional therapy for children; Professional therapy for teens",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-rail-branch-office",
+      "organization_id": "org-bb-rail-branch-office",
+      "location_ids": [
+        "loc-bb-cil-rail-branch-office"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "Perry",
+          "Scott"
+        ],
+        "description": "MOSILC directory 'Serves': Bollinger, Cape Girardeau, Mississippi, Perry, and Scott."
+      },
+      "organization_name": "RAIL Branch Office",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "203 E 2nd St, Macon, MO 63552",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Mississippi, Perry, Scott counties. MOSILC directory 'Serves': Bollinger, Cape Girardeau, Mississippi, Perry, and Scott.",
+      "telephone_number": "(660) 385-6789",
+      "email_address": "info@railkv.org",
+      "official_website": "https://www.railkv.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-mississippi-county-health-department",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-mississippi-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Mississippi County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Mississippi County Health Department (Charleston and East Prairie) offers WIC, immunizations, lab tests, birth and death certificates, family planning, STD/HIV testing, TB testing, prenatal case management, Safe Cribs, lead screening and chronic disease programs.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. DHSS Local Public Health Agency Directory lists this agency for Mississippi County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 683-2191",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": null,
+      "services_provided": "WIC; immunizations; lab tests; vital records; family planning; STD testing; TB testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=6",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=6",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/mississippi-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.misscohealth.com/",
+        "https://www.misscohealth.com/contact.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-wic",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County; Charleston and East Prairie offices."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Supplemental foods, nutrition education, breastfeeding support and referrals for pregnant and postpartum women, infants and children under 5 who meet income guidelines.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County; Charleston and East Prairie offices.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Call East Prairie Mon–Tue or Charleston Mon–Thu for appointments",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/wic.php",
+      "source_urls": [
+        "https://www.misscohealth.com/wic.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-imm",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Immunizations (Children & Adults)",
+      "resource_description": "Childhood vaccines (free for qualifying children) and adult vaccines; the department bills Medicaid, Medicare and private insurance.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Childhood and adult vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/immunizations.php",
+      "source_urls": [
+        "https://www.misscohealth.com/immunizations.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-lab",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Lab Testing (Walk-In)",
+      "resource_description": "Walk-in blood draws and lab tests; fasting lipid panel and A1C available without a doctor's order.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Walk-in 8:00 AM–3:00 PM Monday–Friday (see site)",
+      "services_provided": "Lab draws; lipid panel; A1C",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/lab.php",
+      "source_urls": [
+        "https://www.misscohealth.com/lab.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-vital",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth and death certificates printed at the health department.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first copy, $11 each additional copy",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/certificates.php",
+      "source_urls": [
+        "https://www.misscohealth.com/certificates.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-fp",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Family Planning & Pregnancy Testing",
+      "resource_description": "Nurse practitioner family planning clinics by appointment, walk-in pregnancy tests, and birth control including pills, Depo shots and condoms.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Birth control; pregnancy tests; family planning exams",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/birth-control.php",
+      "source_urls": [
+        "https://www.misscohealth.com/birth-control.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-std",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "STD, HIV & Hepatitis C Testing",
+      "resource_description": "Confidential testing for sexually transmitted infections, HIV and hepatitis C.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "STD/HIV/hepatitis C testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/testing.php",
+      "source_urls": [
+        "https://www.misscohealth.com/testing.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-tb",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "TB Skin Testing",
+      "resource_description": "Walk-in tuberculosis skin testing.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "TB skin tests",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/tuberculosis.php",
+      "source_urls": [
+        "https://www.misscohealth.com/tuberculosis.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-prenatal",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Prenatal Case Management & Safe Cribs",
+      "resource_description": "Prenatal case management for pregnant women, plus Safe Cribs portable cribs and safe-sleep education for WIC-eligible families (35 weeks pregnant to 3 months postpartum).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Prenatal case management; free portable crib and safe-sleep education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/prenatal.php",
+      "source_urls": [
+        "https://www.misscohealth.com/prenatal.php",
+        "https://www.misscohealth.com/safe-cribs.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-lead",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Childhood Lead Screening",
+      "resource_description": "Blood lead screening and follow-up for children.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Lead testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/lead.php",
+      "source_urls": [
+        "https://www.misscohealth.com/lead.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-smhw",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Show Me Healthy Women & WISEWOMAN",
+      "resource_description": "Free breast and cervical cancer screenings and heart-health screenings for eligible uninsured or underinsured women.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Breast and cervical cancer screening; heart-health screening",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/show-me.php",
+      "source_urls": [
+        "https://www.misscohealth.com/show-me.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-chronic",
+      "organization_id": "org-bb-mississippi-county-health-department",
+      "location_ids": [
+        "loc-ms-hd-ch",
+        "loc-ms-hd-ep"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Health Department",
+      "program_name": "Diabetes Self-Management & Freedom From Smoking Classes",
+      "resource_description": "Six-week Diabetes Self-Management workshop and seven-week Freedom From Smoking program; walk-in blood pressure and blood sugar checks.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1200 East Marshall, Charleston, MO 63834; 202 E. Pine, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "Charleston 573-683-2191; East Prairie 573-649-5502",
+      "email_address": "rjohnson@misscohealth.com",
+      "official_website": "https://www.misscohealth.com",
+      "hours_of_operation": "Mississippi County Health Department – Charleston: Monday–Thursday 8:00 AM–5:30 PM; Mississippi County Health Department – East Prairie: Monday & Tuesday 8:00 AM–5:30 PM",
+      "services_provided": "Diabetes workshop; quit-smoking program; blood pressure and blood sugar checks",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.misscohealth.com/diabetes.php",
+      "source_urls": [
+        "https://www.misscohealth.com/diabetes.php",
+        "https://www.misscohealth.com/smoking.php",
+        "https://www.misscohealth.com/blood-sugar.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-centers",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-ms-chnc",
+        "loc-ms-epnc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Charleston and East Prairie."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior Nutrition Centers – Charleston & East Prairie",
+      "resource_description": "Aging Matters nutrition centers with noon meals, home-delivered meals (East Prairie), activities, and monthly blood pressure checks.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "205 West Commercial, Charleston, MO 63834; 304 East Main, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Charleston and East Prairie.",
+      "telephone_number": "Charleston 573-683-6115; East Prairie 573-649-5805",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Charleston Nutrition Center: 7:30 AM–4:00 PM; lunch 11:30 AM; East Prairie Nutrition Center: 7:00 AM–2:00 PM; lunch 11:30 AM",
+      "services_provided": "Congregate meals; home-delivered meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/charleston",
+      "source_urls": [
+        "https://www.agingmatters2u.com/charleston",
+        "https://www.agingmatters2u.com/east-prairie"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-hs",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_ids": [
+        "loc-ms-daeoc-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Charleston."
+      },
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "program_name": "Head Start – Charleston",
+      "resource_description": "DAEOC Head Start for children ages 3–5 with education, health, nutrition and family services; applications available online.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "711 East Commercial, Charleston, MO 63834",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Charleston.",
+      "telephone_number": "573-683-4300",
+      "email_address": "hsinfo@daeoc.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool; family services",
+      "populations_served": null,
+      "age_requirements": "3–5",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.daeoc.com/charleston",
+      "source_urls": [
+        "https://www.daeoc.com/charleston"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-smts",
+      "organization_id": "org-smts",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County (local and long-distance routes)."
+      },
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "program_name": "SMTS Door-to-Door Transportation – Mississippi County",
+      "resource_description": "Door-to-door public transportation with local and long-distance routes in Mississippi County (also listed as Mississippi County Transit System, East Prairie).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Mississippi County. Mississippi County (local and long-distance routes).",
+      "telephone_number": "573-649-3166",
+      "email_address": null,
+      "official_website": "https://ridesmts.org/",
+      "hours_of_operation": "Office Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Door-to-door rides; local and long-distance routes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Wheelchair accessible",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ridesmts.org/service-mississippi-county/",
+      "source_urls": [
+        "https://ridesmts.org/service-mississippi-county/",
+        "https://morides.org/provider/mississippi-county-transit-system/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-slo",
+      "organization_id": "org-ms-slo",
+      "location_ids": [
+        "loc-ms-slo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County residents (3rd Saturday); other distributions open to everyone."
+      },
+      "organization_name": "Shining Light Outreach Center",
+      "program_name": "Shining Light Food Pantry & Clothes Closet",
+      "resource_description": "Drive-through food distribution the third Saturday of each month 1:00–4:00 PM for Mississippi County residents, additional drive-throughs usually the 1st and 4th Tuesday 10–11 AM open to everyone, and weekly produce and bakery pickup Monday/Wednesday/Friday about 10:30 AM; clothes closet.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "721 W. Marshall, Charleston, MO 63834",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Mississippi County residents (3rd Saturday); other distributions open to everyone.",
+      "telephone_number": "573-683-2555",
+      "email_address": null,
+      "official_website": "https://www.shininglightoutreach.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food pantry; produce and bakery; clothes closet",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.shininglightoutreach.org/food_pantry",
+      "source_urls": [
+        "https://www.shininglightoutreach.org/food_pantry",
+        "https://semofoodbank.org/pantries/",
+        "https://www.shininglightoutreach.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-flame",
+      "organization_id": "org-ms-flame",
+      "location_ids": [
+        "loc-ms-flame"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "East Prairie."
+      },
+      "organization_name": "Flame of Hope",
+      "program_name": "Flame of Hope Food Pantry (USDA)",
+      "resource_description": "SEMO Food Bank partner pantry with USDA food distribution on Mondays.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "604 W. Washington, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. East Prairie.",
+      "telephone_number": "573-427-8571",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Mondays 8:00 AM–11:30 AM",
+      "services_provided": "USDA food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-fresh",
+      "organization_id": "org-ms-fresh",
+      "location_ids": [
+        "loc-ms-fresh"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Charleston."
+      },
+      "organization_name": "Fresh Start Self Improvement Center",
+      "program_name": "Fresh Start Food Assistance",
+      "resource_description": "SEMO Food Bank partner (non-USDA distribution); call for assistance.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "700 Sy Williams Blvd, Charleston, MO 63834",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Charleston.",
+      "telephone_number": "573-233-5070",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Call for assistance",
+      "services_provided": "Food assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ms-cc",
+      "organization_id": "org-ms-cc",
+      "location_ids": [
+        "loc-ms-cc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "East Prairie."
+      },
+      "organization_name": "Caring Communities (East Prairie)",
+      "program_name": "USDA Senior Food Distribution – East Prairie",
+      "resource_description": "SEMO Food Bank USDA senior distribution site.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "603 N. Garfield, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. East Prairie.",
+      "telephone_number": "573-683-7551",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd Tuesday 9:00 AM–11:30 AM",
+      "services_provided": "USDA senior food distribution",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-bootheel-behavioral-health",
+      "organization_id": "org-bb-bootheel-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-bootheel-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi",
+          "New Madrid",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "Missouri DMH assigned service area(s) 20; counties served: Stoddard, Scott, Mississippi, New Madrid."
+      },
+      "organization_name": "Bootheel Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Mississippi County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "760 Plantation Boulevard, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Mississippi, New Madrid, Scott, Stoddard counties. Missouri DMH assigned service area(s) 20; counties served: Stoddard, Scott, Mississippi, New Madrid.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-southeast-missouri-health-network--mississippi",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_ids": [
+        "loc-bb-hrsa-southeast-missouri-health-network--mississippi"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Site county per HRSA data (Mississippi). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "SOUTHEAST MISSOURI HEALTH NETWORK",
+      "program_name": "Health Center Sites – Mississippi County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Mississippi County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "111 Prairie Dr, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Site county per HRSA data (Mississippi). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(573) 649-9311",
+      "email_address": null,
+      "official_website": "https://www.semohealthnetwork.org",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-east-prairie-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-east-prairie-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Office located in Mississippi County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "413 North Martin Ave, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Office located in Mississippi County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-ms-ema",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Mississippi County."
+      },
+      "organization_name": "Mississippi County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Danny Harris) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Mississippi County. Mississippi County.",
+      "telephone_number": "(573) 683-2146",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=133",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=133"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-sikeston",
+      "location_ids": [
+        "loc-mvc-sikeston"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Scott",
+          "Mississippi",
+          "New Madrid",
+          "Stoddard"
+        ],
+        "description": "Sikeston office serving Scott, Mississippi, New Madrid, Stoddard counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Sikeston Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "2401 North Main Street, Suite C, Sikeston, MO 63801",
+      "county": "Scott",
+      "geographic_service_coverage_text": "Physical: Scott County. Coverage (regional): Scott, Mississippi, New Madrid, Stoddard counties. Sikeston office serving Scott, Mississippi, New Madrid, Stoddard counties.",
+      "telephone_number": "573-472-5350",
+      "email_address": "VSOSikeston@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Mississippi%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Mississippi%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-cgps-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "DESE-funded AEL program with a Sikeston class site."
+      },
+      "organization_name": "Cape Girardeau Adult Education and Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Sikeston",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Mississippi County. DESE-funded AEL program with a Sikeston class site.",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-067061",
+      "organization_id": "org-sd-067061",
+      "location_ids": [
+        "loc-sd-067061"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "Charleston R-I attendance area (Mississippi County)."
+      },
+      "organization_name": "Charleston R-I",
+      "program_name": "Charleston R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "311 E. Tom Brown, Charleston, MO 63834",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. Charleston R-I attendance area (Mississippi County).",
+      "telephone_number": "(573) 683-3761 (liaison: Lisa Minner)",
+      "email_address": "lminner@charleston.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-067055",
+      "organization_id": "org-sd-067055",
+      "location_ids": [
+        "loc-sd-067055"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Mississippi"
+        ],
+        "description": "East Prairie R-II attendance area (Mississippi County)."
+      },
+      "organization_name": "East Prairie R-II",
+      "program_name": "East Prairie R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "304 E Walnut, East Prairie, MO 63845",
+      "county": "Mississippi",
+      "geographic_service_coverage_text": "Physical: Mississippi County. Coverage (county): Mississippi County. East Prairie R-II attendance area (Mississippi County).",
+      "telephone_number": "(573) 649-8229 (liaison: Magen Berry)",
+      "email_address": "magen.berry@eastprairie.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Missouri Veterans Commission – Sikeston",
+      "program_name": "Which office address serves Mississippi County",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "MVC map lists a vacant VSO row at 106 Arthur Ave Suite C and an office row at 2401 North Main Street Suite C, Sikeston; the office row is published.",
+      "partial_contact": "573-472-5350",
+      "partial_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Mississippi%25'&outFields=*&f=html"
+    },
+    {
+      "organization_name": "Mississippi County Health Department resource list",
+      "program_name": "Local pantries, churches and agencies on the HD resource page",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "HD resource page is official but undated and lists defunct programs (e.g., Experience Works, Caring Communities numbers shared); entries were used only when a current provider or food bank source confirmed them.",
+      "partial_contact": "573-683-2191",
+      "partial_url": "https://www.misscohealth.com/resources.php"
+    },
+    {
+      "organization_name": "First General Baptist Church Pantry / Opportunity Outreach Ministries",
+      "program_name": "Pantry address and hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Listed only by phone on the undated HD resource page; not on the SEMO Food Bank pantry list.",
+      "partial_contact": null,
+      "partial_url": "https://www.misscohealth.com/resources.php"
+    },
+    {
+      "organization_name": "Mississippi County homeless shelter",
+      "program_name": "Local emergency shelter",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "No official or provider source found for a Mississippi County shelter.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Mississippi County Emergency Management",
+      "program_name": "Street address",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "reason": "SEMA lists only P.O. Box 369, Charleston.",
+      "partial_contact": "(573) 683-2146",
+      "partial_url": "https://sema.dps.mo.gov/county/search.php?id=133"
+    }
+  ]
+}

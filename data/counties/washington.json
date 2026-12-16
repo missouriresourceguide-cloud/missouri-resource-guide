@@ -1,0 +1,3055 @@
+{
+  "metadata": {
+    "county": "Washington",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 28,
+    "total_programs": 35,
+    "total_service_locations": 27,
+    "programs_physically_in_county": 10,
+    "programs_regional_or_out_of_county": 25,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 34,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Phone & Internet Access",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Transportation",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 2,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "wcmohealth.org (no response)",
+        "DHSS LPHA page",
+        "agingbest.org Washington centers",
+        "stjames-potosi.org food pantry",
+        "thewashingtoncountylibrary.com",
+        "washingtoncounty.guide (non-official, leads only)",
+        "SEMA id 221",
+        "DESE liaison list (110)"
+      ]
+    },
+    "notes": "Phase 4 batch 21 hand-verified file for Washington County (Potosi, Caledonia, Richwoods, Cadet). DV shelter addresses intentionally omitted. Local listings from DHSS, Aging Best, St. James Catholic Church (Potosi), the Washington County Library and SEMA. SEMA lists the county EMD office ZIP as 63660; published without ZIP. Regional records reused from Audrain, Bollinger, Boone, Crawford, Franklin, Iron, Jefferson, St. Francois and the backbone keep their IDs; backbone SBDC and AAA region 6 duplicates, St. Louis/Rolla-area MOCADSV listings and statewide listings (DeafLEAD, Safe at Home) were not added; the flagged EMAA records (seed, SFSP, weatherization) were not reused.",
+    "phase": "Phase 4 batch 21"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-cwd",
+      "organization_name": "Central Workforce Development Board (Missouri Job Centers – Central Region)",
+      "official_website": "https://cwdregion.com/",
+      "telephone_number": "(573) 426-6030",
+      "email_address": null
+    },
+    {
+      "id": "org-emaa",
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "official_website": "https://eastmoaa.org/",
+      "telephone_number": "(573) 238-4220",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe9",
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org"
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-arn",
+      "organization_name": "Missouri Veterans Commission – Arnold Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "636-865-5215",
+      "email_address": "VSOArnold@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-vr-farm",
+      "organization_name": "Missouri Vocational Rehabilitation – Farmington District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-218-6100",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-st-francois-county-health-center",
+      "organization_name": "St. Francois County Health Center",
+      "official_website": "https://sfchealth.org",
+      "telephone_number": "(573) 431-1947",
+      "email_address": "LINDA.RAGSDALE@SFCHEALTH.ORG"
+    },
+    {
+      "id": "org-stpat",
+      "organization_name": "St. Patrick Center – Supportive Services for Veteran Families",
+      "official_website": "https://www.stpatrickcenter.org/",
+      "telephone_number": "636-931-7696",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-st-louis-area-foodbank",
+      "organization_name": "St. Louis Area Foodbank",
+      "official_website": "https://stlfoodbank.org/",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-potosi",
+      "organization_name": "Housing Authority of the City of Potosi",
+      "official_website": null,
+      "telephone_number": "(573) 438-2362",
+      "email_address": "office@potosihousing.org"
+    },
+    {
+      "id": "org-bb-east-missouri-action-agency",
+      "organization_name": "East Missouri Action Agency",
+      "official_website": null,
+      "telephone_number": "(800) 392-8663",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-family-violence-council-semo",
+      "organization_name": "Southeast Missouri Family Violence Council (SEMO)",
+      "official_website": "http://www.semofvc.net",
+      "telephone_number": "(800) 663-9929",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-dcai-disabled-citizen-alliance-for-independence",
+      "organization_name": "DCAI – Disabled Citizen Alliance for Independence",
+      "official_website": "https://www.dcai.us/web/",
+      "telephone_number": "(573) 244-5402",
+      "email_address": "dcitizen@misn.com"
+    },
+    {
+      "id": "org-bb-great-mines-health-center",
+      "organization_name": "GREAT MINES HEALTH CENTER",
+      "official_website": "https://GMHCenter.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-bjc-behavioral-health",
+      "organization_name": "BJC Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-eastern-missouri",
+      "organization_name": "Legal Services of Eastern Missouri",
+      "official_website": "https://www.lsem.org",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-washington-county-health-department",
+      "organization_name": "Washington County Health Department",
+      "official_website": "https://www.wcmohealth.org",
+      "telephone_number": "(573) 438-2164",
+      "email_address": "sdouglas@wcmohealth.org"
+    },
+    {
+      "id": "org-wn-sayers",
+      "organization_name": "Sayers Senior Center",
+      "official_website": null,
+      "telephone_number": "(573) 438-3237",
+      "email_address": null
+    },
+    {
+      "id": "org-wn-svdp",
+      "organization_name": "St. James Catholic Church – St. Vincent de Paul Food Pantry",
+      "official_website": "https://www.stjames-potosi.org/",
+      "telephone_number": "573-438-0859",
+      "email_address": null
+    },
+    {
+      "id": "org-wn-lib",
+      "organization_name": "Washington County Library",
+      "official_website": "https://thewashingtoncountylibrary.com/",
+      "telephone_number": "(573) 438-4691",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-wn-ema",
+      "organization_name": "Washington County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 438-3635",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-110014",
+      "organization_name": "Kingston K-14",
+      "official_website": null,
+      "telephone_number": "(573) 438-4982",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-110029",
+      "organization_name": "Potosi R-III",
+      "official_website": null,
+      "telephone_number": "(573) 438-5485",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-110030",
+      "organization_name": "Richwoods R-VII",
+      "official_website": null,
+      "telephone_number": "(573) 678-2257",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-110031",
+      "organization_name": "Valley R-VI",
+      "official_website": null,
+      "telephone_number": "(573) 779-3900",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-col",
+      "organization_id": "org-cwd",
+      "location_name": "Columbia Job Center",
+      "physical_address": "101 Park De Ville Drive, Suite E, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-out",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Bollinger County Outreach Office",
+      "physical_address": "606 MO-34, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": "TDD 1-800-735-2966",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Women's Wellness Center – Cape Girardeau",
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe9",
+      "organization_id": "org-spoe9",
+      "location_name": "First Steps Region 9 SPOE",
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-arn",
+      "organization_id": "org-mvc-arn",
+      "location_name": "Arnold Veteran Service Office",
+      "physical_address": "3675 West Outer Rd., Arnold, MO",
+      "county": "Jefferson",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-farm",
+      "organization_id": "org-vr-farm",
+      "location_name": "Missouri Vocational Rehabilitation – Farmington",
+      "physical_address": "901 Progress Drive, Suite 100, Farmington, MO 63640",
+      "county": "St. Francois",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sf-hd",
+      "organization_id": "org-bb-st-francois-county-health-center",
+      "location_name": "St. Francois County Health Center",
+      "physical_address": "1025 W. Main St, Park Hills, MO 63601",
+      "county": "St. Francois",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM; late WIC/clinical clinics twice monthly",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_name": "St. Louis Area Foodbank",
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo021",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-potosi",
+      "location_name": "Housing Authority of the City of Potosi",
+      "physical_address": "103 W CITADEL Drive, Potosi, MO 63664",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-east-missouri-action-agency",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_name": "East Missouri Action Agency – LIHEAP office",
+      "physical_address": "403 Parkway Dr., Park Hills, MO 63601-0308",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-dcai-disabled-citizen-alliance-for-independence",
+      "organization_id": "org-bb-dcai-disabled-citizen-alliance-for-independence",
+      "location_name": "DCAI – Disabled Citizen Alliance for Independence",
+      "physical_address": "8 Missouri Ave, Viburnum, MO 65566",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-great-mines-health-center--washington",
+      "organization_id": "org-bb-great-mines-health-center",
+      "location_name": "Great Mines Health Center",
+      "physical_address": "1 Southtowne Dr, Potosi, MO 63664",
+      "county": "Washington",
+      "hours_of_operation": "52.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-bjc-behavioral-health",
+      "organization_id": "org-bb-bjc-behavioral-health",
+      "location_name": "BJC Behavioral Health – primary address",
+      "physical_address": "1403 Olive Street, Suite 400, Saint Louis, MO 63103",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-1",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Main Office - St. Louis",
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-2",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-3",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Union Office",
+      "physical_address": "20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-washington-county-health-department",
+      "organization_id": "org-bb-washington-county-health-department",
+      "location_name": "Washington County Health Department",
+      "physical_address": "520 Purcell Dr., Potosi, MO 63664",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wn-sayers",
+      "organization_id": "org-wn-sayers",
+      "location_name": "Sayers Senior Center",
+      "physical_address": "109 Lawrence Street, Potosi, MO 63664",
+      "county": "Washington",
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-potosi-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Potosi Resource Center",
+      "physical_address": "10235 West State Highway E, Potosi, MO 63664",
+      "county": "Washington",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wn-ema",
+      "organization_id": "org-wn-ema",
+      "location_name": "Washington County Emergency Management",
+      "physical_address": "6900 Bill Gum Business Blvd, Potosi, MO",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-110014",
+      "organization_id": "org-sd-110014",
+      "location_name": "Kingston K-14 – liaison office",
+      "physical_address": "10047 Diamond Rd, Cadet, MO 63630",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-110029",
+      "organization_id": "org-sd-110029",
+      "location_name": "Potosi R-III – liaison office",
+      "physical_address": "400 North Mine, Potosi, MO 63664",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-110030",
+      "organization_id": "org-sd-110030",
+      "location_name": "Richwoods R-VII – liaison office",
+      "physical_address": "10788 State Hwy A, Richwoods, MO 63071",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-110031",
+      "organization_id": "org-sd-110031",
+      "location_name": "Valley R-VI – liaison office",
+      "physical_address": "1 Viking Dr, Caledonia, MO 63631",
+      "county": "Washington",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-hdm",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best (19 central Missouri counties) home-delivered meals for Boone County."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Home-Delivered Meals – Boone County",
+      "resource_description": "Home-delivered meals for older adults physically unable to attend a nutrition center; each meal meets one-third of daily nutrition requirements.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Senior Resources > In-Home Care & Caregiver Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best (19 central Missouri counties) home-delivered meals for Boone County.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals",
+      "populations_served": "Frail older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/boone",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/boone",
+        "https://www.agingbest.org/nutrition-activity-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-support",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Medicare Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver, In-Home & Social Connection Support Services",
+      "resource_description": "Caregiver case management, homemaker services, information and assistance, minor home repair/modification, respite, adult day care coordination, transportation coordination, friendly visitation, telephone reassurance and robotic pets for isolated older adults; long-term care ombudsman program.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Senior Resources > Medicare Help",
+        "Basic Need > Transportation",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211; (573) 443-5823",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker; information & assistance; minor home repair; respite; adult day care; transportation coordination; friendly visitation; telephone reassurance; ombudsman",
+      "populations_served": "Older adults and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services",
+        "https://www.agingbest.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc-col",
+      "organization_id": "org-cwd",
+      "location_ids": [
+        "loc-jc-col"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Central Workforce Development Region (19 counties including Audrain)."
+      },
+      "organization_name": "Central Workforce Development Board (Missouri Job Centers – Central Region)",
+      "program_name": "Columbia Missouri Job Center",
+      "resource_description": "Full-service Missouri Job Center for the Central Region offering career services, WIOA training funds and reemployment services.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "101 Park De Ville Drive, Suite E, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Central Workforce Development Region (19 counties including Audrain).",
+      "telephone_number": "(573) 441-6361",
+      "email_address": null,
+      "official_website": "https://cwdregion.com/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search and career counseling; WIOA training assistance; reemployment services; employer services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cwdregion.com/jobcenters/",
+      "source_urls": [
+        "https://cwdregion.com/jobcenters/",
+        "https://cwdregion.com/about-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-cs",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-out"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA serves Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve and Washington counties; Bollinger County Outreach Office in Marble Hill."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Community Services – LIHEAP Energy Assistance & Emergency Help (Marble Hill Outreach Office)",
+      "resource_description": "Family intake, assessment and referral; LIHEAP Energy Assistance and Energy Crisis Intervention (ECIP); privately funded energy programs (Dollar More, Dollar Help, Round-Up, Liberty Utilities); emergency food via local pantries and EFSP rent assistance when funds allow.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Community Resources",
+        "Basic Need > Food",
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "606 MO-34, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA serves Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve and Washington counties; Bollinger County Outreach Office in Marble Hill.",
+      "telephone_number": "573-238-4220 (Bollinger Outreach); energy assistance status (855) 234-2015; toll-free (800) 392-8663",
+      "email_address": null,
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "LIHEAP and ECIP; emergency energy programs; intake and referral; emergency food and rent assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income households in the EMAA service area; LIHEAP requires meeting income guidelines and responsibility for the heating bill; ECIP requires disconnection threat or low propane/wood",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Identification for everyone in the household (photo ID, Social Security card, birth certificate, etc.)",
+      "application_procedures": "Visit the local outreach office; LIHEAP applications accepted from elderly/disabled households Oct 1 and all others Nov 1 through Mar 31; with a disconnection notice visit within 3 days or fax to (573) 431-7377",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "TDD 1-800-735-2966",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/wp-json/wpgmza/v1/markers",
+      "source_urls": [
+        "https://eastmoaa.org/wp-json/wpgmza/v1/markers",
+        "https://eastmoaa.org/services/community-services/",
+        "https://eastmoaa.org/faqs/",
+        "https://eastmoaa.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-ww"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Women's Wellness Center (Family Planning & Show Me Healthy Women)",
+      "resource_description": "Confidential reproductive health care: birth control (including IUD and implant), pregnancy confirmation and preconception care, STD screening and treatment, well-woman exams and breast/cervical cancer screening; telehealth available.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau.",
+      "telephone_number": "573-334-2516 (Cape Girardeau)",
+      "email_address": "womenswellness@eastmoaa.org",
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "services_provided": "Family planning; pregnancy testing; STD screening; well-woman exams",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Low or no cost on a sliding fee scale; files Medicaid, managed care and most private plans; contraception at no cost for uninsured through The Right Time grant",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointments typically 2–3 weeks out for non-urgent concerns; telephone and video visits offered",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/services/womens-wellness/",
+      "source_urls": [
+        "https://eastmoaa.org/services/womens-wellness/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood: education, independence, finances and life skills support.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office.",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; life skills; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe9",
+      "organization_id": "org-spoe9",
+      "location_ids": [
+        "loc-spoe9"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Maries",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties."
+      },
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 9",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties. Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties.",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-arn",
+      "location_ids": [
+        "loc-mvc-arn"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Jefferson",
+          "Franklin",
+          "Washington"
+        ],
+        "description": "Arnold office serving Jefferson, Franklin, Washington counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Arnold Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "3675 West Outer Rd., Arnold, MO",
+      "county": "Jefferson",
+      "geographic_service_coverage_text": "Physical: Jefferson County. Coverage (regional): Jefferson, Franklin, Washington counties. Arnold office serving Jefferson, Franklin, Washington counties.",
+      "telephone_number": "636-865-5215",
+      "email_address": "VSOArnold@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Franklin%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Franklin%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-farm",
+      "location_ids": [
+        "loc-vr-farm"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron",
+          "Madison",
+          "Reynolds",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Farmington district office serving Iron, Madison, Reynolds, St. Francois, Ste. Genevieve, Washington, Wayne counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Farmington District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "901 Progress Drive, Suite 100, Farmington, MO 63640",
+      "county": "St. Francois",
+      "geographic_service_coverage_text": "Physical: St. Francois County. Coverage (regional): Iron, Madison, Reynolds, St. Francois, Ste. Genevieve, Washington, Wayne counties. Farmington district office serving Iron, Madison, Reynolds, St. Francois, Ste. Genevieve, Washington, Wayne counties.",
+      "telephone_number": "573-218-6100",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sf-hiv",
+      "organization_id": "org-bb-st-francois-county-health-center",
+      "location_ids": [
+        "loc-sf-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Crawford",
+          "Iron",
+          "Madison",
+          "Perry",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Missouri residents living with HIV under 300% FPL."
+      },
+      "organization_name": "St. Francois County Health Center",
+      "program_name": "Ryan White HIV/AIDS Case Management",
+      "resource_description": "Case management to establish and maintain HIV medical care and medications for Bollinger, Crawford, Iron, Madison, Perry, Ste. Genevieve, St. Francois and Washington counties.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1025 W. Main St, Park Hills, MO 63601",
+      "county": "St. Francois",
+      "geographic_service_coverage_text": "Physical: St. Francois County. Coverage (regional): Bollinger, Crawford, Iron, Madison, Perry, Ste. Genevieve, St. Francois, Washington counties. Missouri residents living with HIV under 300% FPL.",
+      "telephone_number": "573-431-1947",
+      "email_address": "LINDA.RAGSDALE@SFCHEALTH.ORG",
+      "official_website": "https://sfchealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM; late WIC/clinical clinics twice monthly",
+      "services_provided": "HIV case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sfchealth.org/services/hiv-aids-case-management/",
+      "source_urls": [
+        "https://sfchealth.org/services/hiv-aids-case-management/",
+        "https://sfchealth.org/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jf-ssvf",
+      "organization_id": "org-stpat",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Franklin",
+          "Jefferson",
+          "Lincoln",
+          "St. Charles",
+          "St. Francois",
+          "St. Louis",
+          "St. Louis City",
+          "Ste. Genevieve",
+          "Warren",
+          "Washington"
+        ],
+        "description": "VA-funded SSVF counties."
+      },
+      "organization_name": "St. Patrick Center – Supportive Services for Veteran Families",
+      "program_name": "Supportive Services for Veteran Families (SSVF)",
+      "resource_description": "Case management, homelessness prevention, rapid rehousing, healthcare navigation, food, rent/utility assistance and limited vehicle repair for veterans and their families; Jefferson County intake via DRA (x145).",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Franklin, Jefferson, Lincoln, St. Charles, St. Francois, St. Louis, St. Louis City, Ste. Genevieve, Warren, Washington counties. VA-funded SSVF counties.",
+      "telephone_number": "636-931-7696",
+      "email_address": null,
+      "official_website": "https://www.stpatrickcenter.org/",
+      "hours_of_operation": "Mon–Fri 8 AM–4:30 PM",
+      "services_provided": "Veteran housing stabilization",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jeffcohealth.org/wp-content/uploads/2026/07/Resource-Guide_Jefferson-County-MO_Updated-June-2026-FINAL.pdf",
+      "source_urls": [
+        "https://jeffcohealth.org/wp-content/uploads/2026/07/Resource-Guide_Jefferson-County-MO_Updated-June-2026-FINAL.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_ids": [
+        "loc-bb-foodbank-st-louis-area-foodbank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Lincoln",
+          "Montgomery",
+          "Pike",
+          "St. Charles",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington."
+      },
+      "organization_name": "St. Louis Area Foodbank",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington counties. Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington.",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null,
+      "official_website": "https://stlfoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://stlfoodbank.org/find-food/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://stlfoodbank.org/find-food/",
+        "https://stlfoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo021",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-potosi",
+      "location_ids": [
+        "loc-bb-pha-mo021"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "HUD lists the PHA's physical address in Washington County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Potosi",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO021 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "103 W CITADEL Drive, Potosi, MO 63664",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. HUD lists the PHA's physical address in Washington County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 438-2362",
+      "email_address": "office@potosihousing.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-east-missouri-action-agency",
+      "organization_id": "org-bb-east-missouri-action-agency",
+      "location_ids": [
+        "loc-bb-liheap-east-missouri-action-agency"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington."
+      },
+      "organization_name": "East Missouri Action Agency",
+      "program_name": "LIHEAP Energy Assistance Application Agency",
+      "resource_description": "Local contracted agency for Missouri's Low Income Home Energy Assistance Program (LIHEAP). Missouri DSS directs residents of the listed counties to send their LIHEAP application to this agency.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "403 Parkway Dr., Park Hills, MO 63601-0308",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, Ste. Genevieve, St. Francois, Washington counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington.",
+      "telephone_number": "(800) 392-8663",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-southeast-missouri-family-violence-council-semo",
+      "organization_id": "org-bb-southeast-missouri-family-violence-council-semo",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron",
+          "Madison",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Iron, Madison, St. Francois, Ste. Genevieve, Washington."
+      },
+      "organization_name": "Southeast Missouri Family Violence Council (SEMO)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (800) 663-9929; Shelter: (573) 358-4461; Office: (573) 358-3913.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Iron, Madison, Ste. Genevieve, St. Francois, Washington counties. MOCADSV public directory lists counties served: Iron, Madison, St. Francois, Ste. Genevieve, Washington.",
+      "telephone_number": "(800) 663-9929",
+      "email_address": null,
+      "official_website": "http://www.semofvc.net",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-dcai-disabled-citizen-alliance-for-independence",
+      "organization_id": "org-bb-dcai-disabled-citizen-alliance-for-independence",
+      "location_ids": [
+        "loc-bb-cil-dcai-disabled-citizen-alliance-for-independence"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Iron",
+          "Reynolds",
+          "Washington"
+        ],
+        "description": "MOSILC directory 'Serves': Iron, Crawford, Dent, Reynolds, Washington."
+      },
+      "organization_name": "DCAI – Disabled Citizen Alliance for Independence",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "8 Missouri Ave, Viburnum, MO 65566",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Iron, Reynolds, Washington counties. MOSILC directory 'Serves': Iron, Crawford, Dent, Reynolds, Washington.",
+      "telephone_number": "(573) 244-5402",
+      "email_address": "dcitizen@misn.com",
+      "official_website": "https://www.dcai.us/web/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-great-mines-health-center--washington",
+      "organization_id": "org-bb-great-mines-health-center",
+      "location_ids": [
+        "loc-bb-hrsa-great-mines-health-center--washington"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Site county per HRSA data (Washington). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "GREAT MINES HEALTH CENTER",
+      "program_name": "Health Center Sites – Washington County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Washington County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1 Southtowne Dr, Potosi, MO 63664",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Site county per HRSA data (Washington). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(573) 438-9355",
+      "email_address": null,
+      "official_website": "https://GMHCenter.org",
+      "hours_of_operation": "52.5 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-bjc-behavioral-health",
+      "organization_id": "org-bb-bjc-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-bjc-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Iron",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Washington"
+        ],
+        "description": "Missouri DMH assigned service area(s) 17B, 23, and 25; counties served: Washington, Iron, St. Louis County, St. Louis City, St. Francois."
+      },
+      "organization_name": "BJC Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 17B, 23, and 25.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1403 Olive Street, Suite 400, Saint Louis, MO 63103",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Iron, St. Francois, St. Louis County, St. Louis City, Washington counties. Missouri DMH assigned service area(s) 17B, 23, and 25; counties served: Washington, Iron, St. Louis County, St. Louis City, St. Francois.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lsem",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lsem-1",
+        "loc-bb-legal-lsem-2",
+        "loc-bb-legal-lsem-3"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Franklin",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "St. Charles",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington."
+      },
+      "organization_name": "Legal Services of Eastern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 21-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101; 801 Broadway, Room 200, Hannibal, MO 63401; 20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, St. Charles, St. Louis County, St. Louis City, Schuyler, Scotland, Shelby, Warren, Washington counties. Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington.",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null,
+      "official_website": "https://www.lsem.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/about/faq/",
+      "source_urls": [
+        "https://lsem.org/about/faq/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-washington-county-health-department",
+      "organization_id": "org-bb-washington-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-washington-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Washington County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Washington County Health Department",
+      "program_name": "Local Public Health Agency Services",
+      "resource_description": "Local public health agency (city/county health department) listed in the Missouri DHSS Local Public Health Agency Directory. Missouri's local public health agencies operate independently and contract with DHSS to deliver public health services in the communities they serve; contact the agency for its specific clinic services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "520 Purcell Dr., Potosi, MO 63664",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. DHSS Local Public Health Agency Directory lists this agency for Washington County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 438-2164",
+      "email_address": "sdouglas@wcmohealth.org",
+      "official_website": "https://www.wcmohealth.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=11",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=11",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/washington-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wn-sayers",
+      "organization_id": "org-wn-sayers",
+      "location_ids": [
+        "loc-wn-sayers"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Older adults in Washington County."
+      },
+      "organization_name": "Sayers Senior Center",
+      "program_name": "Sayers Senior Center (Aging Best Nutrition & Activity Center)",
+      "resource_description": "Aging Best nutrition and activity center in Potosi.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "109 Lawrence Street, Potosi, MO 63664",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Older adults in Washington County.",
+      "telephone_number": "(573) 438-3237",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Monday–Friday 8 AM–4 PM",
+      "services_provided": "Senior meals; activities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/washington",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/washington"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wn-svdp",
+      "organization_id": "org-wn-svdp",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Households in need; TEFAP food from the St. Louis Area Foodbank."
+      },
+      "organization_name": "St. James Catholic Church – St. Vincent de Paul Food Pantry",
+      "program_name": "St. Vincent de Paul Food Pantry (St. James, Potosi)",
+      "resource_description": "Monthly drive-through food distribution (food loaded into trunks/truck beds) with TEFAP commodities; Mobile Market dates posted at the pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Washington County. Households in need; TEFAP food from the St. Louis Area Foodbank.",
+      "telephone_number": "573-438-0859",
+      "email_address": null,
+      "official_website": "https://www.stjames-potosi.org/",
+      "hours_of_operation": "3rd Saturday of each month 7:00–10:00 AM",
+      "services_provided": "Monthly food distribution; TEFAP",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.stjames-potosi.org/food-pantry",
+      "source_urls": [
+        "https://www.stjames-potosi.org/food-pantry"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wn-lib",
+      "organization_id": "org-wn-lib",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Washington County residents."
+      },
+      "organization_name": "Washington County Library",
+      "program_name": "Washington County Library (Potosi)",
+      "resource_description": "County library in Potosi, the county seat.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "additional_service_classifications": [
+        "Family & Community > Community Resources"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Washington County. Washington County residents.",
+      "telephone_number": "(573) 438-4691",
+      "email_address": null,
+      "official_website": "https://thewashingtoncountylibrary.com/",
+      "hours_of_operation": "Monday 9 AM–7 PM; Tuesday–Friday 9 AM–5 PM; Saturday 9 AM–1 PM",
+      "services_provided": "Library services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://thewashingtoncountylibrary.com/contact/",
+      "source_urls": [
+        "https://thewashingtoncountylibrary.com/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-potosi-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-potosi-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Office located in Washington County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "10235 West State Highway E, Potosi, MO 63664",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Office located in Washington County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-wn-ema",
+      "location_ids": [
+        "loc-wn-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Washington County."
+      },
+      "organization_name": "Washington County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Matthew Hart) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "6900 Bill Gum Business Blvd, Potosi, MO",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Washington County.",
+      "telephone_number": "(573) 438-3635",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=221",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=221"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-110014",
+      "organization_id": "org-sd-110014",
+      "location_ids": [
+        "loc-sd-110014"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Kingston K-14 attendance area (Washington County)."
+      },
+      "organization_name": "Kingston K-14",
+      "program_name": "Kingston K-14 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "10047 Diamond Rd, Cadet, MO 63630",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Kingston K-14 attendance area (Washington County).",
+      "telephone_number": "(573) 438-4982 (liaison: Jennifer Boyster)",
+      "email_address": "boyster.jenny@k-14.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-110029",
+      "organization_id": "org-sd-110029",
+      "location_ids": [
+        "loc-sd-110029"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Potosi R-III attendance area (Washington County)."
+      },
+      "organization_name": "Potosi R-III",
+      "program_name": "Potosi R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "400 North Mine, Potosi, MO 63664",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Potosi R-III attendance area (Washington County).",
+      "telephone_number": "(573) 438-5485 (liaison: Nicole Portell)",
+      "email_address": "nportell@potosir3.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-110030",
+      "organization_id": "org-sd-110030",
+      "location_ids": [
+        "loc-sd-110030"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Richwoods R-VII attendance area (Washington County)."
+      },
+      "organization_name": "Richwoods R-VII",
+      "program_name": "Richwoods R-VII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "10788 State Hwy A, Richwoods, MO 63071",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Richwoods R-VII attendance area (Washington County).",
+      "telephone_number": "(573) 678-2257 (liaison: Sherry Souders)",
+      "email_address": "ssouders@richwoods.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-110031",
+      "organization_id": "org-sd-110031",
+      "location_ids": [
+        "loc-sd-110031"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Washington"
+        ],
+        "description": "Valley R-VI attendance area (Washington County)."
+      },
+      "organization_name": "Valley R-VI",
+      "program_name": "Valley R-VI – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1 Viking Dr, Caledonia, MO 63631",
+      "county": "Washington",
+      "geographic_service_coverage_text": "Physical: Washington County. Coverage (county): Washington County. Valley R-VI attendance area (Washington County).",
+      "telephone_number": "(573) 779-3900 (liaison: Ashley Jones)",
+      "email_address": "ajones@valley.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Washington County Health Department (wcmohealth.org)",
+      "program_name": "Hours, services and county resource guide",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "reason": "Department site did not respond to fetches (timeout/500); published DHSS address and phone only. Its resource guide PDF is dated 2015 and was not used.",
+      "partial_contact": "(573) 438-2164",
+      "partial_url": "https://www.wcmohealth.org/"
+    },
+    {
+      "organization_name": "Other Washington County food pantries (Life Church, The Overflow, others)",
+      "program_name": "Hours and contacts",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Found only on a non-official community guide site.",
+      "partial_contact": null,
+      "partial_url": "https://washingtoncounty.guide/"
+    }
+  ]
+}

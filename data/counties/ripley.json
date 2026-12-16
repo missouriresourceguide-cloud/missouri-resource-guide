@@ -1,0 +1,2904 @@
+{
+  "metadata": {
+    "county": "Ripley",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 26,
+    "total_programs": 33,
+    "total_service_locations": 31,
+    "programs_physically_in_county": 15,
+    "programs_regional_or_out_of_county": 18,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 32,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Parenting Assistance",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Employment",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Child Care",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "ripleycountyhealth.com pages",
+        "DHSS LPHA page",
+        "agingmatters2u.com Doniphan and undated Ripley County resource guide (leads only)",
+        "semofoodbank.org pantry list (food bank partner list)",
+        "MVC VSO map (Poplar Bluff reuse)",
+        "SEMA county page",
+        "OATS Ripley page (fetch failed)"
+      ]
+    },
+    "notes": "Phase 4 batch 17 hand-verified file for Ripley County (Doniphan, Naylor, Fairdealing, Gatewood, Oxly). DV shelter addresses intentionally omitted. Local listings from the Ripley County Public Health Center, Aging Matters, Southeast Missouri Food Bank and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 17"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(573) 651-4806",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-wp",
+      "organization_name": "Missouri Vocational Rehabilitation – West Plains District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "417-895-6400",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-pb",
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-south-central-missouri-community-action-agency",
+      "organization_name": "South Central Missouri Community Action Agency",
+      "official_website": null,
+      "telephone_number": "(800) 325-4633",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-haven-house",
+      "organization_name": "Haven House",
+      "official_website": "http://www.havenhousepoplarbluff.org",
+      "telephone_number": "(573) 686-5064",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "official_website": "https://missouri.kvc.org/crisis-support-for-women-children/",
+      "telephone_number": "(800) 681-1419",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ilcsemo-independent-living-center-of-southeast-missouri",
+      "organization_name": "ILCSEMO – Independent Living Center of Southeast Missouri",
+      "official_website": "https://www.ilcsemo.org",
+      "telephone_number": "(573) 686-2333",
+      "email_address": "info@ilcsemo.org"
+    },
+    {
+      "id": "org-bb-big-springs-medical-association-inc",
+      "organization_name": "BIG SPRINGS MEDICAL ASSOCIATION INC.",
+      "official_website": "https://www.mohigh.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ripley-county-public-health-center",
+      "organization_name": "Ripley County Public Health Center",
+      "official_website": "https://www.ripleycountyhealth.com",
+      "telephone_number": "(573) 996-2181",
+      "email_address": "Tammy.Cosgrove@lpha.mo.gov"
+    },
+    {
+      "id": "org-ri-dnc",
+      "organization_name": "Doniphan Nutrition Center (Ripley County Senior Citizens Club / Doniphan Oaks)",
+      "official_website": "https://www.agingmatters2u.com/doniphan",
+      "telephone_number": "573-996-3070",
+      "email_address": "doniphanoaks@gmail.com"
+    },
+    {
+      "id": "org-ri-lom",
+      "organization_name": "Lean On Me Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-351-8132",
+      "email_address": null
+    },
+    {
+      "id": "org-ri-reese",
+      "organization_name": "Love, Reese Community Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-339-0052",
+      "email_address": null
+    },
+    {
+      "id": "org-msuwp-ael",
+      "organization_name": "Missouri State University-West Plains – Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "417-255-7744",
+      "email_address": "joanwright@missouristate.edu"
+    },
+    {
+      "id": "org-bb-fcc-behavioral-health",
+      "organization_name": "FCC Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-ri-ema",
+      "organization_name": "Ripley County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 707-0568",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-091092",
+      "organization_name": "Doniphan R-I",
+      "official_website": null,
+      "telephone_number": "(573) 996-3667",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-091091",
+      "organization_name": "Naylor R-II",
+      "official_website": null,
+      "telephone_number": "(573) 399-2505",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-091095",
+      "organization_name": "Ripley County R-III",
+      "official_website": null,
+      "telephone_number": "(573) 255-3213",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-091093",
+      "organization_name": "Ripley County R-IV",
+      "official_website": null,
+      "telephone_number": "(573) 996-0204",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy-se",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Southeast Region transition specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-wp",
+      "organization_id": "org-vr-wp",
+      "location_name": "Missouri Vocational Rehabilitation – West Plains",
+      "physical_address": "3417 Division Drive, Suite 2, West Plains, MO 65775",
+      "county": "Howell",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-pb",
+      "organization_id": "org-mvc-pb",
+      "location_name": "Poplar Bluff Veteran Service Office",
+      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "location_name": "KVC Women's Crisis Center (formerly Great Circle) – Main Office",
+      "physical_address": "204 E Summit St., Doniphan, MO 63935",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-ilcsemo-independent-living-center-of-southeast-m",
+      "organization_id": "org-bb-ilcsemo-independent-living-center-of-southeast-missouri",
+      "location_name": "ILCSEMO – Independent Living Center of Southeast Missouri",
+      "physical_address": "511 Cedar St, Poplar Bluff, MO 63901",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-1",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Dental - Doniphan",
+      "physical_address": "109 Plum St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-2",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Dental - Doniphan",
+      "physical_address": "4 Hospital Dr, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-3",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Doniphan North",
+      "physical_address": "109 Leroux St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-4",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Doniphan South",
+      "physical_address": "109 Plum St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-5",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Health Care - Naylor",
+      "physical_address": "220 Broad St, Naylor, MO 63953",
+      "county": "Ripley",
+      "hours_of_operation": "8.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-6",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Urgent Care - Doniphan",
+      "physical_address": "109 Plum St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "42 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-big-springs-medical-association-inc--ripley-7",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_name": "Missouri Highlands Urgent Care Lab",
+      "physical_address": "109 Plum St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-ripley-county-public-health-center",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_name": "Ripley County Public Health Center",
+      "physical_address": "1003 East Locust St., Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ri-hd",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_name": "Ripley County Public Health Center",
+      "physical_address": "1003 E Locust, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "Monday–Thursday 7:00 AM–5:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ri-dnc",
+      "organization_id": "org-ri-dnc",
+      "location_name": "Doniphan Nutrition Center",
+      "physical_address": "715 East Washington, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ri-lom",
+      "organization_id": "org-ri-lom",
+      "location_name": "Lean On Me Food Pantry",
+      "physical_address": "202 W. Highway St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ri-reese",
+      "organization_id": "org-ri-reese",
+      "location_name": "Love, Reese Community Food Pantry",
+      "physical_address": "120 SW Front St, Naylor, MO 63953",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-msuwp-ael",
+      "location_name": "Missouri State University-West Plains – Adult Education & Literacy",
+      "physical_address": "128 Garfield Avenue, West Plains, MO 65775",
+      "county": "Howell",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-fcc-behavioral-health",
+      "organization_id": "org-bb-fcc-behavioral-health",
+      "location_name": "FCC Behavioral Health – primary address",
+      "physical_address": "925 Highway VV, P.O. Box 71, Kennett, MO 63857",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-doniphan-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Doniphan Resource Center",
+      "physical_address": "993 US Highway 160 E, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH and 9 am to 5 pm W. Closed 12 pm- 1 pm for lunch. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ri-ema",
+      "organization_id": "org-ri-ema",
+      "location_name": "Ripley County Emergency Management",
+      "physical_address": "505 N. LaFayette, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-091092",
+      "organization_id": "org-sd-091092",
+      "location_name": "Doniphan R-I – liaison office",
+      "physical_address": "401 Walnut Street, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-091091",
+      "organization_id": "org-sd-091091",
+      "location_name": "Naylor R-II – liaison office",
+      "physical_address": "301 E Batten Street, Naylor, MO 63953",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-091095",
+      "organization_id": "org-sd-091095",
+      "location_name": "Ripley County R-III – liaison office",
+      "physical_address": "11111 State Highway 142W, Gatewood, MO 63942",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-091093",
+      "organization_id": "org-sd-091093",
+      "location_name": "Ripley County R-IV – liaison office",
+      "physical_address": "3277 Us Highway 160 W, Doniphan, MO 63935",
+      "county": "Ripley",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard"
+        ],
+        "description": "LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal representation for low-income and elderly residents in domestic/sexual violence (orders of protection), family, consumer, housing, public benefits and elder law matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Domestic Violence Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard counties. LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties.",
+      "telephone_number": "(573) 651-4806; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income and elderly; based on household income, assets and the legal problem; no criminal, municipal, personal injury or workers' compensation cases",
+      "income_requirements": null,
+      "cost_of_services": "Free; clients may be responsible for court costs",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by telephone or online; contact the office serving your county",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish application information available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy-se"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Children's Division Southeast Region (25 counties)."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program",
+      "program_name": "Older Youth Program (Chafee Transition Services) – Southeast Region",
+      "resource_description": "Transition specialist support for current and former foster youth: independent living skills, Chafee services and aftercare.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Children's Division Southeast Region (25 counties).",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Older youth transition services; Chafee independent living support",
+      "populations_served": "Current and former foster youth",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-wp",
+      "location_ids": [
+        "loc-vr-wp"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Carter",
+          "Howell",
+          "Oregon",
+          "Ozark",
+          "Ripley",
+          "Shannon",
+          "Texas"
+        ],
+        "description": "West Plains district office serving Carter, Howell, Oregon, Ozark, Ripley, Shannon and Texas counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – West Plains District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "3417 Division Drive, Suite 2, West Plains, MO 65775",
+      "county": "Howell",
+      "geographic_service_coverage_text": "Physical: Howell County. Coverage (regional): Carter, Howell, Oregon, Ozark, Ripley, Shannon, Texas counties. West Plains district office serving Carter, Howell, Oregon, Ozark, Ripley, Shannon and Texas counties.",
+      "telephone_number": "417-895-6400; toll-free 1-877-222-8959",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-pb",
+      "location_ids": [
+        "loc-mvc-pb"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Wayne",
+          "Carter",
+          "Ripley",
+          "Dunklin",
+          "Pemiscot"
+        ],
+        "description": "Poplar Bluff office serving Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
+      "county": "Butler",
+      "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties. Poplar Bluff office serving Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties.",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Southeast Missouri Food Bank supplies partner pantries in Ripley County (Doniphan, Naylor).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-south-central-missouri-community-action-agency",
+      "organization_id": "org-bb-south-central-missouri-community-action-agency",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dent",
+          "Reynolds",
+          "Ripley",
+          "Shannon",
+          "Wayne"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Butler, Carter, Dent, Reynolds, Ripley, Shannon, Wayne."
+      },
+      "organization_name": "South Central Missouri Community Action Agency",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "South Central Missouri Community Action Agency administers LIHEAP heating/cooling assistance and energy crisis help for Ripley County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dent, Reynolds, Ripley, Shannon, Wayne counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Butler, Carter, Dent, Reynolds, Ripley, Shannon, Wayne.",
+      "telephone_number": "(800) 325-4633",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-haven-house",
+      "organization_id": "org-bb-haven-house",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Ripley",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Ripley, Stoddard, Wayne."
+      },
+      "organization_name": "Haven House",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Services for Batterers. Phone lines: Hotline (Toll-Free): (573) 686-5064; Text Hotline: (573) 429-5730; Shelter: (573) 686-4873; Main Office: (573) 686-4873.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Ripley, Stoddard, Wayne counties. MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Ripley, Stoddard, Wayne.",
+      "telephone_number": "(573) 686-5064",
+      "email_address": null,
+      "official_website": "http://www.havenhousepoplarbluff.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Services for batterers",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; TTY",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-kvc-womens-crisis-center-formerly-great-circle",
+      "organization_id": "org-bb-kvc-womens-crisis-center-formerly-great-circle",
+      "location_ids": [
+        "loc-bb-mocadsv-kvc-womens-crisis-center-formerly-great-circle"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Oregon",
+          "Reynolds",
+          "Ripley",
+          "Shannon",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne."
+      },
+      "organization_name": "KVC Women's Crisis Center (formerly Great Circle)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (800) 681-1419; Shelter: (573) 996-2648; Main Office: (573) 996-2648.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "204 E Summit St., Doniphan, MO 63935",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne counties. MOCADSV public directory lists counties served: Butler, Carter, Dunklin, Howell, Iron, Oregon, Reynolds, Ripley, Shannon, Stoddard, Wayne.",
+      "telephone_number": "(800) 681-1419",
+      "email_address": null,
+      "official_website": "https://missouri.kvc.org/crisis-support-for-women-children/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "American Sign Language fluency; Spanish; Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-ilcsemo-independent-living-center-of-southeast-m",
+      "organization_id": "org-bb-ilcsemo-independent-living-center-of-southeast-missouri",
+      "location_ids": [
+        "loc-bb-cil-ilcsemo-independent-living-center-of-southeast-m"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Ripley",
+          "Wayne"
+        ],
+        "description": "MOSILC directory 'Serves': Butler, Carter, Ripley, and Wayne."
+      },
+      "organization_name": "ILCSEMO – Independent Living Center of Southeast Missouri",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "511 Cedar St, Poplar Bluff, MO 63901",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Ripley, Wayne counties. MOSILC directory 'Serves': Butler, Carter, Ripley, and Wayne.",
+      "telephone_number": "(573) 686-2333",
+      "email_address": "info@ilcsemo.org",
+      "official_website": "https://www.ilcsemo.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-big-springs-medical-association-inc--ripley",
+      "organization_id": "org-bb-big-springs-medical-association-inc",
+      "location_ids": [
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-1",
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-2",
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-3",
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-4",
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-5",
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-6",
+        "loc-bb-hrsa-big-springs-medical-association-inc--ripley-7"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Site county per HRSA data (Ripley). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "BIG SPRINGS MEDICAL ASSOCIATION INC.",
+      "program_name": "Health Center Sites – Ripley County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 7 active permanent service delivery site(s) in Ripley County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "109 Plum St, Doniphan, MO 63935; 4 Hospital Dr, Doniphan, MO 63935; 109 Leroux St, Doniphan, MO 63935; 109 Plum St, Doniphan, MO 63935; 220 Broad St, Naylor, MO 63953; 109 Plum St, Doniphan, MO 63935; 109 Plum St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Site county per HRSA data (Ripley). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.mohigh.org",
+      "hours_of_operation": "Missouri Highlands Dental - Doniphan: 40 hours per week (HRSA-reported); Missouri Highlands Dental - Doniphan: 40 hours per week (HRSA-reported); Missouri Highlands Health Care - Doniphan North: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Doniphan South: 42 hours per week (HRSA-reported); Missouri Highlands Health Care - Naylor: 8.5 hours per week (HRSA-reported); Missouri Highlands Urgent Care - Doniphan: 42 hours per week (HRSA-reported); Missouri Highlands Urgent Care Lab: 50 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-ripley-county-public-health-center",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_ids": [
+        "loc-bb-lpha-ripley-county-public-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Ripley County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Ripley County Public Health Center",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Ripley County Public Health Center in Doniphan provides immunizations, WIC, screenings, STD/HIV and TB testing and treatment, women's health and Show Me Healthy Women screenings, prenatal case management, older-adult diabetic services, vital records and environmental inspections.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1003 East Locust St., Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. DHSS Local Public Health Agency Directory lists this agency for Ripley County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 996-2181",
+      "email_address": "Tammy.Cosgrove@lpha.mo.gov",
+      "official_website": "https://www.ripleycountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; WIC; screenings; STD/TB testing; women's health; vital records; inspections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/ripley-county-public-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.ripleycountyhealth.com/",
+        "https://www.ripleycountyhealth.com/contact.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-clinic",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_ids": [
+        "loc-ri-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Ripley County residents of all ages."
+      },
+      "organization_name": "Ripley County Public Health Center",
+      "program_name": "Clinic Services: Immunizations, STD/TB Testing & Screenings",
+      "resource_description": "Walk-in childhood immunizations (no appointment), adult and flu vaccines, STD and HIV testing and treatment, TB testing and medication, blood pressure, anemia, lead, vision, hearing and developmental screenings, and diabetic services and chronic-disease injections for older adults.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1003 E Locust, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Ripley County residents of all ages.",
+      "telephone_number": "573-996-2181",
+      "email_address": "Tammy.Cosgrove@lpha.mo.gov",
+      "official_website": "https://www.ripleycountyhealth.com",
+      "hours_of_operation": "Monday–Thursday 7:00 AM–5:30 PM",
+      "services_provided": "Immunizations; STD/HIV and TB testing; screenings; diabetic services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ripleycountyhealth.com/screenings.php",
+      "source_urls": [
+        "https://www.ripleycountyhealth.com/screenings.php",
+        "https://www.ripleycountyhealth.com/contact.php",
+        "https://www.ripleycountyhealth.com/services.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-women",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_ids": [
+        "loc-ri-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Women; Show Me Healthy Women for qualified clients."
+      },
+      "organization_name": "Ripley County Public Health Center",
+      "program_name": "Women's Wellness, Show Me Healthy Women & Prenatal Case Management",
+      "resource_description": "Women's wellness screenings by a nurse practitioner, Show Me Healthy Women Pap smears, pelvic and breast exams and mammograms for qualified women, pregnancy testing, high-risk pregnancy counseling and prenatal case management.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1003 E Locust, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Women; Show Me Healthy Women for qualified clients.",
+      "telephone_number": "573-996-2181",
+      "email_address": "Tammy.Cosgrove@lpha.mo.gov",
+      "official_website": "https://www.ripleycountyhealth.com",
+      "hours_of_operation": "Monday–Thursday 7:00 AM–5:30 PM",
+      "services_provided": "Women's health screenings; pregnancy testing; prenatal case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ripleycountyhealth.com/screenings.php",
+      "source_urls": [
+        "https://www.ripleycountyhealth.com/screenings.php",
+        "https://www.ripleycountyhealth.com/contact.php",
+        "https://www.ripleycountyhealth.com/services.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-wic",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_ids": [
+        "loc-ri-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Pregnant and postpartum women, infants and children meeting WIC guidelines."
+      },
+      "organization_name": "Ripley County Public Health Center",
+      "program_name": "WIC (Food Supplement & Nutrition Education)",
+      "resource_description": "WIC food benefits and nutrition education by appointment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1003 E Locust, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Pregnant and postpartum women, infants and children meeting WIC guidelines.",
+      "telephone_number": "573-996-2181",
+      "email_address": "Tammy.Cosgrove@lpha.mo.gov",
+      "official_website": "https://www.ripleycountyhealth.com",
+      "hours_of_operation": "Monday–Thursday 7:00 AM–5:30 PM",
+      "services_provided": "WIC foods; nutrition education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ripleycountyhealth.com/services.php",
+      "source_urls": [
+        "https://www.ripleycountyhealth.com/services.php",
+        "https://www.ripleycountyhealth.com/contact.php",
+        "https://www.ripleycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-vital",
+      "organization_id": "org-bb-ripley-county-public-health-center",
+      "location_ids": [
+        "loc-ri-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Eligible requesters with photo ID; mail requests must be notarized."
+      },
+      "organization_name": "Ripley County Public Health Center",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth (after 1920) and death (after 1980) certificates in person or by notarized mail request.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1003 E Locust, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Eligible requesters with photo ID; mail requests must be notarized.",
+      "telephone_number": "573-996-2181",
+      "email_address": "Tammy.Cosgrove@lpha.mo.gov",
+      "official_website": "https://www.ripleycountyhealth.com",
+      "hours_of_operation": "Monday–Thursday 7:00 AM–5:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first copy, $11 each additional",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ripleycountyhealth.com/vital-records.php",
+      "source_urls": [
+        "https://www.ripleycountyhealth.com/vital-records.php",
+        "https://www.ripleycountyhealth.com/contact.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-dnc",
+      "organization_id": "org-ri-dnc",
+      "location_ids": [
+        "loc-ri-dnc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Older adults; home-delivered meals to Doniphan, Briar, Gatewood, Oxly, Fairdealing, Pine, Bardley, Currentview and Grandin."
+      },
+      "organization_name": "Doniphan Nutrition Center (Ripley County Senior Citizens Club / Doniphan Oaks)",
+      "program_name": "Doniphan Nutrition Center",
+      "resource_description": "Aging Matters senior center with daily lunch, home-delivered meals across much of the county, bingo, exercise, quilting, blood pressure and sugar checks and foot care.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "715 East Washington, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Older adults; home-delivered meals to Doniphan, Briar, Gatewood, Oxly, Fairdealing, Pine, Bardley, Currentview and Grandin.",
+      "telephone_number": "573-996-3070",
+      "email_address": "doniphanoaks@gmail.com",
+      "official_website": "https://www.agingmatters2u.com/doniphan",
+      "hours_of_operation": "Center 7:00 AM–2:00 PM; lunch 11:00 AM–1:00 PM",
+      "services_provided": "Senior meals; home-delivered meals; activities; health checks",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/doniphan",
+      "source_urls": [
+        "https://www.agingmatters2u.com/doniphan",
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-lom",
+      "organization_id": "org-ri-lom",
+      "location_ids": [
+        "loc-ri-lom"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Ripley County area."
+      },
+      "organization_name": "Lean On Me Food Pantry",
+      "program_name": "Lean On Me Food Pantry",
+      "resource_description": "Southeast Missouri Food Bank partner pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "202 W. Highway St, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Ripley County area.",
+      "telephone_number": "573-351-8132",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd & 4th Monday 9:30 AM–2:00 PM (USDA and USDA senior distribution)",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ri-reese",
+      "organization_id": "org-ri-reese",
+      "location_ids": [
+        "loc-ri-reese"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Ripley County area."
+      },
+      "organization_name": "Love, Reese Community Food Pantry",
+      "program_name": "Love, Reese Community Food Pantry",
+      "resource_description": "Southeast Missouri Food Bank partner pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "120 SW Front St, Naylor, MO 63953",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Ripley County area.",
+      "telephone_number": "573-339-0052",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "1st Wednesday 5:00–7:00 PM and by appointment",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-msuwp-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "DESE-funded AEL program with a Poplar Bluff class site."
+      },
+      "organization_name": "Missouri State University-West Plains – Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Poplar Bluff",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "128 Garfield Avenue, West Plains, MO 65775",
+      "county": "Howell",
+      "geographic_service_coverage_text": "Physical: Howell County. Coverage (regional): Ripley County. DESE-funded AEL program with a Poplar Bluff class site.",
+      "telephone_number": "417-255-7744",
+      "email_address": "joanwright@missouristate.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-fcc-behavioral-health",
+      "organization_id": "org-bb-fcc-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-fcc-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Butler",
+          "Carter",
+          "Dunklin",
+          "Pemiscot",
+          "Reynolds",
+          "Ripley",
+          "Wayne"
+        ],
+        "description": "Missouri DMH assigned service area(s) 19; counties served: Reynolds, Carter, Wayne, Ripley, Butler, Dunklin, Pemiscot."
+      },
+      "organization_name": "FCC Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Ripley County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "925 Highway VV, P.O. Box 71, Kennett, MO 63857",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Butler, Carter, Dunklin, Pemiscot, Reynolds, Ripley, Wayne counties. Missouri DMH assigned service area(s) 19; counties served: Reynolds, Carter, Wayne, Ripley, Butler, Dunklin, Pemiscot.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-doniphan-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-doniphan-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Office located in Ripley County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "993 US Highway 160 E, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Office located in Ripley County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH and 9 am to 5 pm W. Closed 12 pm- 1 pm for lunch. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-ri-ema",
+      "location_ids": [
+        "loc-ri-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Ripley County."
+      },
+      "organization_name": "Ripley County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Lance Pigg) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "505 N. LaFayette, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Ripley County.",
+      "telephone_number": "(573) 707-0568",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=181",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=181"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-091092",
+      "organization_id": "org-sd-091092",
+      "location_ids": [
+        "loc-sd-091092"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Doniphan R-I attendance area (Ripley County)."
+      },
+      "organization_name": "Doniphan R-I",
+      "program_name": "Doniphan R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "401 Walnut Street, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Doniphan R-I attendance area (Ripley County).",
+      "telephone_number": "(573) 996-3667 (liaison: Chera Dean)",
+      "email_address": "cdean@doniphanr1.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-091091",
+      "organization_id": "org-sd-091091",
+      "location_ids": [
+        "loc-sd-091091"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Naylor R-II attendance area (Ripley County)."
+      },
+      "organization_name": "Naylor R-II",
+      "program_name": "Naylor R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "301 E Batten Street, Naylor, MO 63953",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Naylor R-II attendance area (Ripley County).",
+      "telephone_number": "(573) 399-2505 (liaison: Chasidy Sullivan)",
+      "email_address": "chasidysullivan@naylor.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-091095",
+      "organization_id": "org-sd-091095",
+      "location_ids": [
+        "loc-sd-091095"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Ripley County R-III attendance area (Ripley County)."
+      },
+      "organization_name": "Ripley County R-III",
+      "program_name": "Ripley County R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "11111 State Highway 142W, Gatewood, MO 63942",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Ripley County R-III attendance area (Ripley County).",
+      "telephone_number": "(573) 255-3213 (liaison: Lauren Patterson)",
+      "email_address": "laurenpatterson@gatewoodmustangs.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-091093",
+      "organization_id": "org-sd-091093",
+      "location_ids": [
+        "loc-sd-091093"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Ripley"
+        ],
+        "description": "Ripley County R-IV attendance area (Ripley County)."
+      },
+      "organization_name": "Ripley County R-IV",
+      "program_name": "Ripley County R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "3277 Us Highway 160 W, Doniphan, MO 63935",
+      "county": "Ripley",
+      "geographic_service_coverage_text": "Physical: Ripley County. Coverage (county): Ripley County. Ripley County R-IV attendance area (Ripley County).",
+      "telephone_number": "(573) 996-0204 (liaison: Fawn Knight)",
+      "email_address": "fknight@lonestar.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Ripley County Transit",
+      "program_name": "Service details",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "reason": "Listed only by phone (573-996-2272) in Aging Matters' undated Ripley County resource guide; no OATS Ripley page found.",
+      "partial_contact": "573-996-2272",
+      "partial_url": "https://www.agingmatters2u.com/_files/ugd/01c805_a4dd89970361467c938569c757cc22c6.pdf"
+    },
+    {
+      "organization_name": "Naylor Senior Center",
+      "program_name": "Address, hours and meals",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Listed only by phone (573-399-2712) in Aging Matters' undated resource guide.",
+      "partial_contact": "573-399-2712",
+      "partial_url": "https://www.agingmatters2u.com/_files/ugd/01c805_a4dd89970361467c938569c757cc22c6.pdf"
+    },
+    {
+      "organization_name": "Ripley County Caring Community Partnership; Ripley County Housing Authority",
+      "program_name": "Contact details and services",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Named in the undated Aging Matters guide without verifiable details (housing authority phone 573-785-6402 has a Poplar Bluff exchange).",
+      "partial_contact": null,
+      "partial_url": "https://www.agingmatters2u.com/_files/ugd/01c805_a4dd89970361467c938569c757cc22c6.pdf"
+    },
+    {
+      "organization_name": "Adult education class site",
+      "program_name": "In-county class site",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "reason": "DESE lists no Ripley County class site; MSU-West Plains' nearest site is Poplar Bluff.",
+      "partial_contact": "417-255-7744",
+      "partial_url": null
+    }
+  ]
+}

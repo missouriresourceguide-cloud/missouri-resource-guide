@@ -1,0 +1,3800 @@
+{
+  "metadata": {
+    "county": "Perry",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 31,
+    "total_programs": 45,
+    "total_service_locations": 36,
+    "programs_physically_in_county": 15,
+    "programs_regional_or_out_of_county": 30,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 36,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Volunteer & Civic Engagement",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Employment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Child Care",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 4,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "perrycountyhealth.com pages (included)",
+        "DHSS LPHA page (included)",
+        "agingmatters2u.com Perryville + cityofperryville.com senior center (included)",
+        "EMAA community services locations (included)",
+        "semofoodbank.org pantries + acts242fbc.org (included)",
+        "ridesmts.org Perry (included)",
+        "MVC VSO map (included)",
+        "SEMA county page (included)",
+        "Perry County resource guide 10/2022 and Aging Matters guide (leads only)"
+      ]
+    },
+    "notes": "Phase 4 batch 14 hand-verified file for Perry County (Perryville, Altenburg, Frohna). DV shelter addresses intentionally omitted. Local listings come from the Perry County Health Department, Aging Matters and the City of Perryville, EMAA, SEMO Food Bank partners, SMTS, MVC and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 14"
+  },
+  "organizations": [
+    {
+      "id": "org-ct",
+      "organization_name": "Cross Trails Medical Center – Marble Hill",
+      "official_website": "https://crosstrails.us/",
+      "telephone_number": "(573) 238-2725",
+      "email_address": null
+    },
+    {
+      "id": "org-emaa",
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "official_website": "https://eastmoaa.org/",
+      "telephone_number": "(573) 238-4220",
+      "email_address": null
+    },
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-sadi",
+      "organization_name": "SEMO Alliance for Disability Independence (SADI)",
+      "official_website": "https://sadi.org/",
+      "telephone_number": "(573) 651-6464",
+      "email_address": null
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "telephone_number": "573-472-5300",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-cottage",
+      "organization_name": "The Cottage Domestic Violence Shelter (formerly Regional Family Crisis Center)",
+      "official_website": "https://cottagedvs.org/",
+      "telephone_number": "1-877-527-4747",
+      "email_address": null
+    },
+    {
+      "id": "org-nasv",
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "official_website": "https://semonasv.org/",
+      "telephone_number": "(573) 332-1900",
+      "email_address": "info@semonasv.org"
+    },
+    {
+      "id": "org-juv",
+      "organization_name": "32nd Judicial Circuit Juvenile Office",
+      "official_website": "https://www.capecounty.us/juvenile-office",
+      "telephone_number": "(573) 334-6001",
+      "email_address": null
+    },
+    {
+      "id": "org-cpsemo",
+      "organization_name": "Community Partnership of Southeast Missouri (CPSEMO)",
+      "official_website": "https://www.cpsemo.org/",
+      "telephone_number": "(573) 651-3747",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-290-5788",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 22 (Cape Girardeau)",
+      "official_website": "https://doc.mo.gov/doc-family-district-22",
+      "telephone_number": "(573) 290-5820",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-safe-house-of-southeast-missouri",
+      "organization_name": "Safe House of Southeast Missouri",
+      "official_website": "http://www.semosafehouse.org",
+      "telephone_number": "(800) 341-1830",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-saint-marthas",
+      "organization_name": "Saint Martha's",
+      "official_website": "http://www.saintmarthas.org",
+      "telephone_number": "(314) 533-1313",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-rail-branch-office",
+      "organization_name": "RAIL Branch Office",
+      "official_website": "https://www.railkv.org",
+      "telephone_number": "(660) 385-6789",
+      "email_address": "info@railkv.org"
+    },
+    {
+      "id": "org-bb-perry-county-health-department",
+      "organization_name": "Perry County Health Department",
+      "official_website": "https://www.perrycountyhealth.com",
+      "telephone_number": "(573) 547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov"
+    },
+    {
+      "id": "org-pe-fbc",
+      "organization_name": "First Baptist Church of Perryville",
+      "official_website": "https://www.acts242fbc.org/",
+      "telephone_number": "573-547-4644",
+      "email_address": null
+    },
+    {
+      "id": "org-pe-loc",
+      "organization_name": "Ladies of Charity",
+      "official_website": null,
+      "telephone_number": "573-934-1174",
+      "email_address": null
+    },
+    {
+      "id": "org-smts",
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "official_website": "https://ridesmts.org/",
+      "telephone_number": "573-547-8016",
+      "email_address": null
+    },
+    {
+      "id": "org-pe-mvc",
+      "organization_name": "Missouri Veterans Commission – Cape Girardeau Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-986-4034",
+      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-cgps-ael",
+      "organization_name": "Cape Girardeau Adult Education and Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com"
+    },
+    {
+      "id": "org-bb-community-counseling-center",
+      "organization_name": "Community Counseling Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-southern-missouri",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "http://www.lsosm.org",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-pe-ema",
+      "organization_name": "Perry County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 547-4000",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-079078",
+      "organization_name": "Altenburg 48",
+      "official_website": null,
+      "telephone_number": "(573) 824-5857",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-079077",
+      "organization_name": "Perry County 32",
+      "official_website": null,
+      "telephone_number": "(573) 547-7500",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ct",
+      "organization_id": "org-ct",
+      "location_name": "Cross Trails Medical Center – Marble Hill",
+      "physical_address": "109 Highway 51 North, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": "Medical: Mon–Fri 7:00 AM–5:30 PM (by appointment, walk-ins seen as time allows); Dental: Mon–Thu 7:00 AM–5:30 PM (by appointment)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-out",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Bollinger County Outreach Office",
+      "physical_address": "606 MO-34, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": "TDD 1-800-735-2966",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Women's Wellness Center – Cape Girardeau",
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sadi",
+      "organization_id": "org-sadi",
+      "location_name": "SADI",
+      "physical_address": "755 S Kingshighway, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:30 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Sikeston Regional Office",
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nasv",
+      "organization_id": "org-nasv",
+      "location_name": "SEMO-NASV Main Office",
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-juv",
+      "organization_id": "org-juv",
+      "location_name": "32nd Circuit Juvenile Office",
+      "physical_address": "2137 Rust Ave., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cpsemo",
+      "organization_id": "org-cpsemo",
+      "location_name": "CPSEMO Office",
+      "physical_address": "40 S Sprigg St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Cape Girardeau District Office",
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 22",
+      "physical_address": "471 Siemers Drive, Suite I, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-safe-house-of-southeast-missouri",
+      "organization_id": "org-bb-safe-house-of-southeast-missouri",
+      "location_name": "Safe House of Southeast Missouri – Outreach Office",
+      "physical_address": "2350 Independence, Cape Girardeau, MO 63703",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-rail-branch-office",
+      "organization_id": "org-bb-rail-branch-office",
+      "location_name": "RAIL Branch Office",
+      "physical_address": "203 E 2nd St, Macon, MO 63552",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-perry-county-health-department",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_name": "Perry County Health Department",
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-hd",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_name": "Perry County Health Department",
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM; open until 6:00 PM the first Monday",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-nc",
+      "organization_id": "org-am",
+      "location_name": "Perry County Nutrition Center (Perry County Senior Center)",
+      "physical_address": "4 North Spring Street, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-emaa",
+      "organization_id": "org-emaa",
+      "location_name": "EMAA Perry County Office",
+      "physical_address": "25 South Jackson Street, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": "Tuesday & Friday 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-fbc",
+      "organization_id": "org-pe-fbc",
+      "location_name": "First Baptist Church Food Pantry",
+      "physical_address": "416 N. Main, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-loc",
+      "organization_id": "org-pe-loc",
+      "location_name": "Ladies of Charity",
+      "physical_address": "1001 Rosati Ct, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-mvc",
+      "organization_id": "org-pe-mvc",
+      "location_name": "Cape Girardeau Veteran Service Office",
+      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-cgps-ael",
+      "location_name": "Cape Girardeau Adult Education and Literacy",
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-community-counseling-center",
+      "organization_id": "org-bb-community-counseling-center",
+      "location_name": "Community Counseling Center – primary address",
+      "physical_address": "402 Silver Springs Road, Cape Girardeau, MO 63703",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-perryville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Perryville Resource Center",
+      "physical_address": "12 E Wichern Rd, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm T, TH. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-1",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Springfield",
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-2",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Sikeston Office",
+      "physical_address": "2201 E. Malone Avenue, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-3",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Rolla Office",
+      "physical_address": "1000 N. Pine, Suite B, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-4",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #2, Cape Girardeau, MO 63701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-5",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – West Plains Office",
+      "physical_address": "408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pe-ema",
+      "organization_id": "org-pe-ema",
+      "location_name": "Perry County Emergency Management",
+      "physical_address": "401 W. North St., Suite 2, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-079078",
+      "organization_id": "org-sd-079078",
+      "location_name": "Altenburg 48 – liaison office",
+      "physical_address": "8432 Main St, Altenburg, MO 63732",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-079077",
+      "organization_id": "org-sd-079077",
+      "location_name": "Perry County 32 – liaison office",
+      "physical_address": "326 College St, Perryville, MO 63775",
+      "county": "Perry",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ct-med",
+      "organization_id": "org-ct",
+      "location_ids": [
+        "loc-ct"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Stoddard"
+        ],
+        "description": "Cross Trails Medical Center (FQHC) serves Bollinger, Cape Girardeau, Stoddard and Perry counties."
+      },
+      "organization_name": "Cross Trails Medical Center – Marble Hill",
+      "program_name": "Primary Medical Care (Federally Qualified Health Center)",
+      "resource_description": "Primary care including preventive screenings, adult and child immunizations, acute care, well-child checks, women's health and family planning, a chronic disease program with a Certified Diabetes Care and Education Specialist, on-site X-ray at Marble Hill, a Patient Medication Assistance program (low-cost medications for those who qualify financially) and Vaccines for Children. After-hours access by calling the office.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "109 Highway 51 North, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Cape Girardeau, Perry, Stoddard counties. Cross Trails Medical Center (FQHC) serves Bollinger, Cape Girardeau, Stoddard and Perry counties.",
+      "telephone_number": "(573) 238-2725",
+      "email_address": null,
+      "official_website": "https://crosstrails.us/",
+      "hours_of_operation": "Mon–Fri 7:00 AM–5:30 PM",
+      "services_provided": "Primary care; immunizations; women's health; chronic disease management; X-ray; medication assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Accepts Medicaid, Medicare and most commercial insurance; self-pay welcome; sliding fee discount based on family size and income for those who qualify; no one denied access due to inability to pay",
+      "required_documentation": "For the sliding fee: previous year 1040 and W-2 forms or other proof of income (pay stub, unemployment letter); with no income, a Medicaid denial letter; insurance card if insured",
+      "application_procedures": "Call the office to schedule; staff will explain new-patient paperwork",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment; walk-ins seen as time allows",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://crosstrails.us/services/medical-services/",
+      "source_urls": [
+        "https://crosstrails.us/services/medical-services/",
+        "https://crosstrails.us/contact-us/",
+        "https://crosstrails.us/services/special-programs/",
+        "https://crosstrails.us/sliding-fee-discount/",
+        "https://crosstrails.us/faq/",
+        "https://crosstrails.us/after-hours-care/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ct-dental",
+      "organization_id": "org-ct",
+      "location_ids": [
+        "loc-ct"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Stoddard"
+        ],
+        "description": "Cross Trails Medical Center serves Bollinger, Cape Girardeau, Stoddard and Perry counties."
+      },
+      "organization_name": "Cross Trails Medical Center – Marble Hill",
+      "program_name": "Dental Services",
+      "resource_description": "Comprehensive oral health services; specialized services (orthodontics, complicated oral surgery, limited endodontics, fixed prosthetics) are referred out. All dentists accept Medicaid.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "109 Highway 51 North, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Cape Girardeau, Perry, Stoddard counties. Cross Trails Medical Center serves Bollinger, Cape Girardeau, Stoddard and Perry counties.",
+      "telephone_number": "(573) 238-2725",
+      "email_address": null,
+      "official_website": "https://crosstrails.us/",
+      "hours_of_operation": "Mon–Thu 7:00 AM–5:30 PM",
+      "services_provided": "Comprehensive dental care; referrals for specialty dentistry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Accepts Medicaid, Medicare and most commercial insurance; self-pay welcome; sliding fee discount based on family size and income for those who qualify; no one denied access due to inability to pay",
+      "required_documentation": "For the sliding fee: previous year 1040 and W-2 forms or other proof of income (pay stub, unemployment letter); with no income, a Medicaid denial letter; insurance card if insured",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://crosstrails.us/services/dental-services/",
+      "source_urls": [
+        "https://crosstrails.us/services/dental-services/",
+        "https://crosstrails.us/contact-us/",
+        "https://crosstrails.us/faq/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-cs",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-out"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA serves Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve and Washington counties; Bollinger County Outreach Office in Marble Hill."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Community Services – LIHEAP Energy Assistance & Emergency Help (Marble Hill Outreach Office)",
+      "resource_description": "Family intake, assessment and referral; LIHEAP Energy Assistance and Energy Crisis Intervention (ECIP); privately funded energy programs (Dollar More, Dollar Help, Round-Up, Liberty Utilities); emergency food via local pantries and EFSP rent assistance when funds allow.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Community Resources",
+        "Basic Need > Food",
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "606 MO-34, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA serves Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve and Washington counties; Bollinger County Outreach Office in Marble Hill.",
+      "telephone_number": "573-238-4220 (Bollinger Outreach); energy assistance status (855) 234-2015; toll-free (800) 392-8663",
+      "email_address": null,
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "LIHEAP and ECIP; emergency energy programs; intake and referral; emergency food and rent assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income households in the EMAA service area; LIHEAP requires meeting income guidelines and responsibility for the heating bill; ECIP requires disconnection threat or low propane/wood",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Identification for everyone in the household (photo ID, Social Security card, birth certificate, etc.)",
+      "application_procedures": "Visit the local outreach office; LIHEAP applications accepted from elderly/disabled households Oct 1 and all others Nov 1 through Mar 31; with a disconnection notice visit within 3 days or fax to (573) 431-7377",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "TDD 1-800-735-2966",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/wp-json/wpgmza/v1/markers",
+      "source_urls": [
+        "https://eastmoaa.org/wp-json/wpgmza/v1/markers",
+        "https://eastmoaa.org/services/community-services/",
+        "https://eastmoaa.org/faqs/",
+        "https://eastmoaa.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-emaa-ww",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-emaa-ww"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Iron",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Washington"
+        ],
+        "description": "EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "Women's Wellness Center (Family Planning & Show Me Healthy Women)",
+      "resource_description": "Confidential reproductive health care: birth control (including IUD and implant), pregnancy confirmation and preconception care, STD screening and treatment, well-woman exams and breast/cervical cancer screening; telehealth available.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1111 Linden Avenue, Cape Girardeau, MO 63702",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Iron, Madison, Perry, St. Francois, Ste. Genevieve, Washington counties. EMAA eight-county service area including Bollinger; nearest clinic Cape Girardeau.",
+      "telephone_number": "573-334-2516 (Cape Girardeau)",
+      "email_address": "womenswellness@eastmoaa.org",
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Provider visits Mondays and Wednesdays",
+      "services_provided": "Family planning; pregnancy testing; STD screening; well-woman exams",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Low or no cost on a sliding fee scale; files Medicaid, managed care and most private plans; contraception at no cost for uninsured through The Right Time grant",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointments typically 2–3 weeks out for non-urgent concerns; telephone and video visits offered",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaa.org/services/womens-wellness/",
+      "source_urls": [
+        "https://eastmoaa.org/services/womens-wellness/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sadi",
+      "organization_id": "org-sadi",
+      "location_ids": [
+        "loc-sadi"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "Perry",
+          "Scott"
+        ],
+        "description": "SADI serves Bollinger, Cape Girardeau, Perry, Scott and Mississippi counties."
+      },
+      "organization_name": "SEMO Alliance for Disability Independence (SADI)",
+      "program_name": "Independent Living & Personal Care Services",
+      "resource_description": "Center for independent living: information and referral, peer support, life skills training, advocacy, assistive technology (donated equipment free to those unable to afford it), employment mentoring and transition services; personal care including consumer-directed services, in-home services, veteran personal care and respite.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support",
+        "Health & Wellbeing > Rehabilitation",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "755 S Kingshighway, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, Perry, Scott counties. SADI serves Bollinger, Cape Girardeau, Perry, Scott and Mississippi counties.",
+      "telephone_number": "(573) 651-6464",
+      "email_address": null,
+      "official_website": "https://sadi.org/",
+      "hours_of_operation": "Mon–Fri 8:30 AM–4:30 PM",
+      "services_provided": "Independent living services; assistive technology; personal care; transition services",
+      "populations_served": "People with disabilities and older adults needing support to remain at home",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sadi.org/about/",
+      "source_urls": [
+        "https://sadi.org/about/",
+        "https://sadi.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Ste. Genevieve"
+        ],
+        "description": "DMH Sikeston Regional Office covers Bollinger County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Bollinger County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "geographic_service_coverage_text": "Physical: Scott County. Coverage (regional): Bollinger, Cape Girardeau, Madison, Mississippi, New Madrid, Pemiscot, Perry, Scott, Ste. Genevieve counties. DMH Sikeston Regional Office covers Bollinger County.",
+      "telephone_number": "573-472-5300",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cottage",
+      "organization_id": "org-cottage",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Perry",
+          "St. Francois",
+          "Ste. Genevieve"
+        ],
+        "description": "The Cottage serves Perry, Ste. Genevieve, Bollinger, Cape Girardeau, St. Francois and Madison counties."
+      },
+      "organization_name": "The Cottage Domestic Violence Shelter (formerly Regional Family Crisis Center)",
+      "program_name": "24-Hour Crisis Hotline & Domestic Violence Shelter",
+      "resource_description": "Emergency shelter and residential and non-residential support for people affected by domestic violence and sexual assault: crisis support, advocacy, help with protection orders, housing assistance and counseling. Shelter location confidential; mailing address P.O. Box 231, Perryville, MO 63775.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Madison, Perry, St. Francois, Ste. Genevieve counties. The Cottage serves Perry, Ste. Genevieve, Bollinger, Cape Girardeau, St. Francois and Madison counties.",
+      "telephone_number": "24-hour crisis hotline 1-877-527-4747; business office (573) 547-2480",
+      "email_address": null,
+      "official_website": "https://cottagedvs.org/",
+      "hours_of_operation": "Hotline 24/7",
+      "services_provided": "Crisis hotline; emergency shelter; advocacy; protection order help; housing assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://cottagedvs.org/about",
+      "source_urls": [
+        "https://cottagedvs.org/about",
+        "https://cottagedvs.org/get-help",
+        "https://cottagedvs.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nasv",
+      "organization_id": "org-nasv",
+      "location_ids": [
+        "loc-nasv"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties."
+      },
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "program_name": "Sexual Violence Crisis Line, Advocacy, Forensic Exams & Counseling",
+      "resource_description": "24/7 crisis hotline; advocacy including after-hours emergency response, medical and legal advocacy and safety planning; forensic interviews; child and adult medical exams; free trauma-informed counseling on site or by telehealth.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties.",
+      "telephone_number": "Crisis hotline 877-820-6278 (24/7); office (573) 332-1900",
+      "email_address": "info@semonasv.org",
+      "official_website": "https://semonasv.org/",
+      "hours_of_operation": null,
+      "services_provided": "Crisis hotline; advocacy; forensic interviews; medical exams; counseling",
+      "populations_served": "Adult and child survivors of sexual assault and abuse and their non-offending caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Counseling free of charge",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Counseling by appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://semonasv.org/history-mission/",
+      "source_urls": [
+        "https://semonasv.org/history-mission/",
+        "https://semonasv.org/advocacy/",
+        "https://semonasv.org/counseling/",
+        "https://semonasv.org/medical-exams/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-juv",
+      "organization_id": "org-juv",
+      "location_ids": [
+        "loc-juv"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Special Populations",
+          "subcategory": "Criminal Re-Entry"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "32nd Judicial Circuit (Bollinger, Cape Girardeau and Perry counties)."
+      },
+      "organization_name": "32nd Judicial Circuit Juvenile Office",
+      "program_name": "Juvenile Office – 32nd Judicial Circuit",
+      "resource_description": "Juvenile office for the 32nd Judicial Circuit, which includes Bollinger County.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Special Populations > Criminal Re-Entry"
+      ],
+      "physical_address": "2137 Rust Ave., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. 32nd Judicial Circuit (Bollinger, Cape Girardeau and Perry counties).",
+      "telephone_number": "(573) 334-6001",
+      "email_address": null,
+      "official_website": "https://www.capecounty.us/juvenile-office",
+      "hours_of_operation": null,
+      "services_provided": "Juvenile court services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.capecounty.us/juvenile-office",
+      "source_urls": [
+        "https://www.capecounty.us/juvenile-office",
+        "https://dss.mo.gov/32nd-circuit-0"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cpsemo-hero",
+      "organization_id": "org-cpsemo",
+      "location_ids": [
+        "loc-cpsemo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "CPSEMO serves Cape Girardeau, Perry and Bollinger counties."
+      },
+      "organization_name": "Community Partnership of Southeast Missouri (CPSEMO)",
+      "program_name": "HeRO Home Repair Opportunity Program",
+      "resource_description": "MHDC-funded non-cosmetic home repairs addressing health, safety, accessibility, weatherization and housing code concerns for eligible low- and moderate-income homeowners.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "40 S Sprigg St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. CPSEMO serves Cape Girardeau, Perry and Bollinger counties.",
+      "telephone_number": "573-388-0371 (HeRO questions); (573) 651-3747",
+      "email_address": "calvin@cpsemo.org",
+      "official_website": "https://www.cpsemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home repair assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low- and moderate-income homeowners meeting income and property qualifications",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Complete the HeRO application and email it to calvin@cpsemo.org",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cpsemo.org/hero",
+      "source_urls": [
+        "https://www.cpsemo.org/hero",
+        "https://www.cpsemo.org/affordable-housing-opportunities"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cpsemo-edd",
+      "organization_id": "org-cpsemo",
+      "location_ids": [
+        "loc-cpsemo"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry"
+        ],
+        "description": "CPSEMO serves Cape Girardeau, Perry and Bollinger counties."
+      },
+      "organization_name": "Community Partnership of Southeast Missouri (CPSEMO)",
+      "program_name": "Every Day Dads",
+      "resource_description": "18-month program (12 months of meetings plus 6 months follow-up) helping fathers strengthen relationships with their children, co-parenting communication and career and education opportunities.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "40 S Sprigg St., Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. CPSEMO serves Cape Girardeau, Perry and Bollinger counties.",
+      "telephone_number": "(573) 651-3747",
+      "email_address": null,
+      "official_website": "https://www.cpsemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Fatherhood workshops; co-parenting support; career development",
+      "populations_served": "Custodial and non-custodial fathers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cpsemo.org/edd",
+      "source_urls": [
+        "https://www.cpsemo.org/edd",
+        "https://www.cpsemo.org/affordable-housing-opportunities"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "VR Cape Girardeau District Office serves Bollinger and 9 other counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Dunklin, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. VR Cape Girardeau District Office serves Bollinger and 9 other counties.",
+      "telephone_number": "573-290-5788; toll-free 1-877-702-9883",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Stoddard"
+        ],
+        "description": "Probation & Parole District 22 serves Bollinger, Perry, Cape Girardeau and Stoddard counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 22 (Cape Girardeau)",
+      "program_name": "Probation & Parole Supervision (District 22)",
+      "resource_description": "Case management and supervision for probation and parole clients, including specialized caseloads (domestic violence, severe mental illness, sex offender).",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "471 Siemers Drive, Suite I, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry, Stoddard counties. Probation & Parole District 22 serves Bollinger, Perry, Cape Girardeau and Stoddard counties.",
+      "telephone_number": "(573) 290-5820",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-22",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-22",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-22",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing?page=2"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood: education, independence, finances and life skills support.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office.",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; life skills; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Southeast Missouri Food Bank supplies partner pantries and programs in Perry County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-safe-house-of-southeast-missouri",
+      "organization_id": "org-bb-safe-house-of-southeast-missouri",
+      "location_ids": [
+        "loc-bb-mocadsv-safe-house-of-southeast-missouri"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "MOCADSV public directory lists counties served: Bollinger, Cape Girardeau, Perry, Scott, Stoddard."
+      },
+      "organization_name": "Safe House of Southeast Missouri",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Services for Batterers, Prevention. Phone lines: Hotline (Toll-Free): (800) 341-1830; Crisis Text Line: (573) 340-1060; Shelter: (573) 651-1614; Office: (573) 335-7745.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "2350 Independence, Cape Girardeau, MO 63703",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Perry, Scott, Stoddard counties. MOCADSV public directory lists counties served: Bollinger, Cape Girardeau, Perry, Scott, Stoddard.",
+      "telephone_number": "(800) 341-1830",
+      "email_address": null,
+      "official_website": "http://www.semosafehouse.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Transitional housing; Services for batterers; Economic education and advocacy; Prevention specific programming",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-saint-marthas",
+      "organization_id": "org-bb-saint-marthas",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Franklin",
+          "Jefferson",
+          "Lincoln",
+          "Perry",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: City of St. Louis, Franklin, Jefferson, Lincoln, Perry, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Warren, Washington."
+      },
+      "organization_name": "Saint Martha's",
+      "program_name": "Domestic Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services. Phone lines: Hotline: (314) 533-1313; Shelter: (314) 533-1313; Office: (314) 533-1313; Drop-in Center: (314) 487-2062.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Franklin, Jefferson, Lincoln, Perry, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Warren, Washington counties. MOCADSV public directory lists counties served: City of St. Louis, Franklin, Jefferson, Lincoln, Perry, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Warren, Washington.",
+      "telephone_number": "(314) 533-1313",
+      "email_address": null,
+      "official_website": "http://www.saintmarthas.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Contracted interpreting; Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals; TTY",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-rail-branch-office",
+      "organization_id": "org-bb-rail-branch-office",
+      "location_ids": [
+        "loc-bb-cil-rail-branch-office"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "Perry",
+          "Scott"
+        ],
+        "description": "MOSILC directory 'Serves': Bollinger, Cape Girardeau, Mississippi, Perry, and Scott."
+      },
+      "organization_name": "RAIL Branch Office",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "203 E 2nd St, Macon, MO 63552",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Mississippi, Perry, Scott counties. MOSILC directory 'Serves': Bollinger, Cape Girardeau, Mississippi, Perry, and Scott.",
+      "telephone_number": "(660) 385-6789",
+      "email_address": "info@railkv.org",
+      "official_website": "https://www.railkv.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-perry-county-health-department",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-perry-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Perry County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Perry County Health Department in Perryville provides immunizations, WIC, birth and death certificates, blood pressure checks, pregnancy testing, child passenger safety, health education classes, and food, lodging and child care inspections.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. DHSS Local Public Health Agency Directory lists this agency for Perry County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; WIC; vital records; screenings; car seats; health education; inspections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/perry-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-imm",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-pe-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Children and adults."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "Immunizations",
+      "resource_description": "Child and adult immunizations by appointment, with late clinics the 1st Monday and a monthly Altenburg clinic; insurance billed and Senior Vaccination Project help for uninsured seniors.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Children and adults.",
+      "telephone_number": "573-547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM by appointment; until 6:00 PM 1st Monday; Altenburg clinic 3rd Wednesday 1:00–4:00 PM by appointment",
+      "services_provided": "Child and adult vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.perrycountyhealth.com/immunizations.php",
+      "source_urls": [
+        "https://www.perrycountyhealth.com/immunizations.php",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-wic",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-pe-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Pregnant, breastfeeding and postpartum women, infants and children under 5 at or below 185% of poverty."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Supplemental food package, health screening, nutrition and breastfeeding education, lead screenings and referrals.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Pregnant, breastfeeding and postpartum women, infants and children under 5 at or below 185% of poverty.",
+      "telephone_number": "573-547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM; open until 6:00 PM the first Monday",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support; lead screening",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.perrycountyhealth.com/wic.php",
+      "source_urls": [
+        "https://www.perrycountyhealth.com/wic.php",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-vital",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-pe-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Missouri births and deaths."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "County registrar issuing certified Missouri birth and death certificates with photo ID (two alternate IDs accepted); mail requests must be notarized.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Missouri births and deaths.",
+      "telephone_number": "573-547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM; open until 6:00 PM the first Monday",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15.00; death $14.00 first copy, $11.00 each additional at the same time",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.perrycountyhealth.com/certificates.php",
+      "source_urls": [
+        "https://www.perrycountyhealth.com/certificates.php",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-screen",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-pe-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County residents."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "Blood Pressure Checks & Pregnancy Testing",
+      "resource_description": "Free blood pressure checks and a self-monitoring blood pressure program with loaner monitors; pregnancy tests by appointment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County residents.",
+      "telephone_number": "573-547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": "Monday and Thursday by appointment (BP 8:00 AM–4:30 PM; pregnancy tests 8:00 AM–4:00 PM)",
+      "services_provided": "Free BP checks; home BP monitor loans; pregnancy tests",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "BP checks free; nominal pregnancy test fee unless Medicaid billed",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.perrycountyhealth.com/screenings.php",
+      "source_urls": [
+        "https://www.perrycountyhealth.com/screenings.php",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-cps",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-pe-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County families with children."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "Child Passenger Safety",
+      "resource_description": "Child passenger safety technicians provide seat checks, installation education and, with MoDOT, car seats for qualifying children.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County families with children.",
+      "telephone_number": "573-547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM; open until 6:00 PM the first Monday",
+      "services_provided": "Car seat checks; car seats for qualifying families",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.perrycountyhealth.com/child-passenger-safety.php",
+      "source_urls": [
+        "https://www.perrycountyhealth.com/child-passenger-safety.php",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-hed",
+      "organization_id": "org-bb-perry-county-health-department",
+      "location_ids": [
+        "loc-pe-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Groups, organizations, schools and residents."
+      },
+      "organization_name": "Perry County Health Department",
+      "program_name": "Health Education Classes",
+      "resource_description": "CPR/First Aid, CERT disaster training, Freedom From Smoking, chronic disease and diabetes self-management, Walk With Ease, STD/HIV education and food handler courses.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "406 N. Spring, Ste 1, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Groups, organizations, schools and residents.",
+      "telephone_number": "573-547-6564",
+      "email_address": "Trent.Mullis@lpha.mo.gov",
+      "official_website": "https://www.perrycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM; open until 6:00 PM the first Monday",
+      "services_provided": "Health classes; CPR; tobacco cessation; CERT",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.perrycountyhealth.com/health-ed.php",
+      "source_urls": [
+        "https://www.perrycountyhealth.com/health-ed.php",
+        "https://www.perrycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-nc",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-pe-nc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Older adults; home-delivered meals to all of Perry County."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Perry County Nutrition Center & Senior Center",
+      "resource_description": "Weekday lunch, home-delivered meals countywide, cards, puzzles, bingo, a thrift shop and coffee and conversation.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "4 North Spring Street, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Older adults; home-delivered meals to all of Perry County.",
+      "telephone_number": "573-547-2188",
+      "email_address": "perrycountynutritioncenter@ccilink.net",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": null,
+      "services_provided": "Senior lunch; home-delivered meals; activities; thrift shop",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Lunch suggested donation $3.50 age 55+; $7.00 age 54 and under",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/perryville",
+      "source_urls": [
+        "https://www.agingmatters2u.com/perryville",
+        "https://www.cityofperryville.com/291/Perry-County-Senior-Center"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-emaa",
+      "organization_id": "org-emaa",
+      "location_ids": [
+        "loc-pe-emaa"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County residents."
+      },
+      "organization_name": "East Missouri Action Agency (EMAA)",
+      "program_name": "EMAA Perry County Community Services Office",
+      "resource_description": "East Missouri Action Agency county office for energy assistance and community services applications.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "25 South Jackson Street, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County residents.",
+      "telephone_number": "1-573-547-2014",
+      "email_address": null,
+      "official_website": "https://eastmoaa.org/",
+      "hours_of_operation": "Tuesday & Friday 8:00 AM–5:00 PM",
+      "services_provided": "Energy assistance applications; community services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://eastmoaction.wordpress.com/programs/community-services/community-services-locations/",
+      "source_urls": [
+        "https://eastmoaction.wordpress.com/programs/community-services/community-services-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-fbc",
+      "organization_id": "org-pe-fbc",
+      "location_ids": [
+        "loc-pe-fbc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County residents."
+      },
+      "organization_name": "First Baptist Church of Perryville",
+      "program_name": "First Baptist Church Drive-Through Food Pantry",
+      "resource_description": "Drive-through pantry distributing perishable and non-perishable food Mondays and first-come produce on Fridays; SEMO Food Bank USDA partner.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "416 N. Main, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County residents.",
+      "telephone_number": "573-547-4644",
+      "email_address": null,
+      "official_website": "https://www.acts242fbc.org/",
+      "hours_of_operation": "Monday 11:00 AM–1:00 PM; Friday produce 9:30 AM",
+      "services_provided": "Food pantry; produce",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.acts242fbc.org/food-pantry",
+      "source_urls": [
+        "https://www.acts242fbc.org/food-pantry",
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pe-loc",
+      "organization_id": "org-pe-loc",
+      "location_ids": [
+        "loc-pe-loc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County residents."
+      },
+      "organization_name": "Ladies of Charity",
+      "program_name": "Ladies of Charity Food Pantry",
+      "resource_description": "SEMO Food Bank USDA distribution and USDA senior distribution site.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "1001 Rosati Ct, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County residents.",
+      "telephone_number": "573-934-1174",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "Mondays 9:00–11:00 AM; Thursdays 4:30–6:00 PM (senior distribution)",
+      "services_provided": "Food pantry; USDA senior food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-smts",
+      "organization_id": "org-smts",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County (local and long-distance routes)."
+      },
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "program_name": "SMTS Door-to-Door Transportation – Perry County",
+      "resource_description": "Door-to-door public transportation on local and long-distance routes; based at the Perry County Senior Center.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Perry County. Perry County (local and long-distance routes).",
+      "telephone_number": "573-547-8016",
+      "email_address": null,
+      "official_website": "https://ridesmts.org/",
+      "hours_of_operation": "Office Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Door-to-door rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ridesmts.org/service-perry-county/",
+      "source_urls": [
+        "https://ridesmts.org/service-perry-county/",
+        "https://www.cityofperryville.com/291/Perry-County-Senior-Center"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-pe-mvc",
+      "location_ids": [
+        "loc-pe-mvc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Perry",
+          "Cape Girardeau",
+          "Bollinger"
+        ],
+        "description": "Cape Girardeau office serving Perry, Cape Girardeau, Bollinger counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Cape Girardeau Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Perry, Cape Girardeau, Bollinger counties. Cape Girardeau office serving Perry, Cape Girardeau, Bollinger counties.",
+      "telephone_number": "573-986-4034",
+      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Perry%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Perry%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-cgps-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "DESE-funded AEL program with a Perryville class site."
+      },
+      "organization_name": "Cape Girardeau Adult Education and Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Perryville",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Perry County. DESE-funded AEL program with a Perryville class site.",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-community-counseling-center",
+      "organization_id": "org-bb-community-counseling-center",
+      "location_ids": [
+        "loc-bb-ccbhc-community-counseling-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Perry",
+          "Ste. Genevieve"
+        ],
+        "description": "Missouri DMH assigned service area(s) 21; counties served: Madison, Bollinger, Cape Girardeau, Ste. Genevieve, Perry."
+      },
+      "organization_name": "Community Counseling Center",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Perry County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "402 Silver Springs Road, Cape Girardeau, MO 63703",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Cape Girardeau, Madison, Perry, Ste. Genevieve counties. Missouri DMH assigned service area(s) 21; counties served: Madison, Bollinger, Cape Girardeau, Ste. Genevieve, Perry.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-perryville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-perryville-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Office located in Perry County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "12 E Wichern Rd, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Office located in Perry County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm T, TH. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lssm",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lssm-1",
+        "loc-bb-legal-lssm-2",
+        "loc-bb-legal-lssm-3",
+        "loc-bb-legal-lssm-4",
+        "loc-bb-legal-lssm-5"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 43-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-0533",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsmo.org/page/1129/offices",
+      "source_urls": [
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-pe-ema",
+      "location_ids": [
+        "loc-pe-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County."
+      },
+      "organization_name": "Perry County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Patrick Naeger) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "401 W. North St., Suite 2, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County.",
+      "telephone_number": "(573) 547-4000",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=157",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=157"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-079078",
+      "organization_id": "org-sd-079078",
+      "location_ids": [
+        "loc-sd-079078"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Altenburg 48 attendance area (Perry County)."
+      },
+      "organization_name": "Altenburg 48",
+      "program_name": "Altenburg 48 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "8432 Main St, Altenburg, MO 63732",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Altenburg 48 attendance area (Perry County).",
+      "telephone_number": "(573) 824-5857 (liaison: Seth Ward)",
+      "email_address": "sward@altenburgps.eduk12.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-079077",
+      "organization_id": "org-sd-079077",
+      "location_ids": [
+        "loc-sd-079077"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Perry"
+        ],
+        "description": "Perry County 32 attendance area (Perry County)."
+      },
+      "organization_name": "Perry County 32",
+      "program_name": "Perry County 32 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "326 College St, Perryville, MO 63775",
+      "county": "Perry",
+      "geographic_service_coverage_text": "Physical: Perry County. Coverage (county): Perry County. Perry County 32 attendance area (Perry County).",
+      "telephone_number": "(573) 547-7500 (liaison: Stacey Seabaugh)",
+      "email_address": "sseabaugh@pcsd32.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Perry County Nutrition Center",
+      "program_name": "Hours",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Aging Matters lists center 8:00 AM–2:30 PM with lunch 11:15 AM–12:15 PM; City of Perryville lists 8:00 AM–3:00 PM with lunch 11:00 AM–12:15 PM. Hours left blank.",
+      "partial_contact": "573-547-2188",
+      "partial_url": "https://www.agingmatters2u.com/perryville"
+    },
+    {
+      "organization_name": "Perry County Resource Guide (health department, 10/2022)",
+      "program_name": "Guide entries",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Health department resource guide is dated October 2022; used as leads only.",
+      "partial_contact": "573-547-6564",
+      "partial_url": "https://www.perrycountyhealth.com/cmsAdmin/uploads/2/./resource-guide-perry-county-10-2022_002.pdf"
+    },
+    {
+      "organization_name": "Aging Matters Perry County Resource Guide",
+      "program_name": "Guide entries",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Undated AAA PDF guide; used as leads only.",
+      "partial_contact": "573-335-3331",
+      "partial_url": "https://www.agingmatters2u.com/_files/ugd/01c805_e0e52a01c5d24187ae00eb23d12f7c1b.pdf"
+    },
+    {
+      "organization_name": "Missouri Veterans Commission – Cape Girardeau office (Bollinger record)",
+      "program_name": "Reuse",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "Existing Bollinger MVC record failed batch re-verification; a fresh record was built from the current MVC map.",
+      "partial_contact": "573-986-4034",
+      "partial_url": null
+    }
+  ]
+}

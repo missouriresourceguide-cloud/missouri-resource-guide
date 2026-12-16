@@ -1,0 +1,3515 @@
+{
+  "metadata": {
+    "county": "Shelby",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 31,
+    "total_programs": 41,
+    "total_service_locations": 29,
+    "programs_physically_in_county": 13,
+    "programs_regional_or_out_of_county": 28,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 35,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 3,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "shelbycountyhealth.com pages",
+        "DHSS LPHA page",
+        "NEMO AAA services-by-county",
+        "OATS Shelby page",
+        "MVC VSO map (Hannibal)",
+        "SEMA county page (id 205)",
+        "shelbycountymo.com 2013 pantry post (lead only)"
+      ]
+    },
+    "notes": "Phase 4 batch 18 hand-verified file for Shelby County (Shelbyville, Shelbina, Clarence, Bethel). DV shelter addresses intentionally omitted. Local listings from the Shelby County Health Department, NEMO AAA and OATS. Regional records reused from Marion, Adair and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 18"
+  },
+  "organizations": [
+    {
+      "id": "org-mvc-hannibal",
+      "organization_name": "Missouri Veterans Commission – Hannibal Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-248-2550",
+      "email_address": "john.simpson@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-han",
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-248-2410",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-dcs",
+      "organization_name": "Douglass Community Services",
+      "official_website": "https://www.douglassonline.org/",
+      "telephone_number": "(573) 221-3892",
+      "email_address": null
+    },
+    {
+      "id": "org-hfc",
+      "organization_name": "Hannibal Free Clinic",
+      "official_website": "https://www.hannibalfreeclinic.org/",
+      "telephone_number": "573-248-8307",
+      "email_address": null
+    },
+    {
+      "id": "org-cacnemo",
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "official_website": "https://www.cacnemo.org/",
+      "telephone_number": "573-221-2256",
+      "email_address": null
+    },
+    {
+      "id": "org-dss",
+      "organization_name": "Missouri Department of Social Services",
+      "official_website": "https://dss.mo.gov/",
+      "telephone_number": "855-373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-dmhdd",
+      "organization_name": "Missouri Department of Mental Health – Division of Developmental Disabilities",
+      "official_website": "https://dmh.mo.gov/dev-disabilities",
+      "telephone_number": "660-785-2500",
+      "email_address": null
+    },
+    {
+      "id": "org-hospice",
+      "organization_name": "Hospice of Northeast Missouri",
+      "official_website": "https://www.hospiceofnortheastmissouri.org/",
+      "telephone_number": "660-627-9711",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-northeast-community-action-corporation",
+      "organization_name": "Northeast Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 564-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-avenues-for-northeast-missouri-inc",
+      "organization_name": "AVENUES for Northeast Missouri, Inc.",
+      "official_website": "http://www.avenueshelp.org",
+      "telephone_number": "(833) 243-6366",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-safe-passage",
+      "organization_name": "Safe Passage",
+      "official_website": "http://www.safepassagemoberly.org",
+      "telephone_number": "(660) 269-8999",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-rail-rural-advocates-for-independent-living",
+      "organization_name": "RAIL – Rural Advocates for Independent Living",
+      "official_website": "https://www.railkv.org",
+      "telephone_number": "(660) 627-7245",
+      "email_address": "info@railkv.org"
+    },
+    {
+      "id": "org-bb-legal-services-of-eastern-missouri",
+      "organization_name": "Legal Services of Eastern Missouri",
+      "official_website": "https://www.lsem.org",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-hannibal-regional-economic-development-coun",
+      "organization_name": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+      "telephone_number": "(573) 221-1033",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-shelby-county-health-department",
+      "organization_name": "Shelby County Health Department",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "telephone_number": "(573) 633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov"
+    },
+    {
+      "id": "org-sb-cares",
+      "organization_name": "Shelby County Cares",
+      "official_website": null,
+      "telephone_number": "573-494-2280",
+      "email_address": "shelbycountycares@gmail.com"
+    },
+    {
+      "id": "org-sb-scsca",
+      "organization_name": "Shelby County Senior Citizens Association, Inc.",
+      "official_website": null,
+      "telephone_number": "573-588-7669",
+      "email_address": null
+    },
+    {
+      "id": "org-sb-oats",
+      "organization_name": "OATS Transit (Shelby County)",
+      "official_website": "https://www.oatstransit.org/shelby",
+      "telephone_number": "660-415-0901",
+      "email_address": null
+    },
+    {
+      "id": "org-nmal-ael",
+      "organization_name": "North Missouri Adult Learning",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us"
+    },
+    {
+      "id": "org-bb-mark-twain-association-for-mental-health",
+      "organization_name": "Mark Twain Association for Mental Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-preferred-family-healthcare",
+      "organization_name": "Preferred Family Healthcare",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-sb-ema",
+      "organization_name": "Shelby County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 633-2181",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-102081",
+      "organization_name": "North Shelby",
+      "official_website": null,
+      "telephone_number": "(573) 633-2410",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-102085",
+      "organization_name": "Shelby County R-IV",
+      "official_website": null,
+      "telephone_number": "(573) 588-4961",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-mvc-hannibal",
+      "organization_id": "org-mvc-hannibal",
+      "location_name": "Hannibal Veteran Service Office",
+      "physical_address": "203 North 6th St., Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-han",
+      "organization_id": "org-vr-han",
+      "location_name": "Missouri Vocational Rehabilitation – Hannibal",
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_name": "Douglass Community Services Head Start",
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mn-hfc",
+      "organization_id": "org-hfc",
+      "location_name": "Hannibal Free Clinic",
+      "physical_address": "160 Progress Road, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_name": "The Child Advocacy Center – Hannibal",
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dss-oyp",
+      "organization_id": "org-dss",
+      "location_name": "DSS Older Youth Program – Northeast Region",
+      "physical_address": "1 Liberty Plaza, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmhdd",
+      "organization_id": "org-dmhdd",
+      "location_name": "Kirksville Satellite Office (Developmental Disabilities)",
+      "physical_address": "1702 E. LaHarpe, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-hospice",
+      "organization_id": "org-hospice",
+      "location_name": "Hospice of Northeast Missouri",
+      "physical_address": null,
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "Northeast Community Action Corporation – LIHEAP office",
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-rail-rural-advocates-for-independent-living",
+      "organization_id": "org-bb-rail-rural-advocates-for-independent-living",
+      "location_name": "RAIL – Rural Advocates for Independent Living",
+      "physical_address": "1100 S Jamison St, Kirksville, MO 63501",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-1",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Main Office - St. Louis",
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-2",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-3",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Union Office",
+      "physical_address": "20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-hannibal-regional-economic-development-counci",
+      "organization_id": "org-bb-missouri-sbdc-at-hannibal-regional-economic-development-coun",
+      "location_name": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC)",
+      "physical_address": "3817 McMasters Ave, Suite D, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-shelby-county-health-department",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_name": "Shelby County Health Department",
+      "physical_address": "700 East Main, P.O. Box 240, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sb-hd",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_name": "Shelby County Health Department",
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sb-scsca",
+      "organization_id": "org-sb-scsca",
+      "location_name": "Shelby County Senior Citizens Association",
+      "physical_address": "112 E. Chestnut, Shelbina, MO 63468",
+      "county": "Shelby",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-nmal-ael",
+      "location_name": "North Missouri Adult Learning",
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-mark-twain-association-for-mental-health",
+      "organization_id": "org-bb-mark-twain-association-for-mental-health",
+      "location_name": "Mark Twain Association for Mental Health – primary address",
+      "physical_address": "154 Forrest Drive, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-preferred-family-healthcare",
+      "organization_id": "org-bb-preferred-family-healthcare",
+      "location_name": "Preferred Family Healthcare – primary address",
+      "physical_address": "900 East LaHarpe Street, Kirksville, MO 63501",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-shelbyville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Shelbyville Resource Center",
+      "physical_address": "306 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M - F. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sb-ema",
+      "organization_id": "org-sb-ema",
+      "location_name": "Shelby County Emergency Management",
+      "physical_address": "100 E. Main St., Shelbyville, MO 63469",
+      "county": "Shelby",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-102081",
+      "organization_id": "org-sd-102081",
+      "location_name": "North Shelby – liaison office",
+      "physical_address": "3071 Hwy 15, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-102085",
+      "organization_id": "org-sd-102085",
+      "location_name": "Shelby County R-IV – liaison office",
+      "physical_address": "4154 Hwy 36, Shelbina, MO 63468",
+      "county": "Shelby",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-hannibal",
+      "location_ids": [
+        "loc-mvc-hannibal"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Ralls",
+          "Lewis",
+          "Clark",
+          "Shelby"
+        ],
+        "description": "Hannibal office serving Marion, Ralls, Lewis, Clark, Shelby counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Hannibal Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "203 North 6th St., Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Marion, Ralls, Lewis, Clark, Shelby counties. Hannibal office serving Marion, Ralls, Lewis, Clark, Shelby counties.",
+      "telephone_number": "573-248-2550",
+      "email_address": "john.simpson@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Lewis%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Lewis%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-han",
+      "location_ids": [
+        "loc-vr-han"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Lincoln",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties. Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties.",
+      "telephone_number": "573-248-2410; toll-free 1-877-222-8960",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_ids": [
+        "loc-dcs-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Ralls",
+          "Pike",
+          "Monroe",
+          "Shelby",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties."
+      },
+      "organization_name": "Douglass Community Services",
+      "program_name": "Head Start / Early Head Start & Child Care Partnership",
+      "resource_description": "Child development and school-readiness program for eligible children ages 0–5 and pregnant women/teens, offered in homes, centers and partner locations; before/after care for center-based children for a fee.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care",
+        "Youth & Education > Education"
+      ],
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon, Randolph counties. Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties.",
+      "telephone_number": "573-221-3890",
+      "email_address": null,
+      "official_website": "https://www.douglassonline.org/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start; prenatal support; child care partnership",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Eligible families with children 0–5 and pregnant women/teens",
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible families; before/after care fee",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.douglassonline.org/head-start",
+      "source_urls": [
+        "https://www.douglassonline.org/head-start"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mn-hfc",
+      "organization_id": "org-hfc",
+      "location_ids": [
+        "loc-mn-hfc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Dental/Vision"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Uninsured low-income adults in Lewis, Marion, Monroe, Pike, Ralls and Shelby counties."
+      },
+      "organization_name": "Hannibal Free Clinic",
+      "program_name": "Free Primary Care, Medication Assistance & Dental Extractions",
+      "resource_description": "Free, non-emergency scheduled primary care by volunteer physicians and nurse practitioners for uninsured adults with stable chronic conditions, plus medication assistance, dental extractions and patient-centered medical home support. Not a walk-in clinic.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Dental/Vision"
+      ],
+      "physical_address": "160 Progress Road, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Monroe, Pike, Ralls, Shelby counties. Uninsured low-income adults in Lewis, Marion, Monroe, Pike, Ralls and Shelby counties.",
+      "telephone_number": "573-248-8307",
+      "email_address": null,
+      "official_website": "https://www.hannibalfreeclinic.org/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Basic healthcare; medication assistance; dental extractions; PCMH",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "No health insurance (incl. Medicaid/Medicare), income under 150% of poverty, live in a served county; ages 18–65",
+      "income_requirements": null,
+      "cost_of_services": "Free (donations invited)",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointment only after eligibility application",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hannibalfreeclinic.org/services",
+      "source_urls": [
+        "https://www.hannibalfreeclinic.org/services",
+        "https://www.hannibalfreeclinic.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_ids": [
+        "loc-cacnemo"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Marion",
+          "Monroe",
+          "Shelby",
+          "Lewis",
+          "Clark",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "14-county service area including Marion County; Hannibal office."
+      },
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews, Advocacy & Therapy)",
+      "resource_description": "Child-friendly forensic interviews, child and family advocacy, mental health therapy and prevention education for children disclosing abuse or neglect.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): St. Charles, Lincoln, Warren, Montgomery, Pike, Ralls, Marion, Monroe, Shelby, Lewis, Clark, Knox, Scotland, Schuyler counties. 14-county service area including Marion County; Hannibal office.",
+      "telephone_number": "573-221-2256",
+      "email_address": null,
+      "official_website": "https://www.cacnemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; therapy; prevention education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cacnemo.org/what-we-do/",
+      "source_urls": [
+        "https://www.cacnemo.org/what-we-do/",
+        "https://www.cacnemo.org/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dss-oyp",
+      "organization_id": "org-dss",
+      "location_ids": [
+        "loc-dss-oyp"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Macon",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "DSS Older Youth Program – Northeast Region contact covers Adair County; staff office located in Union, MO."
+      },
+      "organization_name": "Missouri Department of Social Services",
+      "program_name": "Older Youth Program (Chafee) – Northeast Region Transition Specialist",
+      "resource_description": "Missouri Children's Division Older Youth Program contact for the Northeast Region, supporting older youth in/transitioning from foster care with independent-living transition services.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "1 Liberty Plaza, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Adair, Clark, Knox, Lewis, Macon, Schuyler, Scotland, Shelby counties. DSS Older Youth Program – Northeast Region contact covers Adair County; staff office located in Union, MO.",
+      "telephone_number": "636-583-2861 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Older youth transition specialist contact for independent living/transition planning.",
+      "populations_served": "Older youth in or exiting foster care",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-northeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-northeast-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmhdd",
+      "organization_id": "org-dmhdd",
+      "location_ids": [
+        "loc-dmhdd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Mercer",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "DMH Division of Developmental Disabilities Kirksville Satellite Office counties."
+      },
+      "organization_name": "Missouri Department of Mental Health – Division of Developmental Disabilities",
+      "program_name": "Developmental Disabilities Regional (Satellite) Office – Eligibility & Service Coordination",
+      "resource_description": "State Division of Developmental Disabilities office serving Adair and 13 other Northeast/North Missouri counties; entry point for DD eligibility and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1702 E. LaHarpe, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Grundy, Knox, Lewis, Linn, Livingston, Macon, Mercer, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. DMH Division of Developmental Disabilities Kirksville Satellite Office counties.",
+      "telephone_number": "660-785-2500",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and access to state DD services.",
+      "populations_served": "Individuals with developmental disabilities and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hospice",
+      "organization_id": "org-hospice",
+      "location_ids": [
+        "loc-hospice"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Macon",
+          "Putnam",
+          "Schuyler",
+          "Sullivan",
+          "Lewis",
+          "Shelby",
+          "Scotland"
+        ],
+        "description": "Hospice of Northeast Missouri lists a 10-county service area including Adair."
+      },
+      "organization_name": "Hospice of Northeast Missouri",
+      "program_name": "Hospice & Bereavement Care",
+      "resource_description": "Nonprofit hospice providing compassionate physical, spiritual and emotional end-of-life care wherever the patient lives, plus bereavement support for families.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": null,
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Macon, Putnam, Schuyler, Sullivan, Lewis, Shelby, Scotland counties. Hospice of Northeast Missouri lists a 10-county service area including Adair.",
+      "telephone_number": "660-627-9711",
+      "email_address": null,
+      "official_website": "https://www.hospiceofnortheastmissouri.org/",
+      "hours_of_operation": null,
+      "services_provided": "End-of-life hospice care in private homes, family homes, nursing homes, senior apartments or assisted living; bereavement/after-death support.",
+      "populations_served": "Patients with life-limiting illness and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Covered by Medicare, Medicaid and many private insurances",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hospiceofnortheastmissouri.org/",
+      "source_urls": [
+        "https://www.hospiceofnortheastmissouri.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank – Find Food Near You",
+      "resource_description": "Feeding Missouri member food bank serving the listed counties through its network of local pantries and feeding programs. Use the food bank's online food locator to find a pantry near you.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-northeast-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "St. Charles",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Northeast Community Action Corporation (NECAC) administers LIHEAP heating/cooling and energy crisis assistance for Shelby County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, St. Charles, Shelby, Warren counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren.",
+      "telephone_number": "(573) 564-4002",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-avenues-for-northeast-missouri-inc",
+      "organization_id": "org-bb-avenues-for-northeast-missouri-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "MOCADSV public directory lists counties served: Adair, Clark, Knox, Lewis, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby."
+      },
+      "organization_name": "AVENUES for Northeast Missouri, Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline (Toll-Free): (833) 243-6366; Main Office: (573) 603-1827.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Knox, Lewis, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby counties. MOCADSV public directory lists counties served: Adair, Clark, Knox, Lewis, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby.",
+      "telephone_number": "(833) 243-6366",
+      "email_address": null,
+      "official_website": "http://www.avenueshelp.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-safe-passage",
+      "organization_id": "org-bb-safe-passage",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Chariton",
+          "Howard",
+          "Linn",
+          "Macon",
+          "Monroe",
+          "Randolph",
+          "Shelby"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby."
+      },
+      "organization_name": "Safe Passage",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Shelter: (660) 269-8111; Main Office: (660) 269-8999.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby counties. MOCADSV public directory lists counties served: Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby.",
+      "telephone_number": "(660) 269-8999",
+      "email_address": null,
+      "official_website": "http://www.safepassagemoberly.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-rail-rural-advocates-for-independent-living",
+      "organization_id": "org-bb-rail-rural-advocates-for-independent-living",
+      "location_ids": [
+        "loc-bb-cil-rail-rural-advocates-for-independent-living"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Chariton",
+          "Knox",
+          "Linn",
+          "Macon",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "MOSILC directory 'Serves': Adair, Chariton, Knox, Linn, Macon, Putnam, Schuyler, Scotland, Shelby, and Sullivan."
+      },
+      "organization_name": "RAIL – Rural Advocates for Independent Living",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1100 S Jamison St, Kirksville, MO 63501",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Chariton, Knox, Linn, Macon, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. MOSILC directory 'Serves': Adair, Chariton, Knox, Linn, Macon, Putnam, Schuyler, Scotland, Shelby, and Sullivan.",
+      "telephone_number": "(660) 627-7245",
+      "email_address": "info@railkv.org",
+      "official_website": "https://www.railkv.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lsem",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lsem-1",
+        "loc-bb-legal-lsem-2",
+        "loc-bb-legal-lsem-3"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Franklin",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "St. Charles",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington."
+      },
+      "organization_name": "Legal Services of Eastern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 21-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101; 801 Broadway, Room 200, Hannibal, MO 63401; 20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, St. Charles, St. Louis County, St. Louis City, Schuyler, Scotland, Shelby, Warren, Washington counties. Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington.",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null,
+      "official_website": "https://www.lsem.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/about/faq/",
+      "source_urls": [
+        "https://lsem.org/about/faq/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-hannibal-regional-economic-development-counci",
+      "organization_id": "org-bb-missouri-sbdc-at-hannibal-regional-economic-development-coun",
+      "location_ids": [
+        "loc-bb-sbdc-at-hannibal-regional-economic-development-counci"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Marion",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Location page: Serving Clark, Lewis, Marion, Pike, Ralls, and Shelby counties."
+      },
+      "organization_name": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Missouri SBDC at Hannibal Regional Economic Development Council (HREDC) – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3817 McMasters Ave, Suite D, Hannibal, MO 63401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clark, Lewis, Marion, Pike, Ralls, Shelby counties. Location page: Serving Clark, Lewis, Marion, Pike, Ralls, and Shelby counties.",
+      "telephone_number": "(573) 221-1033",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-hannibal-regional-economic-development-council-hredc",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-shelby-county-health-department",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-shelby-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Shelby County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Shelby County Health Department in Shelbyville provides immunizations, low-cost lab draws, screenings, STD testing, WIC, home health, car seats, breast pump rentals, vital records and environmental health.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "700 East Main, P.O. Box 240, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. DHSS Local Public Health Agency Directory lists this agency for Shelby County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; lab draws; screenings; WIC; home health; car seats; vital records",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/shelby-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://shelbycountyhealth.com/",
+        "https://shelbycountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-imm",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Children and adults, including privately insured (call for appointment)."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Immunizations",
+      "resource_description": "Childhood vaccines (DTaP, polio, Hib, varicella, hepatitis B, MMR, meningococcal, HPV, Prevnar), adult tetanus boosters and TB screening; records kept on file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Children and adults, including privately insured (call for appointment).",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "Childhood and adult immunizations; TB screening",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/other-services/immunizations/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/other-services/immunizations/",
+        "https://shelbycountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-clinic",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Shelby County residents; lab draws need a doctor's order."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Lab Draws, Screenings & STD Testing",
+      "resource_description": "Low-cost physician-ordered blood draws ($10 draw fee plus test cost), blood pressure, cholesterol, hemoglobin, lead, PT/INR, urine and pregnancy tests, DNA testing, STD testing and CPR certification.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Shelby County residents; lab draws need a doctor's order.",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "Lab draws; screenings; STD testing; pregnancy tests; CPR classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$10 draw fee plus lab cost; some services fee-based",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/public-health/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/public-health/",
+        "https://shelbycountyhealth.com/contact-us/",
+        "https://shelbycountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-wic",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Low-income pregnant, breastfeeding and postpartum women, infants and children under 5 with nutritional need."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "WIC",
+      "resource_description": "Supplemental food benefits and nutrition education.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Low-income pregnant, breastfeeding and postpartum women, infants and children under 5 with nutritional need.",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "WIC foods; nutrition education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/other-services/wic/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/other-services/wic/",
+        "https://shelbycountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-hh",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Homebound patients under a physician's order; Medicare, Medicaid and private insurance."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Home Health Care",
+      "resource_description": "Part-time skilled nursing, rehabilitation and home health aide services at home.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > Rehabilitation"
+      ],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Homebound patients under a physician's order; Medicare, Medicaid and private insurance.",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "Skilled nursing; rehab; home health aide",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/home-health/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/home-health/",
+        "https://shelbycountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-car",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Families with children needing car seats (by appointment)."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Car Seat Program",
+      "resource_description": "No- or low-cost forward, rear-facing and booster seats with hands-on installation by a certified child passenger safety technician.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Families with children needing car seats (by appointment).",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "Car seats; installation education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "No or low cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/other-services/car-seat-program/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/other-services/car-seat-program/",
+        "https://shelbycountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-pump",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "New mothers."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Breast Pump Rentals & Breastfeeding Consulting",
+      "resource_description": "Hospital-grade double electric breast pump rentals and breastfeeding consulting.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. New mothers.",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "Breast pump rental; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$50 with $25 refund on return",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/other-services/breast-pump-rentals/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/other-services/breast-pump-rentals/",
+        "https://shelbycountyhealth.com/contact-us/",
+        "https://shelbycountyhealth.com/family-health/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-vital",
+      "organization_id": "org-bb-shelby-county-health-department",
+      "location_ids": [
+        "loc-sb-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Missouri births after 1920 and deaths after 1980; photo ID required; no credit cards."
+      },
+      "organization_name": "Shelby County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified birth and death certificates printed while you wait; notarized mail requests accepted.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "700 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Missouri births after 1920 and deaths after 1980; photo ID required; no credit cards.",
+      "telephone_number": "573-633-2353",
+      "email_address": "Audrey.Gough@lpha.mo.gov",
+      "official_website": "https://www.shelbycountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–12:00 PM and 1:00–4:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15; death $14 first, $11 each additional",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/vital-records/birth-death-certificates/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/vital-records/birth-death-certificates/",
+        "https://shelbycountyhealth.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-cares",
+      "organization_id": "org-sb-cares",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Shelby County residents (office in Clarence)."
+      },
+      "organization_name": "Shelby County Cares",
+      "program_name": "Counseling, Teletherapy & Support Groups",
+      "resource_description": "On-site therapy, a teletherapy office for remote counseling or psychiatry, support groups, EMDR and substance use services, as listed by the Shelby County Health Department.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Shelby County. Shelby County residents (office in Clarence).",
+      "telephone_number": "573-494-2280",
+      "email_address": "shelbycountycares@gmail.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Counseling; teletherapy; support groups; EMDR; substance use services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://shelbycountyhealth.com/counseling-services/",
+      "source_urls": [
+        "https://shelbycountyhealth.com/counseling-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-scsca",
+      "organization_id": "org-sb-scsca",
+      "location_ids": [
+        "loc-sb-scsca"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "In-Home Care & Caregiver Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Older adults in Shelby County."
+      },
+      "organization_name": "Shelby County Senior Citizens Association, Inc.",
+      "program_name": "Shelby County Senior Citizens Association (Senior Center & In-Home Services)",
+      "resource_description": "Northeast Missouri AAA contractor providing in-home and senior services in Shelby County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Senior Resources > In-Home Care & Caregiver Support",
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "112 E. Chestnut, Shelbina, MO 63468",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Older adults in Shelby County.",
+      "telephone_number": "573-588-7669",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Senior center; in-home services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sb-oats",
+      "organization_id": "org-sb-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Anyone regardless of age, income or disability."
+      },
+      "organization_name": "OATS Transit (Shelby County)",
+      "program_name": "OATS Shelby County",
+      "resource_description": "Scheduled trips to Hannibal, Moberly, Kirksville and Shelbina; reserve 7 AM–4 PM, next-day by 1 PM.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Shelby County. Anyone regardless of age, income or disability.",
+      "telephone_number": "660-415-0901",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/shelby",
+      "hours_of_operation": null,
+      "services_provided": "Rural demand-response transit",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2 in-town; $3 county; $4 adjacent county; $10 round trip long distance",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/shelby",
+      "source_urls": [
+        "https://www.oatstransit.org/shelby"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-nmal-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "DESE-funded AEL program with a Shelbina class site."
+      },
+      "organization_name": "North Missouri Adult Learning",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Shelbina",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "geographic_service_coverage_text": "Physical: Macon County. Coverage (regional): Shelby County. DESE-funded AEL program with a Shelbina class site.",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-mark-twain-association-for-mental-health",
+      "organization_id": "org-bb-mark-twain-association-for-mental-health",
+      "location_ids": [
+        "loc-bb-ccbhc-mark-twain-association-for-mental-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Macon",
+          "Marion",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "Missouri DMH assigned service area(s) 14; counties served: Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion."
+      },
+      "organization_name": "Mark Twain Association for Mental Health",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 14.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "154 Forrest Drive, Hannibal, MO 63401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Knox, Lewis, Macon, Marion, Schuyler, Scotland, Shelby counties. Missouri DMH assigned service area(s) 14; counties served: Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-preferred-family-healthcare",
+      "organization_id": "org-bb-preferred-family-healthcare",
+      "location_ids": [
+        "loc-bb-ccbhc-preferred-family-healthcare"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Caldwell",
+          "Clark",
+          "Daviess",
+          "Grundy",
+          "Harrison",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Putnam",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Missouri DMH assigned service area(s) 13 and 14; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn, Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion."
+      },
+      "organization_name": "Preferred Family Healthcare",
+      "program_name": "Certified Community Behavioral Health Clinic (CCBHC)",
+      "resource_description": "Missouri DMH-listed Certified Community Behavioral Health Clinic (behavioral health – substance use and mental illness) for DBH service area(s) 13 and 14.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "900 East LaHarpe Street, Kirksville, MO 63501",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Caldwell, Clark, Daviess, Grundy, Harrison, Knox, Lewis, Linn, Livingston, Macon, Marion, Mercer, Putnam, Schuyler, Scotland, Shelby, Sullivan counties. Missouri DMH assigned service area(s) 13 and 14; counties served: Harrison, Mercer, Putnam, Daviess, Grundy, Sullivan, Caldwell, Livingston, Linn, Schuyler, Scotland, Clark, Adair, Knox, Lewis, Macon, Shelby, Marion.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-shelbyville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-shelbyville-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Office located in Shelby County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "306 East Main, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Office located in Shelby County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M - F. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-sb-ema",
+      "location_ids": [
+        "loc-sb-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Shelby County."
+      },
+      "organization_name": "Shelby County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Terry Helmick) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "100 E. Main St., Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Shelby County.",
+      "telephone_number": "(573) 633-2181",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=205",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=205"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-102081",
+      "organization_id": "org-sd-102081",
+      "location_ids": [
+        "loc-sd-102081"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "North Shelby attendance area (Shelby County)."
+      },
+      "organization_name": "North Shelby",
+      "program_name": "North Shelby – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "3071 Hwy 15, Shelbyville, MO 63469",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. North Shelby attendance area (Shelby County).",
+      "telephone_number": "(573) 633-2410 (liaison: Josh Brummit)",
+      "email_address": "jbrummit@nshelby.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-102085",
+      "organization_id": "org-sd-102085",
+      "location_ids": [
+        "loc-sd-102085"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Shelby"
+        ],
+        "description": "Shelby County R-IV attendance area (Shelby County)."
+      },
+      "organization_name": "Shelby County R-IV",
+      "program_name": "Shelby County R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "4154 Hwy 36, Shelbina, MO 63468",
+      "county": "Shelby",
+      "geographic_service_coverage_text": "Physical: Shelby County. Coverage (county): Shelby County. Shelby County R-IV attendance area (Shelby County).",
+      "telephone_number": "(573) 588-4961 (liaison: Billy Daleske)",
+      "email_address": "bdaleske@cardinals.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Shelby County Food Pantry (Shelbina)",
+      "program_name": "Address, hours and phone",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Only a 2013 county-business-site post and third-party listings (403 E. Maple St., Shelbina) were found; not current or official.",
+      "partial_contact": null,
+      "partial_url": "https://shelbycountymo.com/2013/03/19/shelby-county-food-pantry/"
+    },
+    {
+      "organization_name": "Shelby County Cares",
+      "program_name": "Street address in Clarence",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "reason": "Health department page gives phone, email and website only.",
+      "partial_contact": "573-494-2280",
+      "partial_url": "https://shelbycountyhealth.com/counseling-services/"
+    },
+    {
+      "organization_name": "AVENUES Shelby County outreach",
+      "program_name": "Local outreach details",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "reason": "AVENUES' Shelby County page rendered navigation only; regional AVENUES backbone record used.",
+      "partial_contact": null,
+      "partial_url": "https://www.avenueshelp.org/shelby-county-programs"
+    }
+  ]
+}

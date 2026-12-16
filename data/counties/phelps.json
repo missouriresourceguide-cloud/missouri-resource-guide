@@ -1,0 +1,3833 @@
+{
+  "metadata": {
+    "county": "Phelps",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 31,
+    "total_programs": 45,
+    "total_service_locations": 38,
+    "programs_physically_in_county": 23,
+    "programs_regional_or_out_of_county": 22,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 33,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Community Resources",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "phelpscountyhealth.com (Phelps/Maries records reused from Maries)",
+        "DHSS LPHA page",
+        "MOCA Phelps County guide (leads; MOCA Head Start included)",
+        "agingbest.org Phelps (included)",
+        "stjcsc.org (included)",
+        "phelpscountydreamcenter.org (included)",
+        "therollamission.org (included)",
+        "ridesmts.org Phelps + Rolla fixed route (included)",
+        "MVC VSO map (Rolla reuse)",
+        "SEMA county page",
+        "oatstransit.org/phelps (404; OATS does not serve Phelps)"
+      ]
+    },
+    "notes": "Phase 4 batch 15 hand-verified file for Phelps County (Rolla, St. James, Newburg, Doolittle, Edgar Springs). DV shelter addresses intentionally omitted. Local listings come from the Phelps/Maries County Health Department (records shared with Maries), MOCA, Aging Best, St. James Caring & Senior Centers, Phelps County Dream Center, The Rolla Mission, SMTS and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 15"
+  },
+  "organizations": [
+    {
+      "id": "org-bb-phelps-maries-county-health-department",
+      "organization_name": "Phelps/Maries County Health Department",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "telephone_number": "(573) 458-6010",
+      "email_address": "sonya.berry@phelpscounty.org"
+    },
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-mvc-rol",
+      "organization_name": "Missouri Veterans Commission – Rolla Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-899-6026",
+      "email_address": "VSORolla@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-vr-rol",
+      "organization_name": "Missouri Vocational Rehabilitation – Rolla District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-368-2266",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe9",
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org"
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-rolla",
+      "organization_name": "Housing Authority of the City of Rolla",
+      "official_website": null,
+      "telephone_number": "(573) 364-6460",
+      "email_address": "jcape@rollahousingauthority.com"
+    },
+    {
+      "id": "org-bb-phelps-county-public-housing-agency",
+      "organization_name": "Phelps County Public Housing Agency",
+      "official_website": null,
+      "telephone_number": "(573) 265-4200",
+      "email_address": "dkeeney@meramecregion.org"
+    },
+    {
+      "id": "org-bb-missouri-ozarks-community-action-inc",
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "official_website": null,
+      "telephone_number": "(573) 765-3263",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-russell-house-phelps-county-family-crisis-services-inc-main",
+      "organization_name": "Russell House - Phelps County Family Crisis Services Inc. (Main)",
+      "official_website": "http://www.russellhousemo.org",
+      "telephone_number": "(800) 998-8340",
+      "email_address": "info@russellhousemo.org"
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-tcil-tri-county-center-for-independent-living",
+      "organization_name": "TCIL – Tri-County Center for Independent Living",
+      "official_website": "https://www.tricountycenter.com",
+      "telephone_number": "(573) 368-5933",
+      "email_address": "Tonya.Lewis@tricountycenter.com"
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "COMPASS HEALTH, INC",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-south-central-missouri-community-health-center",
+      "organization_name": "SOUTH CENTRAL MISSOURI COMMUNITY HEALTH CENTER",
+      "official_website": "https://fourrivers.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-ph-stjcsc",
+      "organization_name": "St. James Caring & Senior Centers",
+      "official_website": "https://stjcsc.org/",
+      "telephone_number": "573-265-7072",
+      "email_address": null
+    },
+    {
+      "id": "org-ph-dream",
+      "organization_name": "Phelps County Dream Center",
+      "official_website": "https://www.phelpscountydreamcenter.org/",
+      "telephone_number": "573-458-6989",
+      "email_address": null
+    },
+    {
+      "id": "org-ph-rm",
+      "organization_name": "The Rolla Mission",
+      "official_website": "https://therollamission.org/",
+      "telephone_number": "(573) 308-5474",
+      "email_address": null
+    },
+    {
+      "id": "org-smts",
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "official_website": "https://ridesmts.org/",
+      "telephone_number": "573-364-7687",
+      "email_address": null
+    },
+    {
+      "id": "org-ecc-ael",
+      "organization_name": "East Central College Adult Education Program",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "636-584-6533",
+      "email_address": "alice.whalen@eastcentral.edu"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-job-center-rolla",
+      "organization_name": "Missouri Job Center – Rolla",
+      "official_website": "https://jobs.mo.gov",
+      "telephone_number": "(573) 368-2354",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-services-of-southern-missouri",
+      "organization_name": "Legal Services of Southern Missouri",
+      "official_website": "http://www.lsosm.org",
+      "telephone_number": "(417) 881-1397",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-sbdc-at-missouri-university-of-science-and-technolo",
+      "organization_name": "Missouri SBDC at Missouri University of Science and Technology (S&T)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-university-of-science-and-technology-st",
+      "telephone_number": "(573) 884-1555",
+      "email_address": null
+    },
+    {
+      "id": "org-ph-ema",
+      "organization_name": "Phelps County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 426-3841",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-081095",
+      "organization_name": "Newburg R-II",
+      "official_website": null,
+      "telephone_number": "(573) 762-9653",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-081097",
+      "organization_name": "Phelps County R-III",
+      "official_website": null,
+      "telephone_number": "(573) 435-6293",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-081096",
+      "organization_name": "Rolla 31",
+      "official_website": null,
+      "telephone_number": "(573) 458-0100",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-081094",
+      "organization_name": "St. James R-I",
+      "official_website": null,
+      "telephone_number": "(573) 265-2300",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-mr-hd",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_name": "Phelps/Maries County Health Department",
+      "physical_address": "200 N Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-rol",
+      "organization_id": "org-mvc-rol",
+      "location_name": "Rolla Veteran Service Office",
+      "physical_address": "1107 Kingshighway, Rolla, MO",
+      "county": "Phelps",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-rol",
+      "organization_id": "org-vr-rol",
+      "location_name": "Missouri Vocational Rehabilitation – Rolla",
+      "physical_address": "1101A Kingshighway, Rolla, MO 65401-2922",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe9",
+      "organization_id": "org-spoe9",
+      "location_name": "First Steps Region 9 SPOE",
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo149",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-rolla",
+      "location_name": "Housing Authority of the City of Rolla",
+      "physical_address": "1440 FORUM Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo206",
+      "organization_id": "org-bb-phelps-county-public-housing-agency",
+      "location_name": "Phelps County Public Housing Agency",
+      "physical_address": "4 Industrial Drive, St. James, MO 65559",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-tcil-tri-county-center-for-independent-living",
+      "organization_id": "org-bb-tcil-tri-county-center-for-independent-living",
+      "location_name": "TCIL – Tri-County Center for Independent Living",
+      "physical_address": "1406 Hwy 72 E, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--phelps",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health, Inc.",
+      "physical_address": "1060 W 10th St, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-1",
+      "organization_id": "org-bb-south-central-missouri-community-health-center",
+      "location_name": "Four Rivers Community Health Center",
+      "physical_address": "1081 E 18th St, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-2",
+      "organization_id": "org-bb-south-central-missouri-community-health-center",
+      "location_name": "Four Rivers Community Health Center",
+      "physical_address": "509 E 10th St, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-3",
+      "organization_id": "org-bb-south-central-missouri-community-health-center",
+      "location_name": "Four Rivers Community Health Center - Bishop Ave",
+      "physical_address": "1060 S Bishop Ave, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "50 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-4",
+      "organization_id": "org-bb-south-central-missouri-community-health-center",
+      "location_name": "Pediatric Dentistry of the Ozarks",
+      "physical_address": "403 E 6th St, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-5",
+      "organization_id": "org-bb-south-central-missouri-community-health-center",
+      "location_name": "Saint James Dental Center",
+      "physical_address": "414 W James Blvd, Saint James, MO 65559",
+      "county": "Phelps",
+      "hours_of_operation": "38 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-phelps-maries-county-health-department",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_name": "Phelps/Maries County Health Department",
+      "physical_address": "200 North Main, Suite G51, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-hs-rolla",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_name": "Rolla Head Start",
+      "physical_address": "1811 East 10th Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-hs-stj",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_name": "St. James Head Start",
+      "physical_address": "1518 Lola Lane Street, St. James, MO 65559",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-rsc",
+      "organization_id": "org-ab",
+      "location_name": "Rolla Senior Center",
+      "physical_address": "12200 Dillon Outer Road, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-stjsc",
+      "organization_id": "org-ph-stjcsc",
+      "location_name": "St. James Senior Center",
+      "physical_address": "110 West James Boulevard, St. James, MO 65559",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-dream",
+      "organization_id": "org-ph-dream",
+      "location_name": "Phelps County Dream Center",
+      "physical_address": "12684 U.S. Highway 63 South, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-rmshelter",
+      "organization_id": "org-ph-rm",
+      "location_name": "The Rolla Mission",
+      "physical_address": "708 N. Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-ecc-ael",
+      "location_name": "East Central College Adult Education Program",
+      "physical_address": "1964 Prairie Dell Road, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-rolla-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Rolla Resource Center",
+      "physical_address": "1111 Kingshighway, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-jobcenter-rolla",
+      "organization_id": "org-bb-missouri-job-center-rolla",
+      "location_name": "Missouri Job Center – Rolla",
+      "physical_address": "1107 Kingshighway Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-1",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Main Office - Springfield",
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-2",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Sikeston Office",
+      "physical_address": "2201 E. Malone Avenue, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-3",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Rolla Office",
+      "physical_address": "1000 N. Pine, Suite B, Rolla, MO 65401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-4",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #2, Cape Girardeau, MO 63701",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lssm-5",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_name": "Legal Services of Southern Missouri – West Plains Office",
+      "physical_address": "408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-sbdc-at-missouri-university-of-science-and-technology",
+      "organization_id": "org-bb-missouri-sbdc-at-missouri-university-of-science-and-technolo",
+      "location_name": "Missouri SBDC at Missouri University of Science and Technology (S&T)",
+      "physical_address": "No physical address at this time.",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-081095",
+      "organization_id": "org-sd-081095",
+      "location_name": "Newburg R-II – liaison office",
+      "physical_address": "701 Wolf Pride Dr, Newburg, MO 65550",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-081097",
+      "organization_id": "org-sd-081097",
+      "location_name": "Phelps County R-III – liaison office",
+      "physical_address": "17790 State Route M, Springs, MO 65462",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-081096",
+      "organization_id": "org-sd-081096",
+      "location_name": "Rolla 31 – liaison office",
+      "physical_address": "500A Forum Dr, Rolla, MO 65401",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-081094",
+      "organization_id": "org-sd-081094",
+      "location_name": "St. James R-I – liaison office",
+      "physical_address": "122 E Scioto St, St James, MO 65559",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-mr-imm",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps",
+          "Maries"
+        ],
+        "description": "Phelps and Maries counties (office in Rolla)."
+      },
+      "organization_name": "Phelps/Maries County Health Department",
+      "program_name": "Immunizations (Children & Adults)",
+      "resource_description": "Immunizations for children and adults against vaccine-preventable diseases; some fees may apply.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "200 N Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Maries counties. Phelps and Maries counties (office in Rolla).",
+      "telephone_number": "573-458-6010",
+      "email_address": "sonya.berry@phelpscounty.org",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Childhood and adult vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Some fees may apply; call for prices",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointment required, Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.phelpscountyhealth.com/healthy-living",
+      "source_urls": [
+        "https://www.phelpscountyhealth.com/healthy-living"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-wic",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps",
+          "Maries"
+        ],
+        "description": "Phelps and Maries counties (office in Rolla)."
+      },
+      "organization_name": "Phelps/Maries County Health Department",
+      "program_name": "WIC & Breastfeeding Support",
+      "resource_description": "Nutrition education and supplemental foods for infants, children up to 5 and pregnant, breastfeeding and postpartum women, plus breastfeeding peer counseling and help locating breast pumps and supplies.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "200 N Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Maries counties. Phelps and Maries counties (office in Rolla).",
+      "telephone_number": "573-458-6010",
+      "email_address": "sonya.berry@phelpscounty.org",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "WIC foods; nutrition education; breastfeeding peer counselor",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.phelpscountyhealth.com/women-and-children",
+      "source_urls": [
+        "https://www.phelpscountyhealth.com/women-and-children"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-preg",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps",
+          "Maries"
+        ],
+        "description": "Phelps and Maries counties (office in Rolla)."
+      },
+      "organization_name": "Phelps/Maries County Health Department",
+      "program_name": "Pregnancy Testing, Temporary Medicaid & Prenatal Case Management",
+      "resource_description": "Confidential walk-in pregnancy testing with same-visit results, help applying for Temporary Medicaid and MO HealthNet for children, and free nurse prenatal case management through 60 days after delivery; blood lead screening for children birth to 6.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "200 N Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Maries counties. Phelps and Maries counties (office in Rolla).",
+      "telephone_number": "573-458-6010",
+      "email_address": "sonya.berry@phelpscounty.org",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "hours_of_operation": "Walk-in pregnancy testing Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Pregnancy tests; Temporary Medicaid applications; prenatal case management; child lead screening",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Prenatal case management free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.phelpscountyhealth.com/women-and-children",
+      "source_urls": [
+        "https://www.phelpscountyhealth.com/women-and-children"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-vital",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps",
+          "Maries"
+        ],
+        "description": "Phelps and Maries counties (office in Rolla)."
+      },
+      "organization_name": "Phelps/Maries County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth certificates (births after 1920) and death certificates (deaths after 1980) for relatives or those with a legal need; bring photo ID.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "200 N Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Maries counties. Phelps and Maries counties (office in Rolla).",
+      "telephone_number": "573-458-6010",
+      "email_address": "sonya.berry@phelpscounty.org",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15 per copy; death $14 first copy, $11 each additional copy same visit",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.phelpscountyhealth.com/healthy-living",
+      "source_urls": [
+        "https://www.phelpscountyhealth.com/healthy-living"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-clinic",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps",
+          "Maries"
+        ],
+        "description": "Phelps and Maries counties (office in Rolla)."
+      },
+      "organization_name": "Phelps/Maries County Health Department",
+      "program_name": "TB, STD Testing, Lab Services & Blood Pressure Checks",
+      "resource_description": "Walk-in TB skin testing, confidential chlamydia/gonorrhea/syphilis/HIV testing with free condoms, walk-in blood pressure screening and appointment lab draws (some by medical-director standing order; others need a physician's order; not billed to insurance).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "200 N Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Maries counties. Phelps and Maries counties (office in Rolla).",
+      "telephone_number": "573-458-6010",
+      "email_address": "sonya.berry@phelpscounty.org",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "hours_of_operation": "TB walk-in Mon, Tue, Wed, Fri 8:00 AM–4:00 PM; blood pressure walk-in Mon–Fri 8:00 AM–4:00 PM; STD testing and labs by appointment",
+      "services_provided": "TB skin tests; STD/HIV testing; blood pressure checks; lab draws",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "TB skin test $10; lab services not billed through insurance",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.phelpscountyhealth.com/healthy-living",
+      "source_urls": [
+        "https://www.phelpscountyhealth.com/healthy-living"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-rol",
+      "location_ids": [
+        "loc-mvc-rol"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps",
+          "Dent",
+          "Crawford",
+          "Maries"
+        ],
+        "description": "Rolla office serving Phelps, Dent, Crawford, Maries counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Rolla Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1107 Kingshighway, Rolla, MO",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Dent, Crawford, Maries counties. Rolla office serving Phelps, Dent, Crawford, Maries counties.",
+      "telephone_number": "573-899-6026",
+      "email_address": "VSORolla@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Crawford%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Crawford%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-rol",
+      "location_ids": [
+        "loc-vr-rol"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Maries",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Rolla district office serving Crawford, Dent, Gasconade, Maries, Phelps, Pulaski counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Rolla District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "1101A Kingshighway, Rolla, MO 65401-2922",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Crawford, Dent, Gasconade, Maries, Phelps, Pulaski counties. Rolla district office serving Crawford, Dent, Gasconade, Maries, Phelps, Pulaski counties.",
+      "telephone_number": "573-368-2266; toll-free 1-800-890-2867",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe9",
+      "organization_id": "org-spoe9",
+      "location_ids": [
+        "loc-spoe9"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Maries",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties."
+      },
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 9",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties. Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties.",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "The Food Bank for Central & Northeast Missouri supplies partner pantries and programs in Phelps County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo149",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-rolla",
+      "location_ids": [
+        "loc-bb-pha-mo149"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "HUD lists the PHA's physical address in Phelps County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Rolla",
+      "program_name": "Public Housing & Housing Choice Vouchers",
+      "resource_description": "Public Housing Agency MO149 listed in HUD's PHA Contact Report for Missouri (program type: Combined).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "1440 FORUM Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. HUD lists the PHA's physical address in Phelps County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 364-6460",
+      "email_address": "jcape@rollahousingauthority.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo206",
+      "organization_id": "org-bb-phelps-county-public-housing-agency",
+      "location_ids": [
+        "loc-bb-pha-mo206"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "HUD lists the PHA's physical address in Phelps County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Phelps County Public Housing Agency",
+      "program_name": "Housing Choice Voucher (Section 8)",
+      "resource_description": "Public Housing Agency MO206 listed in HUD's PHA Contact Report for Missouri (program type: Section 8).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "4 Industrial Drive, St. James, MO 65559",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. HUD lists the PHA's physical address in Phelps County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 265-4200",
+      "email_address": "dkeeney@meramecregion.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-missouri-ozarks-community-action-inc",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden",
+          "Crawford",
+          "Gasconade",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski."
+      },
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Missouri Ozarks Community Action (MOCA) administers LIHEAP heating/cooling assistance and energy crisis help for Phelps County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Camden, Crawford, Gasconade, Laclede, Maries, Miller, Phelps, Pulaski.",
+      "telephone_number": "(573) 765-3263",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-russell-house-phelps-county-family-crisis-servic",
+      "organization_id": "org-bb-russell-house-phelps-county-family-crisis-services-inc-main",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Maries",
+          "Phelps"
+        ],
+        "description": "MOCADSV public directory lists counties served: Crawford, Dent, Maries, Phelps."
+      },
+      "organization_name": "Russell House - Phelps County Family Crisis Services Inc. (Main)",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, DV Legal Services, SV Legal Services, Human Trafficking. Phone lines: DV, SV, Stalking, Teen Dating Violence Hotline (Toll-Free): (800) 998-8340; Russell House Business Office: (573) 364-0579; Crawford County: (573) 578-3587; Dent County: (573) 578-3586; Maries County: (573) 202-4103; Phelps County Outreach Office: (573) 578-8653.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Maries, Phelps counties. MOCADSV public directory lists counties served: Crawford, Dent, Maries, Phelps.",
+      "telephone_number": "(800) 998-8340",
+      "email_address": "info@russellhousemo.org",
+      "official_website": "http://www.russellhousemo.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Economic education and advocacy; Transitional housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Telephonic interpreting; Contracted interpreting; Multi-lingual interpretation and advocacy; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-tcil-tri-county-center-for-independent-living",
+      "organization_id": "org-bb-tcil-tri-county-center-for-independent-living",
+      "location_ids": [
+        "loc-bb-cil-tcil-tri-county-center-for-independent-living"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Laclede",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "MOSILC directory 'Serves': Laclede, Phelps, and Pulaski."
+      },
+      "organization_name": "TCIL – Tri-County Center for Independent Living",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1406 Hwy 72 E, Rolla, MO 65401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Laclede, Phelps, Pulaski counties. MOSILC directory 'Serves': Laclede, Phelps, and Pulaski.",
+      "telephone_number": "(573) 368-5933",
+      "email_address": "Tonya.Lewis@tricountycenter.com",
+      "official_website": "https://www.tricountycenter.com",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--phelps",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--phelps"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Site county per HRSA data (Phelps). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "COMPASS HEALTH, INC",
+      "program_name": "Health Center Sites – Phelps County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Phelps County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1060 W 10th St, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Site county per HRSA data (Phelps). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(844) 853-8937",
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-south-central-missouri-community-health-center--phelps",
+      "organization_id": "org-bb-south-central-missouri-community-health-center",
+      "location_ids": [
+        "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-1",
+        "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-2",
+        "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-3",
+        "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-4",
+        "loc-bb-hrsa-south-central-missouri-community-health-center--phelps-5"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Site county per HRSA data (Phelps). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "SOUTH CENTRAL MISSOURI COMMUNITY HEALTH CENTER",
+      "program_name": "Health Center Sites – Phelps County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 5 active permanent service delivery site(s) in Phelps County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1081 E 18th St, Rolla, MO 65401; 509 E 10th St, Rolla, MO 65401; 1060 S Bishop Ave, Rolla, MO 65401; 403 E 6th St, Rolla, MO 65401; 414 W James Blvd, Saint James, MO 65559",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Site county per HRSA data (Phelps). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://fourrivers.org/",
+      "hours_of_operation": "Four Rivers Community Health Center: 50 hours per week (HRSA-reported); Four Rivers Community Health Center: 50 hours per week (HRSA-reported); Four Rivers Community Health Center - Bishop Ave: 50 hours per week (HRSA-reported); Pediatric Dentistry of the Ozarks: 40 hours per week (HRSA-reported); Saint James Dental Center: 38 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-phelps-maries-county-health-department",
+      "organization_id": "org-bb-phelps-maries-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-phelps-maries-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Maries",
+          "Phelps"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency under each of: Maries, Phelps. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Phelps/Maries County Health Department",
+      "program_name": "Local Public Health Agency Services",
+      "resource_description": "Local public health agency (city/county health department) listed in the Missouri DHSS Local Public Health Agency Directory. Missouri's local public health agencies operate independently and contract with DHSS to deliver public health services in the communities they serve; contact the agency for its specific clinic services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "200 North Main, Suite G51, Rolla, MO 65401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Maries, Phelps counties. DHSS Local Public Health Agency Directory lists this agency under each of: Maries, Phelps. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 458-6010",
+      "email_address": "sonya.berry@phelpscounty.org",
+      "official_website": "https://www.phelpscountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=8",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/phelpsmaries-county-health-department-0",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.phelpscountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-hs-rolla",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_ids": [
+        "loc-ph-hs-rolla"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Children who are 3 by July 31 in income-eligible families."
+      },
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "program_name": "Rolla Head Start (MOCA)",
+      "resource_description": "MOCA Head Start preschool with transportation assistance available for most children.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1811 East 10th Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Children who are 3 by July 31 in income-eligible families.",
+      "telephone_number": "573-364-8252",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Phelps%20County%20.pdf",
+      "source_urls": [
+        "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Phelps%20County%20.pdf",
+        "https://www.mocaonline.org/contact.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-hs-stj",
+      "organization_id": "org-bb-missouri-ozarks-community-action-inc",
+      "location_ids": [
+        "loc-ph-hs-stj"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Children who are 3 by July 31 in income-eligible families."
+      },
+      "organization_name": "Missouri Ozarks Community Action, Inc.",
+      "program_name": "St. James Head Start (MOCA)",
+      "resource_description": "MOCA Head Start preschool with transportation assistance available for most children.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "1518 Lola Lane Street, St. James, MO 65559",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Children who are 3 by July 31 in income-eligible families.",
+      "telephone_number": "573-265-3257",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Head Start preschool",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Phelps%20County%20.pdf",
+      "source_urls": [
+        "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Phelps%20County%20.pdf",
+        "https://www.mocaonline.org/contact.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-rsc",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ph-rsc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Older adults in the Rolla area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Rolla Senior Center (Aging Best Nutrition Activity Center)",
+      "resource_description": "Aging Best nutrition and activity center with weekday hot meals, social activities and a monthly calendar.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "12200 Dillon Outer Road, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Older adults in the Rolla area.",
+      "telephone_number": "(573) 341-2929",
+      "email_address": "bhowdeshell@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Senior meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/phelps",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/phelps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-stjsc",
+      "organization_id": "org-ph-stjcsc",
+      "location_ids": [
+        "loc-ph-stjsc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "St. James area; lunch open to everyone."
+      },
+      "organization_name": "St. James Caring & Senior Centers",
+      "program_name": "St. James Senior Center",
+      "resource_description": "Senior center with weekday hot lunch (salad bar, drink and dessert) open to everyone, activities and a travel club.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "110 West James Boulevard, St. James, MO 65559",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. St. James area; lunch open to everyone.",
+      "telephone_number": "573-265-7072",
+      "email_address": null,
+      "official_website": "https://stjcsc.org/",
+      "hours_of_operation": "9:00 AM–3:00 PM; lunch Monday–Friday 11:00 AM–1:00 PM",
+      "services_provided": "Lunch; activities; travel club",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stjcsc.org/contact%2Fmission-1",
+      "source_urls": [
+        "https://stjcsc.org/contact%2Fmission-1",
+        "https://stjcsc.org/menu-%26-activities"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-stjcc",
+      "organization_id": "org-ph-stjcsc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "St. James School District residents (commodity day); clients with verification for financial help."
+      },
+      "organization_name": "St. James Caring & Senior Centers",
+      "program_name": "St. James Caring Center Food Pantry & Benevolent Services",
+      "resource_description": "Food pantry with up to 30 days of food plus hygiene and cleaning products, emergency food every 90 days, monthly commodity day (TEFAP/CSFP), and help with utility bills (up to $150), rent, medical-appointment gas vouchers and non-narcotic prescriptions.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Phelps County. St. James School District residents (commodity day); clients with verification for financial help.",
+      "telephone_number": "573-265-2047",
+      "email_address": null,
+      "official_website": "https://stjcsc.org/",
+      "hours_of_operation": "Monday–Friday 9:00 AM–12:00 PM; commodity day 3rd Thursday 7:30–9:30 AM",
+      "services_provided": "Food pantry; commodities; utility, rent, gas and prescription help",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://stjcsc.org/benevolent-services",
+      "source_urls": [
+        "https://stjcsc.org/benevolent-services",
+        "https://stjcsc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-dream",
+      "organization_id": "org-ph-dream",
+      "location_ids": [
+        "loc-ph-dream"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Phelps County residents meeting assistance or income guidelines; one pickup per family per month."
+      },
+      "organization_name": "Phelps County Dream Center",
+      "program_name": "Phelps County Dream Center Food Distribution",
+      "resource_description": "Monthly grocery distributions of USDA and Feeding America food from The Food Bank for Central & Northeast Missouri; 30-minute appointments being added for distributions.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "12684 U.S. Highway 63 South, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Phelps County residents meeting assistance or income guidelines; one pickup per family per month.",
+      "telephone_number": "573-458-6989",
+      "email_address": null,
+      "official_website": "https://www.phelpscountydreamcenter.org/",
+      "hours_of_operation": "1st Wednesday 10:00 AM–12:00 PM; 3rd Saturday 8:00–11:00 AM; 4th Wednesday 5:00–7:00 PM (appointments)",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.phelpscountydreamcenter.org/distribution-info.html",
+      "source_urls": [
+        "https://www.phelpscountydreamcenter.org/distribution-info.html",
+        "https://www.phelpscountydreamcenter.org/contact.html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-rmshelter",
+      "organization_id": "org-ph-rm",
+      "location_ids": [
+        "loc-ph-rmshelter"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Anyone in need; free meals for anyone in Phelps County who is food insecure."
+      },
+      "organization_name": "The Rolla Mission",
+      "program_name": "The Rolla Mission Emergency Shelter & Free Meals",
+      "resource_description": "43-bed emergency shelter with showers, laundry and case management, and free meals seven days a week.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "708 N. Main Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Anyone in need; free meals for anyone in Phelps County who is food insecure.",
+      "telephone_number": "(573) 308-5474",
+      "email_address": null,
+      "official_website": "https://therollamission.org/",
+      "hours_of_operation": null,
+      "services_provided": "Emergency shelter; free meals; showers; laundry; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://therollamission.org/our-programs/emergency-shelter/",
+      "source_urls": [
+        "https://therollamission.org/our-programs/emergency-shelter/",
+        "https://therollamission.org/our-programs/free-meals/",
+        "https://therollamission.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-smts",
+      "organization_id": "org-smts",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Phelps County."
+      },
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "program_name": "SMTS Transportation – Phelps County & SMTS Connect Rolla",
+      "resource_description": "Door-to-door local and long-distance routes plus SMTS Connect, a deviated fixed route in Rolla with hourly stops.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Phelps County. Phelps County.",
+      "telephone_number": "573-364-7687 (local); 573-729-3133 (long-distance)",
+      "email_address": null,
+      "official_website": "https://ridesmts.org/",
+      "hours_of_operation": "Office Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Door-to-door rides; Rolla deviated fixed route",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Rolla fixed route $3 single fare or daily pass",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ridesmts.org/service-phelps-county/",
+      "source_urls": [
+        "https://ridesmts.org/service-phelps-county/",
+        "https://ridesmts.org/rolla-fixed-route/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-ecc-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "DESE-funded AEL program with a Rolla class site."
+      },
+      "organization_name": "East Central College Adult Education Program",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Rolla",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "1964 Prairie Dell Road, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Phelps County. DESE-funded AEL program with a Rolla class site.",
+      "telephone_number": "636-584-6533",
+      "email_address": "alice.whalen@eastcentral.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Phelps County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-rolla-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-rolla-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Office located in Phelps County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1111 Kingshighway, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Office located in Phelps County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-jobcenter-rolla",
+      "organization_id": "org-bb-missouri-job-center-rolla",
+      "location_ids": [
+        "loc-bb-jobcenter-rolla"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Job center located in Phelps County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only."
+      },
+      "organization_name": "Missouri Job Center – Rolla",
+      "program_name": "Missouri Job Center (Comprehensive)",
+      "resource_description": "Missouri Job Center (Comprehensive location) of the Missouri Office of Workforce Development network. Statewide line (888) 728-JOBS (5627) rings at the nearest job center.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [],
+      "physical_address": "1107 Kingshighway Street, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Job center located in Phelps County (county via U.S. Census Geocoder). The DWD list does not state per-center county coverage; mapped to the site county only.",
+      "telephone_number": "(573) 368-2354",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov",
+      "hours_of_operation": "Mon-Th: 8 a.m. - 5 p.m. Friday: 9 a.m. - 4 p.m.",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://jobs.mo.gov"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lssm",
+      "organization_id": "org-bb-legal-services-of-southern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lssm-1",
+        "loc-bb-legal-lssm-2",
+        "loc-bb-legal-lssm-3",
+        "loc-bb-legal-lssm-4",
+        "loc-bb-legal-lssm-5"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Cedar",
+          "Christian",
+          "Crawford",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Dunklin",
+          "Gasconade",
+          "Greene",
+          "Howell",
+          "Iron",
+          "Laclede",
+          "Lawrence",
+          "Madison",
+          "Maries",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Ozark",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "St. Francois",
+          "Scott",
+          "Shannon",
+          "Stoddard",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Wayne",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+      },
+      "organization_name": "Legal Services of Southern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 43-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "telephone_number": "(417) 881-0533",
+      "email_address": null,
+      "official_website": "http://www.lsosm.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsmo.org/page/1129/offices",
+      "source_urls": [
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-sbdc-at-missouri-university-of-science-and-technology",
+      "organization_id": "org-bb-missouri-sbdc-at-missouri-university-of-science-and-technolo",
+      "location_ids": [
+        "loc-bb-sbdc-at-missouri-university-of-science-and-technology"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Maries",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Location page: Serving Phelps, Pulaski, Dent, Maries, Crawford, and Gasconade counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri University of Science and Technology (S&T)",
+      "program_name": "Small Business Development Center Advising",
+      "resource_description": "Missouri SBDC at Missouri University of Science and Technology (S&T) – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "No physical address at this time.",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Gasconade, Maries, Phelps, Pulaski counties. Location page: Serving Phelps, Pulaski, Dent, Maries, Crawford, and Gasconade counties.",
+      "telephone_number": "(573) 884-1555",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-university-of-science-and-technology-st",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-university-of-science-and-technology-st",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-university-of-science-and-technology-st",
+        "https://sbdc.missouri.edu/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-ph-ema",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Phelps County."
+      },
+      "organization_name": "Phelps County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Mike Kirn) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Phelps County. Phelps County.",
+      "telephone_number": "(573) 426-3841",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=161",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=161"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-081095",
+      "organization_id": "org-sd-081095",
+      "location_ids": [
+        "loc-sd-081095"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Newburg R-II attendance area (Phelps County)."
+      },
+      "organization_name": "Newburg R-II",
+      "program_name": "Newburg R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "701 Wolf Pride Dr, Newburg, MO 65550",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Newburg R-II attendance area (Phelps County).",
+      "telephone_number": "(573) 762-9653 (liaison: Brittany Smith)",
+      "email_address": "bsmith@newburgk12.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-081097",
+      "organization_id": "org-sd-081097",
+      "location_ids": [
+        "loc-sd-081097"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Phelps County R-III attendance area (Phelps County)."
+      },
+      "organization_name": "Phelps County R-III",
+      "program_name": "Phelps County R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "17790 State Route M, Springs, MO 65462",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Phelps County R-III attendance area (Phelps County).",
+      "telephone_number": "(573) 435-6293 (liaison: Bobby Cottengim)",
+      "email_address": "bcottengim@pcr3.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-081096",
+      "organization_id": "org-sd-081096",
+      "location_ids": [
+        "loc-sd-081096"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Rolla 31 attendance area (Phelps County)."
+      },
+      "organization_name": "Rolla 31",
+      "program_name": "Rolla 31 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "500A Forum Dr, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Rolla 31 attendance area (Phelps County).",
+      "telephone_number": "(573) 458-0100 (liaison: Mandy Welch)",
+      "email_address": "mwelch@rolla31.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-081094",
+      "organization_id": "org-sd-081094",
+      "location_ids": [
+        "loc-sd-081094"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "St. James R-I attendance area (Phelps County)."
+      },
+      "organization_name": "St. James R-I",
+      "program_name": "St. James R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "122 E Scioto St, St James, MO 65559",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. St. James R-I attendance area (Phelps County).",
+      "telephone_number": "(573) 265-2300 (liaison: Victoria Abel)",
+      "email_address": "vabel@stjschools.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "St. James Caring Center",
+      "program_name": "Street address",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Center website lists phone and hours but no street address.",
+      "partial_contact": "573-265-2047",
+      "partial_url": "https://stjcsc.org/benevolent-services"
+    },
+    {
+      "organization_name": "Phelps County Emergency Management",
+      "program_name": "Office address",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "reason": "SEMA lists 500 West 2nd Street without a city; address withheld.",
+      "partial_contact": "(573) 426-3841",
+      "partial_url": "https://sema.dps.mo.gov/county/search.php?id=161"
+    },
+    {
+      "organization_name": "MOCA Phelps County Resource Guide",
+      "program_name": "Guide entries",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "Community action agency guide used as leads only, except MOCA's own Head Start centers.",
+      "partial_contact": "573-765-3263",
+      "partial_url": "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Phelps%20County%20.pdf"
+    },
+    {
+      "organization_name": "St. James Senior Center",
+      "program_name": "Meal prices",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Menu page price list is garbled (two different prices both labeled 'Under 55+'); prices withheld.",
+      "partial_contact": "573-265-7072",
+      "partial_url": "https://stjcsc.org/menu-%26-activities"
+    }
+  ]
+}

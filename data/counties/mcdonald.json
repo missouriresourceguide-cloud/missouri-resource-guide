@@ -1,0 +1,3533 @@
+{
+  "metadata": {
+    "county": "McDonald",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 30,
+    "total_programs": 44,
+    "total_service_locations": 37,
+    "programs_physically_in_county": 15,
+    "programs_regional_or_out_of_county": 29,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 33,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "3/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Volunteer & Civic Engagement",
+      "Substance Use Support",
+      "Financial",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 2,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "mcdonaldcountyhealth.com (included, incl. resources page)",
+        "mcdonaldcountymo.gov departments (included)",
+        "aaaregionx.org (included)",
+        "escswa.org locations (included)",
+        "oatstransit.org McDonald (included)",
+        "SEMA county page (included)",
+        "onejoplin.com pantry list (lead only)"
+      ]
+    },
+    "notes": "Phase 4 batch 11 hand-verified file for McDonald County (Pineville, Anderson, Noel, Goodman, Southwest City). DV shelter addresses intentionally omitted. Local listings come from the McDonald County Health Department (services and resources pages), the county departments page, AAA Region X and ESC; regional records reused from Barry, Barton, Cedar and Jasper and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 11"
+  },
+  "organizations": [
+    {
+      "id": "org-harbor",
+      "organization_name": "Harbor House Domestic Violence Center",
+      "official_website": "https://harborhousecenter.org/",
+      "telephone_number": "(417) 739-3200",
+      "email_address": null
+    },
+    {
+      "id": "org-lafayette",
+      "organization_name": "Lafayette House (Family Self Help Center, Inc.)",
+      "official_website": "https://www.lafayettehouse.org/",
+      "telephone_number": "(417) 782-1772",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Joplin District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(417) 629-3067",
+      "email_address": null
+    },
+    {
+      "id": "org-crowder",
+      "organization_name": "Crowder College",
+      "official_website": "https://www.crowder.edu/",
+      "telephone_number": "(417) 847-1706",
+      "email_address": "Cassville@Crowder.edu"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null
+    },
+    {
+      "id": "org-esc",
+      "organization_name": "Economic Security Corporation of Southwest Area (ESC)",
+      "official_website": "https://www.escswa.org/",
+      "telephone_number": "(417) 781-0352",
+      "email_address": "info@escswa.org"
+    },
+    {
+      "id": "org-aaax",
+      "organization_name": "Area Agency on Aging Region X",
+      "official_website": "https://aaaregionx.org/",
+      "telephone_number": "(417) 781-7562",
+      "email_address": null
+    },
+    {
+      "id": "org-ccsomo",
+      "organization_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "official_website": "https://ccsomo.org/",
+      "telephone_number": "(417) 624-3790",
+      "email_address": null
+    },
+    {
+      "id": "org-jc",
+      "organization_name": "Missouri Job Center – Joplin (Southwest Region)",
+      "official_website": "https://jobs.mo.gov/",
+      "telephone_number": "(417) 629-3000",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "telephone_number": "(417) 625-3128",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe7",
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org"
+    },
+    {
+      "id": "org-mvc-joplin",
+      "organization_name": "Missouri Veterans Commission – Joplin Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "417-629-3538",
+      "email_address": "VSOJoplin@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-ozarks-food-harvest",
+      "organization_name": "Ozarks Food Harvest",
+      "official_website": "https://ozarksfoodharvest.org/",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-noel-housing-authority",
+      "organization_name": "Noel Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 475-3195",
+      "email_address": "noeled@noelhousing.com"
+    },
+    {
+      "id": "org-bb-economic-security-corporation-of-southwest-area",
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "official_website": null,
+      "telephone_number": "(417) 781-0352",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-tilc-the-independent-living-center-inc",
+      "organization_name": "TILC – The Independent Living Center, Inc",
+      "official_website": "https://www.ilcenter.org",
+      "telephone_number": "(417) 659-8086",
+      "email_address": "jflowers@ilcenter.org"
+    },
+    {
+      "id": "org-bb-mcdonald-county-health-department",
+      "organization_name": "McDonald County Health Department",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "telephone_number": "(417) 223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov"
+    },
+    {
+      "id": "org-crosslines",
+      "organization_name": "Crosslines of McDonald County",
+      "official_website": null,
+      "telephone_number": "(417) 845-1800",
+      "email_address": null
+    },
+    {
+      "id": "org-mc-noelsc",
+      "organization_name": "McDonald County Senior Center (Noel)",
+      "official_website": null,
+      "telephone_number": "(417) 475-3511",
+      "email_address": null
+    },
+    {
+      "id": "org-mc-andha",
+      "organization_name": "Anderson Housing Authority",
+      "official_website": null,
+      "telephone_number": "(417) 845-6351",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozark-center",
+      "organization_name": "Ozark Center",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-mc-cva",
+      "organization_name": "McDonald County Crime Victims Advocate",
+      "official_website": "https://mcdonaldcountymo.gov/departments/",
+      "telephone_number": "417-223-2378",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ozark-tri-county-health-care-consortium",
+      "organization_name": "OZARK TRI-COUNTY HEALTH CARE CONSORTIUM",
+      "official_website": "https://www.accessfamilycare.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-legal-aid-of-western-missouri",
+      "organization_name": "Legal Aid of Western Missouri",
+      "official_website": "https://lawmo.org",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-region-x-aaa",
+      "organization_name": "Region X AAA",
+      "official_website": "https://www.aaaregionx.org",
+      "telephone_number": "(417) 781-7562",
+      "email_address": "aaax@aaaregionx.org"
+    },
+    {
+      "id": "org-mc-ema",
+      "organization_name": "McDonald County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(417) 223-7575",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-770-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-060077",
+      "organization_name": "Mcdonald County R-I",
+      "official_website": null,
+      "telephone_number": "(417) 845-3321",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Joplin District Office",
+      "physical_address": "801 East 15th Street, Suite B, Joplin, MO 64804-0922",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-crowder-ael",
+      "organization_id": "org-crowder",
+      "location_name": "Crowder College Adult Education & Literacy (administrative office)",
+      "physical_address": "601 Laclede, Neosho, MO 64850",
+      "county": "Newton",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Developmental Disabilities – Joplin Satellite Office",
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-esc-lamar",
+      "organization_id": "org-esc",
+      "location_name": "ESC Lamar Community Development (outreach office)",
+      "physical_address": "1301 E 12th St, Lamar, MO 64759",
+      "county": "Barton",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-esc-jop",
+      "organization_id": "org-esc",
+      "location_name": "ESC Central Office (Joplin)",
+      "physical_address": "302 S. Joplin Ave., Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-aaa-jop",
+      "organization_id": "org-aaax",
+      "location_name": "Area Agency on Aging Region X – Central Office (Joplin)",
+      "physical_address": "531 E. 15th St., Joplin, MO 64804",
+      "county": "Jasper",
+      "hours_of_operation": "Mon–Fri 9:00 AM–3:00 PM (closed 12:00–12:30 PM for lunch); closed Sat–Sun",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "physical_address": "2650 E. 32nd St, Suite 200, Joplin, MO 64804",
+      "county": "Newton",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc",
+      "organization_id": "org-jc",
+      "location_name": "Missouri Job Center – Joplin (Comprehensive)",
+      "physical_address": "730 S. Wall Ave., Joplin, MO 64801-4542",
+      "county": "Jasper",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at MSSU (Joplin)",
+      "physical_address": "3950 Newman Road, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe7",
+      "organization_id": "org-spoe7",
+      "location_name": "First Steps Region 7 SPOE",
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-joplin",
+      "organization_id": "org-mvc-joplin",
+      "location_name": "Joplin Veteran Service Office",
+      "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_name": "Ozarks Food Harvest",
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo049",
+      "organization_id": "org-bb-noel-housing-authority",
+      "location_name": "Noel Housing Authority",
+      "physical_address": "624 JOHNSON Drive, Noel, MO 64854",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-tilc-the-independent-living-center-inc",
+      "organization_id": "org-bb-tilc-the-independent-living-center-inc",
+      "location_name": "TILC – The Independent Living Center, Inc",
+      "physical_address": "2639 E 34th St, Joplin, MO 64804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-mcdonald-county-health-department",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_name": "McDonald County Health Department",
+      "physical_address": "3446 S. Business Hwy 71, P.O. Box 366, Pineville, MO 64856",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-hd",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_name": "McDonald County Health Department",
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "hours_of_operation": "Monday–Wednesday 7:30 AM–5:30 PM; Thursday 7:30 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-meal-pv",
+      "organization_id": "org-aaax",
+      "location_name": "Pineville Meal Site (United Methodist Church)",
+      "physical_address": "104 Main St, Pineville, MO 64856",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-meal-an",
+      "organization_id": "org-aaax",
+      "location_name": "Anderson Meal Site (United Methodist Church)",
+      "physical_address": "702 Patterson St., Anderson, MO 64831",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-meal-gm",
+      "organization_id": "org-aaax",
+      "location_name": "Goodman Meal Site (Goodman Community Center)",
+      "physical_address": "233 E. Garner, Goodman, MO 64843",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-meal-ja",
+      "organization_id": "org-aaax",
+      "location_name": "Jane Meal Site (Pleasant Grove Baptist Church)",
+      "physical_address": "2938 Rains Rd., Jane, MO 64856",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-meal-la",
+      "organization_id": "org-aaax",
+      "location_name": "Lanagan Meal Site (Lanagan City Hall)",
+      "physical_address": "205 Forest St., Lanagan, MO 64847",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-esc-cd",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_name": "ESC Anderson Community Development",
+      "physical_address": "324 Mill Street, Anderson, MO 64831",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-esc-an",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_name": "Anderson Early Childhood Center",
+      "physical_address": "712 South Highway 59, Anderson, MO 64831",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-esc-no",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_name": "Noel Head Start and Early Head Start Early Childhood Center",
+      "physical_address": "628 Johnson Drive, Noel, MO 64854",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-ozark-center",
+      "organization_id": "org-bb-ozark-center",
+      "location_name": "Ozark Center – primary address",
+      "physical_address": "1105 East 32nd Street, Suite 1, P.O. Box 2526, Joplin, MO 64804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-ozark-tri-county-health-care-consortium--mcdonald",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_name": "ACCESS Family Care of Anderson",
+      "physical_address": "927 N 71 Business Hwy, Anderson, MO 64831",
+      "county": "McDonald",
+      "hours_of_operation": "52.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-pineville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Pineville Resource Center",
+      "physical_address": "5265 S Business Hwy 71, Pineville, MO 64854",
+      "county": "McDonald",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M,T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-1",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Central Office - Kansas City",
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-2",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Paseo Neighborhood Development Office - Kansas City",
+      "physical_address": "6285 The Paseo Boulevard, Kansas City, MO 64110",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-3",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Independence Office",
+      "physical_address": "304 W. Walnut, Suite 100, Independence, MO 64050",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-4",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Joplin Office",
+      "physical_address": "1027 South Main, Suite LL7, Joplin, MO 64801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-5",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – St. Joseph Office",
+      "physical_address": "3110 Karnes Rd., Suite 100, St. Joseph, MO 64506",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lawmo-6",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "physical_address": "305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-aaa-region-10",
+      "organization_id": "org-bb-region-x-aaa",
+      "location_name": "Region X AAA",
+      "physical_address": "531 E. 15th Street, Joplin, MO 64804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mc-ema",
+      "organization_id": "org-mc-ema",
+      "location_name": "McDonald County Emergency Management",
+      "physical_address": "702 Main, Pineville, MO 64856",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-060077",
+      "organization_id": "org-sd-060077",
+      "location_name": "Mcdonald County R-I – liaison office",
+      "physical_address": "10 Stampede Drive, Anderson, MO 64831",
+      "county": "McDonald",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-harbor",
+      "organization_id": "org-harbor",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Christian",
+          "Greene",
+          "Lawrence",
+          "McDonald",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "DPS directory lists Barry among the counties served."
+      },
+      "organization_name": "Harbor House Domestic Violence Center",
+      "program_name": "Harbor House – Domestic Violence & Sexual Assault Services",
+      "resource_description": "24/7 hotline, safehomes and motel placement, domestic violence and sexual assault crisis intervention, case management, court advocacy, therapy for women and children, and non-residential services.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Christian, Greene, Lawrence, McDonald, Stone, Taney, Webster counties. DPS directory lists Barry among the counties served.",
+      "telephone_number": "24/7 hotline (877) 507-7233; office (417) 739-3200",
+      "email_address": null,
+      "official_website": "https://harborhousecenter.org/",
+      "hours_of_operation": "Hotline 24/7",
+      "services_provided": "24/7 hotline; safehomes and motel placement; crisis intervention; case management; court advocacy; therapy; non-residential services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+        "https://harborhousecenter.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lafayette",
+      "organization_id": "org-lafayette",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "DPS directory lists Barry among the counties served."
+      },
+      "organization_name": "Lafayette House (Family Self Help Center, Inc.)",
+      "program_name": "Lafayette House – Shelter & Domestic Violence Services",
+      "resource_description": "24-hour shelter and crisis services: court/legal, hospital and law-enforcement advocacy, crisis intervention, licensed childcare, motel placement, pet protection, therapy (including for male survivors), Safe at Home application assistance, support groups, transitional housing and transportation.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Transportation",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Dade, Jasper, Lawrence, McDonald, Newton counties. DPS directory lists Barry among the counties served.",
+      "telephone_number": "Hotline (800) 416-1772; shelter (417) 782-1772",
+      "email_address": null,
+      "official_website": "https://www.lafayettehouse.org/",
+      "hours_of_operation": "Shelter open 24 hours",
+      "services_provided": "Emergency shelter; crisis intervention; advocacy; motel placement; pet protection; therapy; Safe at Home assistance; transitional housing; transportation; support groups",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/barry.php",
+        "https://www.lafayettehouse.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Joplin district office serves Barry, Barton, Jasper, Lawrence, McDonald and Newton counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Joplin District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Employment-focused rehabilitation services helping people with disabilities prepare for, find and keep jobs.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "801 East 15th Street, Suite B, Joplin, MO 64804-0922",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Jasper, Lawrence, McDonald, Newton counties. Joplin district office serves Barry, Barton, Jasper, Lawrence, McDonald and Newton counties.",
+      "telephone_number": "(417) 629-3067; toll-free 1-877-222-8964; Relay 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation; job preparation and placement for people with disabilities",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri: 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-crowder-ael",
+      "organization_id": "org-crowder",
+      "location_ids": [
+        "loc-crowder-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Cedar",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Vernon"
+        ],
+        "description": "DESE-funded AEL program with class sites including Cassville and Monett."
+      },
+      "organization_name": "Crowder College",
+      "program_name": "Adult Education & Literacy (HSE Preparation)",
+      "resource_description": "DESE-funded adult education and literacy program with class sites in Cassville and Monett (also Aurora, El Dorado Springs, Joplin, Neosho, Nevada and Noel).",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "601 Laclede, Neosho, MO 64850",
+      "county": "Newton",
+      "geographic_service_coverage_text": "Physical: Newton County. Coverage (regional): Barry, Cedar, Jasper, Lawrence, McDonald, Newton, Vernon counties. DESE-funded AEL program with class sites including Cassville and Monett.",
+      "telephone_number": "(417) 455-5521",
+      "email_address": "julidenisco@crowder.edu",
+      "official_website": "https://www.crowder.edu/",
+      "hours_of_operation": null,
+      "services_provided": "Adult basic education; high school equivalency preparation; literacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Henry",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Joplin Satellite Office covers Barry and 10 other counties."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Joplin Satellite Office",
+      "program_name": "Division of Developmental Disabilities – Intake & Eligibility (Joplin Satellite Office)",
+      "resource_description": "State regional office for developmental disability services eligibility and service authorization for Barry County residents.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "3600 E. Newman Rd., Joplin, MO 64802",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Cedar, Dade, Henry, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Joplin Satellite Office covers Barry and 10 other counties.",
+      "telephone_number": "(417) 629-3020",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "hours_of_operation": null,
+      "services_provided": "DD eligibility determination; service authorization",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/springfield"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-esc-cm",
+      "organization_id": "org-esc",
+      "location_ids": [
+        "loc-esc-lamar"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "ESC case management offices for Barton (Lamar), Jasper, Newton and McDonald counties."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area (ESC)",
+      "program_name": "Case Management for Self-Sufficiency",
+      "resource_description": "Individualized case management for families and individuals working toward housing, employment and educational goals; a case manager meets weekly at a location where the family feels comfortable and makes referrals to community resources.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "1301 E 12th St, Lamar, MO 64759",
+      "county": "Barton",
+      "geographic_service_coverage_text": "Physical: Barton County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. ESC case management offices for Barton (Lamar), Jasper, Newton and McDonald counties.",
+      "telephone_number": "Barton County (Lamar): (417) 682-5591",
+      "email_address": "info@escswa.org",
+      "official_website": "https://www.escswa.org/",
+      "hours_of_operation": null,
+      "services_provided": "Individualized case management; goal planning; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/case-management/",
+      "source_urls": [
+        "https://www.escswa.org/case-management/",
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-esc-hcv",
+      "organization_id": "org-esc",
+      "location_ids": [
+        "loc-esc-jop"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Jasper County Public Housing Agency (operated by ESC) supports Barton, Jasper, McDonald and Newton counties."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area (ESC)",
+      "program_name": "Housing Choice Voucher Program (Jasper County Public Housing Agency)",
+      "resource_description": "Federally funded rental assistance for low-income families, seniors and people with disabilities to rent privately owned units; programs include Housing Choice Voucher (Section 8), Mainstream, VASH and Continuum of Care vouchers. Participants pay 30% of income toward rent.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "302 S. Joplin Ave., Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. Jasper County Public Housing Agency (operated by ESC) supports Barton, Jasper, McDonald and Newton counties.",
+      "telephone_number": "(417) 781-0352",
+      "email_address": "info@escswa.org",
+      "official_website": "https://www.escswa.org/",
+      "hours_of_operation": null,
+      "services_provided": "Housing Choice Vouchers (Section 8); Mainstream vouchers; VASH vouchers; Continuum of Care vouchers",
+      "populations_served": "Low-income families; seniors; persons with disabilities; veterans (VASH)",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Participants pay 30% of their income for rent",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/housingassistance/",
+      "source_urls": [
+        "https://www.escswa.org/housingassistance/",
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-caregiver",
+      "organization_id": "org-aaax",
+      "location_ids": [
+        "loc-aaa-jop"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "AAA Region X serves older adults in Barton, Jasper, Newton and McDonald counties."
+      },
+      "organization_name": "Area Agency on Aging Region X",
+      "program_name": "Family Caregiver & In-Home Support",
+      "resource_description": "Information for caregivers and families; temporary homemaker services (up to 3 months of light housekeeping, laundry, trash), respite for caregivers without other support, personal care (shower or bed bath) contracted through home health agencies, and ramps.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "531 E. 15th St., Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. AAA Region X serves older adults in Barton, Jasper, Newton and McDonald counties.",
+      "telephone_number": "(417) 781-7562",
+      "email_address": null,
+      "official_website": "https://aaaregionx.org/",
+      "hours_of_operation": "Mon–Fri 9:00 AM–3:00 PM (closed 12:00–12:30 PM for lunch); closed Sat–Sun",
+      "services_provided": "Caregiver information; temporary homemaker services; respite; personal care; ramps",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://aaaregionx.org/services",
+      "source_urls": [
+        "https://aaaregionx.org/services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-medicare",
+      "organization_id": "org-aaax",
+      "location_ids": [
+        "loc-aaa-jop"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "AAA Region X serves Barton, Jasper, Newton and McDonald counties."
+      },
+      "organization_name": "Area Agency on Aging Region X",
+      "program_name": "Medicare Information & Counseling / Information and Assistance",
+      "resource_description": "General Medicare information, new-to-Medicare counseling, assistance with all parts of Medicare, and screening and application assistance for Extra Help and Medicare Savings Programs, plus information and assistance on senior concerns.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "531 E. 15th St., Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. AAA Region X serves Barton, Jasper, Newton and McDonald counties.",
+      "telephone_number": "(417) 781-7562",
+      "email_address": null,
+      "official_website": "https://aaaregionx.org/",
+      "hours_of_operation": "Mon–Fri 9:00 AM–3:00 PM (closed 12:00–12:30 PM for lunch); closed Sat–Sun",
+      "services_provided": "Medicare counseling; Extra Help and Medicare Savings Program applications; information and assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://aaaregionx.org/services",
+      "source_urls": [
+        "https://aaaregionx.org/services",
+        "https://img1.wsimg.com/blobby/go/1f9e76ee-9849-4182-bfad-38606fa08c91/downloads/40e9073a-3285-4e43-9273-fe8c347dce91/CURRENT%20PRINT%20Resource%20Guide-English.pdf?ver=1796662612618"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-omb",
+      "organization_id": "org-aaax",
+      "location_ids": [
+        "loc-aaa-jop"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Ombudsman program for AAA Region X counties."
+      },
+      "organization_name": "Area Agency on Aging Region X",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of long-term care facilities, offers information and assistance when choosing a care facility, trains volunteers to visit residents, and provides in-service training to facilities.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "531 E. 15th St., Joplin, MO 64804",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. Ombudsman program for AAA Region X counties.",
+      "telephone_number": "(417) 862-3598 (Council of Churches)",
+      "email_address": null,
+      "official_website": "https://aaaregionx.org/",
+      "hours_of_operation": "Mon–Fri 9:00 AM–3:00 PM (closed 12:00–12:30 PM for lunch); closed Sat–Sun",
+      "services_provided": "Resident advocacy; facility selection assistance; volunteer visitor training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://aaaregionx.org/services",
+      "source_urls": [
+        "https://aaaregionx.org/services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ccsomo",
+      "organization_id": "org-ccsomo",
+      "location_ids": [
+        "loc-ccsomo"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Joplin office covers Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald and Newton counties."
+      },
+      "organization_name": "Catholic Charities of Southern Missouri – Joplin Office",
+      "program_name": "Housing Services: Homelessness Prevention, Rent/Mortgage Assistance & Housing Counseling",
+      "resource_description": "Homeless and homelessness prevention services (including rapid re-housing), rent and mortgage assistance, housing case management, and financial and HUD-certified housing counseling. Assistance cannot be guaranteed due to varying funding eligibility.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "2650 E. 32nd St, Suite 200, Joplin, MO 64804",
+      "county": "Newton",
+      "geographic_service_coverage_text": "Physical: Newton County. Coverage (regional): Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald, Newton counties. Joplin office covers Barton, Barry, Cedar, Dade, Jasper, Lawrence, McDonald and Newton counties.",
+      "telephone_number": "(417) 624-3790",
+      "email_address": null,
+      "official_website": "https://ccsomo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Homelessness prevention; rapid re-housing; rent and mortgage assistance; housing case management; HUD-certified housing counseling",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Individuals and households experiencing homelessness or at risk of homelessness (HUD definitions); eligibility varies by funding source",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call the nearest office (Joplin) to begin eligibility determination",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ccsomo.org/housing-services/",
+      "source_urls": [
+        "https://ccsomo.org/housing-services/",
+        "https://ccsomo.org/our-locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc",
+      "organization_id": "org-jc",
+      "location_ids": [
+        "loc-jc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Barry",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Comprehensive job center for the Southwest workforce region (Barry, Barton, Dade, Jasper, Lawrence, McDonald and Newton counties)."
+      },
+      "organization_name": "Missouri Job Center – Joplin (Southwest Region)",
+      "program_name": "Missouri Job Center – Joplin",
+      "resource_description": "Comprehensive job center offering Wagner-Peyser job search services, computer-based job matching and labor market information; veterans receive priority of service and special training programs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "730 S. Wall Ave., Joplin, MO 64801-4542",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Barry, Dade, Jasper, Lawrence, McDonald, Newton counties. Comprehensive job center for the Southwest workforce region (Barry, Barton, Dade, Jasper, Lawrence, McDonald and Newton counties).",
+      "telephone_number": "(417) 629-3000",
+      "email_address": null,
+      "official_website": "https://jobs.mo.gov/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search assistance; job matching; labor market information; veterans priority services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+      "source_urls": [
+        "https://jobs.mo.gov/sites/g/files/zuston471/files/media/pdf/2026/01/01232026JobCenterMapAddress.pdf",
+        "https://wibswmo.webnode.page/job-seeker-services/",
+        "https://wioaplans.dol.gov/node/473686"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Vernon"
+        ],
+        "description": "Serves Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton and Vernon counties."
+      },
+      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
+      "program_name": "Small Business Development Center (MSSU)",
+      "resource_description": "Business advising and training for small business owners and entrepreneurs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3950 Newman Road, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, Vernon counties. Serves Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton and Vernon counties.",
+      "telephone_number": "(417) 625-3128",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training; startup assistance",
+      "populations_served": "Legal residents and citizens of the US",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe7",
+      "organization_id": "org-spoe7",
+      "location_ids": [
+        "loc-spoe7"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Bates",
+          "Barton",
+          "Cedar",
+          "Dade",
+          "Jasper",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties."
+      },
+      "organization_name": "Missouri First Steps – Region 7 SPOE (Southwest)",
+      "program_name": "Missouri First Steps Early Intervention – Region 7",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "809 S. Illinois, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair, Vernon counties. Region 7 (Southwest): Barry, Bates, Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, St. Clair and Vernon counties.",
+      "telephone_number": "417-623-3243",
+      "email_address": "rbennett@cssmo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-joplin",
+      "location_ids": [
+        "loc-mvc-joplin"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "McDonald",
+          "Newton",
+          "Jasper",
+          "Barton"
+        ],
+        "description": "Joplin office serving McDonald, Newton, Jasper, Barton counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Joplin Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): McDonald, Newton, Jasper, Barton counties. Joplin office serving McDonald, Newton, Jasper, Barton counties.",
+      "telephone_number": "417-629-3538",
+      "email_address": "VSOJoplin@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Jasper%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Jasper%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-ozarks-food-harvest",
+      "organization_id": "org-bb-ozarks-food-harvest",
+      "location_ids": [
+        "loc-bb-foodbank-ozarks-food-harvest"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Shannon",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright."
+      },
+      "organization_name": "Ozarks Food Harvest",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Ozarks Food Harvest supplies partner pantries and programs in McDonald County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "2810 N. Cedarbrook Ave., Springfield, MO 65803",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, St. Clair, Shannon, Stone, Taney, Texas, Vernon, Webster, Wright counties. Feeding Missouri lists this food bank for: Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright.",
+      "telephone_number": "(417) 865-3411",
+      "email_address": null,
+      "official_website": "https://ozarksfoodharvest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://ozarksfoodharvest.org/need-help",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://ozarksfoodharvest.org/need-help",
+        "https://ozarksfoodharvest.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo049",
+      "organization_id": "org-bb-noel-housing-authority",
+      "location_ids": [
+        "loc-bb-pha-mo049"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "HUD lists the PHA's physical address in McDonald County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Noel Housing Authority",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO049 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "624 JOHNSON Drive, Noel, MO 64854",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. HUD lists the PHA's physical address in McDonald County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(417) 475-3195",
+      "email_address": "noeled@noelhousing.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-economic-security-corporation-of-southwest-area",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Barton, Jasper, Newton, McDonald."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Economic Security Corporation of the Southwest Area administers LIHEAP heating/cooling assistance and energy crisis help for McDonald County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Jasper, McDonald, Newton counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Barton, Jasper, Newton, McDonald.",
+      "telephone_number": "(417) 781-0352",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-tilc-the-independent-living-center-inc",
+      "organization_id": "org-bb-tilc-the-independent-living-center-inc",
+      "location_ids": [
+        "loc-bb-cil-tilc-the-independent-living-center-inc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Dade",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "MOSILC directory 'Serves': Barry, Barton, Dade, Jasper, McDonald, and Newton."
+      },
+      "organization_name": "TILC – The Independent Living Center, Inc",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "2639 E 34th St, Joplin, MO 64804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barry, Barton, Dade, Jasper, McDonald, Newton counties. MOSILC directory 'Serves': Barry, Barton, Dade, Jasper, McDonald, and Newton.",
+      "telephone_number": "(417) 659-8086",
+      "email_address": "jflowers@ilcenter.org",
+      "official_website": "https://www.ilcenter.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/pg/2/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/pg/2/",
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-mcdonald-county-health-department",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-mcdonald-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for McDonald County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "McDonald County Health Department in Pineville offers walk-in immunizations and lab draws, WIC and breastfeeding support, birth and death certificates, women's health and family planning, pregnancy testing, TB/STI/drug testing, lead screening and environmental health.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "3446 S. Business Hwy 71, P.O. Box 366, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. DHSS Local Public Health Agency Directory lists this agency for McDonald County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(417) 223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; lab testing; WIC; vital records; women's health; pregnancy testing; TB/STI testing; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=6",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=6",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/mcdonald-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.mcdonaldcountyhealth.com/",
+        "https://www.mcdonaldcountyhealth.com/health-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-imm",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-mc-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "Immunizations & Flu Shots (Walk-In)",
+      "resource_description": "Childhood and adult vaccines including flu shots on a walk-in basis; no appointment necessary.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": "Monday–Wednesday 7:30 AM–5:00 PM; Thursday 7:30 AM–4:00 PM",
+      "services_provided": "Childhood and adult vaccines; flu shots",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-in",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/immunizations",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/immunizations",
+        "https://www.mcdonaldcountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-wic",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-mc-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "WIC & Breastfeeding Support",
+      "resource_description": "Nutrition and health education and supplemental foods for pregnant and postpartum women, infants and children under 5, with breastfeeding education by trained staff and breast pumps available.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": "Monday–Wednesday 7:30 AM–5:30 PM; Thursday 7:30 AM–4:00 PM",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support; breast pumps",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/wic",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/wic",
+        "https://www.mcdonaldcountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-vital",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-mc-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Printed certified copies of Missouri birth certificates and death certificates; photo ID required; eligible requesters include self, parents, spouse, children, siblings, grandparents, grandchildren, aunts, uncles and nephews.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": "Monday–Wednesday 7:30 AM–5:30 PM; Thursday 7:30 AM–4:00 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15 each; death $14 first copy, $11 each additional",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/birth-and-death-certificates",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/birth-and-death-certificates",
+        "https://www.mcdonaldcountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-lab",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-mc-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "Lab Testing, Screenings & TB/STI Testing",
+      "resource_description": "Diagnostic and preventive lab draws with a doctor's order (sent to LabCorp, results to your doctor) at minimal fees, plus blood pressure checks, lead screening, TB, STI and drug testing and naloxone/overdose information.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": "Lab draws Monday–Wednesday 7:30 AM–5:00 PM; Thursday 7:30 AM–12:00 PM (walk-in)",
+      "services_provided": "Lab draws; blood pressure checks; lead screening; TB/STI/drug testing; naloxone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Minimal fees",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/health-services",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/health-services",
+        "https://www.mcdonaldcountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-wh",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-mc-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Uninsured/underinsured women and MO HealthNet members."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "Women's Health, Family Planning & Show Me Healthy Women",
+      "resource_description": "By-appointment well-woman and gynecological exams, cervical and breast cancer screening and birth control for uninsured/underinsured women and MO HealthNet members; free Show Me Healthy Women screenings monthly for qualifying women 35+.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. Uninsured/underinsured women and MO HealthNet members.",
+      "telephone_number": "417-223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": "Monday–Wednesday 7:30 AM–5:30 PM; Thursday 7:30 AM–4:00 PM",
+      "services_provided": "Well-woman exams; Pap and breast exams; birth control; free cancer screenings",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/health-services",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/health-services",
+        "https://www.mcdonaldcountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-preg",
+      "organization_id": "org-bb-mcdonald-county-health-department",
+      "location_ids": [
+        "loc-mc-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "McDonald County Health Department",
+      "program_name": "Pregnancy Testing, Temporary Medicaid & Prenatal Case Management",
+      "resource_description": "Pregnancy testing by appointment with Temporary Medicaid enrollment at the same visit for those who qualify, and nurse prenatal case management for pregnant women on Medicaid with risk factors.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "3446 S. Business Hwy 71, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "417-223-4351",
+      "email_address": "mike.hall@mcdonaldcountymo.gov",
+      "official_website": "https://mcdonaldcountyhealth.com/",
+      "hours_of_operation": "Monday–Wednesday 7:30 AM–5:30 PM; Thursday 7:30 AM–4:00 PM",
+      "services_provided": "Pregnancy tests; Temporary Medicaid; prenatal case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/health-services",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/health-services",
+        "https://www.mcdonaldcountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-meals",
+      "organization_id": "org-aaax",
+      "location_ids": [
+        "loc-mc-meal-pv",
+        "loc-mc-meal-an",
+        "loc-mc-meal-gm",
+        "loc-mc-meal-ja",
+        "loc-mc-meal-la"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Five McDonald County meal sites."
+      },
+      "organization_name": "Area Agency on Aging Region X",
+      "program_name": "Senior Meal Sites (Area Agency on Aging Region X)",
+      "resource_description": "Weekly congregate senior lunches at 11:30 AM: Goodman (Mondays), Pineville (Tuesdays), Anderson (Wednesdays), Lanagan (Thursdays) and Jane (Fridays).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "104 Main St, Pineville, MO 64856; 702 Patterson St., Anderson, MO 64831; 233 E. Garner, Goodman, MO 64843; 2938 Rains Rd., Jane, MO 64856; 205 Forest St., Lanagan, MO 64847",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. Five McDonald County meal sites.",
+      "telephone_number": "417-781-7562",
+      "email_address": null,
+      "official_website": "https://aaaregionx.org/",
+      "hours_of_operation": "11:30 AM — Goodman Mon; Pineville Tue; Anderson Wed; Lanagan Thu; Jane Fri",
+      "services_provided": "Congregate senior meals",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://aaaregionx.org/senior-centers",
+      "source_urls": [
+        "https://aaaregionx.org/senior-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-esc-cd",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [
+        "loc-mc-esc-cd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "ESC Anderson Community Development Office",
+      "resource_description": "Economic Security Corporation's McDonald County community development office; contact it directly for services offered at this location.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [],
+      "physical_address": "324 Mill Street, Anderson, MO 64831",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "417-845-6011",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Local access to ESC community services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/locations/",
+      "source_urls": [
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-esc-hs",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [
+        "loc-mc-esc-an",
+        "loc-mc-esc-no"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Anderson and Noel centers."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Head Start & Early Head Start (Anderson and Noel)",
+      "resource_description": "Head Start and Early Head Start early childhood centers in Anderson and Noel, plus Early Head Start home-based services from Anderson.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "712 South Highway 59, Anderson, MO 64831; 628 Johnson Drive, Noel, MO 64854",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. Anderson and Noel centers.",
+      "telephone_number": "Anderson (417) 845-6644; Anderson EHS home-based (417) 845-8971; Noel (417) 475-6450",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start; home-based Early Head Start",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.escswa.org/locations/",
+      "source_urls": [
+        "https://www.escswa.org/locations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-cars",
+      "organization_id": "org-bb-economic-security-corporation-of-southwest-area",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "Economic Security Corporation of Southwest Area",
+      "program_name": "Community Action Ride System (CARS)",
+      "resource_description": "ESC's Community Action Ride System transportation service, listed on the county health department's resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 627-2084",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Transportation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/resources",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-crosslines",
+      "organization_id": "org-crosslines",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Anderson."
+      },
+      "organization_name": "Crosslines of McDonald County",
+      "program_name": "Crosslines Food Pantry (Anderson)",
+      "resource_description": "Food pantry in Anderson listed on the McDonald County Health Department resource page; call for hours.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. Anderson.",
+      "telephone_number": "(417) 845-1800",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/resources",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-noelsc",
+      "organization_id": "org-mc-noelsc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Noel."
+      },
+      "organization_name": "McDonald County Senior Center (Noel)",
+      "program_name": "McDonald County Senior Center (Noel)",
+      "resource_description": "Senior center in Noel listed on the McDonald County Health Department resource page; call for activities and meals.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. Noel.",
+      "telephone_number": "(417) 475-3511",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Senior center",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/resources",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-andha",
+      "organization_id": "org-mc-andha",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Anderson."
+      },
+      "organization_name": "Anderson Housing Authority",
+      "program_name": "Anderson Housing Authority",
+      "resource_description": "Public housing authority in Anderson listed on the McDonald County Health Department resource page.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. Anderson.",
+      "telephone_number": "(417) 845-6351",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Public housing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/resources",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-ozark-center",
+      "organization_id": "org-bb-ozark-center",
+      "location_ids": [
+        "loc-bb-ccbhc-ozark-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "Missouri DMH assigned service area(s) 9; counties served: Barton, Jasper, Newton, McDonald."
+      },
+      "organization_name": "Ozark Center",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for McDonald County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1105 East 32nd Street, Suite 1, P.O. Box 2526, Joplin, MO 64804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Jasper, McDonald, Newton counties. Missouri DMH assigned service area(s) 9; counties served: Barton, Jasper, Newton, McDonald.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-ocpine",
+      "organization_id": "org-bb-ozark-center",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "Ozark Center",
+      "program_name": "Ozark Center – Pineville Office",
+      "resource_description": "Ozark Center's Pineville behavioral health office, listed on the county health department resource page.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 223-5300",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Behavioral health services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.mcdonaldcountyhealth.com/resources",
+      "source_urls": [
+        "https://www.mcdonaldcountyhealth.com/resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mc-cva",
+      "organization_id": "org-mc-cva",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Crime victims in McDonald County."
+      },
+      "organization_name": "McDonald County Crime Victims Advocate",
+      "program_name": "Crime Victims Advocate",
+      "resource_description": "County crime victims advocate (Cassandra Haen) supporting victims of crime in McDonald County.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. Crime victims in McDonald County.",
+      "telephone_number": "417-223-2378",
+      "email_address": null,
+      "official_website": "https://mcdonaldcountymo.gov/departments/",
+      "hours_of_operation": "Monday–Thursday 8:30 AM–4:30 PM; Friday 8:30 AM–1:30 PM",
+      "services_provided": "Crime victim advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mcdonaldcountymo.gov/departments/",
+      "source_urls": [
+        "https://mcdonaldcountymo.gov/departments/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-ozark-tri-county-health-care-consortium--mcdonald",
+      "organization_id": "org-bb-ozark-tri-county-health-care-consortium",
+      "location_ids": [
+        "loc-bb-hrsa-ozark-tri-county-health-care-consortium--mcdonald"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Site county per HRSA data (McDonald). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "OZARK TRI-COUNTY HEALTH CARE CONSORTIUM",
+      "program_name": "Health Center Sites – McDonald County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in McDonald County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "927 N 71 Business Hwy, Anderson, MO 64831",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. Site county per HRSA data (McDonald). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(417) 845-8300",
+      "email_address": null,
+      "official_website": "https://www.accessfamilycare.org",
+      "hours_of_operation": "52.5 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-pineville-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-pineville-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Office located in McDonald County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "5265 S Business Hwy 71, Pineville, MO 64854",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. Office located in McDonald County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M,T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lawmo",
+      "organization_id": "org-bb-legal-aid-of-western-missouri",
+      "location_ids": [
+        "loc-bb-legal-lawmo-1",
+        "loc-bb-legal-lawmo-2",
+        "loc-bb-legal-lawmo-3",
+        "loc-bb-legal-lawmo-4",
+        "loc-bb-legal-lawmo-5",
+        "loc-bb-legal-lawmo-6"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Buchanan",
+          "Caldwell",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Henry",
+          "Hickory",
+          "Holt",
+          "Jackson",
+          "Jasper",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "McDonald",
+          "Mercer",
+          "Morgan",
+          "Newton",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Ray",
+          "St. Clair",
+          "Saline",
+          "Sullivan",
+          "Vernon",
+          "Worth"
+        ],
+        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+      },
+      "organization_name": "Legal Aid of Western Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Legal Aid of Western Missouri civil legal help for eligible low-income McDonald County residents.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "telephone_number": "(816) 474-6750",
+      "email_address": null,
+      "official_website": "https://lawmo.org",
+      "hours_of_operation": null,
+      "services_provided": "Free civil legal help for eligible low-income residents",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/our-40-county-service-area/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-10",
+      "organization_id": "org-bb-region-x-aaa",
+      "location_ids": [
+        "loc-bb-aaa-region-10"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Jasper",
+          "McDonald",
+          "Newton"
+        ],
+        "description": "ma4 lists AAA Region 10 counties served: Barton, Jasper, Newton, McDonald."
+      },
+      "organization_name": "Region X AAA",
+      "program_name": "Area Agency on Aging, Region X",
+      "resource_description": "Area Agency on Aging serving older adults in McDonald County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "531 E. 15th Street, Joplin, MO 64804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Barton, Jasper, McDonald, Newton counties. ma4 lists AAA Region 10 counties served: Barton, Jasper, Newton, McDonald.",
+      "telephone_number": "(417) 781-7562",
+      "email_address": "aaax@aaaregionx.org",
+      "official_website": "https://www.aaaregionx.org",
+      "hours_of_operation": null,
+      "services_provided": "Senior services information; nutrition; in-home services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-mc-ema",
+      "location_ids": [
+        "loc-mc-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County."
+      },
+      "organization_name": "McDonald County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Gregg Sweeten) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "702 Main, Pineville, MO 64856",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. McDonald County.",
+      "telephone_number": "(417) 223-7575",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=119",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=119"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "McDonald County, with service to Joplin."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – McDonald County",
+      "resource_description": "Public transportation open to everyone: in-county service Tuesday and Thursday 8:00 AM–4:00 PM and service to Joplin along the I-49 corridor on the 1st and 3rd Wednesday (schedule 48 hours ahead).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): McDonald County. McDonald County, with service to Joplin.",
+      "telephone_number": "417-887-9272",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "In-county rides; Joplin route",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2 in-town; $3 in-county; $4 adjacent county; $6 long-distance; $1 per extra stop",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/mcdonald",
+      "source_urls": [
+        "https://www.oatstransit.org/mcdonald"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-060077",
+      "organization_id": "org-sd-060077",
+      "location_ids": [
+        "loc-sd-060077"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "McDonald"
+        ],
+        "description": "Mcdonald County R-I attendance area (McDonald County)."
+      },
+      "organization_name": "Mcdonald County R-I",
+      "program_name": "Mcdonald County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "10 Stampede Drive, Anderson, MO 64831",
+      "county": "McDonald",
+      "geographic_service_coverage_text": "Physical: McDonald County. Coverage (county): McDonald County. Mcdonald County R-I attendance area (McDonald County).",
+      "telephone_number": "(417) 845-3321 (liaison: Jeff Patterson)",
+      "email_address": "jeff.patterson@mcdonaldr1.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Crosslines of McDonald County",
+      "program_name": "Address, hours and thrift store details",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "County health department resource page lists only the phone; address/hours appear only on 211/directory sites and an older Ozarks Food Harvest blog post.",
+      "partial_contact": "(417) 845-1800",
+      "partial_url": "https://www.mcdonaldcountyhealth.com/resources"
+    },
+    {
+      "organization_name": "McDonald County Senior Center (Noel)",
+      "program_name": "Address, operator and meal schedule",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Health department lists only a phone; AAA Region X no longer lists a Noel site (2024 news says the AAA moved out and the housing authority kept the center open).",
+      "partial_contact": "(417) 475-3511",
+      "partial_url": "https://www.mcdonaldcountyhealth.com/resources"
+    },
+    {
+      "organization_name": "Noel-area food pantries (Blessings Cupboard, Outreach 58:10)",
+      "program_name": "Pantry hours and locations",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Found only in news and directory listings; Ozarks Food Harvest pantry finder page returned 404.",
+      "partial_contact": null,
+      "partial_url": "https://ozarksfoodharvest.org/need-help/"
+    },
+    {
+      "organization_name": "McDonald County homeless shelter",
+      "program_name": "Local emergency shelter",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "No official or provider source found for an in-county shelter.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

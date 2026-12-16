@@ -1,0 +1,3111 @@
+{
+  "metadata": {
+    "county": "Osage",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 21,
+    "total_programs": 39,
+    "total_service_locations": 17,
+    "programs_physically_in_county": 16,
+    "programs_regional_or_out_of_county": 23,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 34,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "9/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "2/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Volunteer & Civic Engagement",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Criminal Re-Entry",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "osagecountyhd.org pages (included)",
+        "DHSS LPHA page (included)",
+        "cmca.us Osage County (included)",
+        "agingbest.org Osage (included)",
+        "oatstransit.org Osage (included)",
+        "MVC VSO map (Jefferson City reuse)",
+        "SEMA county page (included)",
+        "mrrl.org local resources (leads only)"
+      ]
+    },
+    "notes": "Phase 4 batch 14 hand-verified file for Osage County (Linn, Westphalia, Chamois, Belle area). DV shelter addresses intentionally omitted. Local listings come from the Osage County Health Department, CMCA, Aging Best, OATS and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 14"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-mmls",
+      "organization_name": "Mid-Missouri Legal Services",
+      "official_website": "https://mmls.org/",
+      "telephone_number": "(573) 442-0116",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Jefferson City District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(573) 751-2343",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-cmca",
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "official_website": "https://cmca.us/",
+      "telephone_number": "(573) 582-7864",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-jc",
+      "organization_name": "Missouri Veterans Commission – Jefferson City Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-522-4225",
+      "email_address": "VSOJeffersonCity@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-spoe9",
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org"
+    },
+    {
+      "id": "org-cwd",
+      "organization_name": "Central Workforce Development Board (Missouri Job Centers – Central Region)",
+      "official_website": "https://cwdregion.com/",
+      "telephone_number": "(573) 426-6030",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-racs-jefferson-city-rape-and-abuse-crisis-service",
+      "organization_name": "RACS - Jefferson City Rape & Abuse Crisis Service",
+      "official_website": "http://www.racsjc.org",
+      "telephone_number": "(800) 303-0013",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ilrc-independent-living-resource-center",
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "official_website": "https://www.ilrcjcmo.org",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org"
+    },
+    {
+      "id": "org-bb-community-health-center-of-central-missouri",
+      "organization_name": "COMMUNITY HEALTH CENTER OF CENTRAL MISSOURI",
+      "official_website": "https://www.chccmo.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-osage-county-health-department",
+      "organization_name": "Osage County Health Department",
+      "official_website": "https://www.osagecountyhd.org",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov"
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-269-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-lu-ael",
+      "organization_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "573-659-3122",
+      "email_address": "wisem@lincolnu.edu"
+    },
+    {
+      "id": "org-bb-compass-health",
+      "organization_name": "Compass Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-os-ema",
+      "organization_name": "Osage County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 897-3561",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-076081",
+      "organization_name": "Osage County R-I",
+      "official_website": null,
+      "telephone_number": "(573) 763-5666",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-076082",
+      "organization_name": "Osage County R-II",
+      "official_website": null,
+      "telephone_number": "(573) 897-4216",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-076083",
+      "organization_name": "Osage County R-III",
+      "official_website": null,
+      "telephone_number": "(573) 455-2375",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mmls",
+      "organization_id": "org-mmls",
+      "location_name": "Mid-Missouri Legal Services – Columbia Office",
+      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Phone applications Mon–Fri 9:00 AM–3:30 PM; online application anytime",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Jefferson City District Office",
+      "physical_address": "1500 Southridge Drive, Suite 200, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-jc",
+      "organization_id": "org-mvc-jc",
+      "location_name": "Jefferson City Veteran Service Office",
+      "physical_address": "1500 Southridge Dr., Jefferson City, MO",
+      "county": "Cole",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe9",
+      "organization_id": "org-spoe9",
+      "location_name": "First Steps Region 9 SPOE",
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-col",
+      "organization_id": "org-cwd",
+      "location_name": "Columbia Job Center",
+      "physical_address": "101 Park De Ville Drive, Suite E, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_name": "ILRC – Independent Living Resource Center",
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-community-health-center-of-central-missouri--osage",
+      "organization_id": "org-bb-community-health-center-of-central-missouri",
+      "location_name": "CHCCMO Linn",
+      "physical_address": "316 W Main St, Linn, MO 65051",
+      "county": "Osage",
+      "hours_of_operation": "46 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-osage-county-health-department",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_name": "Osage County Health Department",
+      "physical_address": "1218 E Main Street, P.O. Box 533, Linn, MO 65051",
+      "county": "Osage",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-os-hd",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_name": "Osage County Health Department",
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-lu-ael",
+      "location_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "physical_address": "812 E. Dunklin Street Room 19, Martin Luther King Hall, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_name": "Compass Health – primary address",
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-linn-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Linn Resource Center",
+      "physical_address": "63 Progress Lane, Linn, MO 65051",
+      "county": "Osage",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-076081",
+      "organization_id": "org-sd-076081",
+      "location_name": "Osage County R-I – liaison office",
+      "physical_address": "614 S Poplar St, Chamois, MO 65024",
+      "county": "Osage",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-076082",
+      "organization_id": "org-sd-076082",
+      "location_name": "Osage County R-II – liaison office",
+      "physical_address": "141 Wildcat Drive, Linn, MO 65051",
+      "county": "Osage",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-076083",
+      "organization_id": "org-sd-076083",
+      "location_name": "Osage County R-III – liaison office",
+      "physical_address": "143 E Main St, Westphalia, MO 65085",
+      "county": "Osage",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mmls",
+      "organization_id": "org-mmls",
+      "location_ids": [
+        "loc-mmls"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Criminal Re-Entry"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Osage",
+          "Randolph"
+        ],
+        "description": "MMLS serves 11 central Missouri counties including Audrain."
+      },
+      "organization_name": "Mid-Missouri Legal Services",
+      "program_name": "Free Civil Legal Services",
+      "resource_description": "Free civil legal help for low-income residents in family law/domestic violence, housing, consumer, estate planning, record sealing/expungement, and public benefits and education matters. No criminal cases.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Basic Need > Housing & Homeless Support",
+        "Special Populations > Criminal Re-Entry",
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Audrain.",
+      "telephone_number": "(573) 442-0116; toll-free (800) 568-4931; TTY (800) 735-2966",
+      "email_address": null,
+      "official_website": "https://mmls.org/",
+      "hours_of_operation": "Phone applications Mon–Fri 9:00 AM–3:30 PM; online application anytime",
+      "services_provided": "Family law and domestic violence; housing/eviction; consumer; estate planning; record sealing and expungement; public benefits and education law",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Low-income eligibility guidelines apply",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Apply by phone Mon–Fri 9:00 AM–3:30 PM or online",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Interpretation available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mmls.org/",
+      "source_urls": [
+        "https://mmls.org/",
+        "https://mmls.org/get-legal-help/",
+        "https://mmls.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "Jefferson City VR district serves Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan and Osage counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Jefferson City District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "1500 Southridge Drive, Suite 200, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. Jefferson City VR district serves Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan and Osage counties.",
+      "telephone_number": "(573) 751-2343; toll-free (866) 661-9106; Relay 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services for employment",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmca-liheap",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Osage"
+        ],
+        "description": "CMCA LIHEAP service area: Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau and Osage counties."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Low Income Home Energy Assistance: Energy Assistance (EA) toward winter heating costs and Energy Crisis Intervention (ECIP) for households facing disconnection or out of fuel, in winter and summer.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau, Osage counties. CMCA LIHEAP service area: Audrain, Boone, Callaway, Cole, Cooper, Howard, Moniteau and Osage counties.",
+      "telephone_number": "(573) 200-6655 (option 1 application status; option 2 disconnect notice)",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Energy Assistance (e.g., up to $318 electric, $326 natural gas, $495 propane); ECIP crisis help up to $800 (winter) and $300 (summer)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "US citizen or permanent resident; household resources of $3,000 or less; responsible for home energy costs",
+      "income_requirements": "Income limits by household size (e.g., 1 person $2,942/month)",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Elderly/disabled households may apply beginning October 1; all others beginning November 1",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/get-help/energy-assistance/",
+      "source_urls": [
+        "https://cmca.us/get-help/energy-assistance/",
+        "https://cmca.us/callaway-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-jc",
+      "location_ids": [
+        "loc-mvc-jc"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cole",
+          "Osage",
+          "Moniteau"
+        ],
+        "description": "Jefferson City office serving Cole, Osage, Moniteau counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Jefferson City Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1500 Southridge Dr., Jefferson City, MO",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Cole, Osage, Moniteau counties. Jefferson City office serving Cole, Osage, Moniteau counties.",
+      "telephone_number": "573-522-4225",
+      "email_address": "VSOJeffersonCity@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cole%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cole%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe9",
+      "organization_id": "org-spoe9",
+      "location_ids": [
+        "loc-spoe9"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Maries",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Francois",
+          "Washington"
+        ],
+        "description": "Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties."
+      },
+      "organization_name": "Missouri First Steps – Region 9 SPOE (East Central)",
+      "program_name": "Missouri First Steps Early Intervention – Region 9",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "102 E. Springfield, Suite 101, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties. Region 9 (East Central): Crawford, Dent, Franklin, Gasconade, Iron, Jefferson, Maries, Osage, Phelps, Pulaski, St. Francois, Washington counties.",
+      "telephone_number": "636-584-7279",
+      "email_address": "kgross@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc-col",
+      "organization_id": "org-cwd",
+      "location_ids": [
+        "loc-jc-col"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Central Workforce Development Region (19 counties including Audrain)."
+      },
+      "organization_name": "Central Workforce Development Board (Missouri Job Centers – Central Region)",
+      "program_name": "Columbia Missouri Job Center",
+      "resource_description": "Full-service Missouri Job Center for the Central Region offering career services, WIOA training funds and reemployment services.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "101 Park De Ville Drive, Suite E, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Central Workforce Development Region (19 counties including Audrain).",
+      "telephone_number": "(573) 441-6361",
+      "email_address": null,
+      "official_website": "https://cwdregion.com/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search and career counseling; WIOA training assistance; reemployment services; employer services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cwdregion.com/jobcenters/",
+      "source_urls": [
+        "https://cwdregion.com/jobcenters/",
+        "https://cwdregion.com/about-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "The Food Bank for Central & Northeast Missouri supplies partner pantries and programs in Osage County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-racs-jefferson-city-rape-and-abuse-crisis-servic",
+      "organization_id": "org-bb-racs-jefferson-city-rape-and-abuse-crisis-service",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Gasconade",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOCADSV public directory lists counties served: Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage."
+      },
+      "organization_name": "RACS - Jefferson City Rape & Abuse Crisis Service",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Human Trafficking. Phone lines: Hotline (Toll-Free): (800) 303-0013; Shelter: (573) 634-4911; Office: (573) 634-8346.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage counties. MOCADSV public directory lists counties served: Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage.",
+      "telephone_number": "(800) 303-0013",
+      "email_address": null,
+      "official_website": "http://www.racsjc.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Telephonic interpreting; Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_ids": [
+        "loc-bb-cil-ilrc-independent-living-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only)."
+      },
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only).",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org",
+      "official_website": "https://www.ilrcjcmo.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-community-health-center-of-central-missouri--osage",
+      "organization_id": "org-bb-community-health-center-of-central-missouri",
+      "location_ids": [
+        "loc-bb-hrsa-community-health-center-of-central-missouri--osage"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Site county per HRSA data (Osage). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "COMMUNITY HEALTH CENTER OF CENTRAL MISSOURI",
+      "program_name": "Health Center Sites – Osage County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Osage County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "316 W Main St, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Site county per HRSA data (Osage). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(573) 632-2777",
+      "email_address": null,
+      "official_website": "https://www.chccmo.org",
+      "hours_of_operation": "46 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-osage-county-health-department",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-osage-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Osage County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Osage County Health Department in Linn provides immunizations, WIC, birth and death certificates, STI and TB testing, a Quick Care clinic, lab draws, foot care, car seat checks, lactation support, health screenings and environmental health services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, P.O. Box 533, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. DHSS Local Public Health Agency Directory lists this agency for Osage County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; WIC; vital records; STI/TB testing; Quick Care; lab draws; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/osage-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.osagecountyhd.org/",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-imm",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Children and adults; services not limited to Osage County residents."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Immunizations",
+      "resource_description": "Childhood and adult immunizations including influenza; consent forms available online.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Children and adults; services not limited to Osage County residents.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Walk-in and scheduled appointments Monday, Wednesday, Thursday and Friday",
+      "services_provided": "Child and adult vaccines; flu shots",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/immunizations",
+      "source_urls": [
+        "https://www.osagecountyhd.org/immunizations",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-wic",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Pregnant women, new mothers, infants and children under 5 meeting nutritional-risk and income guidelines."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Supplemental nutritious foods, personalized nutrition and breastfeeding support and referrals; appointments required.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Pregnant women, new mothers, infants and children under 5 meeting nutritional-risk and income guidelines.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Every Wednesday 8:00 AM–4:30 PM; 2nd Wednesday 8:00 AM–5:30 PM; 4th Monday 10:00 AM–5:30 PM (appointments required)",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/wic",
+      "source_urls": [
+        "https://www.osagecountyhd.org/wic",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-vital",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Missouri births after 1920 and deaths after 1980."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Same-day certified Missouri birth and death certificates for walk-in customers with identification.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Missouri births after 1920 and deaths after 1980.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15.00; death $14.00 first copy, $11.00 each additional; cash, check or card",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/birth-death-certificates",
+      "source_urls": [
+        "https://www.osagecountyhd.org/birth-death-certificates",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-sti",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Anyone seeking confidential testing."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "STI & TB Testing",
+      "resource_description": "Confidential STI testing (chlamydia, gonorrhea, HIV, syphilis, hepatitis B and C) by appointment with on-site treatment for certain infections and free condoms; walk-in TB skin testing except Tuesdays and Thursdays.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Anyone seeking confidential testing.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "services_provided": "STI testing and treatment; free condoms; TB skin tests",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "STI testing $20 (no added fee for treatment); TB test $25 one-step, $35 two-step",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/sti-testing",
+      "source_urls": [
+        "https://www.osagecountyhd.org/sti-testing",
+        "https://www.osagecountyhd.org/contact",
+        "https://www.osagecountyhd.org/tb-testing"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-quick",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Patients 9 months of age and older."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Quick Care Clinic",
+      "resource_description": "Nurse practitioner walk-in style clinic for minor illnesses and injuries (strep, UTI, ear, skin and respiratory issues, wound care) and sports/work physicals.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Patients 9 months of age and older.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Not offered on Tuesdays",
+      "services_provided": "Minor illness and injury care; physicals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Visits start at $40",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/quick-care",
+      "source_urls": [
+        "https://www.osagecountyhd.org/quick-care",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-lab",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Adults seeking wellness labs; other tests with a doctor's order."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Laboratory Services & Wellness Labs",
+      "resource_description": "Lab draws by appointment, including self-pay wellness labs without a doctor's order (CBC, CMP, lipid panel, A1C, PSA, TSH, antibody titers, QuantiFERON).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Adults seeking wellness labs; other tests with a doctor's order.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Weekdays except Tuesday and the 1st Saturday of each month, by appointment",
+      "services_provided": "Lab draws; self-pay wellness labs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/lab-draw",
+      "source_urls": [
+        "https://www.osagecountyhd.org/lab-draw",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-foot",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Older adults and people needing foot care."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Foot & Nail Care Clinic",
+      "resource_description": "Certified foot care specialist clinic for nail trimming, diabetic foot care and foot inspections, up to 3 times per month.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Older adults and people needing foot care.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "services_provided": "Foot and nail care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$30 per visit ($40 effective January 1, 2027)",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/foot-nail",
+      "source_urls": [
+        "https://www.osagecountyhd.org/foot-nail",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-carseat",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Families with children; car seats for low-income families."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Car Seat Inspection & Fitting Station",
+      "resource_description": "Certified child passenger safety technicians check car seats by appointment and provide car seats to low-income families.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Families with children; car seats for low-income families.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "services_provided": "Car seat checks; car seats for low-income families",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/car-seat-safety",
+      "source_urls": [
+        "https://www.osagecountyhd.org/car-seat-safety",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-lact",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Anyone breastfeeding, pumping or supplementing; not limited to Osage County."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Lactation Services",
+      "resource_description": "Free lactation consultations by an IBCLC by appointment (latch, supply, pumping, returning to work, prenatal consults).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Anyone breastfeeding, pumping or supplementing; not limited to Osage County.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "services_provided": "Lactation consultations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/lactation-services",
+      "source_urls": [
+        "https://www.osagecountyhd.org/lactation-services",
+        "https://www.osagecountyhd.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-other",
+      "organization_id": "org-bb-osage-county-health-department",
+      "location_ids": [
+        "loc-os-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County and area residents."
+      },
+      "organization_name": "Osage County Health Department",
+      "program_name": "Health Screenings & General Public Health Services",
+      "resource_description": "Free walk-in health screenings (blood pressure, height/weight, vision, hearing, scoliosis) and low-cost services such as hemoglobin checks, injections with doctor order, lead testing, pregnancy tests, drug screens and free lice checks.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1218 E Main Street, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Osage County and area residents.",
+      "telephone_number": "(573) 897-3103",
+      "email_address": "Kim.Sallin@lpha.mo.gov",
+      "official_website": "https://www.osagecountyhd.org",
+      "hours_of_operation": "Monday, Wednesday, Thursday, Friday 7:00 AM–4:30 PM; Tuesday 10:00 AM–4:30 PM (no nursing or Quick Care services Tuesday)",
+      "services_provided": "Health screenings; hemoglobin, lead and pregnancy tests; injections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Screenings free; hemoglobin $5; injections $5; lead test $20; pregnancy test $10; urine drug screen $30",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.osagecountyhd.org/other-services",
+      "source_urls": [
+        "https://www.osagecountyhd.org/other-services",
+        "https://www.osagecountyhd.org/contact",
+        "https://www.osagecountyhd.org/health-screenings"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-cmca",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "CMCA Osage County Family Resource Center",
+      "resource_description": "Central Missouri Community Action family resource center for Osage County: energy assistance, community services and referrals.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Osage County. Osage County.",
+      "telephone_number": "573-897-3523",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Energy assistance; family services; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/osage-county/",
+      "source_urls": [
+        "https://cmca.us/osage-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-hs",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Income-eligible Osage County families."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "CMCA Head Start Home Base (Osage County)",
+      "resource_description": "Home-based Head Start services for Osage County families from Central Missouri Community Action.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education",
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Osage County. Income-eligible Osage County families.",
+      "telephone_number": "573-897-5730",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Home-based Head Start",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/osage-county/",
+      "source_urls": [
+        "https://cmca.us/osage-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-os-hdm",
+      "organization_id": "org-ab",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County adults physically unable to attend a center."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Aging Best Home-Delivered Meals – Osage County",
+      "resource_description": "Home-delivered meals meeting one-third of daily nutrition needs, delivered by volunteers or staff in re-heatable containers.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Osage County. Osage County adults physically unable to attend a center.",
+      "telephone_number": "(573) 634-8020",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/osage",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/osage"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County; general public."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Osage County",
+      "resource_description": "General public transportation on demand, subject to driver and vehicle availability; call to check availability.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Osage County. Osage County; general public.",
+      "telephone_number": "573-449-3789",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": "Office Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Demand-response rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/osage",
+      "source_urls": [
+        "https://www.oatstransit.org/osage"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-lu-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "DESE-funded AEL program with a Jefferson City class site."
+      },
+      "organization_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Jefferson City",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "812 E. Dunklin Street Room 19, Martin Luther King Hall, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Osage County. DESE-funded AEL program with a Jefferson City class site.",
+      "telephone_number": "573-659-3122",
+      "email_address": "wisem@lincolnu.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-compass-health",
+      "organization_id": "org-bb-compass-health",
+      "location_ids": [
+        "loc-bb-ccbhc-compass-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Cedar",
+          "Cole",
+          "Crawford",
+          "Dent",
+          "Franklin",
+          "Gasconade",
+          "Henry",
+          "Hickory",
+          "Jefferson",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Lincoln",
+          "Maries",
+          "Miller",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "St. Charles",
+          "St. Clair",
+          "Vernon",
+          "Warren"
+        ],
+        "description": "Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson."
+      },
+      "organization_name": "Compass Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Osage County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "1800 Community Drive, Clinton, MO 64735-8804",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Cedar, Cole, Crawford, Dent, Franklin, Gasconade, Henry, Hickory, Jefferson, Johnson, Laclede, Lafayette, Lincoln, Maries, Miller, Osage, Phelps, Pulaski, St. Charles, St. Clair, Vernon, Warren counties. Missouri DMH assigned service area(s) 7, 8B, 11, 16, 17A, and 22; counties served: Lafayette, Johnson, Cass, Bates, Henry, Benton, Vernon, St. Clair, Hickory, Cedar, Cole, Osage, Miller, Camden, Laclede, Pulaski, Lincoln, Warren, St. Charles, Franklin, Gasconade, Maries, Phelps, Crawford, Dent, Jefferson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-linn-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-linn-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Office located in Osage County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "63 Progress Lane, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Office located in Osage County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-os-ema",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County."
+      },
+      "organization_name": "Osage County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Ron Hoffman) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Osage County. Osage County.",
+      "telephone_number": "(573) 897-3561",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=151",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=151"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-076081",
+      "organization_id": "org-sd-076081",
+      "location_ids": [
+        "loc-sd-076081"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County R-I attendance area (Osage County)."
+      },
+      "organization_name": "Osage County R-I",
+      "program_name": "Osage County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "614 S Poplar St, Chamois, MO 65024",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Osage County R-I attendance area (Osage County).",
+      "telephone_number": "(573) 763-5666 (liaison: Jeremy Mckague)",
+      "email_address": "mckaguej@osager1.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-076082",
+      "organization_id": "org-sd-076082",
+      "location_ids": [
+        "loc-sd-076082"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County R-II attendance area (Osage County)."
+      },
+      "organization_name": "Osage County R-II",
+      "program_name": "Osage County R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "141 Wildcat Drive, Linn, MO 65051",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Osage County R-II attendance area (Osage County).",
+      "telephone_number": "(573) 897-4216 (liaison: Garrett Haslag)",
+      "email_address": "haslagg@linn.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-076083",
+      "organization_id": "org-sd-076083",
+      "location_ids": [
+        "loc-sd-076083"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Osage"
+        ],
+        "description": "Osage County R-III attendance area (Osage County)."
+      },
+      "organization_name": "Osage County R-III",
+      "program_name": "Osage County R-III – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "143 E Main St, Westphalia, MO 65085",
+      "county": "Osage",
+      "geographic_service_coverage_text": "Physical: Osage County. Coverage (county): Osage County. Osage County R-III attendance area (Osage County).",
+      "telephone_number": "(573) 455-2375 (liaison: Somer Hinshaw)",
+      "email_address": "hinshaws@fatimacomets.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Osage County food pantries",
+      "program_name": "Pantry names, addresses and hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "No current primary pantry listing found for Osage County; Food Bank for Central & Northeast Missouri partner record published at regional level only.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Osage County Emergency Management",
+      "program_name": "Office address",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "reason": "SEMA lists 106 E. Main St. / P.O. Box 192 without a city; address withheld.",
+      "partial_contact": "(573) 897-3561",
+      "partial_url": "https://sema.dps.mo.gov/county/search.php?id=151"
+    },
+    {
+      "organization_name": "CMCA Osage County Family Resource Center",
+      "program_name": "Street address and hours",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "reason": "CMCA county page lists phone numbers only; 1317 E. Main St., Linn appears only in secondary listings.",
+      "partial_contact": "573-897-3523",
+      "partial_url": "https://cmca.us/osage-county/"
+    },
+    {
+      "organization_name": "Senior Connections (Osage County)",
+      "program_name": "Schedule and location",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Health department homepage references a twice-monthly Senior Connections event with CMCA and the library via a flyer image; details not verifiable as text.",
+      "partial_contact": "(573) 897-3103",
+      "partial_url": "https://www.osagecountyhd.org/"
+    }
+  ]
+}

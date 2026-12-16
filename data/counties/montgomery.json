@@ -1,0 +1,3668 @@
+{
+  "metadata": {
+    "county": "Montgomery",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 27,
+    "total_programs": 46,
+    "total_service_locations": 28,
+    "programs_physically_in_county": 19,
+    "programs_regional_or_out_of_county": 27,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 33,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "6/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Meal Services",
+      "Child Care",
+      "Unemployment",
+      "Education",
+      "Foster Youth & Independent Living (Chafee)"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "montgomerycountyhealth.org (included)",
+        "necac.org contact (included)",
+        "nemoaaa.org services by county (included)",
+        "reachmoco.org Feeding MOCO (included)",
+        "oatstransit.org Montgomery (included)",
+        "SEMA county page (included)",
+        "stlfoodbank venue page (504)"
+      ]
+    },
+    "notes": "Phase 4 batch 12 hand-verified file for Montgomery County (Montgomery City, Wellsville, New Florence, Jonesburg, Bellflower). DV shelter addresses intentionally omitted. Local listings come from the Montgomery County Health Department, NECAC, NEMO AAA, Reach Church and OATS. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 12"
+  },
+  "organizations": [
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-arthur",
+      "organization_name": "Arthur Center Community Health",
+      "official_website": "https://arthurcenter.com/",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null
+    },
+    {
+      "id": "org-accis",
+      "organization_name": "Audrain County Crisis Intervention Services (ACCIS)",
+      "official_website": "https://audraincountycrisis.org/",
+      "telephone_number": "(573) 581-3835",
+      "email_address": "accis@audraincountycrisis.org"
+    },
+    {
+      "id": "org-sil",
+      "organization_name": "Services for Independent Living (SIL)",
+      "official_website": "https://silcolumbia.org/",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org"
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "telephone_number": "(573) 884-7667",
+      "email_address": null
+    },
+    {
+      "id": "org-flourish",
+      "organization_name": "Flourish Initiative",
+      "official_website": "https://www.allyouthflourish.org/",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org"
+    },
+    {
+      "id": "org-vr-han",
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-248-2410",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-cacnemo",
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "official_website": "https://www.cacnemo.org/",
+      "telephone_number": "573-221-2256",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-st-louis-area-foodbank",
+      "organization_name": "St. Louis Area Foodbank",
+      "official_website": "https://stlfoodbank.org/",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-northeast-community-action-corporation",
+      "organization_name": "Northeast Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 564-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-bridgeway-behavioral-health-st-charles",
+      "organization_name": "Bridgeway Behavioral Health St. Charles",
+      "official_website": "https://pfh.org/dv/",
+      "telephone_number": "(636) 224-1800",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-turning-point",
+      "organization_name": "Turning Point",
+      "official_website": "http://www.turningpointdvs.com",
+      "telephone_number": "(888) 873-7233",
+      "email_address": "exec.director@turningpointdvs.com"
+    },
+    {
+      "id": "org-bb-legal-services-of-eastern-missouri",
+      "organization_name": "Legal Services of Eastern Missouri",
+      "official_website": "https://www.lsem.org",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-montgomery-county-health-department",
+      "organization_name": "Montgomery County Health Department",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "telephone_number": "(573) 564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG"
+    },
+    {
+      "id": "org-mt-coa",
+      "organization_name": "Montgomery County Council on Aging, Inc",
+      "official_website": null,
+      "telephone_number": "573-564-3224",
+      "email_address": null
+    },
+    {
+      "id": "org-mt-reach",
+      "organization_name": "Reach Church (Feeding MOCO)",
+      "official_website": "https://www.reachmoco.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-654-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-warrenton",
+      "organization_name": "Missouri Veterans Commission – Warrenton Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "636-202-6215",
+      "email_address": "VSOWarrenton@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-east-central-missouri-behavioral-health",
+      "organization_name": "East Central Missouri Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-preferred-family-healthcare-incorporated",
+      "organization_name": "PREFERRED FAMILY HEALTHCARE, INCORPORATED",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-mt-ema",
+      "organization_name": "Montgomery County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 564-2283",
+      "email_address": null
+    },
+    {
+      "id": "org-ecc-ael",
+      "organization_name": "East Central College Adult Education Program",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "636-584-6533",
+      "email_address": "alice.whalen@eastcentral.edu"
+    },
+    {
+      "id": "org-sd-070093",
+      "organization_name": "Montgomery County R-II",
+      "official_website": null,
+      "telephone_number": "(833) 662-6228",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-070092",
+      "organization_name": "Middletown R-I",
+      "official_website": null,
+      "telephone_number": "(573) 684-2017",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ac-mex",
+      "organization_id": "org-arthur",
+      "location_name": "Arthur Center Community Health – Mexico (Kelley Parkway)",
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-accis",
+      "organization_id": "org-accis",
+      "location_name": "ACCIS Office",
+      "physical_address": "103 W. Monroe Street, Mexico, MO 65265",
+      "county": "Audrain",
+      "hours_of_operation": "Office Mon–Fri 8:00 AM–5:00 PM; crisis hotline 24 hours",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sil",
+      "organization_id": "org-sil",
+      "location_name": "Services for Independent Living – Columbia",
+      "physical_address": "1905 W. Ash Street, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM; access services Mon–Wed 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at MU – Parkade Center",
+      "physical_address": "601 W. Business Loop 70, Parkade Center, Suite 105, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-flourish",
+      "organization_id": "org-flourish",
+      "location_name": "Flourish Initiative (mailing/admin)",
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-han",
+      "organization_id": "org-vr-han",
+      "location_name": "Missouri Vocational Rehabilitation – Hannibal",
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_name": "The Child Advocacy Center – Hannibal",
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_name": "St. Louis Area Foodbank",
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "Northeast Community Action Corporation – LIHEAP office",
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-1",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Main Office - St. Louis",
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-2",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-legal-lsem-3",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_name": "Legal Services of Eastern Missouri – Union Office",
+      "physical_address": "20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-montgomery-county-health-department",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_name": "Montgomery County Health Department",
+      "physical_address": "400 Salisbury, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mt-hd",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_name": "Montgomery County Health Department",
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mt-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "NECAC Montgomery County Service Center",
+      "physical_address": "137 Farnen Road, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mt-coa",
+      "organization_id": "org-mt-coa",
+      "location_name": "Montgomery County Council on Aging",
+      "physical_address": "138 South Allen, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mt-fm",
+      "organization_id": "org-mt-reach",
+      "location_name": "Reach Church (Feeding MOCO pickup)",
+      "physical_address": "100 Chamber Rd., Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": "Tuesdays 12:00–3:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-warrenton",
+      "organization_id": "org-mvc-warrenton",
+      "location_name": "Warrenton Veteran Service Office",
+      "physical_address": "111 Steinhagen Road, Warrenton, MO 63383",
+      "county": "Warren",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-east-central-missouri-behavioral-health",
+      "organization_id": "org-bb-east-central-missouri-behavioral-health",
+      "location_name": "East Central Missouri Behavioral Health – primary address",
+      "physical_address": "340 Kelley Parkway, Mexico, MO 65265",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-preferred-family-healthcare-incorporated--montgomery",
+      "organization_id": "org-bb-preferred-family-healthcare-incorporated",
+      "location_name": "Clarity Healthcare",
+      "physical_address": "400 Salisbury St, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": "8 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-montgomery-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Montgomery City Resource Center",
+      "physical_address": "300 Niedergerke Dr, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mt-ema",
+      "organization_id": "org-mt-ema",
+      "location_name": "Montgomery County Emergency Management",
+      "physical_address": "211 East Third Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-ecc-ael",
+      "location_name": "East Central College Adult Education Program",
+      "physical_address": "1964 Prairie Dell Road, Union, MO 63084",
+      "county": "Franklin",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-070093",
+      "organization_id": "org-sd-070093",
+      "location_name": "Montgomery County R-II – liaison office",
+      "physical_address": "418 N Hwy 19, City, MO 63361",
+      "county": "Montgomery",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-070092",
+      "organization_id": "org-sd-070092",
+      "location_name": "Middletown R-I – liaison office",
+      "physical_address": "900 Burlington Rd, Wellsville, MO 63384",
+      "county": "Montgomery",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-primary",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "FQHC with sites in Mexico, Fulton and Montgomery City."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Primary Care (Federally Qualified Health Center)",
+      "resource_description": "Federally qualified health center providing primary care for all ages, including physicals, regardless of immigration status or ability to pay.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. FQHC with sites in Mexico, Fulton and Montgomery City.",
+      "telephone_number": "(573) 582-1234; toll-free (866) 401-6661 (after hours press 5)",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Primary care; physicals; chronic disease management; preventive care",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/primary-care/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/primary-care/",
+        "https://arthurcenter.com/fees-explained/",
+        "https://arthurcenter.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-dental",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Dental services offered only at the Mexico (340 Kelley Parkway) site."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Community Health Dental Clinic",
+      "resource_description": "Dental care for all ages at the Mexico location with sliding fee discounts.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Dental services offered only at the Mexico (340 Kelley Parkway) site.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Preventive dental care; restorative dental care",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/dental/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/dental/",
+        "https://arthurcenter.com/fees-explained/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-mh",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "DMH-designated community mental health center for Audrain, Callaway, Monroe, Montgomery, Pike and Ralls counties."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Outpatient Behavioral Health Services",
+      "resource_description": "Community mental health center services including psychiatry, psychotherapy, community support, case management and health care home.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. DMH-designated community mental health center for Audrain, Callaway, Monroe, Montgomery, Pike and Ralls counties.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Psychiatric evaluation and medication management; individual and family psychotherapy; community support; case management; health care home; supported employment",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/mental-health/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/mental-health/",
+        "https://arthurcenter.com/contact-us/",
+        "https://dmh.mo.gov/mental-illness/help-information/community-mental-health-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-crisis",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Crisis services for the Arthur Center service area."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Crisis Intervention (24/7)",
+      "resource_description": "24-hour, 365-day behavioral health crisis access: walk-in crisis services during office hours and phone crisis response after hours.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Crisis services for the Arthur Center service area.",
+      "telephone_number": "(573) 582-1234; after hours (866) 401-6661 press 1, or call/text 988",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "24/7 crisis line; walk-in crisis assessment during office hours; crisis stabilization and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-in during office hours; phone 24/7",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://arthurcenter.com/services/adult-services/crisis-intervention/",
+      "source_urls": [
+        "https://arthurcenter.com/services/adult-services/crisis-intervention/",
+        "https://arthurcenter.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-sud",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Substance Use Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Arthur Center service area."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Substance Use Disorder Treatment & MAT",
+      "resource_description": "Substance use disorder counseling and medication-assisted treatment (Suboxone, Vivitrol, Campral). Self-referrals welcome.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Substance Use Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Rehabilitation",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Arthur Center service area.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "SUD assessment; individual and group counseling; medication-assisted treatment (Suboxone, Vivitrol, Campral)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Self-referral welcome",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/substance-use-disorder/",
+      "source_urls": [
+        "https://arthurcenter.com/substance-use-disorder/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-accis",
+      "organization_id": "org-accis",
+      "location_ids": [
+        "loc-accis"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "Serves Audrain, Boone, Callaway, Monroe, Montgomery and Randolph counties."
+      },
+      "organization_name": "Audrain County Crisis Intervention Services (ACCIS)",
+      "program_name": "Domestic & Sexual Violence Shelter, Hotline & Advocacy",
+      "resource_description": "Free, confidential services for survivors of domestic and sexual violence, including emergency shelter, a 24-hour crisis hotline, legal and medical advocacy, safety planning, counseling and support groups.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services",
+        "Work & Finance > Legal",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "103 W. Monroe Street, Mexico, MO 65265",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Boone, Callaway, Monroe, Montgomery, Randolph counties. Serves Audrain, Boone, Callaway, Monroe, Montgomery and Randolph counties.",
+      "telephone_number": "24-hour hotlines (573) 581-2280 and 1-800-246-2280; office (573) 581-3835",
+      "email_address": "accis@audraincountycrisis.org",
+      "official_website": "https://audraincountycrisis.org/",
+      "hours_of_operation": "Office Mon–Fri 8:00 AM–5:00 PM; crisis hotline 24 hours",
+      "services_provided": "Emergency shelter; 24-hour crisis hotline; safety planning; legal advocacy (including protection orders); medical advocacy; counseling; support groups; referrals",
+      "populations_served": "Survivors of domestic and sexual violence and their children",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free and confidential",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Hotline 24/7",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://audraincountycrisis.org/",
+      "source_urls": [
+        "https://audraincountycrisis.org/",
+        "https://audraincountycrisis.org/?page_id=81",
+        "https://audraincountycrisis.org/?page_id=87"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "Independent Living Services, Free DME Loan & Youth Transition",
+      "resource_description": "Center for independent living offering advocacy, independent living skills, free durable medical equipment for people in the service area, and youth transition/Pre-Employment Transition Services for students with disabilities age 14+.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Rehabilitation",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1905 W. Ash Street, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties.",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM; access services Mon–Wed 9:00 AM–4:00 PM",
+      "services_provided": "Independent living services; advocacy; free durable medical equipment; youth transition and Pre-ETS (age 14+)",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/access-services/",
+      "source_urls": [
+        "https://silcolumbia.org/",
+        "https://silcolumbia.org/access-services/",
+        "https://silcolumbia.org/education-and-transition/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil-cds",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL service area."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "Consumer Directed Services (CDS)",
+      "resource_description": "Medicaid in-home personal care program allowing eligible adults with physical disabilities to hire and direct their own personal care attendant.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "1905 W. Ash Street, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL service area.",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM; access services Mon–Wed 9:00 AM–4:00 PM",
+      "services_provided": "Consumer-directed personal care attendant services",
+      "populations_served": null,
+      "age_requirements": "18+",
+      "eligibility_criteria": "Medicaid eligible; physical disability; DSDS assessment required (866-835-3505)",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/consumer-directed-services/",
+      "source_urls": [
+        "https://silcolumbia.org/consumer-directed-services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
+      },
+      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "program_name": "Small Business Development Center Counseling",
+      "resource_description": "Small business development center (MU Extension business outreach and technical assistance provider) serving entrepreneurs and small businesses in seven central Missouri counties.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "601 W. Business Loop 70, Parkade Center, Suite 105, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties.",
+      "telephone_number": "(573) 884-7667",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "hours_of_operation": null,
+      "services_provided": "Business counseling and technical assistance; business training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil-transport",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL service area."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "SIL Door-to-Door Transportation",
+      "resource_description": "Door-to-door rides Mon–Fri 8:00 AM–4:30 PM for people with disabilities, adults 55+ and veterans; free for Medicaid recipients, veterans and spouses (Veterans United Foundation) and SIL events; fee-for-service otherwise.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Senior Resources > Senior Living",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "1905 W. Ash Street, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL service area.",
+      "telephone_number": "(573) 874-1646 ext. 248 (ride requests)",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Door-to-door rides to medical appointments, shopping and errands",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Disability, and/or age 55+, and/or veteran; new riders must complete onboarding",
+      "income_requirements": null,
+      "cost_of_services": "Free with Medicaid, for veterans/spouses or to SIL events; otherwise fee-for-service",
+      "required_documentation": null,
+      "application_procedures": "Call as early as possible; first come, first served",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Wheelchair, walker and cane users served; attendants ride free",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/transportation/",
+      "source_urls": [
+        "https://silcolumbia.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-flourish",
+      "organization_id": "org-flourish",
+      "location_ids": [
+        "loc-flourish"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Foster Youth & Independent Living (Chafee)"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Gasconade",
+          "Howard",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Montgomery",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone)."
+      },
+      "organization_name": "Flourish Initiative",
+      "program_name": "Flourish Home, Youth Street Outreach & Basic Needs Assistance (ages 16–24)",
+      "resource_description": "Transitional housing (Flourish Home) for youth and young adults ages 16–24 with mentoring, case management and savings support; Youth Homelessness Demonstration Project crisis street outreach for ages 16–24 in Region 5; basic needs assistance for Boone County students (via school counselors); paid high school internships and scholarships.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Youth & Education > Youth Services",
+        "Youth & Education > Education",
+        "Youth & Education > Foster Youth & Independent Living (Chafee)"
+      ],
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Gasconade, Howard, Maries, Miller, Moniteau, Montgomery, Morgan, Osage, Phelps, Pulaski counties. Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone).",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org",
+      "official_website": "https://www.allyouthflourish.org/",
+      "hours_of_operation": null,
+      "services_provided": "Transitional housing; crisis street outreach; mentoring; case management; basic needs assistance; paid internships; scholarships",
+      "populations_served": null,
+      "age_requirements": "16–24",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Community partners and school counselors refer by calling (573) 615-6135 or emailing info@allyouthflourish.org; basic needs assistance prioritized for youth enrolled in Flourish programs",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.allyouthflourish.org/flourish-home/",
+      "source_urls": [
+        "https://www.allyouthflourish.org/flourish-home/",
+        "https://www.allyouthflourish.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-han",
+      "location_ids": [
+        "loc-vr-han"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Lincoln",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties. Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties.",
+      "telephone_number": "573-248-2410; toll-free 1-877-222-8960",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_ids": [
+        "loc-cacnemo"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Marion",
+          "Monroe",
+          "Shelby",
+          "Lewis",
+          "Clark",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "14-county service area including Marion County; Hannibal office."
+      },
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews, Advocacy & Therapy)",
+      "resource_description": "Child-friendly forensic interviews, child and family advocacy, mental health therapy and prevention education for children disclosing abuse or neglect.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): St. Charles, Lincoln, Warren, Montgomery, Pike, Ralls, Marion, Monroe, Shelby, Lewis, Clark, Knox, Scotland, Schuyler counties. 14-county service area including Marion County; Hannibal office.",
+      "telephone_number": "573-221-2256",
+      "email_address": null,
+      "official_website": "https://www.cacnemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; therapy; prevention education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cacnemo.org/what-we-do/",
+      "source_urls": [
+        "https://www.cacnemo.org/what-we-do/",
+        "https://www.cacnemo.org/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-st-louis-area-foodbank",
+      "organization_id": "org-bb-st-louis-area-foodbank",
+      "location_ids": [
+        "loc-bb-foodbank-st-louis-area-foodbank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Crawford",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Lincoln",
+          "Montgomery",
+          "Pike",
+          "St. Charles",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington."
+      },
+      "organization_name": "St. Louis Area Foodbank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "St. Louis Area Foodbank supplies partner pantries and distributions in Montgomery County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "70 Corporate Woods Dr, Bridgeton, MO 63044",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington counties. Feeding Missouri lists this food bank for: Crawford, Franklin, Gasconade, Iron, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Francois, St. Louis County, St. Louis City, Warren, Washington.",
+      "telephone_number": "(314) 292-6262",
+      "email_address": null,
+      "official_website": "https://stlfoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://stlfoodbank.org/find-food/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://stlfoodbank.org/find-food/",
+        "https://stlfoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-northeast-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "St. Charles",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Northeast Community Action Corporation (NECAC) administers LIHEAP heating/cooling assistance and energy crisis help for Montgomery County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, St. Charles, Shelby, Warren counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren.",
+      "telephone_number": "(573) 564-4002",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-bridgeway-behavioral-health-st-charles",
+      "organization_id": "org-bb-bridgeway-behavioral-health-st-charles",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Franklin",
+          "Jefferson",
+          "Lincoln",
+          "Montgomery",
+          "Pike",
+          "St. Charles",
+          "St. Louis County",
+          "St. Louis City",
+          "Warren"
+        ],
+        "description": "MOCADSV public directory lists counties served: City of St. Louis, Franklin, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Louis County, Warren."
+      },
+      "organization_name": "Bridgeway Behavioral Health St. Charles",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Shelter: (636) 224-1800; Main Office: (636) 224-1800.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Franklin, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Louis County, St. Louis City, Warren counties. MOCADSV public directory lists counties served: City of St. Louis, Franklin, Jefferson, Lincoln, Montgomery, Pike, St. Charles, St. Louis County, Warren.",
+      "telephone_number": "(636) 224-1800",
+      "email_address": null,
+      "official_website": "https://pfh.org/dv/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for teens; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting; Videophone availability for deaf and hard of hearing individuals",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-turning-point",
+      "organization_id": "org-bb-turning-point",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Franklin",
+          "Gasconade",
+          "Lincoln",
+          "Montgomery",
+          "St. Charles",
+          "St. Louis County",
+          "Warren"
+        ],
+        "description": "MOCADSV public directory lists counties served: Franklin, Gasconade, Lincoln, Montgomery, St. Charles, St. Louis County, Warren."
+      },
+      "organization_name": "Turning Point",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Human Trafficking. Phone lines: Hotline (Toll-Free): (888) 873-7233; Shelter: (636) 456-1186; Main Office: (636) 456-1186.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Franklin, Gasconade, Lincoln, Montgomery, St. Charles, St. Louis County, Warren counties. MOCADSV public directory lists counties served: Franklin, Gasconade, Lincoln, Montgomery, St. Charles, St. Louis County, Warren.",
+      "telephone_number": "(888) 873-7233",
+      "email_address": "exec.director@turningpointdvs.com",
+      "official_website": "http://www.turningpointdvs.com",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Economic education and advocacy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-legal-lsem",
+      "organization_id": "org-bb-legal-services-of-eastern-missouri",
+      "location_ids": [
+        "loc-bb-legal-lsem-1",
+        "loc-bb-legal-lsem-2",
+        "loc-bb-legal-lsem-3"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Franklin",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "St. Charles",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren",
+          "Washington"
+        ],
+        "description": "Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington."
+      },
+      "organization_name": "Legal Services of Eastern Missouri",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal aid program for eligible low-income residents of its 21-county service area. Apply by telephone at the office serving your county or online.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [],
+      "physical_address": "701 Market Street, Suite 555, St. Louis, MO 63101; 801 Broadway, Room 200, Hannibal, MO 63401; 20 South Church Street, Suite C, Union, MO 63084",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, St. Charles, St. Louis County, St. Louis City, Schuyler, Scotland, Shelby, Warren, Washington counties. Counties served per LSEM FAQ (21 eastern Missouri counties): Adair, Clark, Franklin, Jefferson, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Schuyler, Scotland, Shelby, St. Charles, St. Louis City, St. Louis County, Warren, Washington.",
+      "telephone_number": "(314) 534-4200",
+      "email_address": null,
+      "official_website": "https://www.lsem.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Apply by phone through the office that serves your county, or online via the program website.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/about/faq/",
+      "source_urls": [
+        "https://lsem.org/about/faq/",
+        "https://www.lsmo.org/page/1129/offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-montgomery-county-health-department",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-montgomery-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Montgomery County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Montgomery County Health Department & Home Health Agency in Montgomery City offers a walk-in nurse clinic, immunizations, WIC, birth and death certificates, children's Medicaid dental care, foot care, tele-psychiatry, mammograms and home health.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. DHSS Local Public Health Agency Directory lists this agency for Montgomery County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": null,
+      "services_provided": "Walk-in clinic; immunizations; WIC; vital records; dental; foot care; tele-psychiatry; home health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/montgomery-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://montgomerycountyhealth.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-clinic",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Walk-In Nurse Clinic",
+      "resource_description": "Full-time nurse clinic: lab draws, blood pressure screening (free), PT/INR checks, medication planner setup, injections, wound care, suture removal, IV care, pregnancy tests, STD testing, lead testing, TB skin tests and hepatitis C testing.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM (closed 12:00–1:00 PM)",
+      "services_provided": "Lab draws; screenings; STD and TB testing; wound care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "E.g., lab draw $7.50; STD testing $20; TB test $10; pregnancy test $10; blood pressure free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments recommended",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/public-health/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/public-health/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-imm",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Immunizations (Children & Adults)",
+      "resource_description": "Childhood vaccines for children who are uninsured, insured or on MO HealthNet, plus adult vaccines.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Childhood and adult vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/immunizations/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/immunizations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-wic",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Missouri residents meeting income and nutrition guidelines."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Nutrition education, breastfeeding support, referrals and E-WIC benefits for nutritious foods for pregnant, postpartum and breastfeeding women, infants and children up to age 5.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Missouri residents meeting income and nutrition guidelines.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "No cost to participants",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/wic/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/wic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-vital",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth certificates (1920–present) while you wait and death certificates (1980–present).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "(573) 564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15 each; death $14 first copy, $11 each additional",
+      "required_documentation": "Photo ID or other documentation",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/birth-death-certs/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/birth-death-certs/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-dental",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Children with Missouri Medicaid."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Children's Dental Care (Medicaid)",
+      "resource_description": "Dental care for children with Missouri Medicaid.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Children with Missouri Medicaid.",
+      "telephone_number": "(573) 564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Children's dental care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to schedule",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/clinics/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/clinics/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-foot",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Toenail & Foot Care Clinic",
+      "resource_description": "Toenail and foot care every Thursday by appointment; a doctor's order is needed only for people with diabetes.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Toenail and foot care",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$20",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment only",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/clinics/foot-clinic/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/clinics/foot-clinic/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-telepsych",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Children, adolescents and adults."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Tele-Psychiatric Clinic (with Clarity Healthcare)",
+      "resource_description": "Psychiatric evaluations, therapy, patient education and medication management by videoconference at the health department; 1st and 3rd Thursday (child/adolescent 1:00–4:00 PM, adult 9:00–11:00 AM).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Children, adolescents and adults.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Psychiatric evaluation; medication management; therapy",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Medicaid, uninsured, underinsured and private pay on a sliding fee scale",
+      "required_documentation": null,
+      "application_procedures": "Complete the registration packet and drop it off at the health department",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/clinics/tele-psychiatric/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/clinics/tele-psychiatric/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-hh",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "People of all ages."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Home Health Agency",
+      "resource_description": "Nurses, physical, occupational and speech therapists provide physician-directed home health care; available 24/7 to patients; ask to be referred at hospital discharge.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. People of all ages.",
+      "telephone_number": "(573) 564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Skilled nursing; therapy at home",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/home-health/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/home-health/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-mammo",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "Mammograms (Ellis Fischel Mammography Van)",
+      "resource_description": "On-site mammograms through the Ellis Fischel Mammography Van; next scheduled visit Thursday, January 21, 2027.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "Screening mammograms",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/mammograms/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/mammograms/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-cpr",
+      "organization_id": "org-bb-montgomery-county-health-department",
+      "location_ids": [
+        "loc-mt-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Health Department",
+      "program_name": "CPR & First Aid Training",
+      "resource_description": "CPR and First Aid trainings offered quarterly (2027: Feb 9, May 4, Aug 5, Nov 4).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "573-564-2495",
+      "email_address": "LAURAY@MONTGOMERYCOUNTYHEALTH.ORG",
+      "official_website": "https://www.montgomerycountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:15 AM–4:30 PM",
+      "services_provided": "CPR and first aid classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$20 per person",
+      "required_documentation": null,
+      "application_procedures": "Call to register",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://montgomerycountyhealth.org/clinics/dental/",
+      "source_urls": [
+        "https://montgomerycountyhealth.org/clinics/dental/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-mt-necac"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "NECAC Montgomery County Service Center",
+      "resource_description": "Local NECAC office for community services, energy and water assistance, family development and housing programs.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "137 Farnen Road, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "(573) 564-3606",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Community services; energy assistance; housing help",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.necac.org/contact-us",
+      "source_urls": [
+        "https://www.necac.org/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-coa",
+      "organization_id": "org-mt-coa",
+      "location_ids": [
+        "loc-mt-coa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Council on Aging, Inc",
+      "program_name": "Montgomery County Senior Center (Council on Aging)",
+      "resource_description": "Northeast Missouri Area Agency on Aging contractor senior center in Montgomery City.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "138 South Allen, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "573-564-3224",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Senior center services; meals",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mt-fm",
+      "organization_id": "org-mt-reach",
+      "location_ids": [
+        "loc-mt-fm"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Anyone who needs food (USDA eligibility applies on 3rd Tuesday)."
+      },
+      "organization_name": "Reach Church (Feeding MOCO)",
+      "program_name": "Feeding MOCO Drive-Through Food Pantry",
+      "resource_description": "Drive-through food pantry on Tuesdays noon–3 PM: get a ticket at the fairgrounds front entrance, then drive to the back parking lot of Reach Church. 1st, 2nd, 4th and 5th Tuesdays need no sign-up; 3rd Tuesday is USDA food with household paperwork.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "100 Chamber Rd., Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Anyone who needs food (USDA eligibility applies on 3rd Tuesday).",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.reachmoco.org/",
+      "hours_of_operation": "Tuesdays 12:00–3:00 PM",
+      "services_provided": "Drive-through food pantry; USDA food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.reachmoco.org/feeding-moco/",
+      "source_urls": [
+        "https://www.reachmoco.org/feeding-moco/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Montgomery County",
+      "resource_description": "Public transportation open to everyone: Warrenton every Wednesday, plus InterCity routes Wellsville–St. Charles (1st, 3rd and 5th Friday) and Jonesburg–Columbia (2nd Friday).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "660-415-0901",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": null,
+      "services_provided": "Scheduled rides; regional routes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2/$3/$4 depending on trip; InterCity $10 round trip",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/montgomery",
+      "source_urls": [
+        "https://www.oatstransit.org/montgomery"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-warrenton",
+      "location_ids": [
+        "loc-mvc-warrenton"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Warren",
+          "Pike",
+          "Montgomery"
+        ],
+        "description": "Warrenton office serving Warren, Pike, Montgomery counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Warrenton Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "111 Steinhagen Road, Warrenton, MO 63383",
+      "county": "Warren",
+      "geographic_service_coverage_text": "Physical: Warren County. Coverage (regional): Warren, Pike, Montgomery counties. Warrenton office serving Warren, Pike, Montgomery counties.",
+      "telephone_number": "636-202-6215",
+      "email_address": "VSOWarrenton@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Montgomery%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Montgomery%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-east-central-missouri-behavioral-health",
+      "organization_id": "org-bb-east-central-missouri-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-east-central-missouri-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Missouri DMH assigned service area(s) 15; counties served: Monroe, Ralls, Pike, Audrain, Montgomery, Callaway."
+      },
+      "organization_name": "East Central Missouri Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Montgomery County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO 65265",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Missouri DMH assigned service area(s) 15; counties served: Monroe, Ralls, Pike, Audrain, Montgomery, Callaway.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-preferred-family-healthcare-incorporated--montgomery",
+      "organization_id": "org-bb-preferred-family-healthcare-incorporated",
+      "location_ids": [
+        "loc-bb-hrsa-preferred-family-healthcare-incorporated--montgomery"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Site county per HRSA data (Montgomery). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "PREFERRED FAMILY HEALTHCARE, INCORPORATED",
+      "program_name": "Health Center Sites – Montgomery County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Montgomery County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "400 Salisbury St, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Site county per HRSA data (Montgomery). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(573) 603-1460",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "8 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-montgomery-city-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-montgomery-city-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Office located in Montgomery County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "300 Niedergerke Dr, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Office located in Montgomery County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-mt-ema",
+      "location_ids": [
+        "loc-mt-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County."
+      },
+      "organization_name": "Montgomery County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Michael Roesner) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "211 East Third Street, Montgomery City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",
+      "telephone_number": "(573) 564-2283",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=139",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=139"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-ecc-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "DESE-funded AEL program with a Montgomery City class site."
+      },
+      "organization_name": "East Central College Adult Education Program",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Montgomery City",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "1964 Prairie Dell Road, Union, MO 63084",
+      "county": "Franklin",
+      "geographic_service_coverage_text": "Physical: Franklin County. Coverage (regional): Montgomery County. DESE-funded AEL program with a Montgomery City class site.",
+      "telephone_number": "636-584-6533",
+      "email_address": "alice.whalen@eastcentral.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-070093",
+      "organization_id": "org-sd-070093",
+      "location_ids": [
+        "loc-sd-070093"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Montgomery County R-II attendance area (Montgomery County)."
+      },
+      "organization_name": "Montgomery County R-II",
+      "program_name": "Montgomery County R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "418 N Hwy 19, City, MO 63361",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County R-II attendance area (Montgomery County).",
+      "telephone_number": "(833) 662-6228 (liaison: Stacy Ray)",
+      "email_address": "sray@mc-wildcats.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-070092",
+      "organization_id": "org-sd-070092",
+      "location_ids": [
+        "loc-sd-070092"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Montgomery"
+        ],
+        "description": "Middletown R-I attendance area (Montgomery County)."
+      },
+      "organization_name": "Middletown R-I",
+      "program_name": "Middletown R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "900 Burlington Rd, Wellsville, MO 63384",
+      "county": "Montgomery",
+      "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Middletown R-I attendance area (Montgomery County).",
+      "telephone_number": "(573) 684-2017 (liaison: Kari Jones)",
+      "email_address": "karijones@wmr1.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Feeding MOCO",
+      "program_name": "Phone number",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Reach Church page gives no phone; the St. Louis Area Foodbank venue page timed out (504).",
+      "partial_contact": null,
+      "partial_url": "https://www.reachmoco.org/feeding-moco/"
+    },
+    {
+      "organization_name": "Montgomery County Council on Aging",
+      "program_name": "Hours and meal schedule",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Only the NEMO AAA contractor list was found (name, address, phone); hours not published.",
+      "partial_contact": "573-564-3224",
+      "partial_url": "https://nemoaaa.org/services-by-county/"
+    },
+    {
+      "organization_name": "East Central Missouri Behavioral Health Services – Montgomery (HRSA site)",
+      "program_name": "Separate FQHC listing",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "reason": "Backbone HRSA record overlaps the reused Arthur Center/ECMBH (prg-ac-*) programs; not added twice.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Montgomery County homeless shelter",
+      "program_name": "Local emergency shelter",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "No official or provider source found for a Montgomery County shelter.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

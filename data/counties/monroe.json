@@ -1,0 +1,3693 @@
+{
+  "metadata": {
+    "county": "Monroe",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 30,
+    "total_programs": 44,
+    "total_service_locations": 30,
+    "programs_physically_in_county": 16,
+    "programs_regional_or_out_of_county": 28,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 34,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Dental/Vision",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "7/10",
+      "Health & Wellbeing": "8/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Prescription & Medication Assistance",
+      "Unemployment",
+      "Education",
+      "Senior Living"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "monroecountyhealth.com (included)",
+        "necac.org contact (included)",
+        "nemoaaa.org services by county (checked)",
+        "oatstransit.org Monroe (included)",
+        "SEMA county page (included)",
+        "parismo.gov links (city page; lead only)"
+      ]
+    },
+    "notes": "Phase 4 batch 12 hand-verified file for Monroe County (Paris, Monroe City, Madison). DV shelter addresses intentionally omitted. Local listings come from the Monroe County Health Department, NECAC and OATS. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 12"
+  },
+  "organizations": [
+    {
+      "id": "org-avenues",
+      "organization_name": "AVENUES of Northeast Missouri",
+      "official_website": "https://www.avenueshelp.org/",
+      "telephone_number": "573-603-1827",
+      "email_address": null
+    },
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-lsem",
+      "organization_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "official_website": "https://lsem.org/hannibal-branch-office/",
+      "telephone_number": "800-444-0514",
+      "email_address": null
+    },
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-arthur",
+      "organization_name": "Arthur Center Community Health",
+      "official_website": "https://arthurcenter.com/",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null
+    },
+    {
+      "id": "org-accis",
+      "organization_name": "Audrain County Crisis Intervention Services (ACCIS)",
+      "official_website": "https://audraincountycrisis.org/",
+      "telephone_number": "(573) 581-3835",
+      "email_address": "accis@audraincountycrisis.org"
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(417) 629-3952",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-vr-han",
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-248-2410",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe3",
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org"
+    },
+    {
+      "id": "org-mvc-moberly",
+      "organization_name": "Missouri Veterans Commission – Moberly Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-263-4960",
+      "email_address": "arthur.nott-hopkins@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-dcs",
+      "organization_name": "Douglass Community Services",
+      "official_website": "https://www.douglassonline.org/",
+      "telephone_number": "(573) 221-3892",
+      "email_address": null
+    },
+    {
+      "id": "org-hfc",
+      "organization_name": "Hannibal Free Clinic",
+      "official_website": "https://www.hannibalfreeclinic.org/",
+      "telephone_number": "573-248-8307",
+      "email_address": null
+    },
+    {
+      "id": "org-cacnemo",
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "official_website": "https://www.cacnemo.org/",
+      "telephone_number": "573-221-2256",
+      "email_address": null
+    },
+    {
+      "id": "org-mcsnc",
+      "organization_name": "Monroe City Senior Nutrition Center, Inc.",
+      "official_website": "http://www.monroecitynutritioncenter.com",
+      "telephone_number": "1-573-735-2131",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-northeast-community-action-corporation",
+      "organization_name": "Northeast Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 564-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-safe-passage",
+      "organization_name": "Safe Passage",
+      "official_website": "http://www.safepassagemoberly.org",
+      "telephone_number": "(660) 269-8999",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-neils-north-east-independent-living-services",
+      "organization_name": "NEILS – North East Independent Living Services",
+      "official_website": "https://www.neilscenter.org",
+      "telephone_number": "(573) 221-8282",
+      "email_address": "neils@neilscenter.org"
+    },
+    {
+      "id": "org-bb-monroe-county-health-department",
+      "organization_name": "Monroe County Health Department",
+      "official_website": "https://www.monroecountyhealth.com",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov"
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-654-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-east-central-missouri-behavioral-health",
+      "organization_name": "East Central Missouri Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-mr-ema",
+      "organization_name": "Monroe County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(660) 327-5106",
+      "email_address": null
+    },
+    {
+      "id": "org-nmal-ael",
+      "organization_name": "North Missouri Adult Learning (Macon Public Schools)",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us"
+    },
+    {
+      "id": "org-sd-069107",
+      "organization_name": "Holliday C-2",
+      "official_website": null,
+      "telephone_number": "(660) 266-3412",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-069108",
+      "organization_name": "Madison C-3",
+      "official_website": null,
+      "telephone_number": "(660) 291-4515",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-069104",
+      "organization_name": "Middle Grove C-1",
+      "official_website": null,
+      "telephone_number": "(660) 291-8583",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-069106",
+      "organization_name": "Monroe City R-I",
+      "official_website": null,
+      "telephone_number": "(573) 735-4742",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-069109",
+      "organization_name": "Paris R-II",
+      "official_website": null,
+      "telephone_number": "(660) 289-0966",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-avenues",
+      "organization_id": "org-avenues",
+      "location_name": "AVENUES (mailing address – confidential shelter location)",
+      "physical_address": "P.O. Box 284, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "24 hours a day, 7 days a week (hotline)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lsem",
+      "organization_id": "org-lsem",
+      "location_name": "LSEM Hannibal Office",
+      "physical_address": "801 Broadway, Room 200, PO Box 1276, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Interpreter services available for non-English speaking and hearing-impaired applicants (request at first intake call).",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ac-mex",
+      "organization_id": "org-arthur",
+      "location_name": "Arthur Center Community Health – Mexico (Kelley Parkway)",
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-accis",
+      "organization_id": "org-accis",
+      "location_name": "ACCIS Office",
+      "physical_address": "103 W. Monroe Street, Mexico, MO 65265",
+      "county": "Audrain",
+      "hours_of_operation": "Office Mon–Fri 8:00 AM–5:00 PM; crisis hotline 24 hours",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Jasper County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr-han",
+      "organization_id": "org-vr-han",
+      "location_name": "Missouri Vocational Rehabilitation – Hannibal",
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe3",
+      "organization_id": "org-spoe3",
+      "location_name": "First Steps Region 3 SPOE",
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-moberly",
+      "organization_id": "org-mvc-moberly",
+      "location_name": "Moberly Veteran Service Office",
+      "physical_address": "3029 County Road 1325, Moberly, MO",
+      "county": "Randolph",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_name": "Douglass Community Services Head Start",
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mn-hfc",
+      "organization_id": "org-hfc",
+      "location_name": "Hannibal Free Clinic",
+      "physical_address": "160 Progress Road, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_name": "The Child Advocacy Center – Hannibal",
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mn-mcsnc",
+      "organization_id": "org-mcsnc",
+      "location_name": "Monroe City Senior Nutrition Center",
+      "physical_address": "314 S. Main Street, Monroe City, MO 63456",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "Northeast Community Action Corporation – LIHEAP office",
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-neils-north-east-independent-living-services",
+      "organization_id": "org-bb-neils-north-east-independent-living-services",
+      "location_name": "NEILS – North East Independent Living Services",
+      "physical_address": "909 Broadway Ste 350, Hannibal, MO 63401",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-monroe-county-health-department",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_name": "Monroe County Health Department",
+      "physical_address": "310 North Market, Paris, MO 65275",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mr-hd",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_name": "Monroe County Health Department",
+      "physical_address": "310 North Market Street, Paris, MO 65275",
+      "county": "Monroe",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mr-wic-mc",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_name": "WIC Clinic – Monroe City Christian Church",
+      "physical_address": "214 Court Street, Monroe City, MO 63456",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mr-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "NECAC Monroe County Service Center",
+      "physical_address": "314 N Washington, Paris, MO 65275",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-east-central-missouri-behavioral-health",
+      "organization_id": "org-bb-east-central-missouri-behavioral-health",
+      "location_name": "East Central Missouri Behavioral Health – primary address",
+      "physical_address": "340 Kelley Parkway, Mexico, MO 65265",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-paris-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Paris Resource Center",
+      "physical_address": "315 N Washington, Paris, MO 65275",
+      "county": "Monroe",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mr-ema",
+      "organization_id": "org-mr-ema",
+      "location_name": "Monroe County Emergency Management",
+      "physical_address": "300 N. Main, Paris, MO 65275",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-nmal-ael",
+      "location_name": "North Missouri Adult Learning (Macon Public Schools)",
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-069107",
+      "organization_id": "org-sd-069107",
+      "location_name": "Holliday C-2 – liaison office",
+      "physical_address": "201 Curtright St, Holliday, MO 65258",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-069108",
+      "organization_id": "org-sd-069108",
+      "location_name": "Madison C-3 – liaison office",
+      "physical_address": "309 Thomas St, Madison, MO 65263",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-069104",
+      "organization_id": "org-sd-069104",
+      "location_name": "Middle Grove C-1 – liaison office",
+      "physical_address": "11476 Rte M, Madison, MO 65263",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-069106",
+      "organization_id": "org-sd-069106",
+      "location_name": "Monroe City R-I – liaison office",
+      "physical_address": "401 Hwy 24/36 East, Monroe City, MO 63456",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-069109",
+      "organization_id": "org-sd-069109",
+      "location_name": "Paris R-II – liaison office",
+      "physical_address": "740 Cleveland St, Paris, MO 65275",
+      "county": "Monroe",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-avenues",
+      "organization_id": "org-avenues",
+      "location_ids": [
+        "loc-avenues"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Clark",
+          "Lewis",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Shelby",
+          "Adair",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "Missouri DPS Crime Victim Services directory lists AVENUES as serving Adair County among 11 Northeast Missouri counties; physically based in Hannibal (Marion County)."
+      },
+      "organization_name": "AVENUES of Northeast Missouri",
+      "program_name": "Domestic Violence & Sexual Assault Shelter, Hotline and Advocacy",
+      "resource_description": "Free, confidential domestic violence and sexual assault program for Northeast Missouri offering a 24-hour toll-free hotline, safe shelter, court and medical advocacy, crisis intervention, case management and referrals.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "P.O. Box 284, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Marion, Clark, Lewis, Monroe, Pike, Ralls, Shelby, Adair, Knox, Scotland, Schuyler counties. Missouri DPS Crime Victim Services directory lists AVENUES as serving Adair County among 11 Northeast Missouri counties; physically based in Hannibal (Marion County).",
+      "telephone_number": "Hotline (833) 243-6366 (1-833-AID-NEMO); Shelter (573) 221-4280; Main office (573) 603-1827",
+      "email_address": null,
+      "official_website": "https://www.avenueshelp.org/",
+      "hours_of_operation": "24 hours a day, 7 days a week",
+      "services_provided": "24-hour hotline; emergency shelter; court advocacy; hospital/medical advocacy; crisis intervention; case management; support groups; outreach; referrals.",
+      "populations_served": "Individuals traumatized by domestic or sexual violence",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free and confidential",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "No referral required",
+      "appointment_or_walk_in_availability": "24/7 hotline",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://www.avenueshelp.org/contact-avenues",
+      "source_urls": [
+        "https://www.avenueshelp.org/",
+        "https://www.avenueshelp.org/contact-avenues",
+        "https://dps.mo.gov/dir/programs/cvsu/counties/adair.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lsem",
+      "organization_id": "org-lsem",
+      "location_ids": [
+        "loc-lsem"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby"
+        ],
+        "description": "Hannibal Office represents residents of 13 Northeast Missouri counties including Adair (plus Randolph and Warren for persons 60+ under NEMO AAA)."
+      },
+      "organization_name": "Legal Services of Eastern Missouri – Hannibal Office",
+      "program_name": "Free Civil Legal Services – Hannibal Office",
+      "resource_description": "Free civil legal representation for qualified low-income residents and older adults in Northeast Missouri, including benefits, family law involving abuse, housing and consumer matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Senior Resources > Elder Protection & Ombudsman",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "801 Broadway, Room 200, PO Box 1276, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Pike, Ralls, Schuyler, Scotland, Shelby counties. Hannibal Office represents residents of 13 Northeast Missouri counties including Adair (plus Randolph and Warren for persons 60+ under NEMO AAA).",
+      "telephone_number": "800-444-0514 or 314-534-4200",
+      "email_address": null,
+      "official_website": "https://lsem.org/hannibal-branch-office/",
+      "hours_of_operation": null,
+      "services_provided": "Representation in Medicare/Medicaid/SSA/VA benefits, income maintenance, family law with adult or child abuse, durable powers of attorney, certain employment/unemployment matters; Advocates for Older Adults program; interpreters available.",
+      "populations_served": "Qualified low-income residents; persons age 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Qualified low-income residents of the listed counties; persons 60+ served under NEMO AAA contract.",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Interpreter services available for non-English speaking and hearing-impaired applicants (request at first intake call).",
+      "languages_available": "English; interpreter services available for non-English speakers and hearing-impaired applicants (request at intake)",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lsem.org/hannibal-branch-office/",
+      "source_urls": [
+        "https://lsem.org/hannibal-branch-office/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-primary",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "FQHC with sites in Mexico, Fulton and Montgomery City."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Primary Care (Federally Qualified Health Center)",
+      "resource_description": "Federally qualified health center providing primary care for all ages, including physicals, regardless of immigration status or ability to pay.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. FQHC with sites in Mexico, Fulton and Montgomery City.",
+      "telephone_number": "(573) 582-1234; toll-free (866) 401-6661 (after hours press 5)",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Primary care; physicals; chronic disease management; preventive care",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/primary-care/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/primary-care/",
+        "https://arthurcenter.com/fees-explained/",
+        "https://arthurcenter.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-dental",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Dental services offered only at the Mexico (340 Kelley Parkway) site."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Community Health Dental Clinic",
+      "resource_description": "Dental care for all ages at the Mexico location with sliding fee discounts.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Dental/Vision",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Dental services offered only at the Mexico (340 Kelley Parkway) site.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Preventive dental care; restorative dental care",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/dental/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/dental/",
+        "https://arthurcenter.com/fees-explained/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-mh",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "DMH-designated community mental health center for Audrain, Callaway, Monroe, Montgomery, Pike and Ralls counties."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Outpatient Behavioral Health Services",
+      "resource_description": "Community mental health center services including psychiatry, psychotherapy, community support, case management and health care home.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. DMH-designated community mental health center for Audrain, Callaway, Monroe, Montgomery, Pike and Ralls counties.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "Psychiatric evaluation and medication management; individual and family psychotherapy; community support; case management; health care home; supported employment",
+      "populations_served": "All ages, regardless of immigration status or ability to pay",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Sliding fee discounts for households under 200% FPL",
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": "Proof of household income and family size to qualify for the sliding fee scale",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/services/clinic-services/mental-health/",
+      "source_urls": [
+        "https://arthurcenter.com/services/clinic-services/mental-health/",
+        "https://arthurcenter.com/contact-us/",
+        "https://dmh.mo.gov/mental-illness/help-information/community-mental-health-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-crisis",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Crisis services for the Arthur Center service area."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Crisis Intervention (24/7)",
+      "resource_description": "24-hour, 365-day behavioral health crisis access: walk-in crisis services during office hours and phone crisis response after hours.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Crisis services for the Arthur Center service area.",
+      "telephone_number": "(573) 582-1234; after hours (866) 401-6661 press 1, or call/text 988",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "24/7 crisis line; walk-in crisis assessment during office hours; crisis stabilization and referral",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-in during office hours; phone 24/7",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://arthurcenter.com/services/adult-services/crisis-intervention/",
+      "source_urls": [
+        "https://arthurcenter.com/services/adult-services/crisis-intervention/",
+        "https://arthurcenter.com/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ac-sud",
+      "organization_id": "org-arthur",
+      "location_ids": [
+        "loc-ac-mex"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Substance Use Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Arthur Center service area."
+      },
+      "organization_name": "Arthur Center Community Health",
+      "program_name": "Substance Use Disorder Treatment & MAT",
+      "resource_description": "Substance use disorder counseling and medication-assisted treatment (Suboxone, Vivitrol, Campral). Self-referrals welcome.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Substance Use Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Rehabilitation",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Arthur Center service area.",
+      "telephone_number": "(573) 582-1234",
+      "email_address": null,
+      "official_website": "https://arthurcenter.com/",
+      "hours_of_operation": "Behavioral health: Mon–Fri 8:00 AM–6:00 PM; after-hours crisis line 24/7",
+      "services_provided": "SUD assessment; individual and group counseling; medication-assisted treatment (Suboxone, Vivitrol, Campral)",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Sliding fee scale for households under 200% FPL (medical/behavioral visits $20–$40; dental preventive $40–$60; dental restorative $50–$100); insurance accepted",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Self-referral welcome",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://arthurcenter.com/substance-use-disorder/",
+      "source_urls": [
+        "https://arthurcenter.com/substance-use-disorder/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-accis",
+      "organization_id": "org-accis",
+      "location_ids": [
+        "loc-accis"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "Serves Audrain, Boone, Callaway, Monroe, Montgomery and Randolph counties."
+      },
+      "organization_name": "Audrain County Crisis Intervention Services (ACCIS)",
+      "program_name": "Domestic & Sexual Violence Shelter, Hotline & Advocacy",
+      "resource_description": "Free, confidential services for survivors of domestic and sexual violence, including emergency shelter, a 24-hour crisis hotline, legal and medical advocacy, safety planning, counseling and support groups.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services",
+        "Work & Finance > Legal",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "103 W. Monroe Street, Mexico, MO 65265",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Boone, Callaway, Monroe, Montgomery, Randolph counties. Serves Audrain, Boone, Callaway, Monroe, Montgomery and Randolph counties.",
+      "telephone_number": "24-hour hotlines (573) 581-2280 and 1-800-246-2280; office (573) 581-3835",
+      "email_address": "accis@audraincountycrisis.org",
+      "official_website": "https://audraincountycrisis.org/",
+      "hours_of_operation": "Office Mon–Fri 8:00 AM–5:00 PM; crisis hotline 24 hours",
+      "services_provided": "Emergency shelter; 24-hour crisis hotline; safety planning; legal advocacy (including protection orders); medical advocacy; counseling; support groups; referrals",
+      "populations_served": "Survivors of domestic and sexual violence and their children",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free and confidential",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Hotline 24/7",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://audraincountycrisis.org/",
+      "source_urls": [
+        "https://audraincountycrisis.org/",
+        "https://audraincountycrisis.org/?page_id=81",
+        "https://audraincountycrisis.org/?page_id=87"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Douglas",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "Maries",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Newton",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "Southwest Region Older Youth Program contact covering Barry County."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southwest Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Transition and independent living support for current and former foster youth through the Children's Division Older Youth Program.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "601 Commercial St., Joplin, MO",
+      "county": "Jasper",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barry, Barton, Bates, Benton, Camden, Cedar, Christian, Dade, Dallas, Douglas, Greene, Henry, Hickory, Jasper, Laclede, Lawrence, Maries, McDonald, Miller, Moniteau, Monroe, Newton, Ozark, Phelps, Polk, Pulaski, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. Southwest Region Older Youth Program contact covering Barry County.",
+      "telephone_number": "(417) 629-3952 (Older Youth Transition Specialist)",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; independent living support",
+      "populations_served": null,
+      "age_requirements": "Ages 14–23",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southwest-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr-han",
+      "location_ids": [
+        "loc-vr-han"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Lincoln",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Hannibal District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "State vocational rehabilitation services helping people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "112 Jaycee Drive, Hannibal, MO 63401-2275",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties. Hannibal district office serving Clark, Lewis, Lincoln, Marion, Monroe, Montgomery, Pike, Ralls, Shelby counties.",
+      "telephone_number": "573-248-2410; toll-free 1-877-222-8960",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational counseling; job training and placement support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible individuals",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe3",
+      "organization_id": "org-spoe3",
+      "location_ids": [
+        "loc-spoe3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Child Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Clark",
+          "Grundy",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Livingston",
+          "Macon",
+          "Marion",
+          "Mercer",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties."
+      },
+      "organization_name": "Missouri First Steps – Region 3 SPOE (Northeast)",
+      "program_name": "Missouri First Steps Early Intervention – Region 3",
+      "resource_description": "Free early intervention for infants and toddlers (birth to age 3) with developmental delays or disabilities; the regional System Point of Entry takes referrals and coordinates evaluations and services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Child Care"
+      ],
+      "physical_address": "1108 E. Patterson St., Suite 9, Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties. Region 3 (Northeast): Adair, Audrain, Clark, Grundy, Knox, Lewis, Lincoln, Linn, Livingston, Macon, Marion, Mercer, Monroe, Montgomery, Pike, Putnam, Ralls, Schuyler, Scotland, Shelby, Sullivan, Warren counties.",
+      "telephone_number": "660-665-8860",
+      "email_address": "measley@dahlberggroup.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referrals, evaluations and services (birth–3)",
+      "populations_served": "Infants and toddlers birth to age 3",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-moberly",
+      "location_ids": [
+        "loc-mvc-moberly"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Randolph",
+          "Chariton",
+          "Monroe",
+          "Macon",
+          "Linn"
+        ],
+        "description": "Moberly office serving Randolph, Chariton, Monroe, Macon, Linn counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Moberly Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "3029 County Road 1325, Moberly, MO",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (regional): Randolph, Chariton, Monroe, Macon, Linn counties. Moberly office serving Randolph, Chariton, Monroe, Macon, Linn counties.",
+      "telephone_number": "660-263-4960",
+      "email_address": "arthur.nott-hopkins@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Linn%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Linn%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_ids": [
+        "loc-dcs-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Ralls",
+          "Pike",
+          "Monroe",
+          "Shelby",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties."
+      },
+      "organization_name": "Douglass Community Services",
+      "program_name": "Head Start / Early Head Start & Child Care Partnership",
+      "resource_description": "Child development and school-readiness program for eligible children ages 0–5 and pregnant women/teens, offered in homes, centers and partner locations; before/after care for center-based children for a fee.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care",
+        "Youth & Education > Education"
+      ],
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon, Randolph counties. Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties.",
+      "telephone_number": "573-221-3890",
+      "email_address": null,
+      "official_website": "https://www.douglassonline.org/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start; prenatal support; child care partnership",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Eligible families with children 0–5 and pregnant women/teens",
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible families; before/after care fee",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.douglassonline.org/head-start",
+      "source_urls": [
+        "https://www.douglassonline.org/head-start"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mn-hfc",
+      "organization_id": "org-hfc",
+      "location_ids": [
+        "loc-mn-hfc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Dental/Vision"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls",
+          "Shelby"
+        ],
+        "description": "Uninsured low-income adults in Lewis, Marion, Monroe, Pike, Ralls and Shelby counties."
+      },
+      "organization_name": "Hannibal Free Clinic",
+      "program_name": "Free Primary Care, Medication Assistance & Dental Extractions",
+      "resource_description": "Free, non-emergency scheduled primary care by volunteer physicians and nurse practitioners for uninsured adults with stable chronic conditions, plus medication assistance, dental extractions and patient-centered medical home support. Not a walk-in clinic.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Dental/Vision"
+      ],
+      "physical_address": "160 Progress Road, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Monroe, Pike, Ralls, Shelby counties. Uninsured low-income adults in Lewis, Marion, Monroe, Pike, Ralls and Shelby counties.",
+      "telephone_number": "573-248-8307",
+      "email_address": null,
+      "official_website": "https://www.hannibalfreeclinic.org/",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Basic healthcare; medication assistance; dental extractions; PCMH",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "No health insurance (incl. Medicaid/Medicare), income under 150% of poverty, live in a served county; ages 18–65",
+      "income_requirements": null,
+      "cost_of_services": "Free (donations invited)",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointment only after eligibility application",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hannibalfreeclinic.org/services",
+      "source_urls": [
+        "https://www.hannibalfreeclinic.org/services",
+        "https://www.hannibalfreeclinic.org/contact"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cacnemo",
+      "organization_id": "org-cacnemo",
+      "location_ids": [
+        "loc-cacnemo"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "St. Charles",
+          "Lincoln",
+          "Warren",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Marion",
+          "Monroe",
+          "Shelby",
+          "Lewis",
+          "Clark",
+          "Knox",
+          "Scotland",
+          "Schuyler"
+        ],
+        "description": "14-county service area including Marion County; Hannibal office."
+      },
+      "organization_name": "The Child Advocacy Center of Northeast Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews, Advocacy & Therapy)",
+      "resource_description": "Child-friendly forensic interviews, child and family advocacy, mental health therapy and prevention education for children disclosing abuse or neglect.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "8965 Hwy 36 West #2, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): St. Charles, Lincoln, Warren, Montgomery, Pike, Ralls, Marion, Monroe, Shelby, Lewis, Clark, Knox, Scotland, Schuyler counties. 14-county service area including Marion County; Hannibal office.",
+      "telephone_number": "573-221-2256",
+      "email_address": null,
+      "official_website": "https://www.cacnemo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; therapy; prevention education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.cacnemo.org/what-we-do/",
+      "source_urls": [
+        "https://www.cacnemo.org/what-we-do/",
+        "https://www.cacnemo.org/contact-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mn-mcsnc",
+      "organization_id": "org-mcsnc",
+      "location_ids": [
+        "loc-mn-mcsnc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Marion",
+          "Monroe",
+          "Ralls"
+        ],
+        "description": "Marion, Monroe and Ralls counties."
+      },
+      "organization_name": "Monroe City Senior Nutrition Center, Inc.",
+      "program_name": "In-Home Services (NEMO AAA Contractor)",
+      "resource_description": "Northeast Missouri Area Agency on Aging in-home service contractor providing services to older adults in Marion, Monroe and Ralls counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [],
+      "physical_address": "314 S. Main Street, Monroe City, MO 63456",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (regional): Marion, Monroe, Ralls counties. Marion, Monroe and Ralls counties.",
+      "telephone_number": "1-573-735-2131",
+      "email_address": null,
+      "official_website": "http://www.monroecitynutritioncenter.com",
+      "hours_of_operation": null,
+      "services_provided": "In-home services for older adults",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "The Food Bank for Central & Northeast Missouri supplies partner pantries and programs in Monroe County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-northeast-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "St. Charles",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Northeast Community Action Corporation (NECAC) administers LIHEAP heating/cooling assistance and energy crisis help for Monroe County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, St. Charles, Shelby, Warren counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren.",
+      "telephone_number": "(573) 564-4002",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-safe-passage",
+      "organization_id": "org-bb-safe-passage",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Chariton",
+          "Howard",
+          "Linn",
+          "Macon",
+          "Monroe",
+          "Randolph",
+          "Shelby"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby."
+      },
+      "organization_name": "Safe Passage",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Shelter: (660) 269-8111; Main Office: (660) 269-8999.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby counties. MOCADSV public directory lists counties served: Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby.",
+      "telephone_number": "(660) 269-8999",
+      "email_address": null,
+      "official_website": "http://www.safepassagemoberly.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-neils-north-east-independent-living-services",
+      "organization_id": "org-bb-neils-north-east-independent-living-services",
+      "location_ids": [
+        "loc-bb-cil-neils-north-east-independent-living-services"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Clark",
+          "Lewis",
+          "Marion",
+          "Monroe",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "MOSILC directory 'Serves': Clark, Lewis, Marion, Monroe, Pike, and Ralls."
+      },
+      "organization_name": "NEILS – North East Independent Living Services",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "909 Broadway Ste 350, Hannibal, MO 63401",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Clark, Lewis, Marion, Monroe, Pike, Ralls counties. MOSILC directory 'Serves': Clark, Lewis, Marion, Monroe, Pike, and Ralls.",
+      "telephone_number": "(573) 221-8282",
+      "email_address": "neils@neilscenter.org",
+      "official_website": "https://www.neilscenter.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-monroe-county-health-department",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-monroe-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Monroe County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Monroe County Health Department in Paris offers WIC, immunizations, family planning, birth and death certificates, clinic services (blood draws, TB tests, blood pressure), a car seat program and medical equipment loans.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "310 North Market, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. DHSS Local Public Health Agency Directory lists this agency for Monroe County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": null,
+      "services_provided": "WIC; immunizations; family planning; vital records; clinic services; car seats; medical equipment loans",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/monroe-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://monroecountyhealth.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-wic",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-mr-hd",
+        "loc-mr-wic-mc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County; Paris and Monroe City clinics."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Nutrition education and food supplements for pregnant or breastfeeding women, infants and children to age 5; eligibility requirements apply.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "310 North Market Street, Paris, MO 65275; 214 Court Street, Monroe City, MO 63456",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County; Paris and Monroe City clinics.",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": "Paris: 1st and 3rd Wednesdays at the Health Department; Monroe City: generally 2nd and 4th Tuesdays at Monroe City Christian Church",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call for an appointment",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://monroecountyhealth.com/wic-program/",
+      "source_urls": [
+        "https://monroecountyhealth.com/wic-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-clinic",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "Clinic Services (Blood Draws, TB Tests, Immunizations)",
+      "resource_description": "Nurse clinic services including blood draws, blood sugar, protime, lead and pregnancy tests, TB tests, free blood pressure checks, injections, port flushes, dressing changes and immunizations.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "310 North Market Street, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Lab draws; TB tests; blood pressure; immunizations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "E.g., blood draw $27; TB test $10; pregnancy test $5 (Medicaid no charge); immunization administration $20 (Medicaid no charge); blood pressure free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://monroecountyhealth.com/clinic-fees/",
+      "source_urls": [
+        "https://monroecountyhealth.com/clinic-fees/",
+        "https://monroecountyhealth.com/testing-immunizations/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-fp",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "Family Planning",
+      "resource_description": "Prescription birth control, Depo-Provera and condoms, plus other family planning services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "310 North Market Street, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Birth control; family planning",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://monroecountyhealth.com/resources/",
+      "source_urls": [
+        "https://monroecountyhealth.com/resources/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-vital",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified Missouri birth certificates (births after 1929) and death certificates (deaths after 1980) printed while you wait.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "310 North Market Street, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Birth $15 each; death $14 first copy, $11 each additional; cash, debit/credit cards, or personal checks with prior approval",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://monroecountyhealth.com/vital-records/",
+      "source_urls": [
+        "https://monroecountyhealth.com/vital-records/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-carseat",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "Car Seat Program",
+      "resource_description": "Trained car seat technician promotes proper installation; convertible and high-back booster seats available (occasionally infant seats).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "310 North Market Street, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "660/327-4653 x 231",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Car seats; installation help",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to schedule an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://monroecountyhealth.com/car-seat-program/",
+      "source_urls": [
+        "https://monroecountyhealth.com/car-seat-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-dme",
+      "organization_id": "org-bb-monroe-county-health-department",
+      "location_ids": [
+        "loc-mr-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Monroe County Health Department",
+      "program_name": "Medical Equipment Loans",
+      "resource_description": "Wheelchairs, commodes, walkers, shower chairs and other medical equipment available from the health department.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "310 North Market Street, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "(660) 327-4653",
+      "email_address": "Paula.Delaney@lpha.mo.gov",
+      "official_website": "https://www.monroecountyhealth.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:30 PM",
+      "services_provided": "Medical equipment loans",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://monroecountyhealth.com/resources/",
+      "source_urls": [
+        "https://monroecountyhealth.com/resources/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mr-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-mr-necac"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "NECAC Monroe County Service Center",
+      "resource_description": "Local NECAC office for community services, energy and water assistance, family development and housing programs.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance"
+      ],
+      "physical_address": "314 N Washington, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "(660) 327-4110",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Community services; energy assistance; housing help",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.necac.org/contact-us",
+      "source_urls": [
+        "https://www.necac.org/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Monroe County",
+      "resource_description": "Public transportation open to everyone with trips to Hannibal (1st Tuesday), Moberly (3rd Tuesday) and Mexico (2nd and 4th Wednesday), plus an InterCity route to Columbia on Thursdays.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "660-415-0901",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": "Reservations 7:00 AM–4:00 PM (next-day rides by 1:00 PM)",
+      "services_provided": "Scheduled rides; regional routes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2/$3/$4 depending on trip; InterCity Columbia $10 round trip",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/monroe",
+      "source_urls": [
+        "https://www.oatstransit.org/monroe"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-east-central-missouri-behavioral-health",
+      "organization_id": "org-bb-east-central-missouri-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-east-central-missouri-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls"
+        ],
+        "description": "Missouri DMH assigned service area(s) 15; counties served: Monroe, Ralls, Pike, Audrain, Montgomery, Callaway."
+      },
+      "organization_name": "East Central Missouri Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Monroe County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "340 Kelley Parkway, Mexico, MO 65265",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Callaway, Monroe, Montgomery, Pike, Ralls counties. Missouri DMH assigned service area(s) 15; counties served: Monroe, Ralls, Pike, Audrain, Montgomery, Callaway.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-paris-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-paris-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Office located in Monroe County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "315 N Washington, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Office located in Monroe County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, TH, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-mr-ema",
+      "location_ids": [
+        "loc-mr-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe County."
+      },
+      "organization_name": "Monroe County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Steve Jones) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "300 N. Main, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe County.",
+      "telephone_number": "(660) 327-5106",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=137",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=137"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-nmal-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "DESE-funded AEL program with a Monroe City class site."
+      },
+      "organization_name": "North Missouri Adult Learning (Macon Public Schools)",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Monroe City",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "702 North Missouri, Macon, MO 63552",
+      "county": "Macon",
+      "geographic_service_coverage_text": "Physical: Macon County. Coverage (regional): Monroe County. DESE-funded AEL program with a Monroe City class site.",
+      "telephone_number": "660-385-2158",
+      "email_address": "jperkins@macon.k12.mo.us",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-069107",
+      "organization_id": "org-sd-069107",
+      "location_ids": [
+        "loc-sd-069107"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Holliday C-2 attendance area (Monroe County)."
+      },
+      "organization_name": "Holliday C-2",
+      "program_name": "Holliday C-2 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "201 Curtright St, Holliday, MO 65258",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Holliday C-2 attendance area (Monroe County).",
+      "telephone_number": "(660) 266-3412 (liaison: John Wiggans)",
+      "email_address": "jwiggans@hollidayschool.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-069108",
+      "organization_id": "org-sd-069108",
+      "location_ids": [
+        "loc-sd-069108"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Madison C-3 attendance area (Monroe County)."
+      },
+      "organization_name": "Madison C-3",
+      "program_name": "Madison C-3 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "309 Thomas St, Madison, MO 65263",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Madison C-3 attendance area (Monroe County).",
+      "telephone_number": "(660) 291-4515 (liaison: Kelse Hoffman)",
+      "email_address": "khoffman@madison.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-069104",
+      "organization_id": "org-sd-069104",
+      "location_ids": [
+        "loc-sd-069104"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Middle Grove C-1 attendance area (Monroe County)."
+      },
+      "organization_name": "Middle Grove C-1",
+      "program_name": "Middle Grove C-1 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "11476 Rte M, Madison, MO 65263",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Middle Grove C-1 attendance area (Monroe County).",
+      "telephone_number": "(660) 291-8583 (liaison: Aaron Vitt)",
+      "email_address": "avitt@middlegrove.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-069106",
+      "organization_id": "org-sd-069106",
+      "location_ids": [
+        "loc-sd-069106"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Monroe City R-I attendance area (Monroe County)."
+      },
+      "organization_name": "Monroe City R-I",
+      "program_name": "Monroe City R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "401 Hwy 24/36 East, Monroe City, MO 63456",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Monroe City R-I attendance area (Monroe County).",
+      "telephone_number": "(573) 735-4742 (liaison: Kayla Murphy)",
+      "email_address": "kmurphy@monroe.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-069109",
+      "organization_id": "org-sd-069109",
+      "location_ids": [
+        "loc-sd-069109"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Monroe"
+        ],
+        "description": "Paris R-II attendance area (Monroe County)."
+      },
+      "organization_name": "Paris R-II",
+      "program_name": "Paris R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "740 Cleveland St, Paris, MO 65275",
+      "county": "Monroe",
+      "geographic_service_coverage_text": "Physical: Monroe County. Coverage (county): Monroe County. Paris R-II attendance area (Monroe County).",
+      "telephone_number": "(660) 289-0966 (liaison: Ashley Crow)",
+      "email_address": "acrow@paris.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Monroe City Food Pantry / Faith Walk Ministries pantry / NECAC Paris pantry",
+      "program_name": "Pantry addresses and hours",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Found only on directory sites and news stories; no current provider or food bank page found.",
+      "partial_contact": null,
+      "partial_url": null
+    },
+    {
+      "organization_name": "Paris senior center",
+      "program_name": "Senior center in Paris",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "NEMO AAA contractor list shows only the Monroe City Senior Nutrition Center for Monroe County; no Paris center source found.",
+      "partial_contact": null,
+      "partial_url": "https://nemoaaa.org/services-by-county/"
+    },
+    {
+      "organization_name": "Monroe City emergency management",
+      "program_name": "City EMA contact",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "reason": "SEMA lists the Monroe City EMA position as vacant.",
+      "partial_contact": null,
+      "partial_url": "https://sema.dps.mo.gov/county/search.php?id=137"
+    },
+    {
+      "organization_name": "Monroe County homeless shelter",
+      "program_name": "Local emergency shelter",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "No official or provider source found for a Monroe County shelter.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

@@ -1,0 +1,4118 @@
+{
+  "metadata": {
+    "county": "Randolph",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 35,
+    "total_programs": 49,
+    "total_service_locations": 34,
+    "programs_physically_in_county": 24,
+    "programs_regional_or_out_of_county": 25,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 39,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Vital Records",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "7/8",
+      "Family & Community": "8/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Clothing",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Criminal Re-Entry",
+      "Unemployment",
+      "Education"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 1,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "randolphcountyhealth.org pages",
+        "DHSS LPHA page",
+        "necac.org contact page and nemoaaa.org services by county (batch 15 evidence)",
+        "flfministries.com Dream Center",
+        "tlcc.churchcenter.com pantry event",
+        "rcmamo.org",
+        "unitedwayrandolphcounty.org Room at the Inn (status unclear)",
+        "OATS Randolph page",
+        "SEMA county page"
+      ]
+    },
+    "notes": "Phase 4 batch 16 hand-verified file for Randolph County (Moberly, Huntsville, Higbee, Clark, Cairo). DV shelter addresses intentionally omitted. Local listings from the Randolph County Health Department, NECAC, NEMO AAA, providers' own pages, OATS and DESE. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 16"
+  },
+  "organizations": [
+    {
+      "id": "org-mvc-moberly",
+      "organization_name": "Missouri Veterans Commission – Moberly Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-263-4960",
+      "email_address": "arthur.nott-hopkins@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-accis",
+      "organization_name": "Audrain County Crisis Intervention Services (ACCIS)",
+      "official_website": "https://audraincountycrisis.org/",
+      "telephone_number": "(573) 581-3835",
+      "email_address": "accis@audraincountycrisis.org"
+    },
+    {
+      "id": "org-dcs",
+      "organization_name": "Douglass Community Services",
+      "official_website": "https://www.douglassonline.org/",
+      "telephone_number": "(573) 221-3892",
+      "email_address": null
+    },
+    {
+      "id": "org-mmls",
+      "organization_name": "Mid-Missouri Legal Services (MMLS)",
+      "official_website": "https://mmls.org/",
+      "telephone_number": "(573) 442-0116",
+      "email_address": null
+    },
+    {
+      "id": "org-sil",
+      "organization_name": "Services for Independent Living (SIL)",
+      "official_website": "https://silcolumbia.org/",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org"
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Columbia District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-441-6327",
+      "email_address": null
+    },
+    {
+      "id": "org-cac",
+      "organization_name": "Child Advocacy Center of Central Missouri (CACCMO)",
+      "official_website": "https://caccmo.org/",
+      "telephone_number": "(573) 307-4788",
+      "email_address": "bporter@caccmo.org"
+    },
+    {
+      "id": "org-spoe6",
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "telephone_number": "(573) 884-7667",
+      "email_address": null
+    },
+    {
+      "id": "org-dss",
+      "organization_name": "Missouri Department of Social Services",
+      "official_website": "https://dss.mo.gov/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-gamm",
+      "organization_name": "Gamm, Incorporated",
+      "official_website": "https://gamminc.org/",
+      "telephone_number": "660-213-3221",
+      "email_address": null
+    },
+    {
+      "id": "org-nemoaaa",
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "official_website": "https://nemoaaa.org/",
+      "telephone_number": "660-665-4682",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-moberly",
+      "organization_name": "Housing Authority of the City of Moberly",
+      "official_website": null,
+      "telephone_number": "(660) 263-3950",
+      "email_address": "moberlyha@sbcglobal.net"
+    },
+    {
+      "id": "org-bb-northeast-community-action-corporation",
+      "organization_name": "Northeast Community Action Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 564-4002",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-safe-passage",
+      "organization_name": "Safe Passage",
+      "official_website": "http://www.safepassagemoberly.org",
+      "telephone_number": "(660) 269-8999",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-the-mica-project-client-support-services-department",
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "official_website": "http://www.mica-project.org",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-compass-health-inc",
+      "organization_name": "COMPASS HEALTH, INC",
+      "official_website": "https://www.pathwaysonline.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-randolph-county-health-department",
+      "organization_name": "Randolph County Health Department",
+      "official_website": "https://randolphcountyhealth.org",
+      "telephone_number": "(660) 263-6643",
+      "email_address": "whises@randolphcountyhealth.org"
+    },
+    {
+      "id": "org-rd-samc",
+      "organization_name": "Senior Americans Multipurpose Center, Inc.",
+      "official_website": null,
+      "telephone_number": "660-263-5468",
+      "email_address": null
+    },
+    {
+      "id": "org-rd-flf",
+      "organization_name": "Family Life Fellowship Dream Center",
+      "official_website": "https://www.flfministries.com/dream-center",
+      "telephone_number": "660.263.0488",
+      "email_address": null
+    },
+    {
+      "id": "org-rd-tlcc",
+      "organization_name": "Timber Lake Christian Church",
+      "official_website": null,
+      "telephone_number": "6602634168",
+      "email_address": "office@tlcc.church"
+    },
+    {
+      "id": "org-rd-rcma",
+      "organization_name": "Randolph County Ministerial Alliance",
+      "official_website": "https://www.rcmamo.org/",
+      "telephone_number": "660-998-2807",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-654-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-macc-ael",
+      "organization_name": "Moberly Area Community College",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "660-263-4100 ext. 11312",
+      "email_address": "shannonm@macc.edu"
+    },
+    {
+      "id": "org-bb-burrell-behavioral-health",
+      "organization_name": "Burrell Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-rd-ema",
+      "organization_name": "Randolph County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(636) 290-6393",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-088075",
+      "organization_name": "Higbee R-VIII",
+      "official_website": null,
+      "telephone_number": "(660) 456-7277",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-088081",
+      "organization_name": "Moberly",
+      "official_website": null,
+      "telephone_number": "(660) 269-2600",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-088072",
+      "organization_name": "County R-IV",
+      "official_website": null,
+      "telephone_number": "(660) 263-2788",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-088073",
+      "organization_name": "Renick R-V",
+      "official_website": null,
+      "telephone_number": "(660) 263-4886",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-088080",
+      "organization_name": "Westran R-I",
+      "official_website": null,
+      "telephone_number": "(660) 277-3666",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-mvc-moberly",
+      "organization_id": "org-mvc-moberly",
+      "location_name": "Moberly Veteran Service Office",
+      "physical_address": "3029 County Road 1325, Moberly, MO",
+      "county": "Randolph",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-accis",
+      "organization_id": "org-accis",
+      "location_name": "ACCIS Office",
+      "physical_address": "103 W. Monroe Street, Mexico, MO 65265",
+      "county": "Audrain",
+      "hours_of_operation": "Office Mon–Fri 8:00 AM–5:00 PM; crisis hotline 24 hours",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_name": "Douglass Community Services Head Start",
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mmls",
+      "organization_id": "org-mmls",
+      "location_name": "Mid-Missouri Legal Services – Columbia Main Office",
+      "physical_address": "117 North Garth Avenue, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "TTY (800) 735-2966; interpretation for non-English speakers and ASL users on request",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sil",
+      "organization_id": "org-sil",
+      "location_name": "Services for Independent Living",
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM (appointments strongly encouraged); Access Services/DME Mon–Wed 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Columbia District Office",
+      "physical_address": "900 W. Nifong, Suite 210, Columbia, MO 65203-4467",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cac",
+      "organization_id": "org-cac",
+      "location_name": "Child Advocacy Center of Central Missouri",
+      "physical_address": "307 Locust Street, Columbia, MO 65201",
+      "county": "Boone",
+      "hours_of_operation": "Office Mon–Fri 8:30 AM–4:30 PM; available 24/7 for emergencies",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe6",
+      "organization_id": "org-spoe6",
+      "location_name": "Region 6 SPOE (Center for Human Services)",
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Central Missouri Regional Office",
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at MU – Parkade Center",
+      "physical_address": "601 W. Business Loop 70, Parkade Center, Suite 105, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dss-oy",
+      "organization_id": "org-dss",
+      "location_name": "Saline County Children's Division (NW Region Older Youth Transition Specialist)",
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-gamm",
+      "organization_id": "org-gamm",
+      "location_name": "Gamm, Incorporated – Main Office",
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nemoaaa",
+      "organization_id": "org-nemoaaa",
+      "location_name": "NEMO AAA",
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo011",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-moberly",
+      "location_name": "Housing Authority of the City of Moberly",
+      "physical_address": "23 KEHOE AVENUE, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "Northeast Community Action Corporation – LIHEAP office",
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_name": "The MICA Project - Client Support Services Department – The MICA Project - Client Support Services Department",
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-compass-health-inc--randolph",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_name": "Compass Health, Inc.",
+      "physical_address": "1517 Union Ave, Suite C, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-randolph-county-health-department",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_name": "Randolph County Health Department",
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-hd",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_name": "Randolph County Health Department",
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-fm",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_name": "The Fennel",
+      "physical_address": "315 N Clark, Moberly, MO",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_name": "NECAC Randolph County Service Center",
+      "physical_address": "1903 N Morley, Suite B, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-samc",
+      "organization_id": "org-rd-samc",
+      "location_name": "Senior Americans Multipurpose Center",
+      "physical_address": "205 Farror, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-flf",
+      "organization_id": "org-rd-flf",
+      "location_name": "FLF Dream Center",
+      "physical_address": "1614 US 24 E, Moberly, MO",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-tlcc",
+      "organization_id": "org-rd-tlcc",
+      "location_name": "Timber Lake Christian Church",
+      "physical_address": "1624 Gratz Brown St, Moberly, MO",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-macc-ael",
+      "location_name": "Moberly Area Community College",
+      "physical_address": "101 College Avenue, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_name": "Burrell Behavioral Health – primary address",
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-moberly-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Moberly Resource Center",
+      "physical_address": "1317 East Highway 24, Suite 16, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-rd-ema",
+      "organization_id": "org-rd-ema",
+      "location_name": "Randolph County Emergency Management",
+      "physical_address": "1240 CR2340, Moberly, MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-088075",
+      "organization_id": "org-sd-088075",
+      "location_name": "Higbee R-VIII – liaison office",
+      "physical_address": "101 Evans St, Higbee, MO 65257",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-088081",
+      "organization_id": "org-sd-088081",
+      "location_name": "Moberly – liaison office",
+      "physical_address": "926 Shepherd Brothers Blvd Moberly, , MO 65270",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-088072",
+      "organization_id": "org-sd-088072",
+      "location_name": "County R-IV – liaison office",
+      "physical_address": "301 W Martin, Cairo, MO 65239",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-088073",
+      "organization_id": "org-sd-088073",
+      "location_name": "Renick R-V – liaison office",
+      "physical_address": "101 Middle St, Renick, MO 65278",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-088080",
+      "organization_id": "org-sd-088080",
+      "location_name": "Westran R-I – liaison office",
+      "physical_address": "228 Huntsville Ave, Huntsville, MO 65259",
+      "county": "Randolph",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-moberly",
+      "location_ids": [
+        "loc-mvc-moberly"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Randolph",
+          "Chariton",
+          "Monroe",
+          "Macon",
+          "Linn"
+        ],
+        "description": "Moberly office serving Randolph, Chariton, Monroe, Macon, Linn counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Moberly Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "3029 County Road 1325, Moberly, MO",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (regional): Randolph, Chariton, Monroe, Macon, Linn counties. Moberly office serving Randolph, Chariton, Monroe, Macon, Linn counties.",
+      "telephone_number": "660-263-4960",
+      "email_address": "arthur.nott-hopkins@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Linn%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Linn%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-accis",
+      "organization_id": "org-accis",
+      "location_ids": [
+        "loc-accis"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Monroe",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "Serves Audrain, Boone, Callaway, Monroe, Montgomery and Randolph counties."
+      },
+      "organization_name": "Audrain County Crisis Intervention Services (ACCIS)",
+      "program_name": "Domestic & Sexual Violence Shelter, Hotline & Advocacy",
+      "resource_description": "Free, confidential services for survivors of domestic and sexual violence, including emergency shelter, a 24-hour crisis hotline, legal and medical advocacy, safety planning, counseling and support groups.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services",
+        "Work & Finance > Legal",
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "103 W. Monroe Street, Mexico, MO 65265",
+      "county": "Audrain",
+      "geographic_service_coverage_text": "Physical: Audrain County. Coverage (regional): Audrain, Boone, Callaway, Monroe, Montgomery, Randolph counties. Serves Audrain, Boone, Callaway, Monroe, Montgomery and Randolph counties.",
+      "telephone_number": "24-hour hotlines (573) 581-2280 and 1-800-246-2280; office (573) 581-3835",
+      "email_address": "accis@audraincountycrisis.org",
+      "official_website": "https://audraincountycrisis.org/",
+      "hours_of_operation": "Office Mon–Fri 8:00 AM–5:00 PM; crisis hotline 24 hours",
+      "services_provided": "Emergency shelter; 24-hour crisis hotline; safety planning; legal advocacy (including protection orders); medical advocacy; counseling; support groups; referrals",
+      "populations_served": "Survivors of domestic and sexual violence and their children",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free and confidential",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Hotline 24/7",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://audraincountycrisis.org/",
+      "source_urls": [
+        "https://audraincountycrisis.org/",
+        "https://audraincountycrisis.org/?page_id=81",
+        "https://audraincountycrisis.org/?page_id=87"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dcs-hs",
+      "organization_id": "org-dcs",
+      "location_ids": [
+        "loc-dcs-hs"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Marion",
+          "Ralls",
+          "Pike",
+          "Monroe",
+          "Shelby",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties."
+      },
+      "organization_name": "Douglass Community Services",
+      "program_name": "Head Start / Early Head Start & Child Care Partnership",
+      "resource_description": "Child development and school-readiness program for eligible children ages 0–5 and pregnant women/teens, offered in homes, centers and partner locations; before/after care for center-based children for a fee.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care",
+        "Youth & Education > Education"
+      ],
+      "physical_address": "909 Broadway, Hannibal, MO 63401",
+      "county": "Marion",
+      "geographic_service_coverage_text": "Physical: Marion County. Coverage (regional): Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon, Randolph counties. Lewis, Marion, Ralls, Pike, Monroe, Shelby, Macon and Randolph counties.",
+      "telephone_number": "573-221-3890",
+      "email_address": null,
+      "official_website": "https://www.douglassonline.org/",
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start; prenatal support; child care partnership",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Eligible families with children 0–5 and pregnant women/teens",
+      "income_requirements": null,
+      "cost_of_services": "Free for eligible families; before/after care fee",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.douglassonline.org/head-start",
+      "source_urls": [
+        "https://www.douglassonline.org/head-start"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mmls",
+      "organization_id": "org-mmls",
+      "location_ids": [
+        "loc-mmls"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Criminal Re-Entry"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Osage",
+          "Randolph"
+        ],
+        "description": "MMLS serves 11 central Missouri counties including Boone (main office in Columbia)."
+      },
+      "organization_name": "Mid-Missouri Legal Services (MMLS)",
+      "program_name": "Free Civil Legal Services, Record Sealing & Veterans Law Project",
+      "resource_description": "Free civil legal help for low-income people and domestic/sexual violence survivors: family law, housing, consumer, estate planning, sealing criminal records/expungement, public benefits and education. Veterans Law Project (with the Boone County Bar Association) offers legal information events for Missouri veterans. No criminal cases or traffic tickets.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Basic Need > Housing & Homeless Support",
+        "Special Populations > Criminal Re-Entry",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "117 North Garth Avenue, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Boone (main office in Columbia).",
+      "telephone_number": "(573) 442-0116; toll-free 800-568-4931; TTY (800) 735-2966",
+      "email_address": null,
+      "official_website": "https://mmls.org/",
+      "hours_of_operation": null,
+      "services_provided": "Family law and protection from abuse; housing/eviction; consumer; estate planning; expungement; public benefits and education law; Veterans Law Project",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Meet financial guidelines including income thresholds; live in or have a legal issue in one of the 11 counties served; legal problem MMLS can handle",
+      "income_requirements": "Income thresholds apply",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Complete an application and be accepted before advice or representation",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "TTY (800) 735-2966; interpretation for non-English speakers and ASL users on request",
+      "languages_available": "Interpretation for non-English speakers and ASL users on request",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mmls.org/get-legal-help/",
+      "source_urls": [
+        "https://mmls.org/get-legal-help/",
+        "https://mmls.org/contact/",
+        "https://mmls.org/about/",
+        "https://mmls.org/veterans-law-project/",
+        "https://mmls.org/sealing-criminal-records-expungement/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Rehabilitation"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL's seven-county service area: Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "Independent Living Services, Free DME, Assistive Technology & Youth Transition",
+      "resource_description": "Center for independent living for people with disabilities, seniors and veterans: free durable medical equipment loans/reuse within the service area, assistive technology demonstrations (low vision devices, amplified phones), limited home modifications in Columbia, advocacy, and youth transition services and independent living skills classes for ages 14+.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Rehabilitation",
+        "Youth & Education > Youth Services",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL's seven-county service area: Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph.",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM (appointments strongly encouraged); Access Services/DME Mon–Wed 9:00 AM–4:00 PM",
+      "services_provided": "Free durable medical equipment; assistive technology demonstration center; home modification (Columbia, as funded); advocacy; youth transition/IEP-504 support; independent living skills classes",
+      "populations_served": "People with disabilities, seniors and veterans",
+      "age_requirements": "Youth transition: ages 14+",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "DME free within service area",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Appointments strongly encouraged",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/access-services/",
+      "source_urls": [
+        "https://silcolumbia.org/access-services/",
+        "https://silcolumbia.org/education-and-transition/",
+        "https://silcolumbia.org/contact/",
+        "https://silcolumbia.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil-transport",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL service area."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "SIL Door-to-Door Transportation",
+      "resource_description": "Door-to-door rides Mon–Fri 8:00 AM–4:30 PM for people with disabilities, adults 55+ and veterans; free for Medicaid recipients, veterans and spouses (Veterans United Foundation) and SIL events; fee-for-service otherwise.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Senior Resources > Senior Living",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL service area.",
+      "telephone_number": "(573) 874-1646 ext. 248 (ride requests)",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Door-to-door rides to medical appointments, shopping and errands",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Disability, and/or age 55+, and/or veteran; new riders must complete onboarding",
+      "income_requirements": null,
+      "cost_of_services": "Free with Medicaid, for veterans/spouses or to SIL events; otherwise fee-for-service",
+      "required_documentation": null,
+      "application_procedures": "Call as early as possible; first come, first served",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Wheelchair, walker and cane users served; attendants ride free",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/transportation/",
+      "source_urls": [
+        "https://silcolumbia.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sil-cds",
+      "organization_id": "org-sil",
+      "location_ids": [
+        "loc-sil"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "SIL service area."
+      },
+      "organization_name": "Services for Independent Living (SIL)",
+      "program_name": "Consumer Directed Services (CDS) & Senior Connect",
+      "resource_description": "Missouri Medicaid CDS program letting adults with physical disabilities hire and direct their own personal care attendant (SIL is fiscal agent), plus Senior Connect for Columbia adults 55+: case management, grocery/supplemental nutrition delivery and friendly visiting.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "1905 W Ash St, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. SIL service area.",
+      "telephone_number": "(573) 874-1646",
+      "email_address": "info@silcolumbia.org",
+      "official_website": "https://silcolumbia.org/",
+      "hours_of_operation": "Office Mon–Fri 9:00 AM–4:00 PM (appointments strongly encouraged); Access Services/DME Mon–Wed 9:00 AM–4:00 PM",
+      "services_provided": "CDS personal care attendant fiscal agent; Senior Connect case management, supplemental nutrition delivery and friendly visiting",
+      "populations_served": null,
+      "age_requirements": "CDS 18+; Senior Connect 55+",
+      "eligibility_criteria": "CDS: Missouri resident, Medicaid-eligible, physical disability, able to direct own care, DSDS level-of-care assessment (866-835-3505); Senior Connect: low-to-moderate income age 55+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://silcolumbia.org/consumer-directed-services/",
+      "source_urls": [
+        "https://silcolumbia.org/consumer-directed-services/",
+        "https://silcolumbia.org/senior-connect/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Cooper",
+          "Howard",
+          "Randolph"
+        ],
+        "description": "Columbia VR district serves Boone, Cooper, Howard and Randolph counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Columbia District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "900 W. Nifong, Suite 210, Columbia, MO 65203-4467",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Boone, Cooper, Howard, Randolph counties. Columbia VR district serves Boone, Cooper, Howard and Randolph counties.",
+      "telephone_number": "573-441-6327; toll-free 1-877-222-8961; Relay Missouri 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation counseling, training and job placement",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cac",
+      "organization_id": "org-cac",
+      "location_ids": [
+        "loc-cac"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Macon",
+          "Randolph"
+        ],
+        "description": "CACCMO serves Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon and Randolph counties."
+      },
+      "organization_name": "Child Advocacy Center of Central Missouri (CACCMO)",
+      "program_name": "Child Advocacy Center: Forensic Interviews, Safe Care Exams, Advocacy & Therapy",
+      "resource_description": "Child-first, trauma-informed services for children who may have been abused: forensic interviews, Safe Care medical evaluations, family/caregiver advocacy through court and beyond (including safety planning) and mental health network therapy services. (Successor to the Rainbow House child advocacy center.)",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Health & Wellbeing > Mental Health",
+        "Family & Community > Foster & Kinship Care Support"
+      ],
+      "physical_address": "307 Locust Street, Columbia, MO 65201",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon, Randolph counties. CACCMO serves Adair, Audrain, Boone, Callaway, Cole, Cooper, Howard, Macon and Randolph counties.",
+      "telephone_number": "(573) 307-4788",
+      "email_address": "bporter@caccmo.org",
+      "official_website": "https://caccmo.org/",
+      "hours_of_operation": "Office Mon–Fri 8:30 AM–4:30 PM; available 24/7 for emergencies",
+      "services_provided": "Forensic interviews; Safe Care medical exams; caregiver advocacy and safety planning; trauma-informed therapy referrals",
+      "populations_served": "Child victims of abuse and their safe caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referrals come from the multidisciplinary team (law enforcement, Children's Division, prosecuting attorney, juvenile office, SAFE medical providers); report concerns to the Missouri Child Abuse & Neglect Hotline 1-800-392-3738",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://caccmo.org/services/",
+      "source_urls": [
+        "https://caccmo.org/services/",
+        "https://caccmo.org/",
+        "https://caccmo.org/about-caccmo/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe6",
+      "organization_id": "org-spoe6",
+      "location_ids": [
+        "loc-spoe6"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "First Steps Region 6 (Central) System Point of Entry includes Boone County."
+      },
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "program_name": "Missouri First Steps Early Intervention – Region 6 SPOE",
+      "resource_description": "Regional System Point of Entry for Missouri First Steps, the early intervention program for infants and toddlers (birth to age 3) with developmental delays or disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Boone, Callaway, Camden, Carroll, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Morgan, Pettis, Randolph, Saline counties. First Steps Region 6 (Central) System Point of Entry includes Boone County.",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, intake and service coordination",
+      "populations_served": null,
+      "age_requirements": "Birth to 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "DMH Central Missouri Regional Office covers Benton County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Benton County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Benton, Boone, Callaway, Carroll, Chariton, Cole, Cooper, Howard, Moniteau, Morgan, Pettis, Randolph, Saline counties. DMH Central Missouri Regional Office covers Benton County.",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Cooper",
+          "Howard",
+          "Montgomery",
+          "Randolph"
+        ],
+        "description": "MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
+      },
+      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "program_name": "Small Business Development Center Counseling",
+      "resource_description": "Small business development center (MU Extension business outreach and technical assistance provider) serving entrepreneurs and small businesses in seven central Missouri counties.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "601 W. Business Loop 70, Parkade Center, Suite 105, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties.",
+      "telephone_number": "(573) 884-7667",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "hours_of_operation": null,
+      "services_provided": "Business counseling and technical assistance; business training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dss-chafee",
+      "organization_id": "org-dss",
+      "location_ids": [
+        "loc-dss-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Andrew",
+          "Atchison",
+          "Buchanan",
+          "Caldwell",
+          "Carroll",
+          "Cass",
+          "Chariton",
+          "Clay",
+          "Clinton",
+          "Daviess",
+          "DeKalb",
+          "Gentry",
+          "Grundy",
+          "Harrison",
+          "Holt",
+          "Howard",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Livingston",
+          "Mercer",
+          "Nodaway",
+          "Pettis",
+          "Platte",
+          "Putnam",
+          "Randolph",
+          "Ray",
+          "Saline",
+          "Sullivan",
+          "Worth"
+        ],
+        "description": "DSS Older Youth Program Northwest Region contact lists Andrew County among related locations."
+      },
+      "organization_name": "Missouri Department of Social Services",
+      "program_name": "Older Youth Program (Chafee) – Northwest Region",
+      "resource_description": "Children's Division Older Youth Transition Specialist (Mindy Lent) for current and former foster youth in the Northwest Region.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1239 Santa Fe Trail, Marshall, MO 65340",
+      "county": "Saline",
+      "geographic_service_coverage_text": "Physical: Saline County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Carroll, Cass, Chariton, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Howard, Johnson, Lafayette, Linn, Livingston, Mercer, Nodaway, Pettis, Platte, Putnam, Randolph, Ray, Saline, Sullivan, Worth counties. DSS Older Youth Program Northwest Region contact lists Andrew County among related locations.",
+      "telephone_number": "(660) 236-7273",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/",
+      "hours_of_operation": null,
+      "services_provided": "Transition and independent living support for older foster youth.",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-northwest-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-northwest-region-contact-information"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-gamm",
+      "organization_id": "org-gamm",
+      "location_ids": [
+        "loc-gamm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Scotland",
+          "Schuyler",
+          "Shelby",
+          "Sullivan",
+          "Warren"
+        ],
+        "description": "Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers."
+      },
+      "organization_name": "Gamm, Incorporated",
+      "program_name": "WIOA Workforce Programs & Career Coaching",
+      "resource_description": "Nonprofit designated service provider of the Missouri Job Centers (Northeast Sub-Region) and WIOA programs, operating workforce training programs for over 35 years and offering one-on-one career coaching.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment"
+      ],
+      "physical_address": "103 S. 3rd St., La Belle, MO 63447",
+      "county": "Lewis",
+      "geographic_service_coverage_text": "Physical: Lewis County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Putnam, Ralls, Randolph, Scotland, Schuyler, Shelby, Sullivan, Warren counties. Gamm's 18-county Northeast Missouri service area; designated service provider for the Northeast Sub-Region Missouri Job Centers.",
+      "telephone_number": "660-213-3221",
+      "email_address": null,
+      "official_website": "https://gamminc.org/",
+      "hours_of_operation": "Mon–Fri 7:30 AM–4:00 PM",
+      "services_provided": "WIOA programs; one-on-one career coaching, planning and ongoing support; employment, education, training and support services for people with barriers to employment.",
+      "populations_served": "Job seekers, including people with barriers to employment; employers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Auxiliary aids and services available upon request; Missouri Relay 711.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://gamminc.org/",
+      "source_urls": [
+        "https://gamminc.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ship",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Medicare Counseling (Missouri SHIP partner)",
+      "resource_description": "Free, unbiased Medicare counseling through NEMO AAA's partnership with Missouri SHIP volunteers; NEMO AAA also participates in Senior Medicare Patrol.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; Missouri SHIP community partner site in Kirksville.",
+      "telephone_number": "660-665-4682; Missouri SHIP 1-800-390-3330",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Medicare plan review and enrollment counseling; Open Enrollment assistance (Oct 15–Dec 7); Senior Medicare Patrol.",
+      "populations_served": "Medicare beneficiaries and caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Make an appointment with Missouri SHIP by calling 1-800-390-3330, or contact NEMO AAA at 660-665-4682.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-inhome",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County)."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "In-Home Services, Family Caregiver Program, Nutrition & Senior Transportation",
+      "resource_description": "NEMO AAA coordinates and funds homemaker, personal care and respite services, family caregiver support, senior center meals, OATS transportation, information & referral and a free in-house Wellness Center for adults 60+ and caregivers.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area; in-home services delivered by contracted local providers (NEMO Senior Citizens Services for Adair County).",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Homemaker, personal care and respite (via contracted providers); Family Caregiver Program; congregate and home-delivered meals via senior centers; OATS transportation funding; information & referral; Wellness Center (free for 60+).",
+      "populations_served": "Adults 60+, spouses, and caregivers; caregivers 18+ of a person 60+ or of any age with Alzheimer's or related disorder",
+      "age_requirements": "60+ (caregivers 18+)",
+      "eligibility_criteria": "Residents of the 16-county area; in-home services available on a limited basis dependent on funding/staffing, after a home-visit assessment.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call 660-665-4682 (Mon–Fri 8 AM–4 PM) or use the website contact form/webchat; referral triggers a home-visit assessment by a contracted provider.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/",
+        "https://nemoaaa.org/",
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-aaa-ombuds",
+      "organization_id": "org-nemoaaa",
+      "location_ids": [
+        "loc-nemoaaa"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Clark",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "NEMO AAA 16-county service area."
+      },
+      "organization_name": "Northeast Missouri Area Agency on Aging (NEMO AAA)",
+      "program_name": "Long-Term Care Ombudsman, Elder Abuse Awareness & Senior Legal Assistance",
+      "resource_description": "NEMO AAA contracts with VOYCE for long-term care ombudsman advocacy for residents of residential care, assisted living and skilled nursing facilities, and with Legal Services of Eastern Missouri for senior legal assistance; provides elder abuse awareness and APS reporting information.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2815 N. Baltimore St., Kirksville, MO 63501",
+      "county": "Adair",
+      "geographic_service_coverage_text": "Physical: Adair County. Coverage (regional): Adair, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren counties. NEMO AAA 16-county service area.",
+      "telephone_number": "660-665-4682",
+      "email_address": null,
+      "official_website": "https://nemoaaa.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Long-term care ombudsman advocacy (via VOYCE); elder abuse/neglect/exploitation awareness and APS hotline referral (1-800-392-0210); senior legal assistance (via LSEM) for income, health care, long-term care, housing, utilities, protective services and discrimination.",
+      "populations_served": "Adults 60+, long-term care residents and families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Website offers text-size, contrast and readable-font accessibility tools.",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services/",
+      "source_urls": [
+        "https://nemoaaa.org/services/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "The Food Bank for Central & Northeast Missouri supplies partner pantries and programs in Randolph County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo011",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-moberly",
+      "location_ids": [
+        "loc-bb-pha-mo011"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "HUD lists the PHA's physical address in Randolph County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Moberly",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO011 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "23 KEHOE AVENUE, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. HUD lists the PHA's physical address in Randolph County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(660) 263-3950",
+      "email_address": "moberlyha@sbcglobal.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-northeast-community-action-corporation",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-bb-liheap-northeast-community-action-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Lewis",
+          "Lincoln",
+          "Macon",
+          "Marion",
+          "Monroe",
+          "Montgomery",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "St. Charles",
+          "Shelby",
+          "Warren"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "North East Community Action Corporation (NECAC) administers LIHEAP heating/cooling assistance and energy crisis help for Randolph County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "805 Business Highway 61 N, Bowling Green, MO 63334-1351",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, St. Charles, Shelby, Warren counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Shelby, St. Charles, Warren.",
+      "telephone_number": "(573) 564-4002",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-safe-passage",
+      "organization_id": "org-bb-safe-passage",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Chariton",
+          "Howard",
+          "Linn",
+          "Macon",
+          "Monroe",
+          "Randolph",
+          "Shelby"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby."
+      },
+      "organization_name": "Safe Passage",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Shelter: (660) 269-8111; Main Office: (660) 269-8999.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby counties. MOCADSV public directory lists counties served: Audrain, Boone, Chariton, Howard, Linn, Macon, Monroe, Randolph, Shelby.",
+      "telephone_number": "(660) 269-8999",
+      "email_address": null,
+      "official_website": "http://www.safepassagemoberly.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-the-mica-project-client-support-services-departm",
+      "organization_id": "org-bb-the-mica-project-client-support-services-department",
+      "location_ids": [
+        "loc-bb-mocadsv-the-mica-project-client-support-services-departm"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Chariton",
+          "Clark",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Franklin",
+          "Gasconade",
+          "Iron",
+          "Jefferson",
+          "Knox",
+          "Lewis",
+          "Lincoln",
+          "Linn",
+          "Macon",
+          "Madison",
+          "Maries",
+          "Marion",
+          "Mississippi",
+          "Montgomery",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Phelps",
+          "Pike",
+          "Ralls",
+          "Randolph",
+          "Reynolds",
+          "Ripley",
+          "St. Charles",
+          "Ste. Genevieve",
+          "St. Francois",
+          "St. Louis County",
+          "St. Louis City",
+          "Schuyler",
+          "Scotland",
+          "Scott",
+          "Shannon",
+          "Shelby",
+          "Stoddard",
+          "Warren",
+          "Washington"
+        ],
+        "description": "MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington."
+      },
+      "organization_name": "The MICA Project - Client Support Services Department",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Immigration and Refugee Services. Phone lines: Office: (314) 995-6995.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": "2650 Cherokee Street, St. Louis, MO 63118",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, St. Charles, Ste. Genevieve, St. Francois, St. Louis County, St. Louis City, Schuyler, Scotland, Scott, Shannon, Shelby, Stoddard, Warren, Washington counties. MOCADSV public directory lists counties served: Audrain, Bollinger, Butler, Cape Girardeau, Carter, Chariton, City of St. Louis, Clark, Crawford, Dent, Dunklin, Franklin, Gasconade, Iron, Jefferson, Knox, Lewis, Lincoln, Linn, Macon, Madison, Maries, Marion, Mississippi, Montgomery, New Madrid, Pemiscot, Perry, Phelps, Pike, Ralls, Randolph, Reynolds, Ripley, Schuyler, Scotland, Scott, Shannon, Shelby, St. Charles, St. Francois, St. Louis County, Ste. Genevieve, Stoddard, Warren, Washington.",
+      "telephone_number": "(314) 995-6995",
+      "email_address": null,
+      "official_website": "http://www.mica-project.org",
+      "hours_of_operation": null,
+      "services_provided": "Legal representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-compass-health-inc--randolph",
+      "organization_id": "org-bb-compass-health-inc",
+      "location_ids": [
+        "loc-bb-hrsa-compass-health-inc--randolph"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Site county per HRSA data (Randolph). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "COMPASS HEALTH, INC",
+      "program_name": "Health Center Sites – Randolph County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Randolph County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1517 Union Ave, Suite C, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Site county per HRSA data (Randolph). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(844) 853-8937",
+      "email_address": null,
+      "official_website": "https://www.pathwaysonline.org",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-randolph-county-health-department",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-randolph-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Randolph County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Randolph County Health Department in Moberly provides child, adult and travel-referral immunizations, family planning (with Beacon Health), pregnancy and STI testing, low-cost labs, DNA testing, WIC, Healthy Families home visiting, Safe Cribs, vital records, health education and environmental health.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. DHSS Local Public Health Agency Directory lists this agency for Randolph County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(660) 263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; family planning; STI testing; labs; WIC; home visiting; vital records; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=9",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/randolph-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://randolphcountyhealth.org/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-imm",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Children birth–18 and adults."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Immunizations",
+      "resource_description": "Childhood vaccines (DTaP, Hib, hepatitis A/B, HPV, MMR, meningococcal, pneumococcal, polio, rotavirus, flu, Td/Tdap, varicella) and adult vaccines including shingles; call for an appointment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Children birth–18 and adults.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Child and adult immunizations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/clinic/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/clinic/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-fp",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Ages 13 and older; insurance and self-pay accepted."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Family Planning, Pregnancy & STI Testing",
+      "resource_description": "Monthly family planning clinic with Beacon Health (from January 11, 2027), Depo-Provera injections with an order, urine pregnancy tests with counseling and proof of pregnancy for prenatal Medicaid, and rapid or insurance-billed STI testing.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Ages 13 and older; insurance and self-pay accepted.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Family planning 2nd Monday 10:00 AM–3:00 PM",
+      "services_provided": "Family planning; pregnancy tests; STI testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$50 office visit (sliding fee); rapid tests $5–$25; free non-rapid testing for eligible clients",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/clinic/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/clinic/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-lab",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Anyone; select tests without a doctor's order (self-pay)."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Low-Cost Lab Services & DNA Testing",
+      "resource_description": "Self-pay lab tests without an order (CBC, CMP, lipid panel, TSH, A1C, PSA), other labs with an order billed to insurance or reduced self-pay, and court-ordered and personal DNA testing by appointment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Anyone; select tests without a doctor's order (self-pay).",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "DNA testing Monday–Friday 8:00 AM–12:00 PM by appointment",
+      "services_provided": "Lab tests; DNA testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$25 draw fee plus $3–$5 per listed test",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/clinic/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/clinic/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-wic",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Pregnant, breastfeeding and postpartum women, infants and children under 5."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "WIC Program & Breastfeeding Support",
+      "resource_description": "Nutrition and breastfeeding education, breast pump loans, health assessments, referrals and supplemental foods; the department is also a donation milk depot for The Milk Bank.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Pregnant, breastfeeding and postpartum women, infants and children under 5.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "WIC foods; breastfeeding support; breast pump loans; milk depot",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/wic/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/wic/",
+        "https://randolphcountyhealth.org/contact/",
+        "https://randolphcountyhealth.org/wic/randolph-county-milk-depot/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-hf",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Medicaid-eligible families in Randolph or Macon County enrolled during pregnancy or with an infant under 3 months."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Healthy Families of Randolph County (Home Visiting)",
+      "resource_description": "Voluntary home visits by family support specialists to promote child well-being, parent-child relationships and healthy development until the child turns 3.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Medicaid-eligible families in Randolph or Macon County enrolled during pregnancy or with an infant under 3 months.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Home visiting",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/healthy-families/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/healthy-families/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-crib",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Missouri residents 34 weeks pregnant to 6 months postpartum who are WIC/Medicaid eligible or at or below 185% FPL and have no crib."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Safe Cribs for Missouri",
+      "resource_description": "Portable cribs and safe sleep education for low-income families without another way to get a crib.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Missouri residents 34 weeks pregnant to 6 months postpartum who are WIC/Medicaid eligible or at or below 185% FPL and have no crib.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–5:00 PM",
+      "services_provided": "Portable cribs; safe sleep education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/safe-cribs-program/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/safe-cribs-program/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-vital",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Vital Records"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Eligible requesters with photo ID."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Birth & Death Certificates",
+      "resource_description": "Certified copies of Missouri birth (1920–present) and death certificates from the Vital Records office.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "additional_service_classifications": [],
+      "physical_address": "1319 Highway 24 East, Suite A, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Eligible requesters with photo ID.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:45 PM",
+      "services_provided": "Certified birth and death certificates",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/records/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/records/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-fm",
+      "organization_id": "org-bb-randolph-county-health-department",
+      "location_ids": [
+        "loc-rd-fm"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Open to the public; SNAP/EBT accepted."
+      },
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Randolph County Farmers Market",
+      "resource_description": "Seasonal farmers market with SNAP/EBT vouchers and Double Up Food Bucks matching up to $25 for fruits, vegetables and herbs.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "315 N Clark, Moberly, MO",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Open to the public; SNAP/EBT accepted.",
+      "telephone_number": "660-263-6643",
+      "email_address": "whises@randolphcountyhealth.org",
+      "official_website": "https://randolphcountyhealth.org",
+      "hours_of_operation": "Every other Thursday 4:00–7:00 PM (May 28–October 1)",
+      "services_provided": "Farmers market; SNAP match",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://randolphcountyhealth.org/farmers-market/",
+      "source_urls": [
+        "https://randolphcountyhealth.org/farmers-market/",
+        "https://randolphcountyhealth.org/contact/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-necac",
+      "organization_id": "org-bb-northeast-community-action-corporation",
+      "location_ids": [
+        "loc-rd-necac"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Randolph County residents."
+      },
+      "organization_name": "Northeast Community Action Corporation",
+      "program_name": "NECAC Randolph County Service Center",
+      "resource_description": "North East Community Action Corporation county service center for energy assistance, housing and community services applications.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "1903 N Morley, Suite B, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Randolph County residents.",
+      "telephone_number": "(660) 263-6595",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Energy assistance; housing assistance; community services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://necac.org/contact-us",
+      "source_urls": [
+        "https://necac.org/contact-us"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-samc",
+      "organization_id": "org-rd-samc",
+      "location_ids": [
+        "loc-rd-samc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Randolph County older adults."
+      },
+      "organization_name": "Senior Americans Multipurpose Center, Inc.",
+      "program_name": "Senior Americans Multipurpose Center (Moberly)",
+      "resource_description": "Senior center contracted by the Northeast Missouri Area Agency on Aging.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "205 Farror, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Randolph County older adults.",
+      "telephone_number": "660-263-5468",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Senior center services",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://nemoaaa.org/services-by-county/",
+      "source_urls": [
+        "https://nemoaaa.org/services-by-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-flf",
+      "organization_id": "org-rd-flf",
+      "location_ids": [
+        "loc-rd-flf"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Open to the public; food once per household per month; clothing weekly with no ID needed."
+      },
+      "organization_name": "Family Life Fellowship Dream Center",
+      "program_name": "FLF Dream Center Food & Clothing Distribution",
+      "resource_description": "Free food (monthly per household) and free clothing, shoes and household items weekly; formerly Hannah's Closet and Cherith Brook Food Pantry.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Clothing",
+        "Basic Need > Hygiene, Diapers & Household Essentials"
+      ],
+      "physical_address": "1614 US 24 E, Moberly, MO",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Open to the public; food once per household per month; clothing weekly with no ID needed.",
+      "telephone_number": "660.263.0488",
+      "email_address": null,
+      "official_website": "https://www.flfministries.com/dream-center",
+      "hours_of_operation": "Wednesdays 10:00 AM–12:00 PM, 1:30–4:00 PM and 5:00–7:00 PM (closed 5th Wednesdays and holidays)",
+      "services_provided": "Food pantry; free clothing; household items",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.flfministries.com/dream-center",
+      "source_urls": [
+        "https://www.flfministries.com/dream-center"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-tlcc",
+      "organization_id": "org-rd-tlcc",
+      "location_ids": [
+        "loc-rd-tlcc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Anyone in need; bring photo ID, proof of residency and Social Security cards for each family member."
+      },
+      "organization_name": "Timber Lake Christian Church",
+      "program_name": "Timber Lake Christian Church Food Pantry",
+      "resource_description": "Monthly free food packages sized by household.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "1624 Gratz Brown St, Moberly, MO",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Anyone in need; bring photo ID, proof of residency and Social Security cards for each family member.",
+      "telephone_number": "6602634168",
+      "email_address": "office@tlcc.church",
+      "official_website": null,
+      "hours_of_operation": "2nd Thursday 3:00–5:00 PM",
+      "services_provided": "Food pantry",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://tlcc.churchcenter.com/calendar/event/183169650",
+      "source_urls": [
+        "https://tlcc.churchcenter.com/calendar/event/183169650"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-rcma",
+      "organization_id": "org-rd-rcma",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Financial"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Randolph County residents."
+      },
+      "organization_name": "Randolph County Ministerial Alliance",
+      "program_name": "RCMA Community Assistance",
+      "resource_description": "Emergency help with rent, utilities, prescriptions, gas and food (grocery voucher), paid directly to the landlord, utility, pharmacy or store.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Financial",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Randolph County. Randolph County residents.",
+      "telephone_number": "660-998-2807",
+      "email_address": null,
+      "official_website": "https://www.rcmamo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Rent, utility, prescription, gas and food assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.rcmamo.org/",
+      "source_urls": [
+        "https://www.rcmamo.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-rd-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Randolph County; open to anyone."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Randolph County",
+      "resource_description": "Moberly in-town service Monday–Friday, county service into Moberly on Wednesdays, and an InterCity route along Hwy 63 to Columbia on Tuesdays.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Randolph County. Randolph County; open to anyone.",
+      "telephone_number": "660-415-0901",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": "Reservations 7:00 AM–4:00 PM",
+      "services_provided": "In-town and county rides; InterCity route",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2 in-town; $3 county; InterCity $10 round trip plus $1 per stop",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/randolph",
+      "source_urls": [
+        "https://www.oatstransit.org/randolph"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-macc-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "DESE-funded AEL program with a Moberly class site."
+      },
+      "organization_name": "Moberly Area Community College",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Moberly",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "101 College Avenue, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (regional): Randolph County. DESE-funded AEL program with a Moberly class site.",
+      "telephone_number": "660-263-4100 ext. 11312",
+      "email_address": "shannonm@macc.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-burrell-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Carroll",
+          "Chariton",
+          "Christian",
+          "Cooper",
+          "Dallas",
+          "Greene",
+          "Howard",
+          "Jackson",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "Randolph",
+          "Saline",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson."
+      },
+      "organization_name": "Burrell Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Randolph County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Carroll, Chariton, Christian, Cooper, Dallas, Greene, Howard, Jackson, Moniteau, Morgan, Pettis, Polk, Randolph, Saline, Stone, Taney, Webster counties. Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-moberly-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-moberly-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Office located in Randolph County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "1317 East Highway 24, Suite 16, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Office located in Randolph County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-rd-ema",
+      "location_ids": [
+        "loc-rd-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Randolph County."
+      },
+      "organization_name": "Randolph County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (David Gaines) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "1240 CR2340, Moberly, MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Randolph County.",
+      "telephone_number": "(636) 290-6393",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=175",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=175"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-088075",
+      "organization_id": "org-sd-088075",
+      "location_ids": [
+        "loc-sd-088075"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Higbee R-VIII attendance area (Randolph County)."
+      },
+      "organization_name": "Higbee R-VIII",
+      "program_name": "Higbee R-VIII – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "101 Evans St, Higbee, MO 65257",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Higbee R-VIII attendance area (Randolph County).",
+      "telephone_number": "(660) 456-7277 (liaison: Erika Derboven)",
+      "email_address": "ederboven@higbeeschool.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-088081",
+      "organization_id": "org-sd-088081",
+      "location_ids": [
+        "loc-sd-088081"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Moberly attendance area (Randolph County)."
+      },
+      "organization_name": "Moberly",
+      "program_name": "Moberly – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "926 Shepherd Brothers Blvd Moberly, , MO 65270",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Moberly attendance area (Randolph County).",
+      "telephone_number": "(660) 269-2600 (liaison: Parisa Stoddard)",
+      "email_address": "parisastoddard@moberlyspartans.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-088072",
+      "organization_id": "org-sd-088072",
+      "location_ids": [
+        "loc-sd-088072"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "County R-IV attendance area (Randolph County)."
+      },
+      "organization_name": "County R-IV",
+      "program_name": "County R-IV – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "301 W Martin, Cairo, MO 65239",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. County R-IV attendance area (Randolph County).",
+      "telephone_number": "(660) 263-2788 (liaison: Kelsey Kearns)",
+      "email_address": "kkearns@ner4.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-088073",
+      "organization_id": "org-sd-088073",
+      "location_ids": [
+        "loc-sd-088073"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Renick R-V attendance area (Randolph County)."
+      },
+      "organization_name": "Renick R-V",
+      "program_name": "Renick R-V – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "101 Middle St, Renick, MO 65278",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Renick R-V attendance area (Randolph County).",
+      "telephone_number": "(660) 263-4886 (liaison: Jeana Calloway-Hodso)",
+      "email_address": "jcallowayhodson@renick.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-088080",
+      "organization_id": "org-sd-088080",
+      "location_ids": [
+        "loc-sd-088080"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Randolph"
+        ],
+        "description": "Westran R-I attendance area (Randolph County)."
+      },
+      "organization_name": "Westran R-I",
+      "program_name": "Westran R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "228 Huntsville Ave, Huntsville, MO 65259",
+      "county": "Randolph",
+      "geographic_service_coverage_text": "Physical: Randolph County. Coverage (county): Randolph County. Westran R-I attendance area (Randolph County).",
+      "telephone_number": "(660) 277-3666 (liaison: Jennifer Emmerich)",
+      "email_address": "jemmerich@westran.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Room at the Inn (Randolph County warming shelter)",
+      "program_name": "Operating status, location and dates",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "United Way page describes the plan and pending city approval; RCMA says it supervises Room at the Inn but gives no location or schedule.",
+      "partial_contact": "660-998-5620",
+      "partial_url": "https://www.unitedwayrandolphcounty.org/room-at-the-inn"
+    },
+    {
+      "organization_name": "Senior Americans Multipurpose Center",
+      "program_name": "Full street address, hours and meals",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "NEMO AAA lists the address as '205 Farror, Mob Twr'; no center website found.",
+      "partial_contact": "660-263-5468",
+      "partial_url": "https://nemoaaa.org/services-by-county/"
+    },
+    {
+      "organization_name": "Randolph County Health Department",
+      "program_name": "Main phone",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "reason": "DHSS and clinic pages use 660-263-6643; the contact page also shows 660-263-0333.",
+      "partial_contact": "660-263-6643",
+      "partial_url": "https://randolphcountyhealth.org/contact/"
+    },
+    {
+      "organization_name": "MVC veterans service officer map",
+      "program_name": "Randolph County query",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "The MVC map query for Randolph returned no records; the Moberly VSO record (reused from Monroe) lists Randolph.",
+      "partial_contact": null,
+      "partial_url": null
+    }
+  ]
+}

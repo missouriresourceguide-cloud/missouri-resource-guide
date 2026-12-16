@@ -1,0 +1,4338 @@
+{
+  "metadata": {
+    "county": "Morgan",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 35,
+    "total_programs": 52,
+    "total_service_locations": 32,
+    "programs_physically_in_county": 15,
+    "programs_regional_or_out_of_county": 37,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 38,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Hygiene, Diapers & Household Essentials",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Volunteer & Civic Engagement",
+      "Domestic Violence Services",
+      "Immigration & Multicultural Services",
+      "Disaster Relief",
+      "Foster & Kinship Care Support",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Maternal & Prenatal Care",
+      "Criminal Re-Entry",
+      "Veterans Services",
+      "Employment",
+      "Financial",
+      "Legal",
+      "Unemployment",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "6/8",
+      "Family & Community": "9/10",
+      "Health & Wellbeing": "6/8",
+      "Special Populations": "2/3",
+      "Work & Finance": "7/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Housing & Homeless Support",
+      "Hygiene, Diapers & Household Essentials",
+      "Volunteer & Civic Engagement",
+      "Immigration & Multicultural Services",
+      "Foster & Kinship Care Support",
+      "Substance Use Support",
+      "Financial",
+      "Unemployment",
+      "Education",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Prescription & Medication Assistance",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 4,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "morgancountyhealthcenter.com incl. community-resources page (included)",
+        "Aging Best Morgan + partnered centers (included)",
+        "food4morgancounty.com (included)",
+        "ivybendfoodpantry.com (stale)",
+        "oatstransit.org Morgan (included)",
+        "SEMA county page (included)",
+        "CMCA area resource guide (CAA guide; leads only)",
+        "wcmcaa.org service directory (no Morgan office listed)"
+      ]
+    },
+    "notes": "Phase 4 batch 12 hand-verified file for Morgan County (Versailles, Stover, Laurie, Gravois Mills, Barnett). DV shelter addresses intentionally omitted. Local listings come from the Morgan County Health Center, Aging Best, Food For Morgan County and OATS. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 12"
+  },
+  "organizations": [
+    {
+      "id": "org-ab",
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingbest.org/",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org"
+    },
+    {
+      "id": "org-cwd",
+      "organization_name": "Central Workforce Development Board (Missouri Job Centers – Central Region)",
+      "official_website": "https://cwdregion.com/",
+      "telephone_number": "(573) 426-6030",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Jefferson City District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "(573) 751-2343",
+      "email_address": null
+    },
+    {
+      "id": "org-wc",
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "official_website": "https://wcmcaa.org/",
+      "telephone_number": "(660) 476-2185",
+      "email_address": "info@wcmcaa.org"
+    },
+    {
+      "id": "org-ng",
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "official_website": "https://newgrowthmo.org/",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null
+    },
+    {
+      "id": "org-fb",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null
+    },
+    {
+      "id": "org-lawmo",
+      "organization_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "official_website": "https://lawmo.org/contact-locate/warrensburg/",
+      "telephone_number": "(660) 747-7101",
+      "email_address": null
+    },
+    {
+      "id": "org-casa",
+      "organization_name": "Citizens Against Spouse Abuse (CASA) – Sedalia",
+      "official_website": null,
+      "telephone_number": "(660) 827-5559",
+      "email_address": null
+    },
+    {
+      "id": "org-patl",
+      "organization_name": "The Place At The Lake",
+      "official_website": null,
+      "telephone_number": "(660) 547-2821",
+      "email_address": null
+    },
+    {
+      "id": "org-childsafe",
+      "organization_name": "Child Safe of Central Missouri",
+      "official_website": "https://www.childsafehouse.org/",
+      "telephone_number": "(660) 829-3434",
+      "email_address": "info@childsafehouse.org"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null
+    },
+    {
+      "id": "org-pp",
+      "organization_name": "Missouri Probation & Parole – District 20 (Camdenton)",
+      "official_website": "https://doc.mo.gov/doc-family-district-20",
+      "telephone_number": "(573) 346-2878",
+      "email_address": null
+    },
+    {
+      "id": "org-flourish",
+      "organization_name": "Flourish Initiative",
+      "official_website": "https://www.allyouthflourish.org/",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org"
+    },
+    {
+      "id": "org-spoe6",
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org"
+    },
+    {
+      "id": "org-cmca",
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "official_website": "https://cmca.us/",
+      "telephone_number": "(573) 582-7864",
+      "email_address": null
+    },
+    {
+      "id": "org-cadv",
+      "organization_name": "Citizens Against Domestic Violence (CADV)",
+      "official_website": "https://cadv-voc.org/",
+      "telephone_number": "(573) 346-9630",
+      "email_address": "info@cadv-voc.org"
+    },
+    {
+      "id": "org-osagehills",
+      "organization_name": "The Church at Osage Hills",
+      "official_website": "https://osagehills.org/",
+      "telephone_number": "(573) 348-1030",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-osagebeach",
+      "organization_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-348-2641",
+      "email_address": "VSOOsageBeach@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "official_website": "https://sharefoodbringhope.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-racs-jefferson-city-rape-and-abuse-crisis-service",
+      "organization_name": "RACS - Jefferson City Rape & Abuse Crisis Service",
+      "official_website": "http://www.racsjc.org",
+      "telephone_number": "(800) 303-0013",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-ilrc-independent-living-resource-center",
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "official_website": "https://www.ilrcjcmo.org",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org"
+    },
+    {
+      "id": "org-bb-morgan-county-health-center",
+      "organization_name": "Morgan County Health Center",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "telephone_number": "(573) 378-5438",
+      "email_address": "Shawn.Brantley@lpha.mo.gov"
+    },
+    {
+      "id": "org-mg-f4mc",
+      "organization_name": "Food For Morgan County",
+      "official_website": "https://food4morgancounty.com/",
+      "telephone_number": "(573) 789-7473",
+      "email_address": null
+    },
+    {
+      "id": "org-mg-ext",
+      "organization_name": "University of Missouri Extension – Morgan County",
+      "official_website": null,
+      "telephone_number": "573-378-5358",
+      "email_address": null
+    },
+    {
+      "id": "org-oats",
+      "organization_name": "OATS Transit",
+      "official_website": "https://www.oatstransit.org/",
+      "telephone_number": "800-269-6287",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-burrell-behavioral-health",
+      "organization_name": "Burrell Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-regional-health-care-clinic-inc",
+      "organization_name": "REGIONAL HEALTH CARE CLINIC, INC.",
+      "official_website": "https://www.katyhealth.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-richland-medical-center-inc",
+      "organization_name": "RICHLAND MEDICAL CENTER INC.",
+      "official_website": "https://www.centralozarks.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-aging-best",
+      "organization_name": "Aging Best",
+      "official_website": "https://www.agingbest.org",
+      "telephone_number": "(573) 443-5823",
+      "email_address": "help4u@AgingBest.org"
+    },
+    {
+      "id": "org-mg-ema",
+      "organization_name": "Morgan County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 539-0095",
+      "email_address": null
+    },
+    {
+      "id": "org-lu-ael",
+      "organization_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "573-659-3122",
+      "email_address": "wisem@lincolnu.edu"
+    },
+    {
+      "id": "org-sd-071091",
+      "organization_name": "Morgan County R-I",
+      "official_website": null,
+      "telephone_number": "(573) 377-2219",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-071092",
+      "organization_name": "Morgan County R-II",
+      "official_website": null,
+      "telephone_number": "(573) 378-7068",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-ab",
+      "organization_id": "org-ab",
+      "location_name": "Aging Best Office (Columbia)",
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-jc-col",
+      "organization_id": "org-cwd",
+      "location_name": "Columbia Job Center",
+      "physical_address": "101 Park De Ville Drive, Suite E, Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "Vocational Rehabilitation – Jefferson City District Office",
+      "physical_address": "1500 Southridge Drive, Suite 200, Jefferson City, MO 65109",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-hq",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Central Office / Administrative Headquarters (Appleton City)",
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-wc-south",
+      "organization_id": "org-wc",
+      "location_name": "WCMCAA Southern Office / Liston Center (El Dorado Springs)",
+      "physical_address": "508 North Main St, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ng",
+      "organization_id": "org-ng",
+      "location_name": "New Growth / New Growth Transit (Liston Center, El Dorado Springs)",
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at State Fair Community College (Sedalia)",
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lawmo",
+      "organization_id": "org-lawmo",
+      "location_name": "Legal Aid of Western Missouri – Warrensburg",
+      "physical_address": "305 North Holden, Warrensburg, MO 64093 (mail: P.O. Box 396)",
+      "county": "Johnson",
+      "hours_of_operation": "Mon–Fri 8:30 AM–5:00 PM (closed 12:00–1:00 PM)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-childsafe",
+      "organization_id": "org-childsafe",
+      "location_name": "Child Safe of Central Missouri",
+      "physical_address": "3309 W. Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Central Missouri Regional Office",
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-pp",
+      "organization_id": "org-pp",
+      "location_name": "Probation & Parole District 20",
+      "physical_address": "409 West US Highway 54, Camdenton, MO 65020",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-flourish",
+      "organization_id": "org-flourish",
+      "location_name": "Flourish Initiative (mailing/admin)",
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe6",
+      "organization_id": "org-spoe6",
+      "location_name": "Region 6 SPOE (Center for Human Services)",
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-fb",
+      "organization_id": "org-fb",
+      "location_name": "The Food Bank offices & warehouse",
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-osagehills",
+      "organization_id": "org-osagehills",
+      "location_name": "The Church at Osage Hills (parking lot)",
+      "physical_address": "5237 Osage Beach Pkwy, Osage Beach, MO 65065",
+      "county": "Camden",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-osagebeach",
+      "organization_id": "org-mvc-osagebeach",
+      "location_name": "Osage Beach Veteran Service Office",
+      "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_name": "ILRC – Independent Living Resource Center",
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-morgan-county-health-center",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_name": "Morgan County Health Center",
+      "physical_address": "104 West Lafayette, Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mg-hd",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_name": "Morgan County Health Center",
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mg-versc",
+      "organization_id": "org-ab",
+      "location_name": "Versailles Nutrition Site",
+      "physical_address": "308 Fairgrounds Rd, Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mg-westside",
+      "organization_id": "org-ab",
+      "location_name": "Westside Senior Center",
+      "physical_address": "1501 Hwy O, Laurie, MO 65038",
+      "county": "Morgan",
+      "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mg-f4mc",
+      "organization_id": "org-mg-f4mc",
+      "location_name": "Food For Morgan County",
+      "physical_address": "305 W. Newton St., Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_name": "Burrell Behavioral Health – primary address",
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-regional-health-care-clinic-inc--morgan-1",
+      "organization_id": "org-bb-regional-health-care-clinic-inc",
+      "location_name": "Katy Trail Community Health Ivy Bend",
+      "physical_address": "41569 Ivy Bend Rd, Stover, MO 65078",
+      "county": "Morgan",
+      "hours_of_operation": "7.5 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-regional-health-care-clinic-inc--morgan-2",
+      "organization_id": "org-bb-regional-health-care-clinic-inc",
+      "location_name": "Regional Healthcare Clinic, Inc Dba Katy Trail Community Health Prairie Hills",
+      "physical_address": "1109 W Clay Rd, Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": "51 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-richland-medical-center-inc--morgan",
+      "organization_id": "org-bb-richland-medical-center-inc",
+      "location_name": "Central Ozarks Medical Center - Laurie",
+      "physical_address": "401 N Main St, Gravois Mills, MO 65037",
+      "county": "Morgan",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-versailles-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "Versailles Resource Center",
+      "physical_address": "307 S. Oak St., Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm T, W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-aaa-region-6",
+      "organization_id": "org-bb-aging-best",
+      "location_name": "Aging Best",
+      "physical_address": "201 W. Broadway, Ste. 1E, Columbia, MO 65203",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mg-ema",
+      "organization_id": "org-mg-ema",
+      "location_name": "Morgan County Emergency Management",
+      "physical_address": "100 East Newton Street, Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-lu-ael",
+      "location_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "physical_address": "812 E. Dunklin Street, Room 19, Martin Luther King Hall, Jefferson City, MO 65101",
+      "county": "Cole",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-071091",
+      "organization_id": "org-sd-071091",
+      "location_name": "Morgan County R-I – liaison office",
+      "physical_address": "701 N Oak St, Stover, MO 65078",
+      "county": "Morgan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-071092",
+      "organization_id": "org-sd-071092",
+      "location_name": "Morgan County R-II – liaison office",
+      "physical_address": "913 W Newton, Versailles, MO 65084",
+      "county": "Morgan",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-ab-inhome",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Hygiene, Diapers & Household Essentials"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area (19 central Missouri counties)."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Caregiver & In-Home Support Services",
+      "resource_description": "Services that help older adults stay at home and support family caregivers, including caregiver case management, homemaker services, respite, adult day care, minor home repair and supplemental supplies.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living",
+        "Basic Need > Hygiene, Diapers & Household Essentials",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area (19 central Missouri counties).",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Caregiver case management; homemaker services; respite; adult day care; minor home repair; supplemental supplies; home-delivered meals",
+      "populations_served": "Older adults and family caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-medicare",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Medicare/Medicaid Counseling (MO SHIP Partner) & Benefits Applications",
+      "resource_description": "Help with Medicare and Medicaid questions in partnership with Missouri SHIP, ACA navigation, and application help for SNAP, Senior Farmers Market vouchers and the property tax credit.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Basic Need > Food"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211; MO SHIP (800) 390-3330",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Medicare and Medicaid counseling; ACA navigation; SNAP applications; Senior Farmers Market Nutrition Program ($50 vouchers); property tax credit applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-ombuds",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program",
+      "resource_description": "Advocates for residents of nursing homes and residential care facilities and helps resolve complaints about care and residents' rights.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Resident advocacy; complaint investigation and resolution; residents' rights education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-legal",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Foster & Kinship Care Support"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Legal Assistance & Grandparents Raising Grandchildren Support",
+      "resource_description": "Coordination of legal assistance for older adults and support for grandparents raising grandchildren.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Foster & Kinship Care Support",
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Legal assistance coordination; grandparents raising grandchildren support",
+      "populations_served": "Older adults; grandparents raising grandchildren",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ab-connect",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-ab"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Aging Best service area."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Friendly Visitation, Telephone Reassurance & Transportation Coordination",
+      "resource_description": "Social connection and practical support for older adults through volunteer friendly visits, telephone reassurance calls and transportation coordination.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Transportation",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "201 W. Broadway, Suite 1E, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Aging Best service area.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Friendly visitation; telephone reassurance; transportation coordination; evidence-based health programs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/support-services",
+      "source_urls": [
+        "https://www.agingbest.org/support-services"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-jc-col",
+      "organization_id": "org-cwd",
+      "location_ids": [
+        "loc-jc-col"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Unemployment"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "Central Workforce Development Region (19 counties including Audrain)."
+      },
+      "organization_name": "Central Workforce Development Board (Missouri Job Centers – Central Region)",
+      "program_name": "Columbia Missouri Job Center",
+      "resource_description": "Full-service Missouri Job Center for the Central Region offering career services, WIOA training funds and reemployment services.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Unemployment",
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "101 Park De Ville Drive, Suite E, Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. Central Workforce Development Region (19 counties including Audrain).",
+      "telephone_number": "(573) 441-6361",
+      "email_address": null,
+      "official_website": "https://cwdregion.com/",
+      "hours_of_operation": "Mon–Thu 8:00 AM–5:00 PM; Fri 9:00 AM–4:00 PM",
+      "services_provided": "Job search and career counseling; WIOA training assistance; reemployment services; employer services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cwdregion.com/jobcenters/",
+      "source_urls": [
+        "https://cwdregion.com/jobcenters/",
+        "https://cwdregion.com/about-us/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "Jefferson City VR district serves Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan and Osage counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Jefferson City District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, find and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Disability",
+        "Work & Finance > Employment"
+      ],
+      "physical_address": "1500 Southridge Drive, Suite 200, Jefferson City, MO 65109",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. Jefferson City VR district serves Audrain, Callaway, Camden, Cole, Miller, Moniteau, Morgan and Osage counties.",
+      "telephone_number": "(573) 751-2343; toll-free (866) 661-9106; Relay 711",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services for employment",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-liheap",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "DSS-designated LIHEAP contractor for Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair and Vernon counties."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "LIHEAP Energy Assistance & Energy Crisis Intervention (ECIP)",
+      "resource_description": "Energy Assistance is a one-time payment toward the main heating fuel bill (October–May; no disconnect notice needed). ECIP helps when there is a disconnect notice, a terminated account, a propane tank at or below 20%, or a prepaid electric account about to run out. Allow 30 working days for processing.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. DSS-designated LIHEAP contractor for Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair and Vernon counties.",
+      "telephone_number": "(660) 476-2185 (utility assistance: phone tree option 1); text (660) 466-2134",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM",
+      "services_provided": "Heating bill assistance; winter and summer energy crisis intervention",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Winter ECIP (November–May) maximum $800; Summer ECIP (June–September) maximum $300",
+      "required_documentation": null,
+      "application_procedures": "Download/print or complete the application online, or text (660) 466-2134 to request a mailed application; submit by mail or electronically, in person at any office, or at the Mobile Action Center (mail: WCMCAA, Attn: Energy Assistance, 112 West 4th Street, Appleton City, MO 64724)",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/ea/",
+      "source_urls": [
+        "https://wcmcaa.org/ea/",
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-wx",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "West Central service region (primary service area includes Bates)."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "Weatherization & HeRO Home Repair",
+      "resource_description": "Weatherization provides insulation and repairs to improve home energy efficiency and reduce heating costs; the HeRO Home Repair Program provides improvements and repairs so the home is healthy and safe for homeowners and their families.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. West Central service region (primary service area includes Bates).",
+      "telephone_number": "(660) 476-2185; text (660) 466-2134",
+      "email_address": "energyconservation@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Weatherization (insulation, energy repairs); HeRO health and safety home repairs",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "Weatherization: households at or below 200% of the federal poverty level may be eligible (elderly, physically disadvantaged and families with children especially)",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/utilities-turned-off/",
+      "source_urls": [
+        "https://wcmcaa.org/utilities-turned-off/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-faces",
+      "organization_id": "org-wc",
+      "location_ids": [
+        "loc-wc-hq",
+        "loc-wc-south"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "WCMCAA primary service area includes Bates County."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "FACES – Family & Community Engagement (CSBG Community Services)",
+      "resource_description": "Connects individuals and communities to resources for employment, education, income, housing, health and civic engagement; assistance can be requested by phone, text, email, in person at a hub (Mon–Thu) or at the Mobile Action Center.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Financial",
+        "Work & Finance > Employment",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "112 West 4th Street, Appleton City, MO 64724; 508 North Main St, El Dorado Springs, MO 64744",
+      "county": "St. Clair",
+      "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. WCMCAA primary service area includes Bates County.",
+      "telephone_number": "(660) 476-2185 option 6 (leave a message); text (660) 466-2134",
+      "email_address": "FACES@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "Mon–Thu 7:30 AM–5:00 PM; replies within 24–48 business hours",
+      "services_provided": "Family and community assistance; resource connection; emergency assistance referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/community-services/",
+      "source_urls": [
+        "https://wcmcaa.org/community-services/",
+        "https://wcmcaa.org/service-directory/",
+        "https://wcmcaa.org/mac-schedule/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ngt",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "Eligibility is based on where the rider lives (Bates and 11 other west central counties)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Transit (Volunteer Driver Rides)",
+      "resource_description": "Volunteer driver network providing free rides, primarily to medical appointments; with available funding some rides can be for groceries, employment, banking and other community resources. No fixed routes; rides go to local appointments and regional communities such as Springfield, Bolivar, Columbia, Kansas City and Joplin.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Bates, Benton, Cass, Cedar, Dallas, Henry, Hickory, Morgan, Pettis, Polk, St. Clair, Vernon counties. Eligibility is based on where the rider lives (Bates and 11 other west central counties).",
+      "telephone_number": "(417) 283-7991",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": "Call Mon–Fri 8:00 AM–4:00 PM",
+      "services_provided": "Free volunteer rides to medical appointments and, as funding allows, other community destinations",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Residents of the 12 service counties; Medicaid-eligible rides must be booked through MTM at 866-269-5927",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/transportation/",
+      "source_urls": [
+        "https://wcmcaa.org/transportation/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ng-wbc",
+      "organization_id": "org-ng",
+      "location_ids": [
+        "loc-ng"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Financial"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barton",
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cedar",
+          "Dade",
+          "Dallas",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "Polk",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS)."
+      },
+      "organization_name": "New Growth Community Development Corporation (WCMCAA affiliate)",
+      "program_name": "New Growth Women's Business Center",
+      "resource_description": "SBA-funded business center coaching rural entrepreneurs at all stages of business development, meeting clients at partner sites; New Growth also offers microloans and credit building. Services are open to men and women.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [
+        "Work & Finance > Financial"
+      ],
+      "physical_address": "508 North Main Street, El Dorado Springs, MO 64744",
+      "county": "Cedar",
+      "geographic_service_coverage_text": "Physical: Cedar County. Coverage (regional): Barton, Bates, Benton, Camden, Cedar, Dade, Dallas, Henry, Hickory, Morgan, Polk, St. Clair, Vernon counties. New Growth Women's Business Center serves 13 west central Missouri counties including Bates (plus Bourbon and Crawford counties, KS).",
+      "telephone_number": "(417) 282-5936",
+      "email_address": null,
+      "official_website": "https://newgrowthmo.org/",
+      "hours_of_operation": null,
+      "services_provided": "Business coaching; resource connection; microloans; credit building",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Generally no cost or low cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Accommodates persons with disabilities",
+      "languages_available": "Accommodates clients who speak other languages",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://newgrowthmo.org/new-growth-womens-business-center/",
+      "source_urls": [
+        "https://newgrowthmo.org/new-growth-womens-business-center/",
+        "https://wcmcaa.org/service-directory/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Camden",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Laclede",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "Saline",
+          "St. Clair"
+        ],
+        "description": "SBDC at State Fair Community College serves Bates and 12 other counties."
+      },
+      "organization_name": "Missouri SBDC at State Fair Community College",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Missouri SBDC business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline, St. Clair counties. SBDC at State Fair Community College serves Bates and 12 other counties.",
+      "telephone_number": "(660) 596-7350",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training; startup assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-snap",
+      "organization_id": "org-fb",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Food Bank for Central & Northeast Missouri 32-county service area including Benton."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "SNAP Application Assistance",
+      "resource_description": "Food Bank staff help people apply for SNAP (food stamps) over the phone.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Food Bank for Central & Northeast Missouri 32-county service area including Benton.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "SNAP application help by phone",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/snap-support/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://dss.mo.gov/helpful-resources",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lawmo",
+      "organization_id": "org-lawmo",
+      "location_ids": [
+        "loc-lawmo"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        },
+        {
+          "category": "Special Populations",
+          "subcategory": "Veterans Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Camden",
+          "Carroll",
+          "Cass",
+          "Henry",
+          "Hickory",
+          "Johnson",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "Ray",
+          "Saline",
+          "St. Clair"
+        ],
+        "description": "LAWMO Warrensburg office serves Benton County and 12 others."
+      },
+      "organization_name": "Legal Aid of Western Missouri – Warrensburg Office",
+      "program_name": "Free Civil Legal Aid",
+      "resource_description": "Free civil legal help for eligible low-income clients including consumer, domestic violence protection, guardianship, health care access, housing, immigration, low-income taxpayer, mental health care access, migrant farmworker, municipal court defense, public benefits and veterans issues.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services",
+        "Family & Community > Immigration & Multicultural Services",
+        "Special Populations > Veterans Services"
+      ],
+      "physical_address": "305 North Holden, Warrensburg, MO 64093 (mail: P.O. Box 396)",
+      "county": "Johnson",
+      "geographic_service_coverage_text": "Physical: Johnson County. Coverage (regional): Benton, Camden, Carroll, Cass, Henry, Hickory, Johnson, Lafayette, Morgan, Pettis, Ray, Saline, St. Clair counties. LAWMO Warrensburg office serves Benton County and 12 others.",
+      "telephone_number": "(660) 747-7101",
+      "email_address": null,
+      "official_website": "https://lawmo.org/contact-locate/warrensburg/",
+      "hours_of_operation": "Mon–Fri 8:30 AM–5:00 PM (closed 12:00–1:00 PM)",
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://lawmo.org/contact-locate/warrensburg/",
+      "source_urls": [
+        "https://lawmo.org/contact-locate/warrensburg/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-casa",
+      "organization_id": "org-casa",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Immigration & Multicultural Services"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Cooper",
+          "Henry",
+          "Lafayette",
+          "Morgan",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "CASA serves Pettis, Benton, Cooper, Henry, Lafayette, Morgan and Saline counties (shelter location confidential)."
+      },
+      "organization_name": "Citizens Against Spouse Abuse (CASA) – Sedalia",
+      "program_name": "Domestic Violence & Sexual Assault Services (24-Hour Hotline & Shelter)",
+      "resource_description": "24-hour crisis hotline, emergency shelter and food, court advocacy, hospital response for sexual assault, and bilingual services for Spanish speakers, plus volunteer training.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Immigration & Multicultural Services",
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Benton, Cooper, Henry, Lafayette, Morgan, Pettis, Saline counties. CASA serves Pettis, Benton, Cooper, Henry, Lafayette, Morgan and Saline counties (shelter location confidential).",
+      "telephone_number": "24-hour hotline (800) 894-1151; office (660) 827-5559",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "24-hour hotline; emergency shelter; court advocacy; sexual assault hospital response; Spanish-language services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish (bilingual staff); language line",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-patl",
+      "organization_id": "org-patl",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Hickory",
+          "Morgan"
+        ],
+        "description": "The Place At The Lake serves Benton, Hickory and Morgan counties (shelter location confidential)."
+      },
+      "organization_name": "The Place At The Lake",
+      "program_name": "Domestic Violence Shelter & Advocacy",
+      "resource_description": "Crisis intervention, emergency shelter (including motel placement), advocacy, support groups and pet protection for survivors of domestic violence.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Benton, Hickory, Morgan counties. The Place At The Lake serves Benton, Hickory and Morgan counties (shelter location confidential).",
+      "telephone_number": "Hotline (866) 374-9044; shelter (660) 547-2821",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Crisis hotline; emergency shelter; motel placement; advocacy; support groups; pet protection",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php",
+      "source_urls": [
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-childsafe",
+      "organization_id": "org-childsafe",
+      "location_ids": [
+        "loc-childsafe"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Carroll",
+          "Chariton",
+          "Cooper",
+          "Henry",
+          "Johnson",
+          "Lafayette",
+          "Linn",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Saline"
+        ],
+        "description": "Child advocacy center serving 12 central Missouri counties including Benton."
+      },
+      "organization_name": "Child Safe of Central Missouri",
+      "program_name": "Child Advocacy Center (Forensic Interviews & Family Advocacy)",
+      "resource_description": "Forensic interviews and family advocacy for children who are alleged victims of abuse, including help with Crime Victims' Compensation claims.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [
+        "Family & Community > Domestic Violence Services"
+      ],
+      "physical_address": "3309 W. Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Carroll, Chariton, Cooper, Henry, Johnson, Lafayette, Linn, Moniteau, Morgan, Pettis, Saline counties. Child advocacy center serving 12 central Missouri counties including Benton.",
+      "telephone_number": "(660) 829-3434",
+      "email_address": "info@childsafehouse.org",
+      "official_website": "https://www.childsafehouse.org/",
+      "hours_of_operation": null,
+      "services_provided": "Forensic interviews; family advocacy; Crime Victims' Compensation help",
+      "populations_served": "Children who are alleged victims of abuse and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referrals from law enforcement, Children's Division or the juvenile office",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.childsafehouse.org/",
+      "source_urls": [
+        "https://www.childsafehouse.org/",
+        "https://dps.mo.gov/dir/programs/cvsu/counties/benton.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "DMH Central Missouri Regional Office covers Benton County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Central Missouri Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Benton County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "900 West Nifong Blvd., Suite 200, Columbia, MO 65203",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Benton, Boone, Callaway, Carroll, Chariton, Cole, Cooper, Howard, Moniteau, Morgan, Pettis, Randolph, Saline counties. DMH Central Missouri Regional Office covers Benton County.",
+      "telephone_number": "(573) 441-6278",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/central",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/central"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-pp",
+      "organization_id": "org-pp",
+      "location_ids": [
+        "loc-pp"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Camden",
+          "Hickory",
+          "Laclede",
+          "Miller",
+          "Morgan"
+        ],
+        "description": "Probation & Parole District 20 serves Benton, Morgan, Miller, Hickory, Camden and Laclede counties."
+      },
+      "organization_name": "Missouri Probation & Parole – District 20 (Camdenton)",
+      "program_name": "Probation & Parole Supervision (District 20)",
+      "resource_description": "Case management and supervision for probation and parole clients.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Criminal Re-Entry",
+      "additional_service_classifications": [],
+      "physical_address": "409 West US Highway 54, Camdenton, MO 65020",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Benton, Camden, Hickory, Laclede, Miller, Morgan counties. Probation & Parole District 20 serves Benton, Morgan, Miller, Hickory, Camden and Laclede counties.",
+      "telephone_number": "(573) 346-2878",
+      "email_address": null,
+      "official_website": "https://doc.mo.gov/doc-family-district-20",
+      "hours_of_operation": null,
+      "services_provided": "Probation and parole supervision; case management",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doc.mo.gov/doc-family-district-20",
+      "source_urls": [
+        "https://doc.mo.gov/doc-family-district-20",
+        "https://doc.mo.gov/facilities/probation-parole/address-listing?page=1"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-flourish",
+      "organization_id": "org-flourish",
+      "location_ids": [
+        "loc-flourish"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Foster Youth & Independent Living (Chafee)"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Gasconade",
+          "Howard",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Montgomery",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski"
+        ],
+        "description": "Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone)."
+      },
+      "organization_name": "Flourish Initiative",
+      "program_name": "Flourish Home, Youth Street Outreach & Basic Needs Assistance (ages 16–24)",
+      "resource_description": "Transitional housing (Flourish Home) for youth and young adults ages 16–24 with mentoring, case management and savings support; Youth Homelessness Demonstration Project crisis street outreach for ages 16–24 in Region 5; basic needs assistance for Boone County students (via school counselors); paid high school internships and scholarships.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Youth & Education > Youth Services",
+        "Youth & Education > Education",
+        "Youth & Education > Foster Youth & Independent Living (Chafee)"
+      ],
+      "physical_address": "Columbia, MO",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Gasconade, Howard, Maries, Miller, Moniteau, Montgomery, Morgan, Osage, Phelps, Pulaski counties. Flourish Home serves Boone County youth; YHDP street outreach covers Missouri Balance of State CoC Region 5 (16 counties incl. Boone).",
+      "telephone_number": "573-615-6135",
+      "email_address": "info@allyouthflourish.org",
+      "official_website": "https://www.allyouthflourish.org/",
+      "hours_of_operation": null,
+      "services_provided": "Transitional housing; crisis street outreach; mentoring; case management; basic needs assistance; paid internships; scholarships",
+      "populations_served": null,
+      "age_requirements": "16–24",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Community partners and school counselors refer by calling (573) 615-6135 or emailing info@allyouthflourish.org; basic needs assistance prioritized for youth enrolled in Flourish programs",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.allyouthflourish.org/flourish-home/",
+      "source_urls": [
+        "https://www.allyouthflourish.org/flourish-home/",
+        "https://www.allyouthflourish.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe6",
+      "organization_id": "org-spoe6",
+      "location_ids": [
+        "loc-spoe6"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Carroll",
+          "Chariton",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Randolph",
+          "Saline"
+        ],
+        "description": "First Steps Region 6 (Central) System Point of Entry includes Boone County."
+      },
+      "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
+      "program_name": "Missouri First Steps Early Intervention – Region 6 SPOE",
+      "resource_description": "Regional System Point of Entry for Missouri First Steps, the early intervention program for infants and toddlers (birth to age 3) with developmental delays or disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "4515 West Main St., Sedalia, MO 65301",
+      "county": "Pettis",
+      "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Benton, Boone, Callaway, Camden, Carroll, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Morgan, Pettis, Randolph, Saline counties. First Steps Region 6 (Central) System Point of Entry includes Boone County.",
+      "telephone_number": "660-827-5004",
+      "email_address": "nclover@chs-mo.org",
+      "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, intake and service coordination",
+      "populations_served": null,
+      "age_requirements": "Birth to 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cmca-hs",
+      "organization_id": "org-cmca",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Cooper",
+          "Hickory",
+          "Howard",
+          "Morgan",
+          "Moniteau",
+          "Osage"
+        ],
+        "description": "CMCA Head Start/Early Head Start service area (11 counties); Audrain classroom at Community R-VI in Laddonia."
+      },
+      "organization_name": "Central Missouri Community Action (CMCA)",
+      "program_name": "Head Start / Early Head Start (CMCA Preschool at Community R-VI)",
+      "resource_description": "Free early childhood education and family support for income-eligible pregnant women and children from birth to age 5.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education",
+        "Family & Community > Parenting Assistance",
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Benton, Boone, Callaway, Cole, Cooper, Hickory, Howard, Morgan, Moniteau, Osage counties. CMCA Head Start/Early Head Start service area (11 counties); Audrain classroom at Community R-VI in Laddonia.",
+      "telephone_number": "Fulton Head Start 573-642-3201; enrollment (855) 708-7567 ext. 235",
+      "email_address": null,
+      "official_website": "https://cmca.us/",
+      "hours_of_operation": null,
+      "services_provided": "Preschool education; early childhood development; health and nutrition services; family support",
+      "populations_served": null,
+      "age_requirements": "Prenatal through age 5",
+      "eligibility_criteria": "Priority to families under 100% FPL, homeless families, children in foster care, and families receiving SNAP or TANF",
+      "income_requirements": "Generally at or below 100% FPL (categorical eligibility for homeless, foster, SNAP/TANF)",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://cmca.us/get-help/early-childhood-education/",
+      "source_urls": [
+        "https://cmca.us/get-help/early-childhood-education/",
+        "https://cmca.us/audrain-county/",
+        "https://cmca.us/callaway-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-fb-csfp",
+      "organization_id": "org-fb",
+      "location_ids": [
+        "loc-fb"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Senior Boxes through partner agencies across the Food Bank's 32-county area."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Senior Boxes (Commodity Supplemental Food Program – CSFP)",
+      "resource_description": "Monthly box of shelf-stable food for eligible seniors, in addition to regular pantry visits, picked up at participating partner agencies (find via the Food Locator, 'CSFP').",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "2101 Vandiver Dr., Columbia, MO 65202",
+      "county": "Boone",
+      "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Senior Boxes through partner agencies across the Food Bank's 32-county area.",
+      "telephone_number": "(573) 474-1020",
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–5:00 PM",
+      "services_provided": "Monthly senior food box",
+      "populations_served": null,
+      "age_requirements": "60+",
+      "eligibility_criteria": "Age 60 or older and meet federal CSFP income guidelines",
+      "income_requirements": "Federally established CSFP income guidelines",
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Download or pick up an application and bring it to a participating partner agency; a proxy may be designated",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sharefoodbringhope.org/get-food/for-seniors/",
+      "source_urls": [
+        "https://sharefoodbringhope.org/get-food/for-seniors/",
+        "https://sharefoodbringhope.org/get-food/snap-support/",
+        "https://sharefoodbringhope.org/wp-content/uploads/2025/06/The-Food-Bank-2024-in-Review.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cadv",
+      "organization_id": "org-cadv",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Camden",
+          "Miller",
+          "Morgan",
+          "Benton"
+        ],
+        "description": "Lake of the Ozarks: Camden, Miller, Morgan and Benton counties."
+      },
+      "organization_name": "Citizens Against Domestic Violence (CADV)",
+      "program_name": "24/7 Hotline, Emergency Shelter, Advocacy & Support Groups",
+      "resource_description": "24/7 support, safe shelter and advocacy for survivors of domestic violence, sexual assault and human trafficking, with weekly support groups in Miller, Morgan, Benton and Camden counties plus aftercare and community-based services. Shelter location is confidential.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Camden, Miller, Morgan, Benton counties. Lake of the Ozarks: Camden, Miller, Morgan and Benton counties.",
+      "telephone_number": "24/7 hotline 888-809-SAFE (7233); shelter/office (573) 346-9630; Deaf videophone crisis line 321-800-3323",
+      "email_address": "info@cadv-voc.org",
+      "official_website": "https://cadv-voc.org/",
+      "hours_of_operation": null,
+      "services_provided": "24/7 hotline; emergency shelter; advocacy; support groups; aftercare",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "English; Spanish; ASL videophone",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://cadv-voc.org/domestic-violence/",
+      "source_urls": [
+        "https://cadv-voc.org/",
+        "https://cadv-voc.org/domestic-violence/",
+        "https://www.camdencountymoprosecutor.org/community-resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-osagehills",
+      "organization_id": "org-osagehills",
+      "location_ids": [
+        "loc-osagehills"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Volunteer & Civic Engagement"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Miller",
+          "Morgan",
+          "Camden"
+        ],
+        "description": "Mobile pantry for Miller, Morgan and Camden counties."
+      },
+      "organization_name": "The Church at Osage Hills",
+      "program_name": "Mobile Food Pantry (The Food Bank truck)",
+      "resource_description": "Monthly bulk food distribution from The Food Bank's truck in the church parking lot; first-time visitors answer three questions; volunteers welcome.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Family & Community > Volunteer & Civic Engagement"
+      ],
+      "physical_address": "5237 Osage Beach Pkwy, Osage Beach, MO 65065",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Miller, Morgan, Camden counties. Mobile pantry for Miller, Morgan and Camden counties.",
+      "telephone_number": "(573) 348-1030",
+      "email_address": null,
+      "official_website": "https://osagehills.org/",
+      "hours_of_operation": "Second Friday of every month; vehicles line up from 12:30 PM",
+      "services_provided": "Drive-through bulk food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Drive up; first-timers answer three questions",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://osagehills.org/mobile-food-pantry",
+      "source_urls": [
+        "https://osagehills.org/mobile-food-pantry"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-wc-skillup",
+      "organization_id": "org-wc",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Employment"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bates",
+          "Benton",
+          "Cass",
+          "Cedar",
+          "Henry",
+          "Hickory",
+          "Morgan",
+          "St. Clair",
+          "Vernon"
+        ],
+        "description": "SkillUP offered at WCMCAA hubs serving its primary service area."
+      },
+      "organization_name": "West Central Missouri Community Action Agency (WCMCAA)",
+      "program_name": "SkillUP Employment & Training (for SNAP recipients)",
+      "resource_description": "Free program helping SNAP (food stamp) recipients build skills, get training and connect with employers; a case manager creates an individual plan and can help pay for short-term training, certifications and some daycare, work or training costs.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Employment",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Cass, Cedar, Henry, Hickory, Morgan, St. Clair, Vernon counties. SkillUP offered at WCMCAA hubs serving its primary service area.",
+      "telephone_number": "(660) 476-2185 option 6",
+      "email_address": "info@wcmcaa.org",
+      "official_website": "https://wcmcaa.org/",
+      "hours_of_operation": "WCMCAA Central Office / Administrative Headquarters (Appleton City): Mon–Thu 7:30 AM–12:00 PM and 12:30–5:00 PM; WCMCAA Southern Office / Liston Center (El Dorado Springs): Mon–Thu 7:30 AM–5:00 PM",
+      "services_provided": "Case management; workshops and classes; short-term training and certification costs; resume help; employer connections",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "SNAP (food stamp) recipients",
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "Complete the online SkillUP intake form or call (660) 476-2185, option 6",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://wcmcaa.org/need-jobskills-training/",
+      "source_urls": [
+        "https://wcmcaa.org/need-jobskills-training/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-osagebeach",
+      "location_ids": [
+        "loc-mvc-osagebeach"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Morgan",
+          "Miller",
+          "Camden"
+        ],
+        "description": "Osage Beach office serving Morgan, Miller, Camden counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "geographic_service_coverage_text": "Physical: Camden County. Coverage (regional): Morgan, Miller, Camden counties. Osage Beach office serving Morgan, Miller, Camden counties.",
+      "telephone_number": "573-348-2641",
+      "email_address": "VSOOsageBeach@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Miller%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Miller%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-the-food-bank-for-central-and-northeast-missouri",
+      "organization_id": "org-bb-the-food-bank-for-central-and-northeast-missouri",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Chariton",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Howard",
+          "Knox",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Morgan",
+          "Osage",
+          "Pettis",
+          "Phelps",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shelby",
+          "Sullivan"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan."
+      },
+      "organization_name": "The Food Bank for Central & Northeast Missouri",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "The Food Bank for Central & Northeast Missouri supplies partner pantries and programs in Morgan County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan counties. Feeding Missouri lists this food bank for: Adair, Audrain, Benton, Boone, Callaway, Camden, Chariton, Clark, Cole, Cooper, Howard, Knox, Lewis, Linn, Macon, Maries, Marion, Miller, Moniteau, Monroe, Morgan, Osage, Pettis, Phelps, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shelby, Sullivan.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://sharefoodbringhope.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://sharefoodbringhope.org/programs/food-locator/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://sharefoodbringhope.org/programs/food-locator/",
+        "https://sharefoodbringhope.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-racs-jefferson-city-rape-and-abuse-crisis-servic",
+      "organization_id": "org-bb-racs-jefferson-city-rape-and-abuse-crisis-service",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Callaway",
+          "Cole",
+          "Gasconade",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOCADSV public directory lists counties served: Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage."
+      },
+      "organization_name": "RACS - Jefferson City Rape & Abuse Crisis Service",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Human Trafficking. Phone lines: Hotline (Toll-Free): (800) 303-0013; Shelter: (573) 634-4911; Office: (573) 634-8346.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage counties. MOCADSV public directory lists counties served: Boone, Callaway, Cole, Gasconade, Maries, Miller, Moniteau, Morgan, Osage.",
+      "telephone_number": "(800) 303-0013",
+      "email_address": null,
+      "official_website": "http://www.racsjc.org",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Professional therapy for adults; Professional therapy for children; Professional therapy for teens; Domestic violence hospital advocacy response; Sexual assault hospital advocacy response",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "TTY; Telephonic interpreting; Contracted interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-ilrc-independent-living-resource-center",
+      "organization_id": "org-bb-ilrc-independent-living-resource-center",
+      "location_ids": [
+        "loc-bb-cil-ilrc-independent-living-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage"
+        ],
+        "description": "MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only)."
+      },
+      "organization_name": "ILRC – Independent Living Resource Center",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1760 Southridge Dr, Jefferson City, MO 65109",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Callaway, Camden, Cole, Miller, Moniteau, Morgan, Osage counties. MOSILC directory 'Serves': Callaway (Holts Summit only), Camden, Cole, Miller, Moniteau, Morgan, and Osage. Partial-county coverage per source: Callaway (Holts Summit only).",
+      "telephone_number": "(573) 556-0400",
+      "email_address": "admin@ilrcjcmo.org",
+      "official_website": "https://www.ilrcjcmo.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-morgan-county-health-center",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-bb-lpha-morgan-county-health-center"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for Morgan County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "Local Public Health Services",
+      "resource_description": "Morgan County Health Center in Versailles offers WIC, immunizations, reduced-cost lab testing, car seat inspections, CPR classes, special health care needs service coordination and environmental health services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "104 West Lafayette, Versailles, MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. DHSS Local Public Health Agency Directory lists this agency for Morgan County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 378-5438",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": null,
+      "services_provided": "WIC; immunizations; lab testing; car seats; CPR classes; environmental health",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/morgan-county-health-center",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-wic",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-mg-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Missouri residents; county residence not required."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Nutrition education, breastfeeding education and support, referrals and supplemental foods at no cost for pregnant and postpartum women, infants and children under 5 who meet income (185% of poverty) and nutritional-risk guidelines.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Missouri residents; county residence not required.",
+      "telephone_number": "573-378-5438",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "services_provided": "WIC foods; nutrition education; breastfeeding support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": "At or below 185% of the federal poverty level",
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/WIC",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/WIC",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-imm",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-mg-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "Immunizations (Children & Adults)",
+      "resource_description": "Vaccines for Children program immunizations for eligible children 18 and under (uninsured, underinsured or MO HealthNet), plus adult vaccines; parent or guardian consent required for minors.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "573-378-5438",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "services_provided": "Childhood and adult vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": "Child's up-to-date immunization record",
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "By appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/blank-pagefce6300c",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/blank-pagefce6300c",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-lab",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-mg-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "Reduced-Cost Lab Testing (LabCorp)",
+      "resource_description": "Reduced LabCorp testing rates: your physician sends an order, the specimen is collected at the health center and results go to your provider.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "573-378-5438",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "services_provided": "Low-cost lab draws",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to schedule; physician order required (fax 573-378-7375); appointment confirms price",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/reduced-cost-lab-testing",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/reduced-cost-lab-testing",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-carseat",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-mg-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "Car Seat Inspection & Installation",
+      "resource_description": "Free car seat inspection and installation by a CPS Technician; car seats available to those in need.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "573-378-5438 ext. 1008",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "services_provided": "Car seat checks; car seats for families in need",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/health-education",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/health-education",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-cpr",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-mg-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "CPR & First Aid Classes",
+      "resource_description": "American Heart Association Heartsaver and BLS courses (classroom, video-based or blended learning).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [],
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "573-378-5438 ext. 1011",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "services_provided": "CPR and first aid classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Call to schedule a class",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/health-education",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/health-education",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-cyshcn",
+      "organization_id": "org-bb-morgan-county-health-center",
+      "location_ids": [
+        "loc-mg-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Missouri residents birth to age 21."
+      },
+      "organization_name": "Morgan County Health Center",
+      "program_name": "Children & Youth with Special Health Care Needs (CYSHCN)",
+      "resource_description": "Early identification and service coordination for children and youth with special health care needs, with limited payer-of-last-resort funding for medically necessary services for families who meet financial guidelines.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "104 W. Lafayette St, Versailles MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Missouri residents birth to age 21.",
+      "telephone_number": "573-378-5438",
+      "email_address": "Shawn.Brantley@lpha.mo.gov",
+      "official_website": "https://www.morgancountyhealthcenter.com",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:30 PM; Friday 8:00 AM–4:00 PM",
+      "services_provided": "Service coordination; limited medical funding",
+      "populations_served": null,
+      "age_requirements": "Birth–21",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/newpage697e4b4b",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/newpage697e4b4b",
+        "https://www.morgancountyhealthcenter.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-centers",
+      "organization_id": "org-ab",
+      "location_ids": [
+        "loc-mg-versc",
+        "loc-mg-westside"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Versailles and Laurie."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Senior Centers – Versailles Nutrition Site & Westside Senior Center (Laurie)",
+      "resource_description": "Aging Best partnered senior centers with meals, monthly menus and activity calendars.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "308 Fairgrounds Rd, Versailles, MO 65084; 1501 Hwy O, Laurie, MO 65038",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Versailles and Laurie.",
+      "telephone_number": "Versailles (573) 378-6232; Westside (573) 372-3588",
+      "email_address": "jjacobs@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": "Versailles Nutrition Site: Monday–Friday 8:00 AM–4:00 PM; Westside Senior Center: Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Senior meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://agingbestseniorcenters.godaddysites.com/morgan-county-centers",
+      "source_urls": [
+        "https://agingbestseniorcenters.godaddysites.com/morgan-county-centers"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-hdm",
+      "organization_id": "org-ab",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Meal Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "program_name": "Home-Delivered Meals – Morgan County",
+      "resource_description": "Home-delivered meals for adults physically unable to attend their local center; each meal meets one-third of daily nutrition needs.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Meal Services",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "(800) 369-5211",
+      "email_address": "Help4U@agingbest.org",
+      "official_website": "https://www.agingbest.org/",
+      "hours_of_operation": null,
+      "services_provided": "Home-delivered meals",
+      "populations_served": "Older adults unable to attend a center",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingbest.org/nutrition-activity-centers/morgan",
+      "source_urls": [
+        "https://www.agingbest.org/nutrition-activity-centers/morgan"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-f4mc",
+      "organization_id": "org-mg-f4mc",
+      "location_ids": [
+        "loc-mg-f4mc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County residents in need."
+      },
+      "organization_name": "Food For Morgan County",
+      "program_name": "Food For Morgan County Choice Pantry",
+      "resource_description": "Choice pantry (guests shop for their own items) working with the Food Bank for Central & Northeast Missouri; four distributions each month, always on Thursdays (times vary by week; see the distribution calendar). Senior boxes available.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "305 W. Newton St., Versailles, MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County residents in need.",
+      "telephone_number": "(573) 789-7473",
+      "email_address": null,
+      "official_website": "https://food4morgancounty.com/",
+      "hours_of_operation": "Thursdays (four distributions per month; times vary)",
+      "services_provided": "Choice food pantry; senior boxes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://food4morgancounty.com/",
+      "source_urls": [
+        "https://food4morgancounty.com/",
+        "https://food4morgancounty.com/distributions"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mg-ext-snap",
+      "organization_id": "org-mg-ext",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "University of Missouri Extension – Morgan County",
+      "program_name": "SNAP Application Help (MU Extension)",
+      "resource_description": "The Morgan County Health Center refers residents who need help filing for SNAP to Morgan County Extension.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "573-378-5358",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "SNAP application assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.morgancountyhealthcenter.com/community-resources",
+      "source_urls": [
+        "https://www.morgancountyhealthcenter.com/community-resources"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-oats",
+      "organization_id": "org-oats",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "OATS Transit",
+      "program_name": "OATS Transit – Morgan County",
+      "resource_description": "Public transportation open to everyone: Laurie/Ivy Bend/Stover to Versailles (1st and 3rd Thursday) and Barnett and Versailles service (2nd and 4th Thursday).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "573-449-3789",
+      "email_address": null,
+      "official_website": "https://www.oatstransit.org/",
+      "hours_of_operation": "Office Monday–Friday 8:00 AM–4:00 PM",
+      "services_provided": "Scheduled rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$2.00",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.oatstransit.org/morgan",
+      "source_urls": [
+        "https://www.oatstransit.org/morgan"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-burrell-behavioral-health",
+      "organization_id": "org-bb-burrell-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-burrell-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Boone",
+          "Carroll",
+          "Chariton",
+          "Christian",
+          "Cooper",
+          "Dallas",
+          "Greene",
+          "Howard",
+          "Jackson",
+          "Moniteau",
+          "Morgan",
+          "Pettis",
+          "Polk",
+          "Randolph",
+          "Saline",
+          "Stone",
+          "Taney",
+          "Webster"
+        ],
+        "description": "Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson."
+      },
+      "organization_name": "Burrell Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for Morgan County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "2885 West Battlefield Road, Springfield, MO 65807",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Boone, Carroll, Chariton, Christian, Cooper, Dallas, Greene, Howard, Jackson, Moniteau, Morgan, Pettis, Polk, Randolph, Saline, Stone, Taney, Webster counties. Missouri DMH assigned service area(s) 5, 10, and 12; counties served: Polk, Dallas, Greene, Webster, Christian, Stone, Taney, Carroll, Chariton, Randolph, Saline, Howard, Boone, Pettis, Cooper, Moniteau, Morgan, Jackson.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-regional-health-care-clinic-inc--morgan",
+      "organization_id": "org-bb-regional-health-care-clinic-inc",
+      "location_ids": [
+        "loc-bb-hrsa-regional-health-care-clinic-inc--morgan-1",
+        "loc-bb-hrsa-regional-health-care-clinic-inc--morgan-2"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Site county per HRSA data (Morgan). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "REGIONAL HEALTH CARE CLINIC, INC.",
+      "program_name": "Health Center Sites – Morgan County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 2 active permanent service delivery site(s) in Morgan County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "41569 Ivy Bend Rd, Stover, MO 65078; 1109 W Clay Rd, Versailles, MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Site county per HRSA data (Morgan). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.katyhealth.org",
+      "hours_of_operation": "Katy Trail Community Health Ivy Bend: 7.5 hours per week (HRSA-reported); Regional Healthcare Clinic, Inc Dba Katy Trail Community Health Prairie Hills: 51 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-richland-medical-center-inc--morgan",
+      "organization_id": "org-bb-richland-medical-center-inc",
+      "location_ids": [
+        "loc-bb-hrsa-richland-medical-center-inc--morgan"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Site county per HRSA data (Morgan). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "RICHLAND MEDICAL CENTER INC.",
+      "program_name": "Health Center Sites – Morgan County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 1 active permanent service delivery site(s) in Morgan County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "401 N Main St, Gravois Mills, MO 65037",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Site county per HRSA data (Morgan). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": "(877) 406-2662",
+      "email_address": null,
+      "official_website": "https://www.centralozarks.org",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-versailles-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-versailles-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Office located in Morgan County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "307 S. Oak St., Versailles, MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Office located in Morgan County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm T, W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-aaa-region-6",
+      "organization_id": "org-bb-aging-best",
+      "location_ids": [
+        "loc-bb-aaa-region-6"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Transportation"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Audrain",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cole",
+          "Cooper",
+          "Crawford",
+          "Dent",
+          "Gasconade",
+          "Howard",
+          "Laclede",
+          "Maries",
+          "Miller",
+          "Moniteau",
+          "Morgan",
+          "Osage",
+          "Phelps",
+          "Pulaski",
+          "Washington"
+        ],
+        "description": "ma4 lists AAA Region 6 counties served: Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Morgan, Moniteau, Osage, Phelps, Pulaski, Washington."
+      },
+      "organization_name": "Aging Best",
+      "program_name": "Aging Best (Central Missouri Area Agency on Aging)",
+      "resource_description": "Area Agency on Aging serving older adults in Morgan County.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services",
+        "Basic Need > Transportation"
+      ],
+      "physical_address": "201 W. Broadway, Ste. 1E, Columbia, MO 65203",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Phelps, Pulaski, Washington counties. ma4 lists AAA Region 6 counties served: Audrain, Boone, Callaway, Camden, Cole, Cooper, Crawford, Dent, Gasconade, Howard, Laclede, Maries, Miller, Morgan, Moniteau, Osage, Phelps, Pulaski, Washington.",
+      "telephone_number": "(573) 443-5823",
+      "email_address": "help4u@AgingBest.org",
+      "official_website": "https://www.agingbest.org",
+      "hours_of_operation": null,
+      "services_provided": "Senior services information; nutrition; in-home services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.ma4web.org/find-local-agency/",
+      "source_urls": [
+        "https://www.ma4web.org/find-local-agency/",
+        "https://health.mo.gov/partners-providers/area-agencies-aging"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-mg-ema",
+      "location_ids": [
+        "loc-mg-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County."
+      },
+      "organization_name": "Morgan County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (Eric Hedrick) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "100 East Newton Street, Versailles, MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County.",
+      "telephone_number": "(573) 539-0095",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=141",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=141"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-lu-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "DESE-funded AEL program with a Versailles class site."
+      },
+      "organization_name": "Lincoln University of Missouri – Adult Education & Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Versailles",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "812 E. Dunklin Street, Room 19, Martin Luther King Hall, Jefferson City, MO 65101",
+      "county": "Cole",
+      "geographic_service_coverage_text": "Physical: Cole County. Coverage (regional): Morgan County. DESE-funded AEL program with a Versailles class site.",
+      "telephone_number": "573-659-3122",
+      "email_address": "wisem@lincolnu.edu",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-071091",
+      "organization_id": "org-sd-071091",
+      "location_ids": [
+        "loc-sd-071091"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County R-I attendance area (Morgan County)."
+      },
+      "organization_name": "Morgan County R-I",
+      "program_name": "Morgan County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "701 N Oak St, Stover, MO 65078",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County R-I attendance area (Morgan County).",
+      "telephone_number": "(573) 377-2219 (liaison: Trish Lobaugh)",
+      "email_address": "trish.lobaugh@mcr1.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-071092",
+      "organization_id": "org-sd-071092",
+      "location_ids": [
+        "loc-sd-071092"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Morgan"
+        ],
+        "description": "Morgan County R-II attendance area (Morgan County)."
+      },
+      "organization_name": "Morgan County R-II",
+      "program_name": "Morgan County R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "913 W Newton, Versailles, MO 65084",
+      "county": "Morgan",
+      "geographic_service_coverage_text": "Physical: Morgan County. Coverage (county): Morgan County. Morgan County R-II attendance area (Morgan County).",
+      "telephone_number": "(573) 378-7068 (liaison: Amanda West)",
+      "email_address": "westa@versaillestigers.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Ivy Bend Community Food Pantry",
+      "program_name": "Current distribution schedule",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Own website (41569 Ivy Bend Road, Stover) still shows a COVID-era drive-through notice; current schedule unverified.",
+      "partial_contact": null,
+      "partial_url": "https://www.ivybendfoodpantry.com/"
+    },
+    {
+      "organization_name": "Community for Christ (Sunrise Beach) food bank",
+      "program_name": "Address and hours for southern Morgan County",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "Linked from the HD resource page only to a Facebook page; no primary source.",
+      "partial_contact": null,
+      "partial_url": "https://www.morgancountyhealthcenter.com/community-resources"
+    },
+    {
+      "organization_name": "Morgan County Health Center",
+      "program_name": "Birth and death certificates",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "reason": "Vital records section is listed on the site menu but the page content was not retrieved; not published.",
+      "partial_contact": "573-378-5438",
+      "partial_url": "https://www.morgancountyhealthcenter.com/"
+    },
+    {
+      "organization_name": "Morgan County Emergency Management",
+      "program_name": "Phone",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "reason": "SEMA lists (573) 539-0095; the floodplain contact lists 573-569-0922.",
+      "partial_contact": "(573) 539-0095",
+      "partial_url": "https://sema.dps.mo.gov/county/search.php?id=141"
+    }
+  ]
+}

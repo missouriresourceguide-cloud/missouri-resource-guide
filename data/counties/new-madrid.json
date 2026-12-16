@@ -1,0 +1,3857 @@
+{
+  "metadata": {
+    "county": "New Madrid",
+    "state": "MO",
+    "generated_date": "2026-12-13",
+    "taxonomy_version": "7 categories / 44 subcategories",
+    "total_organizations": 32,
+    "total_programs": 49,
+    "total_service_locations": 35,
+    "programs_physically_in_county": 28,
+    "programs_regional_or_out_of_county": 21,
+    "categories_covered_count": 7,
+    "subcategories_covered_count": 32,
+    "subcategories_total": 44,
+    "subcategories_covered": [
+      "Food",
+      "Housing & Homeless Support",
+      "Transportation",
+      "Utility Assistance",
+      "Meal Services",
+      "Emergency & Safety Services",
+      "Child Care",
+      "Community Resources",
+      "Parenting Assistance",
+      "Domestic Violence Services",
+      "Disaster Relief",
+      "Disability",
+      "Healthcare",
+      "Mental Health",
+      "Rehabilitation",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Maternal & Prenatal Care",
+      "Veterans Services",
+      "Employment",
+      "Legal",
+      "Adult Education & Learning",
+      "Small Business/Entrepreneurship",
+      "Benefits Navigation & Free Tax Help",
+      "Education",
+      "Youth Homelessness",
+      "Youth Services",
+      "Foster Youth & Independent Living (Chafee)",
+      "Senior Living",
+      "Medicare Help",
+      "In-Home Care & Caregiver Support",
+      "Elder Protection & Ombudsman"
+    ],
+    "subcategories_covered_by_category": {
+      "Basic Need": "5/8",
+      "Family & Community": "6/10",
+      "Health & Wellbeing": "7/8",
+      "Special Populations": "1/3",
+      "Work & Finance": "5/7",
+      "Youth & Education": "4/4",
+      "Senior Resources": "4/4"
+    },
+    "subcategories_covered_only_as_additional": [
+      "Meal Services",
+      "Parenting Assistance",
+      "Substance Use Support",
+      "Prescription & Medication Assistance",
+      "Employment",
+      "Education",
+      "Youth Services"
+    ],
+    "subcategories_without_local_provider": [
+      {
+        "category": "Basic Need",
+        "subcategory": "Clothing",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Hygiene, Diapers & Household Essentials",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Vital Records",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Volunteer & Civic Engagement",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Immigration & Multicultural Services",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Family & Community",
+        "subcategory": "Foster & Kinship Care Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Health & Wellbeing",
+        "subcategory": "Dental/Vision",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "Criminal Re-Entry",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Special Populations",
+        "subcategory": "LGBTQ+ Support",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Financial",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      },
+      {
+        "category": "Work & Finance",
+        "subcategory": "Unemployment",
+        "note": "No verified local/regional provider found; relies on statewide/federal programs."
+      }
+    ],
+    "needs_manual_check_count": 4,
+    "urgent_same_day_program_count": 3,
+    "v0_lead_audit": {
+      "v0_leads_checked": [
+        "newmadridcountyhealthdept.com (included)",
+        "Aging Matters New Madrid/Portageville + county guide (included/checked)",
+        "SEMO Food Bank pantry list (included)",
+        "daeoc.com locations (included)",
+        "ridesmts.org New Madrid (included)",
+        "SEMA county page (included)"
+      ]
+    },
+    "notes": "Phase 4 batch 13 hand-verified file for New Madrid County (New Madrid, Portageville, Gideon, Lilbourn, Parma, Howardsville). DV shelter addresses intentionally omitted. Local listings come from the New Madrid County Health Department, Aging Matters, SEMO Food Bank, DAEOC and SMTS. Regional records reused from other county files and the backbone keep their IDs.",
+    "phase": "Phase 4 batch 13"
+  },
+  "organizations": [
+    {
+      "id": "org-am",
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "official_website": "https://www.agingmatters2u.com/",
+      "telephone_number": "(573) 335-3331",
+      "email_address": "info@agingmatters2u.com"
+    },
+    {
+      "id": "org-dmh",
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "telephone_number": "573-472-5300",
+      "email_address": null
+    },
+    {
+      "id": "org-spoe",
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null
+    },
+    {
+      "id": "org-nasv",
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "official_website": "https://semonasv.org/",
+      "telephone_number": "(573) 332-1900",
+      "email_address": "info@semonasv.org"
+    },
+    {
+      "id": "org-lssm",
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "official_website": "https://www.lsosm.org/",
+      "telephone_number": "(573) 651-4806",
+      "email_address": null
+    },
+    {
+      "id": "org-vr",
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "telephone_number": "573-290-5788",
+      "email_address": null
+    },
+    {
+      "id": "org-sbdc",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "telephone_number": "573-651-2929",
+      "email_address": null
+    },
+    {
+      "id": "org-cd-oy",
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-sikeston",
+      "organization_name": "Missouri Veterans Commission – Sikeston Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-472-5350",
+      "email_address": "VSOSikeston@mvc.dps.mo.gov"
+    },
+    {
+      "id": "org-bb-southeast-missouri-food-bank",
+      "organization_name": "Southeast Missouri Food Bank",
+      "official_website": "https://semofoodbank.org/",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-gideon",
+      "organization_name": "Housing Authority of the City of Gideon",
+      "official_website": null,
+      "telephone_number": "(573) 448-3215",
+      "email_address": "phaynesgha@gmail.com"
+    },
+    {
+      "id": "org-bb-housing-authority-of-the-city-of-portageville",
+      "organization_name": "Housing Authority of the City of Portageville",
+      "official_website": null,
+      "telephone_number": "(573) 379-3479",
+      "email_address": "pha1@cosmowireless.net"
+    },
+    {
+      "id": "org-bb-delta-area-economic-opportunity-corporation",
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "official_website": null,
+      "telephone_number": "(573) 931-8400",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-daeoc-victim-response-team",
+      "organization_name": "DAEOC Victim Response Team",
+      "official_website": "http://www.daeoc.com",
+      "telephone_number": "(573) 276-4377",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-house-of-refuge",
+      "organization_name": "House of Refuge",
+      "official_website": "http://www.sikestonhouseofrefuge.org/",
+      "telephone_number": "(877) 633-3843",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-susanna-wesley-family-learning-center-inc",
+      "organization_name": "Susanna Wesley Family Learning Center Inc.",
+      "official_website": "http://www.swflc.com",
+      "telephone_number": "(800) 382-7294",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-bails-bootheel-area-independent-living-services",
+      "organization_name": "BAILS – Bootheel Area Independent Living Services",
+      "official_website": "http://www.bails.org",
+      "telephone_number": "(573) 888-0002",
+      "email_address": "tshaw@bails.org"
+    },
+    {
+      "id": "org-bb-new-madrid-county-health-department",
+      "organization_name": "New Madrid County Health Department",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "telephone_number": "(573) 748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov"
+    },
+    {
+      "id": "org-nm-fcogic",
+      "organization_name": "Friendship Church of God in Christ",
+      "official_website": null,
+      "telephone_number": "573-521-7150",
+      "email_address": null
+    },
+    {
+      "id": "org-nm-garden",
+      "organization_name": "Garden Shed Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-281-8380",
+      "email_address": null
+    },
+    {
+      "id": "org-nm-frc",
+      "organization_name": "New Madrid County Family Resource Center",
+      "official_website": null,
+      "telephone_number": "573-748-2778",
+      "email_address": null
+    },
+    {
+      "id": "org-nm-nmfp",
+      "organization_name": "New Madrid Food Pantry",
+      "official_website": null,
+      "telephone_number": "573-521-6788",
+      "email_address": null
+    },
+    {
+      "id": "org-smts",
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "official_website": "https://ridesmts.org/",
+      "telephone_number": "573-379-9662",
+      "email_address": null
+    },
+    {
+      "id": "org-bb-bootheel-behavioral-health",
+      "organization_name": "Bootheel Behavioral Health",
+      "official_website": null,
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-southeast-missouri-health-network",
+      "organization_name": "SOUTHEAST MISSOURI HEALTH NETWORK",
+      "official_website": "https://www.semohealthnetwork.org",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "official_website": "https://dss.mo.gov/fsd/",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null
+    },
+    {
+      "id": "org-nm-ema",
+      "organization_name": "New Madrid County Emergency Management",
+      "official_website": null,
+      "telephone_number": "(573) 391-0800",
+      "email_address": null
+    },
+    {
+      "id": "org-cgps-ael",
+      "organization_name": "Cape Girardeau Adult Education and Literacy",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com"
+    },
+    {
+      "id": "org-sd-072073",
+      "organization_name": "Gideon 37",
+      "official_website": null,
+      "telephone_number": "(573) 448-3471",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-072074",
+      "organization_name": "New Madrid County R-I",
+      "official_website": null,
+      "telephone_number": "(573) 688-2161",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-072068",
+      "organization_name": "Portageville",
+      "official_website": null,
+      "telephone_number": "(573) 379-5706",
+      "email_address": null
+    },
+    {
+      "id": "org-sd-072066",
+      "organization_name": "Risco R-II",
+      "official_website": null,
+      "telephone_number": "(573) 396-5568",
+      "email_address": null
+    }
+  ],
+  "service_locations": [
+    {
+      "id": "loc-am",
+      "organization_id": "org-am",
+      "location_name": "Aging Matters Main Office",
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-dmh",
+      "organization_id": "org-dmh",
+      "location_name": "DMH Sikeston Regional Office",
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-spoe",
+      "organization_id": "org-spoe",
+      "location_name": "First Steps Region 10 SPOE",
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nasv",
+      "organization_id": "org-nasv",
+      "location_name": "SEMO-NASV Main Office",
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-lssm",
+      "organization_id": "org-lssm",
+      "location_name": "LSSM Cape Girardeau Office",
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vr",
+      "organization_id": "org-vr",
+      "location_name": "VR Cape Girardeau District Office",
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sbdc",
+      "organization_id": "org-sbdc",
+      "location_name": "Missouri SBDC at SEMO",
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_name": "Bollinger County Children's Division (Older Youth Transition Specialist)",
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-sikeston",
+      "organization_id": "org-mvc-sikeston",
+      "location_name": "Sikeston Veteran Service Office",
+      "physical_address": "2401 North Main Street, Suite C, Sikeston, MO 63801",
+      "county": "Scott",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_name": "Southeast Missouri Food Bank",
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo044",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-gideon",
+      "location_name": "Housing Authority of the City of Gideon",
+      "physical_address": "135 HAVEN Street, Gideon, MO 63848",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-pha-mo042",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-portageville",
+      "location_name": "Housing Authority of the City of Portageville",
+      "physical_address": "13 Portage Village, Portageville, MO 63830",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-liheap-delta-area-economic-opportunity-corporation",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "Delta Area Economic Opportunity Corporation – LIHEAP office",
+      "physical_address": "104 W Center St, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-mocadsv-susanna-wesley-family-learning-center-inc",
+      "organization_id": "org-bb-susanna-wesley-family-learning-center-inc",
+      "location_name": "Susanna Wesley Family Learning Center Inc. – Main Office",
+      "physical_address": "601 W Marshall Street, Charleston, MO 63834",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-lpha-new-madrid-county-health-department",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_name": "New Madrid County Health Department",
+      "physical_address": "406 Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-hd",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_name": "New Madrid County Health Department",
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-nmnc",
+      "organization_id": "org-am",
+      "location_name": "New Madrid Nutrition Center",
+      "physical_address": "925 Pinnell Lane, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": "7:30 AM–2:30 PM; lunch 11:00 AM–12:30 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-daeoc-pv",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "DAEOC Portageville Service Center & Adult Education Center",
+      "physical_address": "99 Skyview Road, Portageville, MO 63873",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-daeoc-hs",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "DAEOC Portageville Head Start",
+      "physical_address": "77 Skyview Road, Portageville, MO 63873",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-daeoc-elc",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_name": "DAEOC New Madrid Early Learning Center",
+      "physical_address": "801 N. Main Street, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-fcogic",
+      "organization_id": "org-nm-fcogic",
+      "location_name": "Friendship Church of God in Christ",
+      "physical_address": "7491 US Hwy 61, Howardsville, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-garden",
+      "organization_id": "org-nm-garden",
+      "location_name": "Garden Shed Food Pantry",
+      "physical_address": "204 W. Jefferson, Gideon, MO 63848",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-frc",
+      "organization_id": "org-nm-frc",
+      "location_name": "New Madrid County Family Resource Center",
+      "physical_address": "420 Virginia Ave, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-nmfp",
+      "organization_id": "org-nm-nmfp",
+      "location_name": "New Madrid Food Pantry",
+      "physical_address": "201 Pinnell, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-ccbhc-bootheel-behavioral-health",
+      "organization_id": "org-bb-bootheel-behavioral-health",
+      "location_name": "Bootheel Behavioral Health – primary address",
+      "physical_address": "760 Plantation Boulevard, Sikeston, MO 63801",
+      "county": null,
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-southeast-missouri-health-network--new-madrid-1",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_name": "New Madrid Medical Center",
+      "physical_address": "655 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-southeast-missouri-health-network--new-madrid-2",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_name": "Sikeston Dental Center",
+      "physical_address": "220 Southland Dr, Sikeston, MO 63801",
+      "county": "New Madrid",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-hrsa-southeast-missouri-health-network--new-madrid-3",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_name": "Sikeston Medical Clinic",
+      "physical_address": "200 Southland Dr, Sikeston, MO 63801",
+      "county": "New Madrid",
+      "hours_of_operation": "40 hours per week (HRSA-reported)",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-bb-fsd-new-madrid-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_name": "New Madrid Resource Center",
+      "physical_address": "7960 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-nm-ema",
+      "organization_id": "org-nm-ema",
+      "location_name": "New Madrid County Emergency Management",
+      "physical_address": "209 West Main, Portageville, MO 63873",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ael",
+      "organization_id": "org-cgps-ael",
+      "location_name": "Cape Girardeau Adult Education and Literacy",
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-072073",
+      "organization_id": "org-sd-072073",
+      "location_name": "Gideon 37 – liaison office",
+      "physical_address": "400 S Main St, Gideon, MO 63848",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-072074",
+      "organization_id": "org-sd-072074",
+      "location_name": "New Madrid County R-I – liaison office",
+      "physical_address": "310 Us Hwy 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-072068",
+      "organization_id": "org-sd-072068",
+      "location_name": "Portageville – liaison office",
+      "physical_address": "499 W State Hwy 162, Portageville, MO 63873",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-sd-072066",
+      "organization_id": "org-sd-072066",
+      "location_name": "Risco R-II – liaison office",
+      "physical_address": "Hwy 62, Risco, MO 63874",
+      "county": "New Madrid",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    }
+  ],
+  "programs": [
+    {
+      "id": "prg-am-ia",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Medicare Help"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters serves 18 Southeast Missouri counties including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Information & Assistance / Medicare Counseling",
+      "resource_description": "Medicare counseling (enrollment, Parts A–D and supplements, appeals), Medicaid and Extra Help applications, Medicare Savings Programs, Marketplace and Social Security questions, and help with prescription costs for residents of Cape Girardeau, Bollinger, Perry and Scott counties.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Medicare Help",
+      "additional_service_classifications": [
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters serves 18 Southeast Missouri counties including Bollinger.",
+      "telephone_number": "1-800-392-8771, option 3 (or ext. 202); (573) 335-3331",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Medicare counseling; benefits applications; prescription cost help; referrals",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to make an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/i-a",
+      "source_urls": [
+        "https://www.agingmatters2u.com/i-a",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-cg",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "In-Home Care & Caregiver Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County)."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Family Caregiver Program & In-Home Services",
+      "resource_description": "Respite for unpaid family caregivers (contracted or self-directed, up to $140/month reimbursement), supplemental supplies up to $250 per year, caregiver education and an online support group; limited homemaker and personal care for adults 60+.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger (Delta New Hope In Home Services is the in-home respite provider for Bollinger County).",
+      "telephone_number": "(573) 335-3331 ext. 204 (caregiver); ext. 122 (in-home services)",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Respite; caregiver supplies; caregiver education and support group; homemaker and personal care",
+      "populations_served": "Unpaid family caregivers; adults 60+",
+      "age_requirements": null,
+      "eligibility_criteria": "Respite awarded on caregiver burden with no strict financial guidelines; in-home services for adults 60+",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/family-caregiver",
+      "source_urls": [
+        "https://www.agingmatters2u.com/family-caregiver",
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-ltcop",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Elder Protection & Ombudsman"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Long-Term Care Ombudsman Program (via VOYCE)",
+      "resource_description": "Advocates for individual long-term care residents, educates the public on resident rights and facility issues, and provides information on alternatives to nursing home placement.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Elder Protection & Ombudsman",
+      "additional_service_classifications": [],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters contracts with VOYCE for Long-Term Care Ombudsman services in its 18-county area including Bollinger.",
+      "telephone_number": "VOYCE 314-918-8222",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Resident advocacy; rights education; placement options information",
+      "populations_served": "Residents of long-term care facilities and their families",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-am-trans",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-am"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Aging Matters 18-county area including Bollinger."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "Senior & Disability Transportation Referral",
+      "resource_description": "Contracted providers offer essential-needs trips for seniors 60+ and individuals with disabilities 18–59; Aging Matters identifies which provider serves your area.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "69 Doctors Park, Suite B, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, St. Francois, Ste. Genevieve, Scott, Stoddard, Wayne counties. Aging Matters 18-county area including Bollinger.",
+      "telephone_number": "1-800-392-8771",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "Mon–Fri 8:00 AM–4:30 PM",
+      "services_provided": "Transportation coordination",
+      "populations_served": "Adults 60+; adults 18–59 with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf",
+      "source_urls": [
+        "https://www.agingmatters2u.com/_files/ugd/01c805_5f05f043fbd6468e94b0083cd7ef20aa.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-dmh",
+      "organization_id": "org-dmh",
+      "location_ids": [
+        "loc-dmh"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Ste. Genevieve"
+        ],
+        "description": "DMH Sikeston Regional Office covers Bollinger County."
+      },
+      "organization_name": "Missouri DMH Division of Developmental Disabilities – Sikeston Regional Office",
+      "program_name": "Developmental Disabilities Regional Office",
+      "resource_description": "Missouri DMH Division of Developmental Disabilities regional office for Bollinger County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": "1016 Linn St., Suite D, Sikeston, MO 63801",
+      "county": "Scott",
+      "geographic_service_coverage_text": "Physical: Scott County. Coverage (regional): Bollinger, Cape Girardeau, Madison, Mississippi, New Madrid, Pemiscot, Perry, Scott, Ste. Genevieve counties. DMH Sikeston Regional Office covers Bollinger County.",
+      "telephone_number": "573-472-5300",
+      "email_address": null,
+      "official_website": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "hours_of_operation": null,
+      "services_provided": "Developmental disability eligibility and services",
+      "populations_served": "Individuals with developmental disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston",
+      "source_urls": [
+        "https://dmh.mo.gov/dev-disabilities/regional-offices/sikeston"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-spoe",
+      "organization_id": "org-spoe",
+      "location_ids": [
+        "loc-spoe"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Howell",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "First Steps Region 10 (Southeast) SPOE covers Bollinger County."
+      },
+      "organization_name": "First Steps Region 10 (Southeast) System Point of Entry",
+      "program_name": "First Steps Early Intervention",
+      "resource_description": "Missouri's early intervention system (IDEA Part C) for infants and toddlers with delayed development or diagnosed conditions associated with developmental disabilities.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance",
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "701 E. Main, Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Howell, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, Ste. Genevieve, Stoddard, Wayne counties. First Steps Region 10 (Southeast) SPOE covers Bollinger County.",
+      "telephone_number": "573-243-3222 ext. 103",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/childhood/early-intervention/first-steps",
+      "hours_of_operation": null,
+      "services_provided": "Early intervention referral, evaluation and services",
+      "populations_served": null,
+      "age_requirements": "Birth to age 3",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Family Cost Participation may apply",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
+        "https://dese.mo.gov/childhood/early-intervention/first-steps"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nasv",
+      "organization_id": "org-nasv",
+      "location_ids": [
+        "loc-nasv"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Cape Girardeau",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties."
+      },
+      "organization_name": "Southeast Missouri Network Against Sexual Violence (SEMO-NASV)",
+      "program_name": "Sexual Violence Crisis Line, Advocacy, Forensic Exams & Counseling",
+      "resource_description": "24/7 crisis hotline; advocacy including after-hours emergency response, medical and legal advocacy and safety planning; forensic interviews; child and adult medical exams; free trauma-informed counseling on site or by telehealth.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": "147 N Lacey St., Jackson, MO 63755",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. SEMO-NASV serves Bollinger, Cape Girardeau, Mississippi, New Madrid, Perry, Pemiscot, Scott and Stoddard counties.",
+      "telephone_number": "Crisis hotline 877-820-6278 (24/7); office (573) 332-1900",
+      "email_address": "info@semonasv.org",
+      "official_website": "https://semonasv.org/",
+      "hours_of_operation": null,
+      "services_provided": "Crisis hotline; advocacy; forensic interviews; medical exams; counseling",
+      "populations_served": "Adult and child survivors of sexual assault and abuse and their non-offending caregivers",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Counseling free of charge",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Counseling by appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://semonasv.org/history-mission/",
+      "source_urls": [
+        "https://semonasv.org/history-mission/",
+        "https://semonasv.org/advocacy/",
+        "https://semonasv.org/counseling/",
+        "https://semonasv.org/medical-exams/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-lssm",
+      "organization_id": "org-lssm",
+      "location_ids": [
+        "loc-lssm"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Legal"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Domestic Violence Services"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Benefits Navigation & Free Tax Help"
+        },
+        {
+          "category": "Senior Resources",
+          "subcategory": "Elder Protection & Ombudsman"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard"
+        ],
+        "description": "LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties."
+      },
+      "organization_name": "Legal Services of Southern Missouri – Cape Girardeau Office",
+      "program_name": "Civil Legal Aid",
+      "resource_description": "Free civil legal representation for low-income and elderly residents in domestic/sexual violence (orders of protection), family, consumer, housing, public benefits and elder law matters.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Legal",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Domestic Violence Services",
+        "Work & Finance > Benefits Navigation & Free Tax Help",
+        "Senior Resources > Elder Protection & Ombudsman"
+      ],
+      "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard counties. LSSM Cape Girardeau office serves Bollinger and 14 other southeast Missouri counties.",
+      "telephone_number": "(573) 651-4806; toll-free (800) 444-4863",
+      "email_address": null,
+      "official_website": "https://www.lsosm.org/",
+      "hours_of_operation": null,
+      "services_provided": "Civil legal advice and representation",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Low-income and elderly; based on household income, assets and the legal problem; no criminal, municipal, personal injury or workers' compensation cases",
+      "income_requirements": null,
+      "cost_of_services": "Free; clients may be responsible for court costs",
+      "required_documentation": null,
+      "application_procedures": "Apply in person, by telephone or online; contact the office serving your county",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Spanish application information available",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.lsosm.org/applicants/",
+      "source_urls": [
+        "https://www.lsosm.org/applicants/",
+        "https://www.lsosm.org/contact-us/",
+        "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vr",
+      "organization_id": "org-vr",
+      "location_ids": [
+        "loc-vr"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Rehabilitation"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Employment"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Disability"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "VR Cape Girardeau District Office serves Bollinger and 9 other counties."
+      },
+      "organization_name": "Missouri Vocational Rehabilitation – Cape Girardeau District Office",
+      "program_name": "Vocational Rehabilitation",
+      "resource_description": "Helps people with disabilities prepare for, obtain and keep employment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Rehabilitation",
+      "additional_service_classifications": [
+        "Work & Finance > Employment",
+        "Health & Wellbeing > Disability"
+      ],
+      "physical_address": "3102 Blattner Drive, Suite 103, Cape Girardeau, MO 63703",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Dunklin, Mississippi, New Madrid, Pemiscot, Perry, Scott, Stoddard counties. VR Cape Girardeau District Office serves Bollinger and 9 other counties.",
+      "telephone_number": "573-290-5788; toll-free 1-877-702-9883",
+      "email_address": null,
+      "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "hours_of_operation": null,
+      "services_provided": "Vocational rehabilitation services",
+      "populations_served": "People with disabilities",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": "Relay Missouri 711",
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
+      "source_urls": [
+        "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-sbdc",
+      "organization_id": "org-sbdc",
+      "location_ids": [
+        "loc-sbdc"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Small Business/Entrepreneurship"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Iron",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "SBDC at SEMO serves Bollinger and 18 other counties."
+      },
+      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "program_name": "Small Business Development Center",
+      "resource_description": "Business advising and training for startups and existing businesses.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Small Business/Entrepreneurship",
+      "additional_service_classifications": [],
+      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. SBDC at SEMO serves Bollinger and 18 other counties.",
+      "telephone_number": "573-651-2929",
+      "email_address": null,
+      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "hours_of_operation": null,
+      "services_provided": "Business advising; training",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
+      "source_urls": [
+        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-cd-oy",
+      "organization_id": "org-cd-oy",
+      "location_ids": [
+        "loc-cd-oy"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Crawford",
+          "Dent",
+          "Dunklin",
+          "Howell",
+          "Iron",
+          "Jefferson",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Oregon",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Scott",
+          "Shannon",
+          "St. Francois",
+          "Ste. Genevieve",
+          "Stoddard",
+          "Washington",
+          "Wayne"
+        ],
+        "description": "Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office."
+      },
+      "organization_name": "Missouri Children's Division – Older Youth Program (Southeast Region)",
+      "program_name": "Older Youth Program (Chafee Transition Services)",
+      "resource_description": "Chafee Foster Care Program for Successful Transition to Adulthood: education, independence, finances and life skills support.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [],
+      "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
+      "county": "Bollinger",
+      "geographic_service_coverage_text": "Physical: Bollinger County. Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Crawford, Dent, Dunklin, Howell, Iron, Jefferson, Madison, Mississippi, New Madrid, Oregon, Pemiscot, Perry, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Washington, Wayne counties. Southeast Region Older Youth Program; the transition specialist is based in the Bollinger County Children's Division office.",
+      "telephone_number": "(573) 238-2624 ext. 238",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/cd/older-youth-program/",
+      "hours_of_operation": null,
+      "services_provided": "Transition planning; education services; life skills; financial help",
+      "populations_served": null,
+      "age_requirements": "14–23",
+      "eligibility_criteria": "Youth ages 14–23 currently or formerly in Children's Division custody",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+      "source_urls": [
+        "https://dss.mo.gov/older-youth-program-southeast-region-contact-information",
+        "https://dss.mo.gov/cd/older-youth-program/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-sikeston",
+      "location_ids": [
+        "loc-mvc-sikeston"
+      ],
+      "primary_classification": {
+        "category": "Special Populations",
+        "subcategory": "Veterans Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Scott",
+          "Mississippi",
+          "New Madrid",
+          "Stoddard"
+        ],
+        "description": "Sikeston office serving Scott, Mississippi, New Madrid, Stoddard counties."
+      },
+      "organization_name": "Missouri Veterans Commission – Sikeston Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
+      "resource_description": "State veterans service officers help veterans and families file VA claims.",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "additional_service_classifications": [],
+      "physical_address": "2401 North Main Street, Suite C, Sikeston, MO 63801",
+      "county": "Scott",
+      "geographic_service_coverage_text": "Physical: Scott County. Coverage (regional): Scott, Mississippi, New Madrid, Stoddard counties. Sikeston office serving Scott, Mississippi, New Madrid, Stoddard counties.",
+      "telephone_number": "573-472-5350",
+      "email_address": "VSOSikeston@mvc.dps.mo.gov",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "services_provided": "VA benefits claims assistance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Mississippi%25'&outFields=*&f=html",
+      "source_urls": [
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Mississippi%25'&outFields=*&f=html"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-foodbank-southeast-missouri-food-bank",
+      "organization_id": "org-bb-southeast-missouri-food-bank",
+      "location_ids": [
+        "loc-bb-foodbank-southeast-missouri-food-bank"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Bollinger",
+          "Butler",
+          "Cape Girardeau",
+          "Carter",
+          "Dunklin",
+          "Madison",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Perry",
+          "Reynolds",
+          "Ripley",
+          "Ste. Genevieve",
+          "Scott",
+          "Stoddard",
+          "Wayne"
+        ],
+        "description": "Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne."
+      },
+      "organization_name": "Southeast Missouri Food Bank",
+      "program_name": "Regional Food Bank & Partner Pantry Network",
+      "resource_description": "Southeast Missouri Food Bank supplies partner pantries and programs in New Madrid County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "600 State Highway H, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, Scott, Stoddard, Wayne counties. Feeding Missouri lists this food bank for: Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, Ste. Genevieve, Stoddard, Wayne.",
+      "telephone_number": "(573) 471-1818",
+      "email_address": null,
+      "official_website": "https://semofoodbank.org/",
+      "hours_of_operation": null,
+      "services_provided": "Food distribution to partner pantries",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Find a local pantry with the food bank's locator: https://semofoodbank.org/pantries/",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://feedingmissouri.org/get-help/food-bank-links/",
+      "source_urls": [
+        "https://feedingmissouri.org/get-help/food-bank-links/",
+        "https://semofoodbank.org/pantries/",
+        "https://semofoodbank.org/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo044",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-gideon",
+      "location_ids": [
+        "loc-bb-pha-mo044"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "HUD lists the PHA's physical address in New Madrid County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Gideon",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO044 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "135 HAVEN Street, Gideon, MO 63848",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. HUD lists the PHA's physical address in New Madrid County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 448-3215",
+      "email_address": "phaynesgha@gmail.com",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-pha-mo042",
+      "organization_id": "org-bb-housing-authority-of-the-city-of-portageville",
+      "location_ids": [
+        "loc-bb-pha-mo042"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "HUD lists the PHA's physical address in New Madrid County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only."
+      },
+      "organization_name": "Housing Authority of the City of Portageville",
+      "program_name": "Public Housing (Low-Rent)",
+      "resource_description": "Public Housing Agency MO042 listed in HUD's PHA Contact Report for Missouri (program type: Low-Rent).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [],
+      "physical_address": "13 Portage Village, Portageville, MO 63830",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. HUD lists the PHA's physical address in New Madrid County (county via U.S. Census Geocoder). HUD's contact report does not state a jurisdiction/service area; mapped to the site county only.",
+      "telephone_number": "(573) 379-3479",
+      "email_address": "pha1@cosmowireless.net",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+      "source_urls": [
+        "https://www.hud.gov/sites/dfiles/PIH/documents/PHA_Contact_Report_MO.pdf",
+        "https://www.hud.gov/contactus/public-housing-contacts"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-liheap-delta-area-economic-opportunity-corporation",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_ids": [
+        "loc-bb-liheap-delta-area-economic-opportunity-corporation"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Utility Assistance"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard."
+      },
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "program_name": "Energy Assistance (LIHEAP / ECIP)",
+      "resource_description": "Delta Area Economic Opportunity Corporation (DAEOC) administers LIHEAP heating/cooling assistance and energy crisis help for New Madrid County.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Utility Assistance",
+      "additional_service_classifications": [],
+      "physical_address": "104 W Center St, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard counties. Missouri DSS lists this agency as the place to send LIHEAP applications for residents of: Dunklin, Mississippi, New Madrid, Pemiscot, Scott, Stoddard.",
+      "telephone_number": "(573) 931-8400",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "LIHEAP; Energy Crisis Intervention Program",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "Send your LIHEAP application to this agency (per Missouri DSS 'Where to send your LIHEAP Application').",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+      "source_urls": [
+        "https://dss.mo.gov/sites/mydss/files/media/pdf/2026/08/liheap-contracted-agencies.pdf",
+        "https://dss.mo.gov/utility-assistance/liheap"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-daeoc-victim-response-team",
+      "organization_id": "org-bb-daeoc-victim-response-team",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "New Madrid",
+          "Pemiscot",
+          "Stoddard"
+        ],
+        "description": "MOCADSV public directory lists counties served: Dunklin, New Madrid, Pemiscot, Stoddard."
+      },
+      "organization_name": "DAEOC Victim Response Team",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Crisis Line: (573) 344-2028; Main Office: (573) 276-4377; Outreach: (573) 344-2028.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, New Madrid, Pemiscot, Stoddard counties. MOCADSV public directory lists counties served: Dunklin, New Madrid, Pemiscot, Stoddard.",
+      "telephone_number": "(573) 276-4377",
+      "email_address": null,
+      "official_website": "http://www.daeoc.com",
+      "hours_of_operation": null,
+      "services_provided": "Program Services not listed",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-house-of-refuge",
+      "organization_id": "org-bb-house-of-refuge",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi",
+          "New Madrid",
+          "Pemiscot",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "MOCADSV public directory lists counties served: Mississippi, New Madrid, Pemiscot, Scott, Stoddard."
+      },
+      "organization_name": "House of Refuge",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services. Phone lines: Hotline: (877) 633-3843; Hotline: (573) 472-3843; Shelter: (573) 472-4499.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Mississippi, New Madrid, Pemiscot, Scott, Stoddard counties. MOCADSV public directory lists counties served: Mississippi, New Madrid, Pemiscot, Scott, Stoddard.",
+      "telephone_number": "(877) 633-3843",
+      "email_address": null,
+      "official_website": "http://www.sikestonhouseofrefuge.org/",
+      "hours_of_operation": null,
+      "services_provided": "Shelter",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-mocadsv-susanna-wesley-family-learning-center-inc",
+      "organization_id": "org-bb-susanna-wesley-family-learning-center-inc",
+      "location_ids": [
+        "loc-bb-mocadsv-susanna-wesley-family-learning-center-inc"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Domestic Violence Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi",
+          "New Madrid",
+          "Scott"
+        ],
+        "description": "MOCADSV public directory lists counties served: Mississippi, New Madrid, Scott."
+      },
+      "organization_name": "Susanna Wesley Family Learning Center Inc.",
+      "program_name": "Domestic & Sexual Violence Services",
+      "resource_description": "Member program listed in the Missouri Coalition Against Domestic & Sexual Violence (MOCADSV) public directory. Program types: DV Advocacy Services, SV Advocacy Services, Services for Batterers. Phone lines: Hotline (Toll-Free): (800) 382-7294; Shelter: (573) 649-3731; Main Office: (573) 233-8391.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Domestic Violence Services",
+      "additional_service_classifications": [
+        "Basic Need > Housing & Homeless Support",
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "601 W Marshall Street, Charleston, MO 63834",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Mississippi, New Madrid, Scott counties. MOCADSV public directory lists counties served: Mississippi, New Madrid, Scott.",
+      "telephone_number": "(800) 382-7294",
+      "email_address": null,
+      "official_website": "http://www.swflc.com",
+      "hours_of_operation": null,
+      "services_provided": "Shelter; Services for batterers; Professional therapy for adults; Professional therapy for children; Professional therapy for teens",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": "Telephonic interpreting",
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": true,
+      "source_url": "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+      "source_urls": [
+        "https://mocadsv.coalitionmanager.org/contactmanager/Contact/PublicDirectory",
+        "https://www.mocadsv.org/how-to-get-help/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-cil-bails-bootheel-area-independent-living-services",
+      "organization_id": "org-bb-bails-bootheel-area-independent-living-services",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Dunklin",
+          "New Madrid",
+          "Pemiscot",
+          "Stoddard"
+        ],
+        "description": "MOSILC directory 'Serves': Dunklin, New Madrid, Pemiscot, Stoddard."
+      },
+      "organization_name": "BAILS – Bootheel Area Independent Living Services",
+      "program_name": "Center for Independent Living Services",
+      "resource_description": "Missouri Center for Independent Living listed in the Missouri Statewide Independent Living Council (MOSILC) Centers for IL directory.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Dunklin, New Madrid, Pemiscot, Stoddard counties. MOSILC directory 'Serves': Dunklin, New Madrid, Pemiscot, Stoddard.",
+      "telephone_number": "(573) 888-0002",
+      "email_address": "tshaw@bails.org",
+      "official_website": "http://www.bails.org",
+      "hours_of_operation": null,
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://mosilc.org/mo-centers-db/",
+      "source_urls": [
+        "https://mosilc.org/mo-centers-db/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-lpha-new-madrid-county-health-department",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-bb-lpha-new-madrid-county-health-department"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "DHSS Local Public Health Agency Directory lists this agency for New Madrid County. Specific services vary by agency (not itemized in the directory)."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Local Public Health Services",
+      "resource_description": "New Madrid County Health Department offers immunizations, WIC, women's health and family planning, lab screenings, TB, STD/HIV and pregnancy testing, lead screening, blood pressure checks, CPR courses and health education.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. DHSS Local Public Health Agency Directory lists this agency for New Madrid County. Specific services vary by agency (not itemized in the directory).",
+      "telephone_number": "(573) 748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": null,
+      "services_provided": "Immunizations; WIC; family planning; lab screenings; TB/STD/pregnancy testing; lead screening",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+      "source_urls": [
+        "https://health.mo.gov/local/find-your-local-public-health-agency?page=7",
+        "https://health.mo.gov/local/find-your-local-public-health-agency/new-madrid-county-health-department",
+        "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
+        "https://www.newmadridcountyhealthdept.com/",
+        "https://www.newmadridcountyhealthdept.com/contact.php"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-wic",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "WIC Nutrition Program",
+      "resource_description": "Nutritious foods, nutrition education and support for pregnant women, new moms and young children; temporary Medicaid for pregnant women is available through the WIC department.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [
+        "Basic Need > Food"
+      ],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "WIC foods; nutrition education; temporary Medicaid for pregnant women",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/wic.php",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/wic.php",
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Pregnancy-Testing-8",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-imm",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Immunizations & Flu Vaccines",
+      "resource_description": "Childhood, adolescent and adult vaccines including annual flu vaccination.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "Vaccines",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Immunizations-1",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Immunizations-1",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-wh",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Women's Health, Family Planning & Show Me Healthy Women",
+      "resource_description": "Monthly family planning clinic (Pap smears, breast and pelvic exams, birth control, pregnancy testing, chlamydia/gonorrhea screening and treatment) and free breast and cervical cancer screening for eligible women through Show Me Healthy Women.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "Family planning; birth control; cancer screening",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Women-s-Health-2",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Women-s-Health-2",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-lab",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Lab Screenings (Cholesterol, Hemoglobin, LabCorp Blood Draws)",
+      "resource_description": "Fasting cholesterol/lipid screening, hemoglobin finger sticks and low-cost LabCorp blood draws (some without a doctor's order; no insurance needed).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–3:30 PM by appointment",
+      "services_provided": "Cholesterol screening; blood draws",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Cholesterol screening $20.00; call for blood draw prices",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Blood-Lab-Services-5",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Blood-Lab-Services-5",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-tb",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "TB Skin Testing",
+      "resource_description": "Tuberculosis skin testing by appointment; return in 48–72 hours for the reading.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "Monday and Tuesday 8:00 AM–3:30 PM",
+      "services_provided": "TB skin tests",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$10.00",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?TB-Testing-Tuberculosis-6",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?TB-Testing-Tuberculosis-6",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-sti",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Clients meeting testing criteria."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "STD/HIV Screening & Treatment",
+      "resource_description": "Screening and treatment for chlamydia, gonorrhea, syphilis and HIV.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Clients meeting testing criteria.",
+      "telephone_number": "(573) 748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "STD/HIV testing and treatment",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Call to set up an appointment",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?STI-HIV-Testing-3",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?STI-HIV-Testing-3"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-preg",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Maternal & Prenatal Care"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Pregnancy Testing",
+      "resource_description": "Pregnancy testing by appointment.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Maternal & Prenatal Care",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "Monday–Friday 8:00 AM–3:30 PM by appointment",
+      "services_provided": "Pregnancy tests",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "$5.00",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Pregnancy-Testing-8",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Pregnancy-Testing-8",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-lead",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Children in New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Childhood Lead Screening",
+      "resource_description": "Blood lead screening for children with follow-up and counseling for elevated levels.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Children in New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "Monday–Thursday 8:30 AM–3:30 PM by appointment",
+      "services_provided": "Lead testing",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Lead-4",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Lead-4",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-bp",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Maternal & Prenatal Care"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Blood Pressure & Blood Sugar Checks; Cuff Kits for Expecting Mothers",
+      "resource_description": "Daily walk-in blood pressure and blood sugar screening, plus free home blood pressure kits for pregnant and postpartum women through the Cuff Kit Program (with the Preeclampsia Foundation).",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Maternal & Prenatal Care"
+      ],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "Blood pressure and blood sugar checks; free BP kits",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "No appointment necessary for screenings",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Blood-Pressure-7",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/servicesDetail.php?Blood-Pressure-7",
+        "https://www.newmadridcountyhealthdept.com/programsDetail.php?CUFF-KIT-PROGRAM-2",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-cpr",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Emergency & Safety Services"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "CPR Courses",
+      "resource_description": "Adult, child and infant CPR and AED training for community members, caregivers and groups; two-year certification card.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Emergency & Safety Services",
+      "additional_service_classifications": [],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "CPR/AED classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/cpr.php",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/cpr.php",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-pace",
+      "organization_id": "org-bb-new-madrid-county-health-department",
+      "location_ids": [
+        "loc-nm-hd"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Arthritis Exercise Program (P.A.C.E.)",
+      "resource_description": "Community group exercise and education classes for people with arthritis, with two levels of classes.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "406 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "573-748-5541",
+      "email_address": "Christi.Pipkin@lpha.mo.gov",
+      "official_website": "https://www.newmadridcountyhealthdept.com",
+      "hours_of_operation": "8:00 AM–4:30 PM",
+      "services_provided": "Arthritis exercise classes",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.newmadridcountyhealthdept.com/programsDetail.php?P.A.C.E-Arthritis-Exercise-Class-5",
+      "source_urls": [
+        "https://www.newmadridcountyhealthdept.com/programsDetail.php?P.A.C.E-Arthritis-Exercise-Class-5",
+        "https://www.newmadridcountyhealthdept.com/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-center",
+      "organization_id": "org-am",
+      "location_ids": [
+        "loc-nm-nmnc"
+      ],
+      "primary_classification": {
+        "category": "Senior Resources",
+        "subcategory": "Senior Living"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Meal Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid area."
+      },
+      "organization_name": "Aging Matters (Southeast Missouri Area Agency on Aging)",
+      "program_name": "New Madrid Nutrition Center",
+      "resource_description": "Aging Matters nutrition center with lunch, weekly bingo and monthly blood pressure check and nail clinic.",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "additional_service_classifications": [
+        "Basic Need > Meal Services"
+      ],
+      "physical_address": "925 Pinnell Lane, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid area.",
+      "telephone_number": "573-746-1887",
+      "email_address": "info@agingmatters2u.com",
+      "official_website": "https://www.agingmatters2u.com/",
+      "hours_of_operation": "7:30 AM–2:30 PM; lunch 11:00 AM–12:30 PM",
+      "services_provided": "Senior meals; activities",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.agingmatters2u.com/new-madrid",
+      "source_urls": [
+        "https://www.agingmatters2u.com/new-madrid"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-daeoc",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_ids": [
+        "loc-nm-daeoc-pv"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Community Resources"
+      },
+      "additional_classifications": [
+        {
+          "category": "Work & Finance",
+          "subcategory": "Adult Education & Learning"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Portageville service center."
+      },
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "program_name": "DAEOC Portageville Service Center",
+      "resource_description": "DAEOC service center and adult education center in Portageville.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Community Resources",
+      "additional_service_classifications": [
+        "Work & Finance > Adult Education & Learning"
+      ],
+      "physical_address": "99 Skyview Road, Portageville, MO 63873",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (regional): New Madrid County. Portageville service center.",
+      "telephone_number": "(573) 379-3851",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Community services; adult education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.daeoc.com/locations",
+      "source_urls": [
+        "https://www.daeoc.com/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-hs",
+      "organization_id": "org-bb-delta-area-economic-opportunity-corporation",
+      "location_ids": [
+        "loc-nm-daeoc-hs",
+        "loc-nm-daeoc-elc"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Child Care"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Portageville and New Madrid."
+      },
+      "organization_name": "Delta Area Economic Opportunity Corporation",
+      "program_name": "Head Start & Early Head Start – Portageville and New Madrid",
+      "resource_description": "DAEOC Head Start (Portageville) and Early Learning Center with Early Head Start and Head Start (New Madrid).",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Child Care",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "77 Skyview Road, Portageville, MO 63873; 801 N. Main Street, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Portageville and New Madrid.",
+      "telephone_number": "Portageville 573-379-5419; New Madrid 573-748-7932",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Head Start; Early Head Start",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.daeoc.com/locations",
+      "source_urls": [
+        "https://www.daeoc.com/locations"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-fcogic",
+      "organization_id": "org-nm-fcogic",
+      "location_ids": [
+        "loc-nm-fcogic"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Howardsville."
+      },
+      "organization_name": "Friendship Church of God in Christ",
+      "program_name": "Friendship COGIC Food Distribution",
+      "resource_description": "SEMO Food Bank partner (USDA and non-USDA distribution).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "7491 US Hwy 61, Howardsville, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Howardsville.",
+      "telephone_number": "573-521-7150",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd Saturday 8:00–10:00 AM",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-garden",
+      "organization_id": "org-nm-garden",
+      "location_ids": [
+        "loc-nm-garden"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Gideon."
+      },
+      "organization_name": "Garden Shed Food Pantry",
+      "program_name": "Garden Shed Food Pantry (USDA Senior Distribution)",
+      "resource_description": "SEMO Food Bank USDA senior distribution site.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "204 W. Jefferson, Gideon, MO 63848",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Gideon.",
+      "telephone_number": "573-281-8380",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "2nd Thursday 10:30 AM–12:30 PM",
+      "services_provided": "USDA senior food",
+      "populations_served": "Older adults",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-frc",
+      "organization_id": "org-nm-frc",
+      "location_ids": [
+        "loc-nm-frc"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid."
+      },
+      "organization_name": "New Madrid County Family Resource Center",
+      "program_name": "New Madrid County Family Resource Center Food Distribution",
+      "resource_description": "SEMO Food Bank partner (USDA and non-USDA distribution).",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [],
+      "physical_address": "420 Virginia Ave, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid.",
+      "telephone_number": "573-748-2778",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "1st Thursday 8:30 AM–5:00 PM",
+      "services_provided": "Food distribution",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-nm-nmfp",
+      "organization_id": "org-nm-nmfp",
+      "location_ids": [
+        "loc-nm-nmfp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Senior Resources",
+          "subcategory": "Senior Living"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid."
+      },
+      "organization_name": "New Madrid Food Pantry",
+      "program_name": "New Madrid Food Pantry",
+      "resource_description": "SEMO Food Bank partner with USDA senior and non-USDA distributions.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Senior Resources > Senior Living"
+      ],
+      "physical_address": "201 Pinnell, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid.",
+      "telephone_number": "573-521-6788",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": "1st & 2nd Thursdays 10:00 AM–12:00 PM",
+      "services_provided": "Food pantry; USDA senior food",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://semofoodbank.org/pantries/",
+      "source_urls": [
+        "https://semofoodbank.org/pantries/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-smts",
+      "organization_id": "org-smts",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Transportation"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County (local and long-distance routes)."
+      },
+      "organization_name": "SMTS, Inc. (Southeast Missouri Transportation Service)",
+      "program_name": "SMTS Door-to-Door Transportation – New Madrid County",
+      "resource_description": "Door-to-door public transportation with local and long-distance routes; reserve by noon the day before.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Transportation",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (county): New Madrid County. New Madrid County (local and long-distance routes).",
+      "telephone_number": "573-379-9662 or 573-624-8624",
+      "email_address": null,
+      "official_website": "https://ridesmts.org/",
+      "hours_of_operation": "Office Monday–Friday 8:00 AM–4:00 PM; local appointments 8 AM–3 PM",
+      "services_provided": "Door-to-door rides",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://ridesmts.org/service-new-madrid-county/",
+      "source_urls": [
+        "https://ridesmts.org/service-new-madrid-county/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-ccbhc-bootheel-behavioral-health",
+      "organization_id": "org-bb-bootheel-behavioral-health",
+      "location_ids": [
+        "loc-bb-ccbhc-bootheel-behavioral-health"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Mental Health"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Substance Use Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Mississippi",
+          "New Madrid",
+          "Scott",
+          "Stoddard"
+        ],
+        "description": "Missouri DMH assigned service area(s) 20; counties served: Stoddard, Scott, Mississippi, New Madrid."
+      },
+      "organization_name": "Bootheel Behavioral Health",
+      "program_name": "Certified Community Behavioral Health Clinic",
+      "resource_description": "Certified Community Behavioral Health Clinic (CCBHC) designated for New Madrid County.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Mental Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Substance Use Support"
+      ],
+      "physical_address": "760 Plantation Boulevard, Sikeston, MO 63801",
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Mississippi, New Madrid, Scott, Stoddard counties. Missouri DMH assigned service area(s) 20; counties served: Stoddard, Scott, Mississippi, New Madrid.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Mental health and substance use treatment; crisis services",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+      "source_urls": [
+        "https://dmh.mo.gov/behavioral-health/ccbhc/list",
+        "https://dmh.mo.gov/behavioral-health/ccbhc"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-hrsa-southeast-missouri-health-network--new-madrid",
+      "organization_id": "org-bb-southeast-missouri-health-network",
+      "location_ids": [
+        "loc-bb-hrsa-southeast-missouri-health-network--new-madrid-1",
+        "loc-bb-hrsa-southeast-missouri-health-network--new-madrid-2",
+        "loc-bb-hrsa-southeast-missouri-health-network--new-madrid-3"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Site county per HRSA data (New Madrid). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+      },
+      "organization_name": "SOUTHEAST MISSOURI HEALTH NETWORK",
+      "program_name": "Health Center Sites – New Madrid County",
+      "resource_description": "HRSA-funded health center (Federally Qualified Health Center (FQHC)) with 3 active permanent service delivery site(s) in New Madrid County, per the HRSA Health Center Service Delivery and Look-Alike Sites data file.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": "655 US Highway 61, New Madrid, MO 63869; 220 Southland Dr, Sikeston, MO 63801; 200 Southland Dr, Sikeston, MO 63801",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Site county per HRSA data (New Madrid). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
+      "telephone_number": null,
+      "email_address": null,
+      "official_website": "https://www.semohealthnetwork.org",
+      "hours_of_operation": "New Madrid Medical Center: 40 hours per week (HRSA-reported); Sikeston Dental Center: 40 hours per week (HRSA-reported); Sikeston Medical Clinic: 40 hours per week (HRSA-reported)",
+      "services_provided": null,
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "https://findahealthcenter.hrsa.gov/"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-bb-fsd-new-madrid-resource-center",
+      "organization_id": "org-bb-missouri-department-of-social-services-family-support-divisi",
+      "location_ids": [
+        "loc-bb-fsd-new-madrid-resource-center"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Benefits Navigation & Free Tax Help"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Office located in New Madrid County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only."
+      },
+      "organization_name": "Missouri Department of Social Services – Family Support Division",
+      "program_name": "Family Support Division Resource Center (SNAP, MO HealthNet, TANF, Child Care Subsidy)",
+      "resource_description": "State resource center where residents can apply for and get help with SNAP, MO HealthNet, Temporary Assistance and child care subsidy.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Benefits Navigation & Free Tax Help",
+      "additional_service_classifications": [],
+      "physical_address": "7960 US Highway 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Office located in New Madrid County (county via U.S. Census Geocoder). The FSD resource-center data set does not state a service area; mapped to the site county only.",
+      "telephone_number": "(855) 373-4636",
+      "email_address": null,
+      "official_website": "https://dss.mo.gov/fsd/",
+      "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
+      "services_provided": "SNAP; MO HealthNet (Medicaid); Temporary Assistance; child care subsidy applications",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Walk-ins accepted; appointments honored (per FSD office hours note).",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+      "source_urls": [
+        "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
+        "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
+        "https://dss.mo.gov/dss-map"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ema",
+      "organization_id": "org-nm-ema",
+      "location_ids": [
+        "loc-nm-ema"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Disaster Relief"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Emergency & Safety Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County."
+      },
+      "organization_name": "New Madrid County Emergency Management",
+      "program_name": "County Emergency Management",
+      "resource_description": "County emergency management director (George DeLisle, II) coordinating disaster preparedness, response and recovery.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Disaster Relief",
+      "additional_service_classifications": [
+        "Family & Community > Emergency & Safety Services"
+      ],
+      "physical_address": "209 West Main, Portageville, MO 63873",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County.",
+      "telephone_number": "(573) 391-0800",
+      "email_address": null,
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "Disaster preparedness and recovery coordination",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://sema.dps.mo.gov/county/search.php?id=143",
+      "source_urls": [
+        "https://sema.dps.mo.gov/county/search.php?id=143"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ael",
+      "organization_id": "org-cgps-ael",
+      "location_ids": [
+        "loc-ael"
+      ],
+      "primary_classification": {
+        "category": "Work & Finance",
+        "subcategory": "Adult Education & Learning"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "DESE-funded AEL program with a Portageville class site."
+      },
+      "organization_name": "Cape Girardeau Adult Education and Literacy",
+      "program_name": "Adult Education & Literacy (HiSET prep) – Portageville",
+      "resource_description": "State-funded adult education and literacy classes.",
+      "primary_category": "Work & Finance",
+      "primary_subcategory": "Adult Education & Learning",
+      "additional_service_classifications": [],
+      "physical_address": "409 North Clark, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): New Madrid County. DESE-funded AEL program with a Portageville class site.",
+      "telephone_number": "(573) 334-3669",
+      "email_address": "gibbsl@capetigers.com",
+      "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "hours_of_operation": null,
+      "services_provided": "High school equivalency preparation; adult basic education",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
+      "source_urls": [
+        "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-072073",
+      "organization_id": "org-sd-072073",
+      "location_ids": [
+        "loc-sd-072073"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Gideon 37 attendance area (New Madrid County)."
+      },
+      "organization_name": "Gideon 37",
+      "program_name": "Gideon 37 – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "400 S Main St, Gideon, MO 63848",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Gideon 37 attendance area (New Madrid County).",
+      "telephone_number": "(573) 448-3471 (liaison: Tolby Richardson)",
+      "email_address": "trichardson@gideon.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-072074",
+      "organization_id": "org-sd-072074",
+      "location_ids": [
+        "loc-sd-072074"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "New Madrid County R-I attendance area (New Madrid County)."
+      },
+      "organization_name": "New Madrid County R-I",
+      "program_name": "New Madrid County R-I – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "310 Us Hwy 61, New Madrid, MO 63869",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. New Madrid County R-I attendance area (New Madrid County).",
+      "telephone_number": "(573) 688-2161 (liaison: Justin Poley)",
+      "email_address": "jpoley@nmcr1.org",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-072068",
+      "organization_id": "org-sd-072068",
+      "location_ids": [
+        "loc-sd-072068"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Portageville attendance area (New Madrid County)."
+      },
+      "organization_name": "Portageville",
+      "program_name": "Portageville – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "499 W State Hwy 162, Portageville, MO 63873",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Portageville attendance area (New Madrid County).",
+      "telephone_number": "(573) 379-5706 (liaison: Julie Hendrix)",
+      "email_address": "jhendrix@portageville.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-hl-072066",
+      "organization_id": "org-sd-072066",
+      "location_ids": [
+        "loc-sd-072066"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Homelessness"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "New Madrid"
+        ],
+        "description": "Risco R-II attendance area (New Madrid County)."
+      },
+      "organization_name": "Risco R-II",
+      "program_name": "Risco R-II – McKinney-Vento Homeless Liaison",
+      "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Homelessness",
+      "additional_service_classifications": [
+        "Youth & Education > Education"
+      ],
+      "physical_address": "Hwy 62, Risco, MO 63874",
+      "county": "New Madrid",
+      "geographic_service_coverage_text": "Physical: New Madrid County. Coverage (county): New Madrid County. Risco R-II attendance area (New Madrid County).",
+      "telephone_number": "(573) 396-5568 (liaison: Erin Dye)",
+      "email_address": "edye@risco.k12.mo.us",
+      "official_website": null,
+      "hours_of_operation": null,
+      "services_provided": "School enrollment and support for students experiencing homelessness",
+      "populations_served": "Students experiencing homelessness",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-13",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+      "source_urls": [
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+      ],
+      "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    }
+  ],
+  "needs_manual_check": [
+    {
+      "organization_name": "Portageville Nutrition Center",
+      "program_name": "Senior center status",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Aging Matters page says the Portageville Nutrition Center is currently closed.",
+      "partial_contact": null,
+      "partial_url": "https://www.agingmatters2u.com/portageville"
+    },
+    {
+      "organization_name": "New Madrid Nutrition Center",
+      "program_name": "Phone number",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "Senior Living",
+      "reason": "Aging Matters web page lists 573-746-1887 (published); its New Madrid County Resource Guide lists 'New Madrid OAKS Nutrition Center' at 573-748-2577.",
+      "partial_contact": "573-746-1887",
+      "partial_url": "https://www.agingmatters2u.com/new-madrid"
+    },
+    {
+      "organization_name": "New Madrid County homeless shelter",
+      "program_name": "Local emergency shelter",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "reason": "No official or provider source found for a New Madrid County shelter (DAEOC's Neighbors Resource Center is in Sikeston, Scott County).",
+      "partial_contact": null,
+      "partial_url": "https://www.daeoc.com/locations"
+    },
+    {
+      "organization_name": "New Madrid County Health Department",
+      "program_name": "Birth and death certificates",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Vital Records",
+      "reason": "Home page mentions birth/death certificates but no detail page with fees/hours was retrieved.",
+      "partial_contact": "573-748-5541",
+      "partial_url": "https://www.newmadridcountyhealthdept.com/"
+    }
+  ]
+}
