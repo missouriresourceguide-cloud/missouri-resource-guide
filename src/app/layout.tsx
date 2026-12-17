@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Atkinson_Hyperlegible, Fraunces } from "next/font/google";
 import { CrisisBar } from "@/components/CrisisBar";
 import { ReferralProvider } from "@/components/ReferralProvider";
@@ -50,6 +51,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <main id="main">{children}</main>
           <SiteFooter />
         </ReferralProvider>
+        <Script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "f576037c2af6447d8eca470f691b5318"}'
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
