@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: profile ? profile.programName : "Resource",
     description: summary || (profile ? `${profile.organizationName} — ${profile.programName}` : "Missouri community resource"),
+    alternates: profile ? { canonical: `/resources/${profile.id}` } : undefined,
   };
 }
 

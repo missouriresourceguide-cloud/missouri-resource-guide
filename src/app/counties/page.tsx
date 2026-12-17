@@ -5,6 +5,7 @@ import { getCounties, getProfiles } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Counties",
   description: "Browse community resources for all 114 Missouri counties and St. Louis City.",
+  alternates: { canonical: "/counties" },
 };
 
 export default function CountiesPage() {

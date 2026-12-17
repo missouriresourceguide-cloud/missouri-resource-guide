@@ -4,6 +4,7 @@ import { CrisisBar } from "@/components/CrisisBar";
 import { ReferralProvider } from "@/components/ReferralProvider";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { getCategories, getCounties } from "@/lib/catalog";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const sans = Atkinson_Hyperlegible({
@@ -21,12 +22,21 @@ const serif = Fraunces({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Missouri Resource Guide",
-    template: "%s · Missouri Resource Guide",
+    default: SITE_NAME,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    "Find community resources in all 114 Missouri counties and St. Louis City. Search by need, county, and plain language, then build a referral list.",
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

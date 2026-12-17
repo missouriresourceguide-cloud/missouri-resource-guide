@@ -4,6 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Page not found",
   description: "That page is not in the Missouri Resource Guide. Try a county, a category, or a keyword search.",
+  robots: { index: false },
 };
 
 export default function NotFound() {

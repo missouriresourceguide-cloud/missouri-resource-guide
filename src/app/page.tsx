@@ -1,5 +1,39 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getCounties, getDirectorySummary } from "@/lib/catalog";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
+/** Structured data about the site itself. It describes no individual provider. */
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: `${SITE_URL}/`,
+      name: SITE_NAME,
+      description: SITE_DESCRIPTION,
+      inLanguage: "en-US",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/resources?q={search_term_string}` },
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/icon.svg`,
+    },
+  ],
+};
 
 const formatCount = (value: number) => value.toLocaleString("en-US");
 
@@ -8,6 +42,10 @@ export default function HomePage() {
   const summary = getDirectorySummary();
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 md:py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
+      />
       <p className="text-sm font-bold tracking-[0.14em] text-[#b08c1e] uppercase">Start with a place</p>
       <h1 className="mt-2 max-w-3xl font-serif text-4xl leading-tight text-[#083a7d] md:text-6xl">Find help in your Missouri county.</h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">

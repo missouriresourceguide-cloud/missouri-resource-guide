@@ -10,7 +10,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const category = getCategories().find((item) => item.id === slug);
-  return { title: category?.name ?? "Category" };
+  return {
+    title: category?.name ?? "Category",
+    description: category
+      ? `${category.name} resources in Missouri: ${category.summary}`
+      : "Browse Missouri community resources by category.",
+    alternates: category ? { canonical: `/categories/${category.id}` } : undefined,
+  };
 }
 
 export default async function CategoryPage({ params }: { params: Promise<{ slug: string }> }) {

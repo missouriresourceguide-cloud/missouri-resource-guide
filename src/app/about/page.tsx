@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "The Missouri Resource Guide is a free statewide directory of community resources for all 114 Missouri counties and St. Louis City. It is independent and is not a government website.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

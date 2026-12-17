@@ -5,6 +5,7 @@ import { getCategories, getCounties } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Add a resource",
   description: "Suggest a Missouri community resource for review before it is added to the guide.",
+  alternates: { canonical: "/suggest" },
 };
 
 export default function SuggestPage() {
