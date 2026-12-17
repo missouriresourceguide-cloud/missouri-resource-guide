@@ -121,3 +121,95 @@ export function csvEscape(value: string): string {
   if (/[",\n]/.test(value)) return `"${value.replace(/"/g, '""')}"`;
   return value;
 }
+
+export type PhoneSegment = { text: string; href: string | null };
+
+// A 10-digit US number, optionally with a leading 1, or the short codes 211/988/911.
+const PHONE_PATTERN =
+  /(?<![\d-])(?:\+?1[\s.-]?)?(?:\(\d{3}\)[\s.-]?|\d{3}[\s./-]?)(?:\d{3}|[A-Z]{3,4})[\s.-]?(?:\d{4}|[A-Z]{4})(?![\dA-Za-z])|(?<!\d)\d{10}(?!\d)|(?<![\d-])(?:2-1-1|9-8-8|9-1-1|211|988|911)(?!\d)/g;
+
+const VANITY_DIGITS: Record<string, string> = {
+  a: "2", b: "2", c: "2", d: "3", e: "3", f: "3", g: "4", h: "4", i: "4", j: "5", k: "5", l: "5",
+  m: "6", n: "6", o: "6", p: "7", q: "7", r: "7", s: "7", t: "8", u: "8", v: "8", w: "9", x: "9", y: "9", z: "9",
+};
+
+ /** Like digitsOf, but also converts vanity letters (e.g. 827-READ) to their keypad digits. */
+function dialDigits(value: string): string {
+  return value.replace(/[A-Za-z]/g, (letter) => VANITY_DIGITS[letter.toLowerCase()] ?? "").replace(/\D/g, "");
+}
+
+/**
+ * Splits a phone field into plain-text and callable segments, keeping the displayed text unchanged.
+ * Each 10-digit number (or 211/988/911) becomes a tel: link, even when the field also has
+ * an extension, a contact name, or several numbers.
+ */
+export function splitPhoneText(phone: string | null | undefined): PhoneSegment[] {
+  if (!phone) return [];
+  const segments: PhoneSegment[] = [];
+  let last = 0;
+  for (const match of phone.matchAll(PHONE_PATTERN)) {
+    const start = match.index ?? 0;
+    const text = match[0];
+    const digits = dialDigits(text);
+    let href: string | null = null;
+    if (["211", "988", "911"].includes(digits)) href = `tel:${digits}`;
+    else if (digits.length === 10) href = `tel:+1${digits}`;
+    else if (digits.length === 11 && digits.startsWith("1")) href = `tel:+${digits}`;
+    if (!href) continue;
+    if (start > last) segments.push({ text: phone.slice(last, start), href: null });
+    segments.push({ text, href });
+    last = start + text.length;
+  }
+  if (last < phone.length) segments.push({ text: phone.slice(last), href: null });
+  if (!segments.length) segments.push({ text: phone, href: null });
+  return segments;
+}
+
+export function hasCallablePhone(phone: string | null | undefined): boolean {
+  return splitPhoneText(phone).some((segment) => segment.href);
+}
+
+/** Returns an http(s) URL safe to use as a link href, or null if the stored value is not a usable web address. */
+export function webHref(value: string | null | undefined): string | null {
+  const text = value?.trim();
+  if (!text || /\s/.test(text)) return null;
+  try {
+    const url = new URL(text);
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+const EMAIL_PATTERN = /[^\s@;,()]+@[^\s@;,()]+\.[A-Za-z]{2,}/g;
+
+/** Splits an email field into plain text and mailto: links, keeping the displayed text unchanged. */
+export function splitEmailText(value: string | null | undefined): PhoneSegment[] {
+  if (!value) return [];
+  const segments: PhoneSegment[] = [];
+  let last = 0;
+  for (const match of value.matchAll(EMAIL_PATTERN)) {
+    const start = match.index ?? 0;
+    if (start > last) segments.push({ text: value.slice(last, start), href: null });
+    segments.push({ text: match[0], href: `mailto:${match[0]}` });
+    last = start + match[0].length;
+  }
+  if (last < value.length) segments.push({ text: value.slice(last), href: null });
+  return segments;
+}
+
+/** True when a source URL is a raw data file (CSV download or ArcGIS query) rather than a readable page. */
+export function isDatasetSource(url: string): boolean {
+  return /\.csv(\?|$)/i.test(url) || /\/query\?/i.test(url) || /arcgis\/rest\/services/i.test(url);
+}
+
+export function datasetSourceLabel(url: string): string {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (host === "mo.gov" || host.endsWith(".mo.gov")) return "Source data (state dataset)";
+    if (host.endsWith(".gov")) return "Source data (government dataset)";
+  } catch {
+    // fall through
+  }
+  return "Source data (dataset)";
+}

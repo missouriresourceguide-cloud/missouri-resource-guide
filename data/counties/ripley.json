@@ -182,15 +182,8 @@
       "email_address": null
     },
     {
-      "id": "org-mvc-pb",
-      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "573-778-9689",
-      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-sbdc",
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "telephone_number": "573-651-2929",
       "email_address": null
@@ -327,6 +320,13 @@
       "official_website": null,
       "telephone_number": "(573) 996-0204",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-poplarbluff",
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -377,16 +377,6 @@
       "physical_address": "3417 Division Drive, Suite 2, West Plains, MO 65775",
       "county": "Howell",
       "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc-pb",
-      "organization_id": "org-mvc-pb",
-      "location_name": "Poplar Bluff Veteran Service Office",
-      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
-      "county": "Butler",
-      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -637,6 +627,16 @@
       "physical_address": "3277 Us Highway 160 W, Doniphan, MO 63935",
       "county": "Ripley",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-poplarbluff",
+      "organization_id": "org-mvc-poplarbluff",
+      "location_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -1119,7 +1119,7 @@
       "accessibility_accommodations": null,
       "languages_available": "Spanish application information available",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsosm.org/applicants/",
@@ -1128,7 +1128,7 @@
         "https://www.lsosm.org/contact-us/",
         "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1290,9 +1290,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc-pb",
+      "organization_id": "org-mvc-poplarbluff",
       "location_ids": [
-        "loc-mvc-pb"
+        "loc-mvc-poplarbluff"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -1317,7 +1317,7 @@
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
-      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
       "county": "Butler",
       "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties. Poplar Bluff office serving Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties.",
       "telephone_number": "573-778-9689",
@@ -1337,14 +1337,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1383,7 +1384,7 @@
         ],
         "description": "SBDC at SEMO serves Bollinger and 18 other counties."
       },
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "program_name": "Small Business Development Center",
       "resource_description": "Business advising and training for startups and existing businesses.",
       "primary_category": "Work & Finance",
@@ -1409,14 +1410,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

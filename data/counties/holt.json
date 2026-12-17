@@ -196,13 +196,6 @@
       "email_address": "stacey.wiedmer@vr.dese.mo.gov"
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
-      "official_website": "https://mvc.dps.mo.gov/service/",
-      "telephone_number": "816-387-2841",
-      "email_address": null
-    },
-    {
       "id": "org-mojc",
       "organization_name": "Missouri Job Center – St. Joseph",
       "official_website": "https://dss.mo.gov/st-joseph-job-center",
@@ -294,13 +287,6 @@
       "email_address": null
     },
     {
-      "id": "org-bb-missouri-sbdc-at-missouri-western-state-university",
-      "organization_name": "Missouri SBDC at Missouri Western State University",
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-western-state-university",
-      "telephone_number": "(816) 271-4339",
-      "email_address": null
-    },
-    {
       "id": "org-ho-ema",
       "organization_name": "Holt County Emergency Management",
       "official_website": null,
@@ -347,6 +333,13 @@
       "organization_name": "South Holt County R-I",
       "official_website": null,
       "telephone_number": "(660) 446-2282",
+      "email_address": null
+    },
+    {
+      "id": "org-mvc-stjoseph",
+      "organization_name": "Missouri Veterans Commission – St. Joseph Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "telephone_number": "816-387-2841",
       "email_address": null
     }
   ],
@@ -456,16 +449,6 @@
       "organization_id": "org-vr",
       "location_name": "Vocational Rehabilitation St. Joseph District Office",
       "physical_address": "525 Jules, Room 201, State Office Building, St. Joseph, MO 64501-1990",
-      "county": "Buchanan",
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Veterans Service Officer – St. Joseph",
-      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
       "county": "Buchanan",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -642,16 +625,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-bb-sbdc-at-missouri-western-state-university",
-      "organization_id": "org-bb-missouri-sbdc-at-missouri-western-state-university",
-      "location_name": "Missouri SBDC at Missouri Western State University",
-      "physical_address": "4525 Downs Dr, Popplewell 208, St. Joseph, MO 64507",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-ho-ema",
       "organization_id": "org-ho-ema",
       "location_name": "Holt County Emergency Management",
@@ -707,6 +680,16 @@
       "location_name": "South Holt County R-I – liaison office",
       "physical_address": "201 S Barbour, Oregon, MO 64473",
       "county": "Holt",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-stjoseph",
+      "organization_id": "org-mvc-stjoseph",
+      "location_name": "Missouri Veterans Commission – St. Joseph Veteran Service Office",
+      "physical_address": "525 Jules St., 3rd Floor, Room 314, St. Joseph, MO 64501",
+      "county": "Buchanan",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -2345,9 +2328,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-stjoseph",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-stjoseph"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -2362,17 +2345,14 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
           "Buchanan",
-          "Holt",
-          "Nodaway",
+          "Andrew",
           "Platte",
-          "Worth"
+          "Holt"
         ],
         "description": "St. Joseph Veterans Service Officer covers 7 counties including Andrew."
       },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
+      "organization_name": "Missouri Veterans Commission – St. Joseph Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "State Veterans Service Officer assisting veterans and families with VA benefits claims.",
       "primary_category": "Special Populations",
@@ -2380,9 +2360,9 @@
       "additional_service_classifications": [
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
+      "physical_address": "525 Jules St., 3rd Floor, Room 314, St. Joseph, MO 64501",
       "county": "Buchanan",
-      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Holt, Nodaway, Platte, Worth counties. St. Joseph Veterans Service Officer covers 7 counties including Andrew.",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Buchanan, Andrew, Platte, Holt counties. St. Joseph Veterans Service Officer covers 7 counties including Andrew.",
       "telephone_number": "816-387-2841",
       "email_address": null,
       "official_website": "https://mvc.dps.mo.gov/service/",
@@ -2400,15 +2380,16 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
       "source_urls": [
         "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
-        "https://mvc.dps.mo.gov/service/"
+        "https://mvc.dps.mo.gov/service/",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3567,64 +3548,27 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Barton",
-          "Bates",
-          "Benton",
-          "Buchanan",
-          "Caldwell",
-          "Camden",
-          "Carroll",
-          "Cass",
           "Clay",
-          "Clinton",
-          "Daviess",
-          "DeKalb",
-          "Gentry",
-          "Grundy",
-          "Harrison",
-          "Henry",
-          "Hickory",
-          "Holt",
           "Jackson",
-          "Jasper",
-          "Johnson",
-          "Lafayette",
-          "Linn",
-          "Livingston",
-          "McDonald",
-          "Mercer",
-          "Morgan",
-          "Newton",
-          "Nodaway",
-          "Pettis",
-          "Platte",
-          "Putnam",
-          "Ray",
-          "St. Clair",
-          "Saline",
-          "Sullivan",
-          "Vernon",
-          "Worth"
+          "Platte"
         ],
-        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+        "description": "Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Aid of Western Missouri",
       "program_name": "Civil Legal Aid",
-      "resource_description": "Civil legal aid program whose service area includes Holt County.",
+      "resource_description": "Legal Aid of Western Missouri accepts applications for civil legal aid. The Missouri Legal Services directory lists 40 counties for this program and gives the Kansas City office as 4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130.",
       "primary_category": "Work & Finance",
       "primary_subcategory": "Legal",
       "additional_service_classifications": [],
       "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(816) 474-6750",
       "email_address": null,
       "official_website": "https://lawmo.org",
       "hours_of_operation": null,
       "services_provided": "Free civil legal help for eligible low-income residents",
-      "populations_served": null,
+      "populations_served": "People in the listed counties who are seeking civil legal aid.",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
@@ -3636,7 +3580,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
@@ -3644,70 +3588,7 @@
         "https://lawmo.org/contact-locate/our-40-county-service-area/",
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-bb-sbdc-at-missouri-western-state-university",
-      "organization_id": "org-bb-missouri-sbdc-at-missouri-western-state-university",
-      "location_ids": [
-        "loc-bb-sbdc-at-missouri-western-state-university"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Small Business/Entrepreneurship"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Buchanan",
-          "Clinton",
-          "DeKalb",
-          "Gentry",
-          "Holt",
-          "Nodaway",
-          "Worth"
-        ],
-        "description": "Location page: Serving Buchanan, Clinton, DeKalb, Andrew, Holt, Gentry, Nodaway, Worth, and Atchison counties."
-      },
-      "organization_name": "Missouri SBDC at Missouri Western State University",
-      "program_name": "Small Business Development Center Advising",
-      "resource_description": "Small Business Development Center serving Holt County.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Small Business/Entrepreneurship",
-      "additional_service_classifications": [],
-      "physical_address": "4525 Downs Dr, Popplewell 208, St. Joseph, MO 64507",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Buchanan, Clinton, DeKalb, Gentry, Holt, Nodaway, Worth counties. Location page: Serving Buchanan, Clinton, DeKalb, Andrew, Holt, Gentry, Nodaway, Worth, and Atchison counties.",
-      "telephone_number": "(816) 271-4339",
-      "email_address": null,
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-western-state-university",
-      "hours_of_operation": null,
-      "services_provided": "Free small business advising; training",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-western-state-university",
-      "source_urls": [
-        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-western-state-university",
-        "https://sbdc.missouri.edu/locations"
-      ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

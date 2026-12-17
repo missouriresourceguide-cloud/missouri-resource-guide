@@ -68,7 +68,7 @@ export function publicDetail(value: string | null | undefined): string | null {
   const text = blank(value);
   if (!text || placeholder(text)) return null;
   const cleaned = tidy(
-    text
+    plainWording(text)
       .replace(/\s*\(HRSA-reported\)/gi, "")
       .replace(/\s*\(listed in the DSS guide\)/gi, "")
       .replace(/\s*\(per [^)]{0,160}\)/gi, "")
@@ -95,9 +95,31 @@ function publicDropBox(value: string | null): string | null {
   return text;
 }
 
+/** Dataset-style notes and source tags that should not appear in public copy. */
+function plainWording(value: string): string {
+  return value
+    .replace(/\s*\(\s*DESE\s+\d{4}\s*[–-]\s*\d{2,4}\s+list\s*\)/gi, "")
+    .replace(/\(\s*DHSS list\s*;\s*offerings vary by AAA\s*\)/gi, "(offerings vary by AAA)")
+    .replace(/\s*\(\s*DHSS list\s*\)/gi, "")
+    .replace(/\s*\(\s*HRSA-reported\s*\)/gi, "")
+    .replace(/\bHRSA-funded health center\b/gi, "Federally funded health center")
+    .replace(
+      /\b(?:(\d+)\s+)?active permanent service delivery (?:site\(s\)|sites|site)/gi,
+      (_, count: string | undefined) => `${count ? `${count} ` : ""}permanent service ${count === "1" ? "site" : "sites"}`,
+    )
+    .replace(/\s*\(\s*HRSA Health Center Program grantee\s*\)/gi, "")
+    .replace(/\bThe DSS guide also points to\b/gi, "The state resource guide also points to")
+    .replace(/\s*\(\s*named in the DSS guide as ([^)]*)\)/gi, " ($1)")
+    .replace(/\s*\(\s*(?:per|listed in|listed on) (?:the )?DSS\b[^)]*\)/gi, "")
+    .replace(/,\s*per (?:the )?DSS\b(?=\s*[).;,]|$)/gi, "")
+    .replace(/\s*\(\s*state license record\s*\)/gi, "")
+    .replace(/\s*\(\s*see (?:the )?source\b[^)]*\)/gi, "")
+    .replace(/\s*\(\s*see site\s*\)/gi, "");
+}
+
 function cleanSentence(sentence: string): string | null {
   const cleaned = tidy(
-    sentence
+    plainWording(sentence)
       .replace(/\bMissouri DMH-listed\s+/gi, "")
       .replace(/\s+for DBH service area\(s\)[^.]*/gi, "")
       .replace(/\s*Legal name:[^.]*/gi, "")

@@ -194,13 +194,6 @@
       "email_address": "marcinfo@marc.org"
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
-      "official_website": "https://mvc.dps.mo.gov/service/",
-      "telephone_number": "816-387-2841",
-      "email_address": null
-    },
-    {
       "id": "org-ya",
       "organization_name": "Youth Alliance",
       "official_website": "https://youth-alliance.org/",
@@ -430,6 +423,13 @@
       "official_website": null,
       "telephone_number": "(816) 640-2236",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-stjoseph",
+      "organization_name": "Missouri Veterans Commission – St. Joseph Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "telephone_number": "816-387-2841",
+      "email_address": null
     }
   ],
   "service_locations": [
@@ -469,16 +469,6 @@
       "location_name": "Missouri Vocational Rehabilitation – Kansas City North",
       "physical_address": "8030 N. Oak Trafficway, Kansas City, MO 64118-1209",
       "county": "Clay",
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Veterans Service Officer – St. Joseph",
-      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
-      "county": "Buchanan",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -839,6 +829,16 @@
       "location_name": "West Platte County R-II – liaison office",
       "physical_address": "1103 Washington, Weston, MO 64098",
       "county": "Platte",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-stjoseph",
+      "organization_id": "org-mvc-stjoseph",
+      "location_name": "Missouri Veterans Commission – St. Joseph Veteran Service Office",
+      "physical_address": "525 Jules St., 3rd Floor, Room 314, St. Joseph, MO 64501",
+      "county": "Buchanan",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -1382,9 +1382,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-stjoseph",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-stjoseph"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -1399,17 +1399,14 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
           "Buchanan",
-          "Holt",
-          "Nodaway",
+          "Andrew",
           "Platte",
-          "Worth"
+          "Holt"
         ],
         "description": "St. Joseph Veterans Service Officer covers 7 counties including Andrew."
       },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
+      "organization_name": "Missouri Veterans Commission – St. Joseph Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "State Veterans Service Officer assisting veterans and families with VA benefits claims.",
       "primary_category": "Special Populations",
@@ -1417,9 +1414,9 @@
       "additional_service_classifications": [
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
+      "physical_address": "525 Jules St., 3rd Floor, Room 314, St. Joseph, MO 64501",
       "county": "Buchanan",
-      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Holt, Nodaway, Platte, Worth counties. St. Joseph Veterans Service Officer covers 7 counties including Andrew.",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Buchanan, Andrew, Platte, Holt counties. St. Joseph Veterans Service Officer covers 7 counties including Andrew.",
       "telephone_number": "816-387-2841",
       "email_address": null,
       "official_website": "https://mvc.dps.mo.gov/service/",
@@ -1437,15 +1434,16 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
       "source_urls": [
         "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
-        "https://mvc.dps.mo.gov/service/"
+        "https://mvc.dps.mo.gov/service/",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3277,48 +3275,11 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Barton",
-          "Bates",
-          "Benton",
-          "Buchanan",
-          "Caldwell",
-          "Camden",
-          "Carroll",
-          "Cass",
           "Clay",
-          "Clinton",
-          "Daviess",
-          "DeKalb",
-          "Gentry",
-          "Grundy",
-          "Harrison",
-          "Henry",
-          "Hickory",
-          "Holt",
           "Jackson",
-          "Jasper",
-          "Johnson",
-          "Lafayette",
-          "Linn",
-          "Livingston",
-          "McDonald",
-          "Mercer",
-          "Morgan",
-          "Newton",
-          "Nodaway",
-          "Pettis",
-          "Platte",
-          "Putnam",
-          "Ray",
-          "St. Clair",
-          "Saline",
-          "Sullivan",
-          "Vernon",
-          "Worth"
+          "Platte"
         ],
-        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+        "description": "Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Aid of Western Missouri",
       "program_name": "Civil Legal Aid",
@@ -3328,13 +3289,13 @@
       "additional_service_classifications": [],
       "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(816) 474-6750",
       "email_address": null,
       "official_website": "https://lawmo.org",
       "hours_of_operation": null,
-      "services_provided": null,
-      "populations_served": null,
+      "services_provided": "Civil legal aid. Online applications are offered for the program's service area.",
+      "populations_served": "People in the listed counties who are seeking civil legal aid.",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
@@ -3346,7 +3307,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
@@ -3354,7 +3315,7 @@
         "https://lawmo.org/contact-locate/our-40-county-service-area/",
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

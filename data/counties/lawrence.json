@@ -272,7 +272,7 @@
       "organization_name": "Lawrence County Health Department",
       "official_website": "https://lawrencecohealth.com",
       "telephone_number": "(417) 466-2201",
-      "email_address": "Tana Bradshaw@lpha.mo.gov"
+      "email_address": "tana.bradshaw@lpha.mo.gov"
     },
     {
       "id": "org-bb-ozark-tri-county-health-care-consortium",
@@ -293,13 +293,6 @@
       "organization_name": "Missouri Department of Social Services – Family Support Division",
       "official_website": "https://dss.mo.gov/fsd/",
       "telephone_number": "(855) 373-4636",
-      "email_address": null
-    },
-    {
-      "id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
-      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
-      "telephone_number": "(417) 625-3128",
       "email_address": null
     },
     {
@@ -678,16 +671,6 @@
       "organization_id": "org-bb-legal-services-of-southern-missouri",
       "location_name": "Legal Services of Southern Missouri – West Plains Office",
       "physical_address": "408 Washington Avenue, Suite 200, West Plains, MO 65775",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-bb-sbdc-at-missouri-southern-state-university-mssu",
-      "organization_id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
-      "location_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
-      "physical_address": "3950 Newman Road, Joplin, MO 64801",
       "county": null,
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -2531,7 +2514,7 @@
       "county": "Lawrence",
       "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. DHSS Local Public Health Agency Directory lists this agency for Lawrence County. Specific services vary by agency (not itemized in the directory).",
       "telephone_number": "(417) 466-2201",
-      "email_address": "Tana Bradshaw@lpha.mo.gov",
+      "email_address": "tana.bradshaw@lpha.mo.gov",
       "official_website": "https://lawrencecohealth.com",
       "hours_of_operation": "Monday–Friday 8:00 AM–4:00 PM (closed 12–1)",
       "services_provided": "Immunizations; lab services; WIC",
@@ -2547,7 +2530,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=5",
@@ -2555,9 +2538,10 @@
         "https://health.mo.gov/local/find-your-local-public-health-agency?page=5",
         "https://health.mo.gov/local/find-your-local-public-health-agency/lawrence-county-health-department",
         "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD",
-        "https://www.lawrencecohealth.com/"
+        "https://www.lawrencecohealth.com/",
+        "https://mopha.org/health-departments-2/lawrence-county-health-department/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2596,7 +2580,7 @@
       "county": "Lawrence",
       "geographic_service_coverage_text": "Physical: Lawrence County. Coverage (county): Lawrence County. Lawrence County (Mt. Vernon and Aurora).",
       "telephone_number": "(417) 466-2201",
-      "email_address": "Tana Bradshaw@lpha.mo.gov",
+      "email_address": "tana.bradshaw@lpha.mo.gov",
       "official_website": "https://lawrencecohealth.com",
       "hours_of_operation": "Mt. Vernon Monday–Friday 8 AM–4 PM (closed 12–1); Aurora Tuesday–Friday 8 AM–4 PM (417-678-3256)",
       "services_provided": "WIC foods; nutrition education",
@@ -2612,14 +2596,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lawrencecohealth.com/",
       "source_urls": [
-        "https://www.lawrencecohealth.com/"
+        "https://www.lawrencecohealth.com/",
+        "https://mopha.org/health-departments-2/lawrence-county-health-department/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2816,51 +2801,21 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Barry",
-          "Bollinger",
-          "Butler",
-          "Cape Girardeau",
-          "Carter",
-          "Cedar",
-          "Christian",
           "Crawford",
-          "Dade",
-          "Dallas",
           "Dent",
-          "Douglas",
-          "Dunklin",
           "Gasconade",
-          "Greene",
           "Howell",
           "Iron",
-          "Laclede",
-          "Lawrence",
-          "Madison",
           "Maries",
-          "Mississippi",
-          "New Madrid",
           "Oregon",
-          "Ozark",
-          "Pemiscot",
-          "Perry",
           "Phelps",
-          "Polk",
           "Pulaski",
           "Reynolds",
-          "Ripley",
-          "Ste. Genevieve",
-          "St. Francois",
-          "Scott",
           "Shannon",
-          "Stoddard",
-          "Stone",
-          "Taney",
           "Texas",
-          "Wayne",
-          "Webster",
-          "Wright"
+          "Wayne"
         ],
-        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+        "description": "Counties in this listing: Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Services of Southern Missouri",
       "program_name": "Civil Legal Aid",
@@ -2870,7 +2825,7 @@
       "additional_service_classifications": [],
       "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne counties. Counties in this listing: Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(417) 881-0533",
       "email_address": null,
       "official_website": "http://www.lsosm.org",
@@ -2888,76 +2843,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsmo.org/page/1129/offices",
       "source_urls": [
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-bb-sbdc-at-missouri-southern-state-university-mssu",
-      "organization_id": "org-bb-missouri-sbdc-at-missouri-southern-state-university-mssu",
-      "location_ids": [
-        "loc-bb-sbdc-at-missouri-southern-state-university-mssu"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Small Business/Entrepreneurship"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Barton",
-          "Cedar",
-          "Dade",
-          "Jasper",
-          "Lawrence",
-          "McDonald",
-          "Newton",
-          "Vernon"
-        ],
-        "description": "Location page: Serving Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, and Vernon counties."
-      },
-      "organization_name": "Missouri SBDC at Missouri Southern State University (MSSU)",
-      "program_name": "Small Business Development Center Advising",
-      "resource_description": "Small Business Development Center at Missouri Southern State University whose region includes Lawrence County.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Small Business/Entrepreneurship",
-      "additional_service_classifications": [],
-      "physical_address": "3950 Newman Road, Joplin, MO 64801",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, Vernon counties. Location page: Serving Barton, Cedar, Dade, Jasper, Lawrence, McDonald, Newton, and Vernon counties.",
-      "telephone_number": "(417) 625-3128",
-      "email_address": null,
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
-      "hours_of_operation": null,
-      "services_provided": "Free small business advising; training",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
-      "source_urls": [
-        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
-        "https://sbdc.missouri.edu/locations"
-      ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

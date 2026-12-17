@@ -240,13 +240,6 @@
       "email_address": null
     },
     {
-      "id": "org-bb-missouri-sbdc-at-state-fair-community-college",
-      "organization_name": "Missouri SBDC at State Fair Community College",
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
-      "telephone_number": "(660) 596-7350",
-      "email_address": null
-    },
-    {
       "id": "org-bb-st-clair-county-health-center",
       "organization_name": "St. Clair County Health Center",
       "official_website": "https://www.stclaircomo.com/node/74?q=news/#content",
@@ -280,13 +273,6 @@
       "official_website": "https://www.oatstransit.org/st-clair",
       "telephone_number": "660-827-2611",
       "email_address": null
-    },
-    {
-      "id": "org-cl-mvc",
-      "organization_name": "Missouri Veterans Commission – Nevada Veteran Service Office",
-      "official_website": null,
-      "telephone_number": "417-448-1133",
-      "email_address": "VSONevada@mvc.dps.mo.gov"
     },
     {
       "id": "org-bb-compass-health",
@@ -336,6 +322,13 @@
       "official_website": null,
       "telephone_number": "(417) 646-2376",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-nevada",
+      "organization_name": "Missouri Veterans Commission – Nevada Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "417-448-1133",
+      "email_address": "VSONevada@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -570,16 +563,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-bb-sbdc-at-state-fair-community-college",
-      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
-      "location_name": "Missouri SBDC at State Fair Community College",
-      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-bb-lpha-st-clair-county-health-center",
       "organization_id": "org-bb-st-clair-county-health-center",
       "location_name": "St. Clair County Health Center",
@@ -615,16 +598,6 @@
       "location_name": "Appleton City Food Pantry",
       "physical_address": "112 W. 4th Street, Appleton City, MO 64724",
       "county": "St. Clair",
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-cl-mvc",
-      "organization_id": "org-cl-mvc",
-      "location_name": "Nevada Veteran Service Office",
-      "physical_address": "621 E. Highland Ave., Suite 4, Nevada, MO 64772",
-      "county": "Vernon",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -673,7 +646,7 @@
       "id": "loc-sd-093123",
       "organization_id": "org-sd-093123",
       "location_name": "Lakeland R-III – liaison office",
-      "physical_address": "12530 Lakeland School Dr Deepwater, , MO 64740",
+      "physical_address": "12530 Lakeland School Dr, Deepwater, MO 64740",
       "county": "St. Clair",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -695,6 +668,16 @@
       "location_name": "Roscoe C-1 – liaison office",
       "physical_address": "1515 SW 300 Rd, Osceola, MO 64776",
       "county": "St. Clair",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-nevada",
+      "organization_id": "org-mvc-nevada",
+      "location_name": "Missouri Veterans Commission – Nevada Veteran Service Office",
+      "physical_address": "621 E. Highland Ave., Suite 4, Nevada, MO 64772",
+      "county": "Vernon",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -2857,48 +2840,11 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Barton",
-          "Bates",
-          "Benton",
-          "Buchanan",
-          "Caldwell",
-          "Camden",
-          "Carroll",
-          "Cass",
           "Clay",
-          "Clinton",
-          "Daviess",
-          "DeKalb",
-          "Gentry",
-          "Grundy",
-          "Harrison",
-          "Henry",
-          "Hickory",
-          "Holt",
           "Jackson",
-          "Jasper",
-          "Johnson",
-          "Lafayette",
-          "Linn",
-          "Livingston",
-          "McDonald",
-          "Mercer",
-          "Morgan",
-          "Newton",
-          "Nodaway",
-          "Pettis",
-          "Platte",
-          "Putnam",
-          "Ray",
-          "St. Clair",
-          "Saline",
-          "Sullivan",
-          "Vernon",
-          "Worth"
+          "Platte"
         ],
-        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+        "description": "Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Aid of Western Missouri",
       "program_name": "Civil Legal Aid",
@@ -2908,13 +2854,13 @@
       "additional_service_classifications": [],
       "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(816) 474-6750",
       "email_address": null,
       "official_website": "https://lawmo.org",
       "hours_of_operation": null,
-      "services_provided": null,
-      "populations_served": null,
+      "services_provided": "Civil legal aid. Online applications are offered for the program's service area.",
+      "populations_served": "People in the listed counties who are seeking civil legal aid.",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
@@ -2926,7 +2872,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
@@ -2934,74 +2880,7 @@
         "https://lawmo.org/contact-locate/our-40-county-service-area/",
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-bb-sbdc-at-state-fair-community-college",
-      "organization_id": "org-bb-missouri-sbdc-at-state-fair-community-college",
-      "location_ids": [
-        "loc-bb-sbdc-at-state-fair-community-college"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Small Business/Entrepreneurship"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Bates",
-          "Benton",
-          "Camden",
-          "Cass",
-          "Henry",
-          "Hickory",
-          "Johnson",
-          "Laclede",
-          "Lafayette",
-          "Morgan",
-          "Pettis",
-          "St. Clair",
-          "Saline"
-        ],
-        "description": "Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties."
-      },
-      "organization_name": "Missouri SBDC at State Fair Community College",
-      "program_name": "Small Business Development Center Advising",
-      "resource_description": "Missouri SBDC at State Fair Community College – Missouri Small Business Development Center location. SBDC services are provided in a nondiscriminatory way to all legal residents and citizens in the US.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Small Business/Entrepreneurship",
-      "additional_service_classifications": [],
-      "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, St. Clair, Saline counties. Location page: Serving Bates, Benton, Camden, Cass, Henry, Hickory, Johnson, Laclede, Lafayette, Morgan, Pettis, Saline and St. Clair counties.",
-      "telephone_number": "(660) 596-7350",
-      "email_address": null,
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
-      "hours_of_operation": null,
-      "services_provided": null,
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
-      "source_urls": [
-        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
-        "https://sbdc.missouri.edu/locations"
-      ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3524,10 +3403,10 @@
       "verification_status": "verified"
     },
     {
-      "id": "prg-cl-mvc",
-      "organization_id": "org-cl-mvc",
+      "id": "prg-mvc",
+      "organization_id": "org-mvc-nevada",
       "location_ids": [
-        "loc-cl-mvc"
+        "loc-mvc-nevada"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -3550,7 +3429,7 @@
         "description": "Veterans and families in Vernon, St. Clair, Bates and Cedar counties."
       },
       "organization_name": "Missouri Veterans Commission – Nevada Veteran Service Office",
-      "program_name": "Veterans Service Officer (VA Claims Assistance) – Nevada",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Free help filing VA disability, pension and survivor claims.",
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
@@ -3577,14 +3456,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25St.%20Clair%25%27&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25St.%20Clair%25%27&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25St.%20Clair%25%27&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3883,7 +3763,7 @@
       "additional_service_classifications": [
         "Youth & Education > Education"
       ],
-      "physical_address": "12530 Lakeland School Dr Deepwater, , MO 64740",
+      "physical_address": "12530 Lakeland School Dr, Deepwater, MO 64740",
       "county": "St. Clair",
       "geographic_service_coverage_text": "Physical: St. Clair County. Coverage (county): St. Clair County. Lakeland R-III attendance area (St. Clair County).",
       "telephone_number": "(417) 644-2223 (liaison: Patricia Bauer)",
@@ -3903,14 +3783,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
       "source_urls": [
         "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

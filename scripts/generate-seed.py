@@ -2016,8 +2016,15 @@ NEEDS_MANUAL_CHECK = [
 ]
 
 
+# These four regional legal-aid seed records duplicated the county-file listings (prg-bb-legal-* plus each
+# program's local office listing), so county pages showed the same provider twice. They were merged into the
+# county files on 2026-12-16 and must not be written back to programs.json.
+MERGED_INTO_COUNTY_FILES = {"lsem", "lawmo", "mmls", "lssm"}
+
+
 def main() -> None:
     build()
+    programs[:] = [program for program in programs if program["id"] not in MERGED_INTO_COUNTY_FILES]
     ROOT.mkdir(parents=True, exist_ok=True)
     (ROOT / "taxonomy.json").write_text(json.dumps(TAXONOMY, indent=2) + "\n")
     (ROOT / "counties.json").write_text(json.dumps(counties(), indent=2) + "\n")

@@ -258,7 +258,7 @@
     },
     {
       "id": "org-mvc-independence",
-      "organization_name": "Missouri Veterans Commission – Independence Veterans Service Office",
+      "organization_name": "Missouri Veterans Commission – Independence Veteran Service Office",
       "official_website": "https://mvc.dps.mo.gov/",
       "telephone_number": "816-325-5883",
       "email_address": "VSOIndependence@mvc.dps.mo.gov"
@@ -521,16 +521,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-ry-mvc",
-      "organization_id": "org-mvc-independence",
-      "location_name": "Independence Veterans Service Office",
-      "physical_address": "15301 East 23rd Street, Independence, MO 64055",
-      "county": "Jackson",
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-ry-beacon",
       "organization_id": "org-ry-beacon",
       "location_name": "Tri-County/Beacon Mental Health – Richmond",
@@ -726,6 +716,16 @@
       "location_name": "Richmond R-XVI – liaison office",
       "physical_address": "1017 E Main St, Richmond, MO 64085",
       "county": "Ray",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-independence",
+      "organization_id": "org-mvc-independence",
+      "location_name": "Missouri Veterans Commission – Independence Veteran Service Office",
+      "physical_address": "15301 East 23rd Street, Independence, MO 64055",
+      "county": "Jackson",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -2144,10 +2144,10 @@
       "verification_status": "verified"
     },
     {
-      "id": "prg-ry-mvc",
+      "id": "prg-mvc",
       "organization_id": "org-mvc-independence",
       "location_ids": [
-        "loc-ry-mvc"
+        "loc-mvc-independence"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -2162,7 +2162,7 @@
         ],
         "description": "Veterans and families in Clay and Ray counties."
       },
-      "organization_name": "Missouri Veterans Commission – Independence Veterans Service Office",
+      "organization_name": "Missouri Veterans Commission – Independence Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Accredited veterans service officers help file VA disability, pension and survivor claims.",
       "primary_category": "Special Populations",
@@ -2188,14 +2188,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25Ray%2C%25%27%20OR%20USER_Counties_Served%20LIKE%20%27%25Ray%27&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25Ray%2C%25%27%20OR%20USER_Counties_Served%20LIKE%20%27%25Ray%27&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20%27%25Ray%2C%25%27%20OR%20USER_Counties_Served%20LIKE%20%27%25Ray%27&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2690,48 +2691,11 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Barton",
-          "Bates",
-          "Benton",
-          "Buchanan",
-          "Caldwell",
-          "Camden",
-          "Carroll",
-          "Cass",
           "Clay",
-          "Clinton",
-          "Daviess",
-          "DeKalb",
-          "Gentry",
-          "Grundy",
-          "Harrison",
-          "Henry",
-          "Hickory",
-          "Holt",
           "Jackson",
-          "Jasper",
-          "Johnson",
-          "Lafayette",
-          "Linn",
-          "Livingston",
-          "McDonald",
-          "Mercer",
-          "Morgan",
-          "Newton",
-          "Nodaway",
-          "Pettis",
-          "Platte",
-          "Putnam",
-          "Ray",
-          "St. Clair",
-          "Saline",
-          "Sullivan",
-          "Vernon",
-          "Worth"
+          "Platte"
         ],
-        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+        "description": "Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Aid of Western Missouri",
       "program_name": "Civil Legal Aid",
@@ -2741,13 +2705,13 @@
       "additional_service_classifications": [],
       "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(816) 474-6750",
       "email_address": null,
       "official_website": "https://lawmo.org",
       "hours_of_operation": null,
-      "services_provided": null,
-      "populations_served": null,
+      "services_provided": "Civil legal aid. Online applications are offered for the program's service area.",
+      "populations_served": "People in the listed counties who are seeking civil legal aid.",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
@@ -2759,7 +2723,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
@@ -2767,7 +2731,7 @@
         "https://lawmo.org/contact-locate/our-40-county-service-area/",
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

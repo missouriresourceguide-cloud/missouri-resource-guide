@@ -196,13 +196,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "816-649-1684",
-      "email_address": "VSOCameron@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-vr-chil",
       "organization_name": "Missouri Vocational Rehabilitation – Chillicothe District Office",
       "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
@@ -362,6 +355,13 @@
       "official_website": null,
       "telephone_number": "(660) 425-7467",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-cameron",
+      "organization_name": "Missouri Veterans Commission – Cameron Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "816-649-1684",
+      "email_address": "VSOCameron@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -442,16 +442,6 @@
       "physical_address": "5223 Mitchell Avenue, St. Joseph, MO 64507",
       "county": "Buchanan",
       "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Cameron Veterans Service Office (Missouri Veterans Home)",
-      "physical_address": "1111 Euclid, Cameron, MO 64429",
-      "county": "Clinton",
-      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -702,6 +692,16 @@
       "physical_address": "3400 Bulldog Ave, Bethany, MO 64424",
       "county": "Harrison",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-cameron",
+      "organization_id": "org-mvc-cameron",
+      "location_name": "Missouri Veterans Commission – Cameron Veteran Service Office",
+      "physical_address": "Missouri Veterans Home, 1111 Euclid, Cameron, MO 64429",
+      "county": "Clinton",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -1968,9 +1968,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-cameron",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-cameron"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -1994,7 +1994,7 @@
         ],
         "description": "Cameron VSO serves Clinton, DeKalb, Gentry, Caldwell, Harrison and Daviess counties."
       },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "organization_name": "Missouri Veterans Commission – Cameron Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Free help for veterans and families filing VA benefit claims and appeals.",
       "primary_category": "Special Populations",
@@ -2002,7 +2002,7 @@
       "additional_service_classifications": [
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "1111 Euclid, Cameron, MO 64429",
+      "physical_address": "Missouri Veterans Home, 1111 Euclid, Cameron, MO 64429",
       "county": "Clinton",
       "geographic_service_coverage_text": "Physical: Clinton County. Coverage (regional): Clinton, DeKalb, Gentry, Caldwell, Harrison, Daviess counties. Cameron VSO serves Clinton, DeKalb, Gentry, Caldwell, Harrison and Daviess counties.",
       "telephone_number": "816-649-1684",
@@ -2022,14 +2022,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Caldwell%25%27&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Caldwell%25%27&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Caldwell%25%27&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2926,64 +2927,27 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Barton",
-          "Bates",
-          "Benton",
-          "Buchanan",
-          "Caldwell",
-          "Camden",
-          "Carroll",
-          "Cass",
           "Clay",
-          "Clinton",
-          "Daviess",
-          "DeKalb",
-          "Gentry",
-          "Grundy",
-          "Harrison",
-          "Henry",
-          "Hickory",
-          "Holt",
           "Jackson",
-          "Jasper",
-          "Johnson",
-          "Lafayette",
-          "Linn",
-          "Livingston",
-          "McDonald",
-          "Mercer",
-          "Morgan",
-          "Newton",
-          "Nodaway",
-          "Pettis",
-          "Platte",
-          "Putnam",
-          "Ray",
-          "St. Clair",
-          "Saline",
-          "Sullivan",
-          "Vernon",
-          "Worth"
+          "Platte"
         ],
-        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+        "description": "Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Aid of Western Missouri",
       "program_name": "Civil Legal Aid",
-      "resource_description": "Civil legal aid program whose service area includes Harrison County.",
+      "resource_description": "Legal Aid of Western Missouri accepts applications for civil legal aid. The Missouri Legal Services directory lists 40 counties for this program and gives the Kansas City office as 4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130.",
       "primary_category": "Work & Finance",
       "primary_subcategory": "Legal",
       "additional_service_classifications": [],
       "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(816) 474-6750",
       "email_address": null,
       "official_website": "https://lawmo.org",
       "hours_of_operation": null,
       "services_provided": "Free civil legal help for eligible low-income residents",
-      "populations_served": null,
+      "populations_served": "People in the listed counties who are seeking civil legal aid.",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
@@ -2995,7 +2959,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
@@ -3003,7 +2967,7 @@
         "https://lawmo.org/contact-locate/our-40-county-service-area/",
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

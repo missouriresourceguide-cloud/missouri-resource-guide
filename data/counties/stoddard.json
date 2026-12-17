@@ -124,7 +124,7 @@
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       }
     ],
-    "needs_manual_check_count": 4,
+    "needs_manual_check_count": 5,
     "urgent_same_day_program_count": 4,
     "v0_lead_audit": {
       "v0_leads_checked": [
@@ -187,7 +187,7 @@
     },
     {
       "id": "org-sbdc",
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "telephone_number": "573-651-2929",
       "email_address": null
@@ -293,7 +293,7 @@
     {
       "id": "org-bb-stoddard-county-public-health-center",
       "organization_name": "Stoddard County Public Health Center",
-      "official_website": "https://www.stoddardcountyhealth.com",
+      "official_website": null,
       "telephone_number": "(573) 568-4593",
       "email_address": "Ben.Godwin@lpha.mo.gov"
     },
@@ -1392,7 +1392,7 @@
       "accessibility_accommodations": null,
       "languages_available": "Spanish application information available",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsosm.org/applicants/",
@@ -1401,7 +1401,7 @@
         "https://www.lsosm.org/contact-us/",
         "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1515,7 +1515,7 @@
         ],
         "description": "SBDC at SEMO serves Bollinger and 18 other counties."
       },
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "program_name": "Small Business Development Center",
       "resource_description": "Business advising and training for startups and existing businesses.",
       "primary_category": "Work & Finance",
@@ -1541,14 +1541,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2447,7 +2447,7 @@
       "geographic_service_coverage_text": "Physical: Stoddard County. Coverage (county): Stoddard County. DHSS Local Public Health Agency Directory lists this agency for Stoddard County. Specific services vary by agency (not itemized in the directory).",
       "telephone_number": "(573) 568-4593",
       "email_address": "Ben.Godwin@lpha.mo.gov",
-      "official_website": "https://www.stoddardcountyhealth.com",
+      "official_website": null,
       "hours_of_operation": null,
       "services_provided": "Local public health services",
       "populations_served": null,
@@ -2462,7 +2462,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://health.mo.gov/local/find-your-local-public-health-agency?page=10",
@@ -2471,7 +2471,7 @@
         "https://health.mo.gov/local/find-your-local-public-health-agency/stoddard-county-public-health-center",
         "https://data.mo.gov/api/views/qiy4-nwe9/rows.csv?accessType=DOWNLOAD"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3593,6 +3593,15 @@
       "reason": "extension.missouri.edu returned HTTP 403; Aging Matters guide lists phone 573-568-3344 only.",
       "partial_contact": "573-568-3344",
       "partial_url": null
+    },
+    {
+      "organization_name": "Stoddard County Public Health Center",
+      "program_name": "Official website",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "reason": "Website removed from the listing on 2026-12-16. DHSS lists https://www.stoddardcountyhealth.com, but the site failed to load in two separate checks (TLS failure and HTTP 500). Restore it only after it loads in a browser.",
+      "partial_contact": "(573) 568-4593",
+      "partial_url": "https://health.mo.gov/local/find-your-local-public-health-agency/stoddard-county-public-health-center"
     }
   ]
 }

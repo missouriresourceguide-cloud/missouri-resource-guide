@@ -62,7 +62,7 @@ export default async function CountyPage({
     <div className="mx-auto max-w-6xl px-4 py-8">
       <p className="text-sm font-bold tracking-wide text-muted uppercase">{county.kind === "independent-city" ? "Independent city" : "County"}</p>
       <h1 className="mt-1 font-serif text-5xl">{county.name}</h1>
-      <p className="mt-3 max-w-2xl text-muted">County seat: {county.seat}. Statewide and federal resources are included on All.</p>
+      <p className="mt-3 max-w-2xl text-muted">{county.kind === "independent-city" ? "" : `County seat: ${county.seat}. `}Statewide and federal resources are included on All.</p>
       <div className="mt-6">
         <CategoryBoard
           categories={categories}

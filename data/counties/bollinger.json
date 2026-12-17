@@ -409,13 +409,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission \u2013 Cape Girardeau Veterans Service Office",
-      "official_website": "https://mvc.dps.mo.gov/service/",
-      "telephone_number": "573-986-4034",
-      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-va",
       "organization_name": "Cape Girardeau VA Clinic (VA Poplar Bluff Health Care)",
       "official_website": "https://www.va.gov/poplar-bluff-health-care/locations/cape-girardeau-va-clinic/",
@@ -424,7 +417,7 @@
     },
     {
       "id": "org-sbdc",
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "telephone_number": "573-651-2929",
       "email_address": null
@@ -449,6 +442,13 @@
       "official_website": "https://dss.mo.gov/cd/older-youth-program/",
       "telephone_number": "(573) 238-2624 ext. 238",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-cape",
+      "organization_name": "Missouri Veterans Commission \u2013 Cape Girardeau Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/service/",
+      "telephone_number": "573-986-4034",
+      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -843,16 +843,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "MVC Cape Girardeau Veterans Service Office (Missouri Veterans Home)",
-      "physical_address": "2400 Veterans Memorial Dr. (1st floor), Cape Girardeau, MO 63701",
-      "county": "Cape Girardeau",
-      "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-va",
       "organization_id": "org-va",
       "location_name": "Cape Girardeau VA Clinic",
@@ -899,6 +889,16 @@
       "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
       "county": "Bollinger",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-cape",
+      "organization_id": "org-mvc-cape",
+      "location_name": "Missouri Veterans Commission \u2013 Cape Girardeau Veteran Service Office",
+      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr., 1st Floor, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -4357,7 +4357,7 @@
       "accessibility_accommodations": null,
       "languages_available": "Spanish application information available",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsosm.org/applicants/",
@@ -4366,7 +4366,7 @@
         "https://www.lsosm.org/contact-us/",
         "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -4772,9 +4772,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-cape",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-cape"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -4784,22 +4784,22 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Bollinger",
+          "Perry",
           "Cape Girardeau",
-          "Perry"
+          "Bollinger"
         ],
         "description": "MVC Cape Girardeau office serves Perry, Cape Girardeau and Bollinger counties."
       },
-      "organization_name": "Missouri Veterans Commission \u2013 Cape Girardeau Veterans Service Office",
+      "organization_name": "Missouri Veterans Commission \u2013 Cape Girardeau Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Missouri Veterans Commission service officers help veterans and dependents with VA benefits and claims.",
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
-      "physical_address": "2400 Veterans Memorial Dr. (1st floor), Cape Girardeau, MO 63701",
+      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr., 1st Floor, Cape Girardeau, MO 63701",
       "county": "Cape Girardeau",
-      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Bollinger, Cape Girardeau, Perry counties. MVC Cape Girardeau office serves Perry, Cape Girardeau and Bollinger counties.",
-      "telephone_number": "573-986-4034 or 573-986-4033",
+      "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Perry, Cape Girardeau, Bollinger counties. MVC Cape Girardeau office serves Perry, Cape Girardeau and Bollinger counties.",
+      "telephone_number": "573-986-4034; 573-986-4033",
       "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov",
       "official_website": "https://mvc.dps.mo.gov/service/",
       "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
@@ -4816,15 +4816,16 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Bollinger%25%27&outFields=*&f=html",
       "source_urls": [
         "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Bollinger%25%27&outFields=*&f=html",
-        "https://mvc.dps.mo.gov/service/"
+        "https://mvc.dps.mo.gov/service/",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -4863,7 +4864,7 @@
         ],
         "description": "SBDC at SEMO serves Bollinger and 18 other counties."
       },
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "program_name": "Small Business Development Center",
       "resource_description": "Business advising and training for startups and existing businesses.",
       "primary_category": "Work & Finance",
@@ -4889,14 +4890,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

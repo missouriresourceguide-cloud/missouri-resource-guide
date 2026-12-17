@@ -247,13 +247,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission \u2013 Joplin Veterans Service Office",
-      "official_website": "https://mvc.dps.mo.gov/service/serviceofficer/",
-      "telephone_number": "(417) 629-3538",
-      "email_address": "VSOJoplin@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-crowder",
       "organization_name": "Crowder College Adult Education & Literacy (AEL)",
       "official_website": "https://www.crowder.edu/services/ael/",
@@ -364,6 +357,13 @@
       "official_website": "https://www.liberalbulldogs.org/",
       "telephone_number": "(417) 843-5115",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-joplin",
+      "organization_name": "Missouri Veterans Commission \u2013 Joplin Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/service/serviceofficer/",
+      "telephone_number": "417-629-3538",
+      "email_address": "VSOJoplin@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -638,16 +638,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Veterans Service Office \u2013 Joplin",
-      "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
-      "county": "Jasper",
-      "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-crowder",
       "organization_id": "org-crowder",
       "location_name": "Crowder College AEL (administrative office)",
@@ -794,6 +784,16 @@
       "physical_address": "107 S. Paine, Liberal, MO 64762",
       "county": "Barton",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-joplin",
+      "organization_id": "org-mvc-joplin",
+      "location_name": "Missouri Veterans Commission \u2013 Joplin Veteran Service Office",
+      "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
+      "county": "Jasper",
+      "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -3166,7 +3166,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/joplin/",
@@ -3174,7 +3174,7 @@
         "https://lawmo.org/contact-locate/joplin/",
         "https://aaaregionx.org/services"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3932,21 +3932,21 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-southern-state-university-mssu"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-joplin",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-joplin"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -3956,23 +3956,23 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Barton",
-          "Jasper",
           "McDonald",
-          "Newton"
+          "Newton",
+          "Jasper",
+          "Barton"
         ],
         "description": "Joplin Veterans Service Office serves McDonald, Newton, Jasper and Barton counties."
       },
-      "organization_name": "Missouri Veterans Commission \u2013 Joplin Veterans Service Office",
-      "program_name": "Veterans Service Officer (Benefits Assistance)",
+      "organization_name": "Missouri Veterans Commission \u2013 Joplin Veteran Service Office",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Missouri Veterans Commission service officers assist veterans and their families with VA benefits claims and appeals.",
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
       "physical_address": "730 South Wall Ave., Room 6, Joplin, MO 64801",
       "county": "Jasper",
-      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): Barton, Jasper, McDonald, Newton counties. Joplin Veterans Service Office serves McDonald, Newton, Jasper and Barton counties.",
-      "telephone_number": "(417) 629-3538; (417) 629-3928",
+      "geographic_service_coverage_text": "Physical: Jasper County. Coverage (regional): McDonald, Newton, Jasper, Barton counties. Joplin Veterans Service Office serves McDonald, Newton, Jasper and Barton counties.",
+      "telephone_number": "417-629-3538",
       "email_address": "VSOJoplin@mvc.dps.mo.gov",
       "official_website": "https://mvc.dps.mo.gov/service/serviceofficer/",
       "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
@@ -3989,15 +3989,16 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://mvc.dps.mo.gov/service/serviceofficer/",
       "source_urls": [
         "https://mvc.dps.mo.gov/service/serviceofficer/",
-        "https://veteranbenefits.mo.gov/office-closures/"
+        "https://veteranbenefits.mo.gov/office-closures/",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

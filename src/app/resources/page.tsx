@@ -45,6 +45,9 @@ export default async function ResourcesPage({
   const county = filters.county ? getCounty(filters.county) : undefined;
   const showExit = sensitiveView(filters, result.matches);
   const place = county ? county.name : "Missouri";
+  const hasSelection = Boolean(
+    filters.q || filters.county || filters.category || filters.subcategory || filters.urgent || filters.scope !== "all",
+  );
   return (
     <div className="mx-auto max-w-6xl px-4 py-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
@@ -64,6 +67,17 @@ export default async function ResourcesPage({
       <div className="mt-3">
         <CategoryBoard categories={categories} profiles={counted.matches} filters={filters} />
       </div>
+      {!hasSelection ? (
+        <div className="mt-6 rounded-3xl border border-line bg-white p-5">
+          <h2 className="font-serif text-2xl">Choose a county or search to see resources</h2>
+          <p className="mt-2 text-sm">
+            Pick a county or St. Louis City in the filters above, type a keyword, or choose a category.
+            You can also{" "}
+            <Link href="/counties" className="font-bold text-[#0c4da2] underline">browse all counties and St. Louis City</Link>.
+          </p>
+        </div>
+      ) : (
+      <>
       {result.synonymLabels.length ? (
         <p className="mt-4 rounded-2xl bg-[#f7f1d7] px-4 py-3 text-sm" role="status">
           Plain-language match for “{filters.q}”: {result.synonymLabels.join(", ")}.
@@ -101,6 +115,8 @@ export default async function ResourcesPage({
           <Link className="font-bold text-[#0c4da2] underline" href={`/referral${filtersToQuery(filters)}`}>Open a printable list of these results</Link>
         </p>
       ) : null}
+      </>
+      )}
     </div>
   );
 }

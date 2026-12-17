@@ -179,13 +179,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc-sed",
-      "organization_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "660-530-5544",
-      "email_address": "VSOSedalia@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-spoe6",
       "organization_name": "Missouri First Steps – Region 6 (Central) SPOE, Center for Human Services",
       "official_website": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/07/SPOE%20Contact%20Information%207.2026_0.pdf",
@@ -331,6 +324,13 @@
       "official_website": null,
       "telephone_number": "(660) 343-5317",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-sedalia",
+      "organization_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-530-5544",
+      "email_address": "VSOSedalia@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -401,16 +401,6 @@
       "physical_address": "3201 W. 16th St., Room F255, Sedalia, MO 65301",
       "county": "Pettis",
       "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc-sed",
-      "organization_id": "org-mvc-sed",
-      "location_name": "Sedalia Veteran Service Office",
-      "physical_address": "515 South Kentucky St., Sedalia, MO",
-      "county": "Pettis",
-      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -683,6 +673,16 @@
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-sedalia",
+      "organization_id": "org-mvc-sedalia",
+      "location_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
+      "physical_address": "515 South Kentucky St., 1st Floor, Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
     }
   ],
   "programs": [
@@ -851,14 +851,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/warrensburg/",
       "source_urls": [
         "https://lawmo.org/contact-locate/warrensburg/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1278,21 +1278,21 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-state-fair-community-college"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc-sed",
+      "organization_id": "org-mvc-sedalia",
       "location_ids": [
-        "loc-mvc-sed"
+        "loc-mvc-sedalia"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -1315,7 +1315,7 @@
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
-      "physical_address": "515 South Kentucky St., Sedalia, MO",
+      "physical_address": "515 South Kentucky St., 1st Floor, Sedalia, MO 65301",
       "county": "Pettis",
       "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Saline, Benton, Pettis, Cooper counties. Sedalia office serving Saline, Benton, Pettis, Cooper counties.",
       "telephone_number": "660-530-5544",
@@ -1335,14 +1335,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

@@ -203,13 +203,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
-      "official_website": "https://mvc.dps.mo.gov/service/",
-      "telephone_number": "816-387-2841",
-      "email_address": null
-    },
-    {
       "id": "org-vr",
       "organization_name": "Missouri Vocational Rehabilitation – St. Joseph District Office",
       "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
@@ -394,7 +387,7 @@
       "id": "loc-lawmo",
       "organization_id": "org-lawmo",
       "location_name": "Legal Aid of Western Missouri – St. Joseph",
-      "physical_address": "3110 Karnes Road, St. Joseph, MO 64506",
+      "physical_address": "3110 Karnes Road, Suite 100, St. Joseph, MO 64506",
       "county": "Buchanan",
       "hours_of_operation": "Mon–Fri 8:30 AM–5:00 PM; phone intake 8:30–11:30 AM and 1:00–5:00 PM",
       "accessibility_accommodations": null,
@@ -455,16 +448,6 @@
       "organization_id": "org-sbdc",
       "location_name": "Missouri SBDC at Missouri Western State University",
       "physical_address": "4525 Downs Dr, Popplewell 208, St. Joseph, MO 64507",
-      "county": "Buchanan",
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Veterans Service Officer – St. Joseph",
-      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
       "county": "Buchanan",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -1452,6 +1435,7 @@
           "Linn",
           "Livingston",
           "Mercer",
+          "Nodaway",
           "Putnam",
           "Sullivan",
           "Worth"
@@ -1468,9 +1452,9 @@
         "Family & Community > Domestic Violence Services",
         "Senior Resources > Elder Protection & Ombudsman"
       ],
-      "physical_address": "3110 Karnes Road, St. Joseph, MO 64506",
+      "physical_address": "3110 Karnes Road, Suite 100, St. Joseph, MO 64506",
       "county": "Buchanan",
-      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Putnam, Sullivan, Worth counties. St. Joseph office lists 17 counties served including Andrew.",
+      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Caldwell, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Holt, Linn, Livingston, Mercer, Nodaway, Putnam, Sullivan, Worth counties. St. Joseph office lists 17 counties served including Andrew.",
       "telephone_number": "(816) 364-2325; toll-free (800) 892-2101",
       "email_address": null,
       "official_website": "https://lawmo.org/contact-locate/st-joseph/",
@@ -1488,7 +1472,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": "Free on-street parking",
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/st-joseph/",
@@ -1496,7 +1480,7 @@
         "https://lawmo.org/contact-locate/st-joseph/",
         "https://www.yahresources.org/what-we-do/legal-assistance/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1951,82 +1935,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-western-state-university",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-missouri-western-state-university"
       ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-mvc",
-      "organization_id": "org-mvc",
-      "location_ids": [
-        "loc-mvc"
-      ],
-      "primary_classification": {
-        "category": "Special Populations",
-        "subcategory": "Veterans Services"
-      },
-      "additional_classifications": [
-        {
-          "category": "Work & Finance",
-          "subcategory": "Benefits Navigation & Free Tax Help"
-        }
-      ],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Buchanan",
-          "Holt",
-          "Nodaway",
-          "Platte",
-          "Worth"
-        ],
-        "description": "St. Joseph Veterans Service Officer covers 7 counties including Andrew."
-      },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Program (St. Joseph)",
-      "program_name": "Veterans Service Officer (VA Claims Assistance)",
-      "resource_description": "State Veterans Service Officer assisting veterans and families with VA benefits claims.",
-      "primary_category": "Special Populations",
-      "primary_subcategory": "Veterans Services",
-      "additional_service_classifications": [
-        "Work & Finance > Benefits Navigation & Free Tax Help"
-      ],
-      "physical_address": "525 Jules St., Room 314, St. Joseph, MO 64501",
-      "county": "Buchanan",
-      "geographic_service_coverage_text": "Physical: Buchanan County. Coverage (regional): Andrew, Atchison, Buchanan, Holt, Nodaway, Platte, Worth counties. St. Joseph Veterans Service Officer covers 7 counties including Andrew.",
-      "telephone_number": "816-387-2841",
-      "email_address": null,
-      "official_website": "https://mvc.dps.mo.gov/service/",
-      "hours_of_operation": null,
-      "services_provided": "VA claims and benefits assistance.",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": "Free",
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
-      "source_urls": [
-        "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
-        "https://mvc.dps.mo.gov/service/"
-      ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

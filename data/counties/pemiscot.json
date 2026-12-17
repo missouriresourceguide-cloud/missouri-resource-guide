@@ -179,7 +179,7 @@
     },
     {
       "id": "org-sbdc",
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "telephone_number": "573-651-2929",
       "email_address": null
@@ -190,13 +190,6 @@
       "official_website": "https://dss.mo.gov/cd/older-youth-program/",
       "telephone_number": "(573) 238-2624 ext. 238",
       "email_address": null
-    },
-    {
-      "id": "org-mvc-pb",
-      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "573-778-9689",
-      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
     },
     {
       "id": "org-bb-southeast-missouri-food-bank",
@@ -417,14 +410,14 @@
     },
     {
       "id": "org-sd-078003",
-      "organization_name": "Pemiscot County R-III Jane",
+      "organization_name": "Pemiscot County R-III",
       "official_website": null,
       "telephone_number": "(573) 333-1856",
       "email_address": null
     },
     {
       "id": "org-sd-078013",
-      "organization_name": "Sch. Dist.",
+      "organization_name": "Pemiscot County Special School District",
       "official_website": null,
       "telephone_number": "(573) 359-0021",
       "email_address": null
@@ -435,6 +428,13 @@
       "official_website": null,
       "telephone_number": "(573) 695-3342",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-poplarbluff",
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -505,16 +505,6 @@
       "physical_address": "602 Highway 34 West, Marble Hill, MO 63764",
       "county": "Bollinger",
       "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc-pb",
-      "organization_id": "org-mvc-pb",
-      "location_name": "Poplar Bluff Veteran Service Office",
-      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
-      "county": "Butler",
-      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -861,7 +851,7 @@
     {
       "id": "loc-sd-078003",
       "organization_id": "org-sd-078003",
-      "location_name": "Pemiscot County R-III Jane – liaison office",
+      "location_name": "Pemiscot County R-III – liaison office",
       "physical_address": "1727 County Highway 536, Caruthersville, MO 63830",
       "county": "Pemiscot",
       "hours_of_operation": null,
@@ -871,7 +861,7 @@
     {
       "id": "loc-sd-078013",
       "organization_id": "org-sd-078013",
-      "location_name": "Sch. Dist. – liaison office",
+      "location_name": "Pemiscot County Special School District – liaison office",
       "physical_address": "1317 W State Hwy 84, Hayti, MO 63851",
       "county": "Pemiscot",
       "hours_of_operation": null,
@@ -885,6 +875,16 @@
       "physical_address": "611 Beasley Rd, Steele, MO 63877",
       "county": "Pemiscot",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-poplarbluff",
+      "organization_id": "org-mvc-poplarbluff",
+      "location_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -1536,7 +1536,7 @@
         ],
         "description": "SBDC at SEMO serves Bollinger and 18 other counties."
       },
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "program_name": "Small Business Development Center",
       "resource_description": "Business advising and training for startups and existing businesses.",
       "primary_category": "Work & Finance",
@@ -1562,14 +1562,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1653,9 +1653,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc-pb",
+      "organization_id": "org-mvc-poplarbluff",
       "location_ids": [
-        "loc-mvc-pb"
+        "loc-mvc-poplarbluff"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -1680,7 +1680,7 @@
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
-      "physical_address": "1903 Northwood Dr., Poplar Bluff, MO",
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
       "county": "Butler",
       "geographic_service_coverage_text": "Physical: Butler County. Coverage (regional): Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties. Poplar Bluff office serving Butler, Wayne, Carter, Ripley, Dunklin, Pemiscot counties.",
       "telephone_number": "573-778-9689",
@@ -1700,14 +1700,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Dunklin%25'&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3678,51 +3679,21 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Barry",
-          "Bollinger",
-          "Butler",
-          "Cape Girardeau",
-          "Carter",
-          "Cedar",
-          "Christian",
           "Crawford",
-          "Dade",
-          "Dallas",
           "Dent",
-          "Douglas",
-          "Dunklin",
           "Gasconade",
-          "Greene",
           "Howell",
           "Iron",
-          "Laclede",
-          "Lawrence",
-          "Madison",
           "Maries",
-          "Mississippi",
-          "New Madrid",
           "Oregon",
-          "Ozark",
-          "Pemiscot",
-          "Perry",
           "Phelps",
-          "Polk",
           "Pulaski",
           "Reynolds",
-          "Ripley",
-          "Ste. Genevieve",
-          "St. Francois",
-          "Scott",
           "Shannon",
-          "Stoddard",
-          "Stone",
-          "Taney",
           "Texas",
-          "Wayne",
-          "Webster",
-          "Wright"
+          "Wayne"
         ],
-        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+        "description": "Counties in this listing: Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Services of Southern Missouri",
       "program_name": "Civil Legal Aid",
@@ -3732,12 +3703,12 @@
       "additional_service_classifications": [],
       "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne counties. Counties in this listing: Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(417) 881-0533",
       "email_address": null,
       "official_website": "http://www.lsosm.org",
       "hours_of_operation": null,
-      "services_provided": null,
+      "services_provided": "Civil legal aid. Toll-free line: 1-800-444-4863. Additional offices are listed in Sikeston, Rolla, Cape Girardeau, and West Plains.",
       "populations_served": null,
       "age_requirements": null,
       "eligibility_criteria": null,
@@ -3750,14 +3721,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsmo.org/page/1129/offices",
       "source_urls": [
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -4145,10 +4116,10 @@
         "counties_served": [
           "Pemiscot"
         ],
-        "description": "Pemiscot County R-III Jane attendance area (Pemiscot County)."
+        "description": "Pemiscot County R-III attendance area (Pemiscot County)."
       },
-      "organization_name": "Pemiscot County R-III Jane",
-      "program_name": "Pemiscot County R-III Jane – McKinney-Vento Homeless Liaison",
+      "organization_name": "Pemiscot County R-III",
+      "program_name": "Pemiscot County R-III – McKinney-Vento Homeless Liaison",
       "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
       "primary_category": "Youth & Education",
       "primary_subcategory": "Youth Homelessness",
@@ -4157,8 +4128,8 @@
       ],
       "physical_address": "1727 County Highway 536, Caruthersville, MO 63830",
       "county": "Pemiscot",
-      "geographic_service_coverage_text": "Physical: Pemiscot County. Coverage (county): Pemiscot County. Pemiscot County R-III Jane attendance area (Pemiscot County).",
-      "telephone_number": "(573) 333-1856 (liaison: Claire Morris)",
+      "geographic_service_coverage_text": "Physical: Pemiscot County. Coverage (county): Pemiscot County. Pemiscot County R-III attendance area (Pemiscot County).",
+      "telephone_number": "(573) 333-1856 (liaison: Jane Claire Morris)",
       "email_address": "jmorris@r3.k12.mo.us",
       "official_website": null,
       "hours_of_operation": null,
@@ -4175,14 +4146,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
       "source_urls": [
-        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+        "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -4206,10 +4178,10 @@
         "counties_served": [
           "Pemiscot"
         ],
-        "description": "Sch. Dist. attendance area (Pemiscot County)."
+        "description": "Pemiscot County Special School District attendance area (Pemiscot County)."
       },
-      "organization_name": "Sch. Dist.",
-      "program_name": "Sch. Dist. – McKinney-Vento Homeless Liaison",
+      "organization_name": "Pemiscot County Special School District",
+      "program_name": "Pemiscot County Special School District – McKinney-Vento Homeless Liaison",
       "resource_description": "District homeless liaison (DESE 2026–27 list) who helps students experiencing homelessness enroll, attend and succeed in school.",
       "primary_category": "Youth & Education",
       "primary_subcategory": "Youth Homelessness",
@@ -4218,7 +4190,7 @@
       ],
       "physical_address": "1317 W State Hwy 84, Hayti, MO 63851",
       "county": "Pemiscot",
-      "geographic_service_coverage_text": "Physical: Pemiscot County. Coverage (county): Pemiscot County. Sch. Dist. attendance area (Pemiscot County).",
+      "geographic_service_coverage_text": "Physical: Pemiscot County. Coverage (county): Pemiscot County. Pemiscot County Special School District attendance area (Pemiscot County).",
       "telephone_number": "(573) 359-0021 (liaison: Traci Franklin)",
       "email_address": "tfranklin@pcssd.k12.mo.us",
       "official_website": null,
@@ -4236,14 +4208,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
       "source_urls": [
-        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
+        "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf",
+        "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

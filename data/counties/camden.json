@@ -109,7 +109,7 @@
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       }
     ],
-    "needs_manual_check_count": 7,
+    "needs_manual_check_count": 8,
     "urgent_same_day_program_count": 1,
     "v0_lead_audit": {
       "v0_leads_checked": [
@@ -272,13 +272,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "573-348-2641",
-      "email_address": "VSOOsageBeach@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-cadv",
       "organization_name": "Citizens Against Domestic Violence (CADV)",
       "official_website": "https://cadv-voc.org/",
@@ -347,6 +340,13 @@
       "official_website": null,
       "telephone_number": "(417) 286-3711",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-osagebeach",
+      "organization_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-348-2641",
+      "email_address": "VSOOsageBeach@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -591,16 +591,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Osage Beach Veterans Service Office (City Hall basement)",
-      "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
-      "county": "Camden",
-      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-lamb",
       "organization_id": "org-lamb",
       "location_name": "L.A.M.B. House",
@@ -707,6 +697,16 @@
       "physical_address": "7584 State Rd T, Stoutland, MO 65567",
       "county": "Camden",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-osagebeach",
+      "organization_id": "org-mvc-osagebeach",
+      "location_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
+      "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
+      "county": "Camden",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -2254,64 +2254,27 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Andrew",
-          "Atchison",
-          "Barton",
-          "Bates",
-          "Benton",
-          "Buchanan",
-          "Caldwell",
-          "Camden",
-          "Carroll",
-          "Cass",
           "Clay",
-          "Clinton",
-          "Daviess",
-          "DeKalb",
-          "Gentry",
-          "Grundy",
-          "Harrison",
-          "Henry",
-          "Hickory",
-          "Holt",
           "Jackson",
-          "Jasper",
-          "Johnson",
-          "Lafayette",
-          "Linn",
-          "Livingston",
-          "McDonald",
-          "Mercer",
-          "Morgan",
-          "Newton",
-          "Nodaway",
-          "Pettis",
-          "Platte",
-          "Putnam",
-          "Ray",
-          "St. Clair",
-          "Saline",
-          "Sullivan",
-          "Vernon",
-          "Worth"
+          "Platte"
         ],
-        "description": "Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth."
+        "description": "Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Aid of Western Missouri",
       "program_name": "Civil Legal Aid",
-      "resource_description": "Civil legal aid program whose service area includes Camden County.",
+      "resource_description": "Legal Aid of Western Missouri accepts applications for civil legal aid. The Missouri Legal Services directory lists 40 counties for this program and gives the Kansas City office as 4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130.",
       "primary_category": "Work & Finance",
       "primary_subcategory": "Legal",
       "additional_service_classifications": [],
       "physical_address": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300, Kansas City, MO 64130; 6285 The Paseo Boulevard, Kansas City, MO 64110; 304 W. Walnut, Suite 100, Independence, MO 64050; 1027 South Main, Suite LL7, Joplin, MO 64801; 3110 Karnes Rd., Suite 100, St. Joseph, MO 64506; 305 North Holden, PO Box 396, Warrensburg, MO 64093",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, St. Clair, Saline, Sullivan, Vernon, Worth counties. Counties served per LAWMO service-area county list: Andrew, Atchison, Barton, Bates, Benton, Buchanan, Caldwell, Camden, Carroll, Cass, Clay, Clinton, Daviess, DeKalb, Gentry, Grundy, Harrison, Henry, Hickory, Holt, Jackson, Jasper, Johnson, Lafayette, Linn, Livingston, McDonald, Mercer, Morgan, Newton, Nodaway, Pettis, Platte, Putnam, Ray, Saline, St. Clair, Sullivan, Vernon, Worth.",
+      "geographic_service_coverage_text": "Coverage (regional): Clay, Jackson, Platte counties. Counties in this listing: Clay, Jackson, Platte. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(816) 474-6750",
       "email_address": null,
       "official_website": "https://lawmo.org",
       "hours_of_operation": null,
       "services_provided": "Free civil legal help for eligible low-income residents",
-      "populations_served": null,
+      "populations_served": "People in the listed counties who are seeking civil legal aid.",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
@@ -2323,7 +2286,7 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://lawmo.org/contact-locate/our-40-county-service-area/",
@@ -2331,7 +2294,7 @@
         "https://lawmo.org/contact-locate/our-40-county-service-area/",
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2636,9 +2599,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-osagebeach",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-osagebeach"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -2659,7 +2622,7 @@
         ],
         "description": "Camden-area VSO serves Morgan, Miller and Camden counties."
       },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "organization_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Free help for veterans and families filing VA benefit claims and appeals.",
       "primary_category": "Special Populations",
@@ -2687,15 +2650,16 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Camden%25%27&outFields=*&f=html",
       "source_urls": [
         "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Camden%25%27&outFields=*&f=html",
-        "https://gis.mo.gov/arcgis/rest/services/DPS/VeteranService/MapServer/8"
+        "https://gis.mo.gov/arcgis/rest/services/DPS/VeteranService/MapServer/8",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3494,6 +3458,15 @@
       "reason": "MOCA's Camden County resource guide is dated 8/11/2023; not used as a verification source.",
       "partial_contact": null,
       "partial_url": "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Camden%20County%20.pdf"
+    },
+    {
+      "organization_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
+      "program_name": "Office address",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "The MVC service-officer locator (checked 2026-12-16) lists two addresses for this office with the same phone: 1000 City Parkway, Osage Beach, MO 65065 and 146 Rodeo Road, Camdenton, MO 65020. The listing keeps the first; confirm which one is current.",
+      "partial_contact": "573-348-2641",
+      "partial_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
     }
   ]
 }

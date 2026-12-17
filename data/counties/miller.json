@@ -268,13 +268,6 @@
       "email_address": null
     },
     {
-      "id": "org-bb-mid-missouri-legal-services",
-      "organization_name": "Mid-Missouri Legal Services",
-      "official_website": "https://www.mmls.org",
-      "telephone_number": "(573) 442-0116",
-      "email_address": null
-    },
-    {
       "id": "org-bb-missouri-sbdc-at-lincoln-university",
       "organization_name": "Missouri SBDC at Lincoln University",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-lincoln-university",
@@ -554,26 +547,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-bb-legal-mmls-1",
-      "organization_id": "org-bb-mid-missouri-legal-services",
-      "location_name": "Mid-Missouri Legal Services – Main Office - Columbia",
-      "physical_address": "117 North Garth, Columbia, MO 65203",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-bb-legal-mmls-2",
-      "organization_id": "org-bb-mid-missouri-legal-services",
-      "location_name": "Mid-Missouri Legal Services – Jefferson City Office",
-      "physical_address": "428 East Capitol Avenue, Suite 200, Jefferson City, MO 65101",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-bb-aaa-region-6",
       "organization_id": "org-bb-aging-best",
       "location_name": "Aging Best",
@@ -596,7 +569,7 @@
     {
       "id": "loc-mvc-osagebeach",
       "organization_id": "org-mvc-osagebeach",
-      "location_name": "Osage Beach Veteran Service Office",
+      "location_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
       "physical_address": "1000 City Parkway, Osage Beach, MO 65065",
       "county": "Camden",
       "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
@@ -2828,71 +2801,6 @@
       "verification_status": "verified"
     },
     {
-      "id": "prg-bb-legal-mmls",
-      "organization_id": "org-bb-mid-missouri-legal-services",
-      "location_ids": [
-        "loc-bb-legal-mmls-1",
-        "loc-bb-legal-mmls-2"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Legal"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Audrain",
-          "Boone",
-          "Callaway",
-          "Chariton",
-          "Cole",
-          "Cooper",
-          "Howard",
-          "Miller",
-          "Moniteau",
-          "Osage",
-          "Randolph"
-        ],
-        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph."
-      },
-      "organization_name": "Mid-Missouri Legal Services",
-      "program_name": "Civil Legal Aid",
-      "resource_description": "Mid-Missouri Legal Services civil legal help for eligible low-income Miller County residents.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Legal",
-      "additional_service_classifications": [],
-      "physical_address": "117 North Garth, Columbia, MO 65203; 428 East Capitol Avenue, Suite 200, Jefferson City, MO 65101",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph.",
-      "telephone_number": "(573) 442-0116",
-      "email_address": null,
-      "official_website": "https://www.mmls.org",
-      "hours_of_operation": null,
-      "services_provided": "Free civil legal help for eligible low-income residents",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": "Apply by phone through the office that serves your county; online applications are not accepted.",
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://www.lsmo.org/page/1129/offices",
-      "source_urls": [
-        "https://www.lsmo.org/page/1129/offices"
-      ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
       "id": "prg-bb-sbdc-at-lincoln-university",
       "organization_id": "org-bb-missouri-sbdc-at-lincoln-university",
       "location_ids": [],
@@ -3140,14 +3048,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Miller%25'&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Miller%25'&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Miller%25'&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

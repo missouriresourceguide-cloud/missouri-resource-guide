@@ -246,13 +246,6 @@
       "email_address": null
     },
     {
-      "id": "org-bb-missouri-sbdc-at-university-of-missouri-mu",
-      "organization_name": "Missouri SBDC at University of Missouri (MU)",
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-      "telephone_number": "(573) 884-7667",
-      "email_address": null
-    },
-    {
       "id": "org-serve",
       "organization_name": "SERVE, Inc.",
       "official_website": "https://www.moserve.org/",
@@ -295,13 +288,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "573-817-4273",
-      "email_address": "VSOColumbia@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-lu-ael",
       "organization_name": "Lincoln University Adult Education & Literacy",
       "official_website": "https://www.lincolnu.edu/academics/adult-education-and-literacy.html",
@@ -335,6 +321,13 @@
       "official_website": null,
       "telephone_number": "(573) 676-5225",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-columbia",
+      "organization_name": "Missouri Veterans Commission – Columbia Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-817-4273",
+      "email_address": "VSOColumbia@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -509,16 +502,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-bb-sbdc-at-university-of-missouri-mu",
-      "organization_id": "org-bb-missouri-sbdc-at-university-of-missouri-mu",
-      "location_name": "Missouri SBDC at University of Missouri (MU)",
-      "physical_address": "601 W. Business Loop 70, Parkade Center, Ste. 105, Columbia, MO 65203",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-wiley",
       "organization_id": "org-ourhouse",
       "location_name": "Wiley House (overnight shelter for adults)",
@@ -569,16 +552,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Columbia Veterans Service Office",
-      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO",
-      "county": "Boone",
-      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-lu-ael",
       "organization_id": "org-lu-ael",
       "location_name": "Lincoln University AEL office (Martin Luther King Hall, Room 19)",
@@ -625,6 +598,16 @@
       "physical_address": "10135 State Rd C, Mokane, MO 65059",
       "county": "Callaway",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-columbia",
+      "organization_id": "org-mvc-columbia",
+      "location_name": "Missouri Veterans Commission – Columbia Veteran Service Office",
+      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -1447,7 +1430,7 @@
         "Special Populations > Criminal Re-Entry",
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "physical_address": "117 North Garth Avenue, Columbia, MO 65203",
       "county": "Boone",
       "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Audrain.",
       "telephone_number": "(573) 442-0116; toll-free (800) 568-4931; TTY (800) 735-2966",
@@ -1457,17 +1440,17 @@
       "services_provided": "Family law and domestic violence; housing/eviction; consumer; estate planning; record sealing and expungement; public benefits and education law",
       "populations_served": null,
       "age_requirements": null,
-      "eligibility_criteria": null,
+      "eligibility_criteria": "Meet financial guidelines including income thresholds; live in or have a legal issue in one of the 11 counties served; legal problem MMLS can handle",
       "income_requirements": "Low-income eligibility guidelines apply",
       "cost_of_services": "Free",
       "required_documentation": null,
       "application_procedures": "Apply by phone Mon–Fri 9:00 AM–3:30 PM or online",
       "referral_requirements": null,
       "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
+      "accessibility_accommodations": "TTY (800) 735-2966; interpretation for non-English speakers and ASL users on request",
       "languages_available": "Interpretation available",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://mmls.org/",
@@ -1476,7 +1459,7 @@
         "https://mmls.org/get-legal-help/",
         "https://mmls.org/contact/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2686,67 +2669,6 @@
       "verification_status": "verified"
     },
     {
-      "id": "prg-bb-sbdc-at-university-of-missouri-mu",
-      "organization_id": "org-bb-missouri-sbdc-at-university-of-missouri-mu",
-      "location_ids": [
-        "loc-bb-sbdc-at-university-of-missouri-mu"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Small Business/Entrepreneurship"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Audrain",
-          "Boone",
-          "Callaway",
-          "Cooper",
-          "Howard",
-          "Montgomery",
-          "Randolph"
-        ],
-        "description": "Location page: Serving Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
-      },
-      "organization_name": "Missouri SBDC at University of Missouri (MU)",
-      "program_name": "Small Business Development Center Advising",
-      "resource_description": "Small Business Development Center serving central Missouri, including Callaway County.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Small Business/Entrepreneurship",
-      "additional_service_classifications": [],
-      "physical_address": "601 W. Business Loop 70, Parkade Center, Ste. 105, Columbia, MO 65203",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. Location page: Serving Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties.",
-      "telephone_number": "(573) 884-7667",
-      "email_address": null,
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-      "hours_of_operation": null,
-      "services_provided": "Free small business advising; training",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-      "source_urls": [
-        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-        "https://sbdc.missouri.edu/locations"
-      ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
       "id": "prg-cwhd-vital",
       "organization_id": "org-bb-callaway-county-health-department",
       "location_ids": [
@@ -3421,9 +3343,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-columbia",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-columbia"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -3444,7 +3366,7 @@
         ],
         "description": "Columbia VSO serves Boone, Callaway and Howard counties."
       },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "organization_name": "Missouri Veterans Commission – Columbia Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Free help for veterans and families filing VA benefit claims and appeals.",
       "primary_category": "Special Populations",
@@ -3452,10 +3374,10 @@
       "additional_service_classifications": [
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO",
+      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO 65203",
       "county": "Boone",
       "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Boone, Callaway, Howard counties. Columbia VSO serves Boone, Callaway and Howard counties.",
-      "telephone_number": "573-817-4273",
+      "telephone_number": "573-817-4273; 573-817-4272",
       "email_address": "VSOColumbia@mvc.dps.mo.gov",
       "official_website": "https://mvc.dps.mo.gov/",
       "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
@@ -3472,14 +3394,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Callaway%25%27&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Callaway%25%27&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Callaway%25%27&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

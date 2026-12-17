@@ -250,20 +250,6 @@
       "email_address": null
     },
     {
-      "id": "org-bb-mid-missouri-legal-services",
-      "organization_name": "Mid-Missouri Legal Services",
-      "official_website": "https://www.mmls.org",
-      "telephone_number": "(573) 442-0116",
-      "email_address": null
-    },
-    {
-      "id": "org-bb-missouri-sbdc-at-university-of-missouri-mu",
-      "organization_name": "Missouri SBDC at University of Missouri (MU)",
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-      "telephone_number": "(573) 884-7667",
-      "email_address": null
-    },
-    {
       "id": "org-hw-ema",
       "organization_name": "Howard County Emergency Management",
       "official_website": null,
@@ -468,36 +454,6 @@
       "physical_address": "103 Furr Street, Fayette, MO 65248",
       "county": "Howard",
       "hours_of_operation": "Normal Hours 8 am to 5 pm M-F. We continue to honor appointments and accept walk-ins.",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-bb-legal-mmls-1",
-      "organization_id": "org-bb-mid-missouri-legal-services",
-      "location_name": "Mid-Missouri Legal Services – Main Office - Columbia",
-      "physical_address": "117 North Garth, Columbia, MO 65203",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-bb-legal-mmls-2",
-      "organization_id": "org-bb-mid-missouri-legal-services",
-      "location_name": "Mid-Missouri Legal Services – Jefferson City Office",
-      "physical_address": "428 East Capitol Avenue, Suite 200, Jefferson City, MO 65101",
-      "county": null,
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-bb-sbdc-at-university-of-missouri-mu",
-      "organization_id": "org-bb-missouri-sbdc-at-university-of-missouri-mu",
-      "location_name": "Missouri SBDC at University of Missouri (MU)",
-      "physical_address": "601 W. Business Loop 70, Parkade Center, Ste. 105, Columbia, MO 65203",
-      "county": null,
-      "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -2867,132 +2823,6 @@
         "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
         "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
         "https://dss.mo.gov/dss-map"
-      ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-bb-legal-mmls",
-      "organization_id": "org-bb-mid-missouri-legal-services",
-      "location_ids": [
-        "loc-bb-legal-mmls-1",
-        "loc-bb-legal-mmls-2"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Legal"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Audrain",
-          "Boone",
-          "Callaway",
-          "Chariton",
-          "Cole",
-          "Cooper",
-          "Howard",
-          "Miller",
-          "Moniteau",
-          "Osage",
-          "Randolph"
-        ],
-        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph."
-      },
-      "organization_name": "Mid-Missouri Legal Services",
-      "program_name": "Civil Legal Aid",
-      "resource_description": "Civil legal aid program whose service area includes Howard County.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Legal",
-      "additional_service_classifications": [],
-      "physical_address": "117 North Garth, Columbia, MO 65203; 428 East Capitol Avenue, Suite 200, Jefferson City, MO 65101",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph.",
-      "telephone_number": "(573) 442-0116",
-      "email_address": null,
-      "official_website": "https://www.mmls.org",
-      "hours_of_operation": null,
-      "services_provided": "Free civil legal help for eligible low-income residents",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": "Apply by phone through the office that serves your county; online applications are not accepted.",
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://www.lsmo.org/page/1129/offices",
-      "source_urls": [
-        "https://www.lsmo.org/page/1129/offices"
-      ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-bb-sbdc-at-university-of-missouri-mu",
-      "organization_id": "org-bb-missouri-sbdc-at-university-of-missouri-mu",
-      "location_ids": [
-        "loc-bb-sbdc-at-university-of-missouri-mu"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Small Business/Entrepreneurship"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Audrain",
-          "Boone",
-          "Callaway",
-          "Cooper",
-          "Howard",
-          "Montgomery",
-          "Randolph"
-        ],
-        "description": "Location page: Serving Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
-      },
-      "organization_name": "Missouri SBDC at University of Missouri (MU)",
-      "program_name": "Small Business Development Center Advising",
-      "resource_description": "Small Business Development Center serving Howard County.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Small Business/Entrepreneurship",
-      "additional_service_classifications": [],
-      "physical_address": "601 W. Business Loop 70, Parkade Center, Ste. 105, Columbia, MO 65203",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Audrain, Boone, Callaway, Cooper, Howard, Montgomery, Randolph counties. Location page: Serving Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties.",
-      "telephone_number": "(573) 884-7667",
-      "email_address": null,
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-      "hours_of_operation": null,
-      "services_provided": "Free small business advising; training",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-      "source_urls": [
-        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
-        "https://sbdc.missouri.edu/locations"
       ],
       "last_verified": "2026-12-13",
       "verification_status": "verified"

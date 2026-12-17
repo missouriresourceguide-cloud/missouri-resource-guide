@@ -2,19 +2,18 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { telHref } from "@/lib/format";
 import { referralText } from "@/lib/profile";
 import type { ResourceProfile } from "@/lib/types";
 import { CATEGORY_COLORS } from "@/lib/category-colors";
 import { AccessBadges } from "./AccessBadges";
 import { QuickExit } from "./QuickExit";
 import { useReferral } from "./ReferralProvider";
+import { PhoneText } from "./PhoneText";
 import { SuggestCorrection } from "./SuggestCorrection";
 
 export function ResourceCard({ profile, countyName }: { profile: ResourceProfile; countyName?: string }) {
   const referral = useReferral();
   const [copied, setCopied] = useState(false);
-  const phone = telHref(profile.phone);
   const saved = referral.has(profile.id);
 
   async function copyInfo() {
@@ -59,13 +58,13 @@ export function ResourceCard({ profile, countyName }: { profile: ResourceProfile
         {profile.phone ? (
           <div>
             <dt className="font-bold">Phone</dt>
-            <dd>{phone ? <a className="underline" href={phone}>{profile.phone}</a> : profile.phone}</dd>
+            <dd><PhoneText value={profile.phone} /></dd>
           </div>
         ) : null}
         {profile.phoneLines ? (
           <div>
             <dt className="font-bold">Phone lines</dt>
-            <dd>{profile.phoneLines}</dd>
+            <dd><PhoneText value={profile.phoneLines} /></dd>
           </div>
         ) : null}
         {profile.website ? (

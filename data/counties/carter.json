@@ -167,13 +167,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "573-778-9689",
-      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-cd-oy",
       "organization_name": "Missouri Children's Division – Older Youth Program",
       "official_website": "https://dss.mo.gov/cd/older-youth-program/",
@@ -237,13 +230,6 @@
       "email_address": null
     },
     {
-      "id": "org-bb-missouri-sbdc-at-southeast-missouri-state-university-semo",
-      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
-      "telephone_number": "(573) 651-2929",
-      "email_address": null
-    },
-    {
       "id": "org-vr-wp",
       "organization_name": "Missouri Vocational Rehabilitation – West Plains District Office",
       "official_website": "https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation/vocational-rehabilitation-offices",
@@ -284,6 +270,13 @@
       "official_website": null,
       "telephone_number": "(573) 323-4281",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-poplarbluff",
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-778-9689",
+      "email_address": "VSOPoplarBluff@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -314,16 +307,6 @@
       "physical_address": "1704 Broadway, #102, Cape Girardeau, MO 63701",
       "county": "Cape Girardeau",
       "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Poplar Bluff Veterans Service Office",
-      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
-      "county": "Butler",
-      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -394,16 +377,6 @@
       "physical_address": "1306 Broadway Street, Van Buren, MO 63965",
       "county": "Carter",
       "hours_of_operation": "Normal Hours 8 am to 5 pm M, T, Th, F and 9 am to 5 pm W. We continue to honor appointments and accept walk-ins.",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-bb-sbdc-at-southeast-missouri-state-university-semo",
-      "organization_id": "org-bb-missouri-sbdc-at-southeast-missouri-state-university-semo",
-      "location_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
-      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
-      "county": null,
-      "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -484,6 +457,16 @@
       "physical_address": "906 Broadway, Van Buren, MO 63965",
       "county": "Carter",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-poplarbluff",
+      "organization_id": "org-mvc-poplarbluff",
+      "location_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
+      "physical_address": "1903 Northwood Dr., Suite 6, Poplar Bluff, MO 63901",
+      "county": "Butler",
+      "hours_of_operation": "Monday–Thursday 8:00 AM–4:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -966,7 +949,7 @@
       "accessibility_accommodations": null,
       "languages_available": "Spanish application information available",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsosm.org/applicants/",
@@ -975,14 +958,14 @@
         "https://www.lsosm.org/contact-us/",
         "https://www.lsosm.org/wp-content/uploads/_pda/2026/05/2024-Annual-Report-2-1.pdf"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-poplarbluff",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-poplarbluff"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -1006,7 +989,7 @@
         ],
         "description": "Poplar Bluff VSO serves Butler, Wayne, Carter, Ripley, Dunklin and Pemiscot counties."
       },
-      "organization_name": "Missouri Veterans Commission – Veterans Service Officer",
+      "organization_name": "Missouri Veterans Commission – Poplar Bluff Veteran Service Office",
       "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Free help for veterans and families filing VA benefit claims and appeals.",
       "primary_category": "Special Populations",
@@ -1034,14 +1017,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Butler%25%27&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Butler%25%27&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Butler%25%27&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1645,79 +1629,6 @@
         "https://data.mo.gov/api/views/dsx5-5mwh/rows.csv?accessType=DOWNLOAD",
         "https://data.mo.gov/Social-Services/Family-Support-Division-Resource-Centers/dsx5-5mwh",
         "https://dss.mo.gov/dss-map"
-      ],
-      "last_verified": "2026-12-13",
-      "verification_status": "verified"
-    },
-    {
-      "id": "prg-bb-sbdc-at-southeast-missouri-state-university-semo",
-      "organization_id": "org-bb-missouri-sbdc-at-southeast-missouri-state-university-semo",
-      "location_ids": [
-        "loc-bb-sbdc-at-southeast-missouri-state-university-semo"
-      ],
-      "primary_classification": {
-        "category": "Work & Finance",
-        "subcategory": "Small Business/Entrepreneurship"
-      },
-      "additional_classifications": [],
-      "geographic_service_coverage": {
-        "scope_type": "regional",
-        "counties_served": [
-          "Bollinger",
-          "Butler",
-          "Cape Girardeau",
-          "Carter",
-          "Dunklin",
-          "Iron",
-          "Madison",
-          "Mississippi",
-          "New Madrid",
-          "Pemiscot",
-          "Perry",
-          "Reynolds",
-          "Ripley",
-          "Ste. Genevieve",
-          "St. Francois",
-          "Scott",
-          "Stoddard",
-          "Washington",
-          "Wayne"
-        ],
-        "description": "Location page: Serving Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington and Wayne counties."
-      },
-      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
-      "program_name": "Small Business Development Center Advising",
-      "resource_description": "Small Business Development Center serving southeast Missouri.",
-      "primary_category": "Work & Finance",
-      "primary_subcategory": "Small Business/Entrepreneurship",
-      "additional_service_classifications": [],
-      "physical_address": "920 Broadway, Cape Girardeau, MO 63701",
-      "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Stoddard, Washington, Wayne counties. Location page: Serving Bollinger, Butler, Cape Girardeau, Carter, Dunklin, Iron, Madison, Mississippi, New Madrid, Pemiscot, Perry, Reynolds, Ripley, Scott, St. Francois, Ste. Genevieve, Stoddard, Washington and Wayne counties.",
-      "telephone_number": "(573) 651-2929",
-      "email_address": null,
-      "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
-      "hours_of_operation": null,
-      "services_provided": "Free small business advising; training",
-      "populations_served": null,
-      "age_requirements": null,
-      "eligibility_criteria": null,
-      "income_requirements": null,
-      "cost_of_services": null,
-      "required_documentation": null,
-      "application_procedures": null,
-      "referral_requirements": null,
-      "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
-      "languages_available": null,
-      "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
-      "current_resource_status": "verified",
-      "urgent_same_day": false,
-      "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
-      "source_urls": [
-        "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
-        "https://sbdc.missouri.edu/locations"
       ],
       "last_verified": "2026-12-13",
       "verification_status": "verified"

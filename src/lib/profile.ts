@@ -18,6 +18,112 @@ function subcategoryName(categories: Category[], categoryId: string, subcategory
   return category?.subcategories.find((item) => item.id === subcategoryId)?.name ?? subcategoryId;
 }
 
+const STREET_WORDS: Record<string, string> = {
+  street: "st",
+  avenue: "ave",
+  road: "rd",
+  drive: "dr",
+  boulevard: "blvd",
+  highway: "hwy",
+  lane: "ln",
+  place: "pl",
+  court: "ct",
+  parkway: "pkwy",
+  terrace: "ter",
+  circle: "cir",
+  suite: "ste",
+  north: "n",
+  south: "s",
+  east: "e",
+  west: "w",
+  saint: "st",
+};
+
+function normalizeAddress(value: string | null): string {
+  const text = (value ?? "")
+    .toLowerCase()
+    .replace(/\(mail:[^)]*\)/g, " ")
+    .replace(/\b\d{5}(-\d{4})?\b/g, " ")
+    .replace(/,?\s*\bmo\b\.?/g, " ");
+  return (text.match(/[a-z0-9]+/g) ?? []).map((token) => STREET_WORDS[token] ?? token).join(" ");
+}
+
+function normalizeName(value: string | null): string {
+  return (value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+}
+
+function filledCount(location: ServiceLocation): number {
+  return [location.phone, location.hours, location.accessibility, location.transit].filter((value) => blank(value)).length;
+}
+
+/**
+ * Programs that appear in several county files can collect the same location more than once,
+ * sometimes written slightly differently ("St." vs "Street", with or without ZIP).
+ * Keep one entry per location name + address, preferring the most complete record.
+ */
+export function dedupeLocations(locations: ServiceLocation[]): ServiceLocation[] {
+  const order: string[] = [];
+  const best = new Map<string, ServiceLocation>();
+  for (const location of locations) {
+    const key = `${normalizeName(location.name)}|${normalizeAddress(location.address)}`;
+    const current = best.get(key);
+    if (!current) {
+      best.set(key, location);
+      order.push(key);
+      continue;
+    }
+    const currentScore = filledCount(current) * 1000 + (current.address?.length ?? 0) + (current.hours?.length ?? 0);
+    const nextScore = filledCount(location) * 1000 + (location.address?.length ?? 0) + (location.hours?.length ?? 0);
+    if (nextScore > currentScore) best.set(key, location);
+  }
+  return order.map((key) => {
+    const location = best.get(key) as ServiceLocation;
+    const hours = publicDetail(location.hours);
+    return hours === location.hours ? location : { ...location, hours };
+  });
+}
+
+/**
+ * Some stored hours list the same office several times, e.g.
+ * "Compass Health Inc.: 40 hours per week; Compass Health Inc.: 40 hours per week".
+ * Drop exact repeats of "Office: hours" entries only; day-by-day lists are left alone.
+ */
+function dedupeHours(value: string | null): string | null {
+  if (!value || !value.includes(";")) return value;
+  const parts = value.split("; ");
+  const seen = new Set<string>();
+  const kept = parts.filter((part) => {
+    if (!/\S: /.test(part)) return true;
+    const key = part.trim().toLowerCase().replace(/[^a-z0-9]+/g, "");
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return kept.join("; ");
+}
+
+const GENERIC_FSD_TITLE = /^Family Support Division Resource Center\b/i;
+
+/**
+ * Every Family Support Division resource center shares one generic title.
+ * Append the office name from the listing's own address ("Jennings Resource Center: ...")
+ * so offices can be told apart.
+ */
+function distinguishOffice(programName: string, address: string): string {
+  if (!GENERIC_FSD_TITLE.test(programName) || !address) return programName;
+  const first = address.split(" · ")[0];
+  const colon = first.indexOf(": ");
+  if (colon <= 0) return programName;
+  const office = first
+    .slice(0, colon)
+    .replace(/\s*\([^)]*\)\s*$/, "")
+    .replace(/^(FSD|Family Support Division)\s+/i, "")
+    .replace(/\s+Resource Center$/i, "")
+    .trim();
+  if (!office || programName.toLowerCase().includes(office.toLowerCase())) return programName;
+  return `${programName} – ${office} office`;
+}
+
 export function buildProfile(
   program: Program,
   organization: Organization,
@@ -29,9 +135,11 @@ export function buildProfile(
     const county = counties.find((item) => item.id === id);
     return county ? placeLabel(county) : null;
   };
-  const linked = program.locationIds
-    .map((id) => locations.find((location) => location.id === id))
-    .filter((location): location is ServiceLocation => Boolean(location));
+  const linked = dedupeLocations(
+    program.locationIds
+      .map((id) => locations.find((location) => location.id === id))
+      .filter((location): location is ServiceLocation => Boolean(location)),
+  );
   const physicalAddress = linked
     .map((location) => [location.name, location.address].filter(Boolean).join(": "))
     .filter(Boolean)
@@ -60,12 +168,12 @@ export function buildProfile(
     (linked.map((location) => blank(location.phone)).find(Boolean) ?? null);
   const email = blank(program.email) ?? blank(organization.email);
   const website = blank(program.website) ?? blank(organization.website);
-  const hours = publicDetail(program.hours) ?? (linked.length === 1 ? publicDetail(linked[0].hours) : null);
+  const hours = dedupeHours(publicDetail(program.hours)) ?? (linked.length === 1 ? publicDetail(linked[0].hours) : null);
   const presented = presentDescription(program.description);
   const storedServices = publicDetail(program.servicesProvided);
   const accessibility =
-    blank(program.accessibility) ??
-    (linked.map((location) => blank(location.accessibility)).find(Boolean) ?? null);
+    publicDetail(program.accessibility) ??
+    (linked.map((location) => publicDetail(location.accessibility)).find(Boolean) ?? null);
   const transportation =
     blank(program.transportation) ?? (linked.map((location) => blank(location.transit)).find(Boolean) ?? null);
   const classifications = [
@@ -77,7 +185,7 @@ export function buildProfile(
   );
 
   const organizationName = displayOrganizationName(organization.name);
-  const programName = displayOrganizationName(program.name);
+  const programName = distinguishOffice(displayOrganizationName(program.name), address);
 
   return {
     id: program.id,
@@ -112,7 +220,7 @@ export function buildProfile(
     ageRequirements: blank(program.ageRequirements),
     eligibility: blank(program.eligibility),
     incomeRequirements: blank(program.incomeRequirements),
-    cost: blank(program.cost),
+    cost: publicDetail(program.cost),
     costType: program.costType,
     requiredDocumentation: blank(program.requiredDocumentation),
     applicationProcedures: publicDetail(program.applicationProcedures),

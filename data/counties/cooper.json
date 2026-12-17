@@ -154,7 +154,7 @@
     },
     {
       "id": "org-sbdc",
-      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "organization_name": "Missouri SBDC at University of Missouri (MU)",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
       "telephone_number": "(573) 884-7667",
       "email_address": null
@@ -258,13 +258,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc-sed",
-      "organization_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "660-530-5544",
-      "email_address": "VSOSedalia@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-sfcc-ael",
       "organization_name": "State Fair Community College – Adult Education & Literacy",
       "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
@@ -319,6 +312,13 @@
       "official_website": null,
       "telephone_number": "(660) 841-5296",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-sedalia",
+      "organization_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "660-530-5544",
+      "email_address": "VSOSedalia@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -473,16 +473,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-mvc-sed",
-      "organization_id": "org-mvc-sed",
-      "location_name": "Sedalia Veteran Service Office",
-      "physical_address": "515 South Kentucky St., Sedalia, MO",
-      "county": "Pettis",
-      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-sd-027055",
       "organization_id": "org-sd-027055",
       "location_name": "Blackwater R-II – liaison office",
@@ -539,6 +529,16 @@
       "physical_address": "301 Hwy Drive, Prairie Home, MO 65068",
       "county": "Cooper",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-sedalia",
+      "organization_id": "org-mvc-sedalia",
+      "location_name": "Missouri Veterans Commission – Sedalia Veteran Service Office",
+      "physical_address": "515 South Kentucky St., 1st Floor, Sedalia, MO 65301",
+      "county": "Pettis",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -1020,7 +1020,7 @@
         "Special Populations > Criminal Re-Entry",
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "117 North Garth Avenue, Columbia, MO",
+      "physical_address": "117 North Garth Avenue, Columbia, MO 65203",
       "county": "Boone",
       "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Audrain.",
       "telephone_number": "(573) 442-0116; toll-free (800) 568-4931; TTY (800) 735-2966",
@@ -1030,17 +1030,17 @@
       "services_provided": "Family law and domestic violence; housing/eviction; consumer; estate planning; record sealing and expungement; public benefits and education law",
       "populations_served": null,
       "age_requirements": null,
-      "eligibility_criteria": null,
+      "eligibility_criteria": "Meet financial guidelines including income thresholds; live in or have a legal issue in one of the 11 counties served; legal problem MMLS can handle",
       "income_requirements": "Low-income eligibility guidelines apply",
       "cost_of_services": "Free",
       "required_documentation": null,
       "application_procedures": "Apply by phone Mon–Fri 9:00 AM–3:30 PM or online",
       "referral_requirements": null,
       "appointment_or_walk_in_availability": null,
-      "accessibility_accommodations": null,
+      "accessibility_accommodations": "TTY (800) 735-2966; interpretation for non-English speakers and ASL users on request",
       "languages_available": "Interpretation available",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://mmls.org/",
@@ -1049,7 +1049,7 @@
         "https://mmls.org/get-legal-help/",
         "https://mmls.org/contact/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -1301,7 +1301,7 @@
         ],
         "description": "MU SBDC serves Audrain, Boone, Callaway, Cooper, Howard, Montgomery and Randolph counties."
       },
-      "organization_name": "Missouri Small Business Development Center at the University of Missouri",
+      "organization_name": "Missouri SBDC at University of Missouri (MU)",
       "program_name": "Small Business Development Center Counseling",
       "resource_description": "Small business development center (MU Extension business outreach and technical assistance provider) serving entrepreneurs and small businesses in seven central Missouri counties.",
       "primary_category": "Work & Finance",
@@ -1327,14 +1327,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-university-of-missouri-mu"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -2565,9 +2565,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc-sed",
+      "organization_id": "org-mvc-sedalia",
       "location_ids": [
-        "loc-mvc-sed"
+        "loc-mvc-sedalia"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -2590,7 +2590,7 @@
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
-      "physical_address": "515 South Kentucky St., Sedalia, MO",
+      "physical_address": "515 South Kentucky St., 1st Floor, Sedalia, MO 65301",
       "county": "Pettis",
       "geographic_service_coverage_text": "Physical: Pettis County. Coverage (regional): Saline, Benton, Pettis, Cooper counties. Sedalia office serving Saline, Benton, Pettis, Cooper counties.",
       "telephone_number": "660-530-5544",
@@ -2610,14 +2610,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Cooper%25'&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

@@ -209,7 +209,7 @@
     },
     {
       "id": "org-sbdc",
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "official_website": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "telephone_number": "573-651-2929",
       "email_address": null
@@ -292,13 +292,6 @@
       "email_address": null
     },
     {
-      "id": "org-pe-mvc",
-      "organization_name": "Missouri Veterans Commission – Cape Girardeau Veteran Service Office",
-      "official_website": "https://mvc.dps.mo.gov/",
-      "telephone_number": "573-986-4034",
-      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-cgps-ael",
       "organization_name": "Cape Girardeau Adult Education and Literacy",
       "official_website": "https://dese.mo.gov/college-career-readiness/adult-learning-rehabilitation-services/adult-education-literacy/missouri-ael-programs",
@@ -346,6 +339,13 @@
       "official_website": null,
       "telephone_number": "(573) 547-7500",
       "email_address": null
+    },
+    {
+      "id": "org-mvc-cape",
+      "organization_name": "Missouri Veterans Commission – Cape Girardeau Veteran Service Office",
+      "official_website": "https://mvc.dps.mo.gov/",
+      "telephone_number": "573-986-4034",
+      "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -590,16 +590,6 @@
       "transportation_considerations": null
     },
     {
-      "id": "loc-pe-mvc",
-      "organization_id": "org-pe-mvc",
-      "location_name": "Cape Girardeau Veteran Service Office",
-      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr, Cape Girardeau, MO 63701",
-      "county": "Cape Girardeau",
-      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-ael",
       "organization_id": "org-cgps-ael",
       "location_name": "Cape Girardeau Adult Education and Literacy",
@@ -706,6 +696,16 @@
       "physical_address": "326 College St, Perryville, MO 63775",
       "county": "Perry",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-cape",
+      "organization_id": "org-mvc-cape",
+      "location_name": "Missouri Veterans Commission – Cape Girardeau Veteran Service Office",
+      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr., 1st Floor, Cape Girardeau, MO 63701",
+      "county": "Cape Girardeau",
+      "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -1990,7 +1990,7 @@
         ],
         "description": "SBDC at SEMO serves Bollinger and 18 other counties."
       },
-      "organization_name": "Missouri SBDC at Southeast Missouri State University",
+      "organization_name": "Missouri SBDC at Southeast Missouri State University (SEMO)",
       "program_name": "Small Business Development Center",
       "resource_description": "Business advising and training for startups and existing businesses.",
       "primary_category": "Work & Finance",
@@ -2016,14 +2016,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo",
       "source_urls": [
         "https://sbdc.missouri.edu/locations/missouri-sbdc-at-southeast-missouri-state-university-semo"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3245,9 +3245,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-pe-mvc",
+      "organization_id": "org-mvc-cape",
       "location_ids": [
-        "loc-pe-mvc"
+        "loc-mvc-cape"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -3269,10 +3269,10 @@
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [],
-      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr, Cape Girardeau, MO 63701",
+      "physical_address": "Missouri Veterans Home, 2400 Veterans Memorial Dr., 1st Floor, Cape Girardeau, MO 63701",
       "county": "Cape Girardeau",
       "geographic_service_coverage_text": "Physical: Cape Girardeau County. Coverage (regional): Perry, Cape Girardeau, Bollinger counties. Cape Girardeau office serving Perry, Cape Girardeau, Bollinger counties.",
-      "telephone_number": "573-986-4034",
+      "telephone_number": "573-986-4034; 573-986-4033",
       "email_address": "VSOCapeGirardeau@mvc.dps.mo.gov",
       "official_website": "https://mvc.dps.mo.gov/",
       "hours_of_operation": "Monday–Thursday 8 AM–4 PM; Friday 8 AM–12 PM",
@@ -3289,14 +3289,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Perry%25'&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Perry%25'&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served%20LIKE%20'%25Perry%25'&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -3493,51 +3494,21 @@
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
-          "Barry",
-          "Bollinger",
-          "Butler",
-          "Cape Girardeau",
-          "Carter",
-          "Cedar",
-          "Christian",
           "Crawford",
-          "Dade",
-          "Dallas",
           "Dent",
-          "Douglas",
-          "Dunklin",
           "Gasconade",
-          "Greene",
           "Howell",
           "Iron",
-          "Laclede",
-          "Lawrence",
-          "Madison",
           "Maries",
-          "Mississippi",
-          "New Madrid",
           "Oregon",
-          "Ozark",
-          "Pemiscot",
-          "Perry",
           "Phelps",
-          "Polk",
           "Pulaski",
           "Reynolds",
-          "Ripley",
-          "Ste. Genevieve",
-          "St. Francois",
-          "Scott",
           "Shannon",
-          "Stoddard",
-          "Stone",
-          "Taney",
           "Texas",
-          "Wayne",
-          "Webster",
-          "Wright"
+          "Wayne"
         ],
-        "description": "Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright."
+        "description": "Counties in this listing: Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne. Other counties in the program's service area are listed under their local office."
       },
       "organization_name": "Legal Services of Southern Missouri",
       "program_name": "Civil Legal Aid",
@@ -3547,12 +3518,12 @@
       "additional_service_classifications": [],
       "physical_address": "3130 S. Delaware, Springfield, MO 65804; 2201 E. Malone Avenue, Sikeston, MO 63801; 1000 N. Pine, Suite B, Rolla, MO 65401; 1704 Broadway, #2, Cape Girardeau, MO 63701; 408 Washington Avenue, Suite 200, West Plains, MO 65775",
       "county": null,
-      "geographic_service_coverage_text": "Coverage (regional): Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Ste. Genevieve, St. Francois, Scott, Shannon, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright counties. Counties served per office county lists on Missouri Legal Services (lsmo.org) Offices page: Barry, Bollinger, Butler, Cape Girardeau, Carter, Cedar, Christian, Crawford, Dade, Dallas, Dent, Douglas, Dunklin, Gasconade, Greene, Howell, Iron, Laclede, Lawrence, Madison, Maries, Mississippi, New Madrid, Oregon, Ozark, Pemiscot, Perry, Phelps, Polk, Pulaski, Reynolds, Ripley, Scott, Shannon, St. Francois, Ste. Genevieve, Stoddard, Stone, Taney, Texas, Wayne, Webster, Wright.",
+      "geographic_service_coverage_text": "Coverage (regional): Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne counties. Counties in this listing: Crawford, Dent, Gasconade, Howell, Iron, Maries, Oregon, Phelps, Pulaski, Reynolds, Shannon, Texas, Wayne. Other counties in the program's service area are listed under their local office.",
       "telephone_number": "(417) 881-0533",
       "email_address": null,
       "official_website": "http://www.lsosm.org",
       "hours_of_operation": null,
-      "services_provided": null,
+      "services_provided": "Civil legal aid. Toll-free line: 1-800-444-4863. Additional offices are listed in Sikeston, Rolla, Cape Girardeau, and West Plains.",
       "populations_served": null,
       "age_requirements": null,
       "eligibility_criteria": null,
@@ -3565,14 +3536,14 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://www.lsmo.org/page/1129/offices",
       "source_urls": [
         "https://www.lsmo.org/page/1129/offices"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {

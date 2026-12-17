@@ -80,7 +80,7 @@
       "Elder Protection & Ombudsman"
     ],
     "subcategories_without_local_provider": [],
-    "needs_manual_check_count": 14,
+    "needs_manual_check_count": 15,
     "urgent_same_day_program_count": 13,
     "v0_lead_audit": {
       "v0_rows_for_boone": 24,
@@ -170,7 +170,7 @@
     },
     {
       "id": "org-mmls",
-      "organization_name": "Mid-Missouri Legal Services (MMLS)",
+      "organization_name": "Mid-Missouri Legal Services",
       "official_website": "https://mmls.org/",
       "telephone_number": "(573) 442-0116",
       "email_address": null
@@ -330,13 +330,6 @@
       "email_address": null
     },
     {
-      "id": "org-mvc",
-      "organization_name": "Missouri Veterans Commission \u2013 Columbia Veteran Service Office",
-      "official_website": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Boone%25%27&outFields=*&f=html",
-      "telephone_number": "573-817-4273",
-      "email_address": "VSOColumbia@mvc.dps.mo.gov"
-    },
-    {
       "id": "org-cor",
       "organization_name": "City of Refuge",
       "official_website": "https://cityofrefugecolumbia.org/",
@@ -454,6 +447,13 @@
       "official_website": "https://www.sturgeon.k12.mo.us/",
       "telephone_number": null,
       "email_address": null
+    },
+    {
+      "id": "org-mvc-columbia",
+      "organization_name": "Missouri Veterans Commission \u2013 Columbia Veteran Service Office",
+      "official_website": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Boone%25%27&outFields=*&f=html",
+      "telephone_number": "573-817-4273",
+      "email_address": "VSOColumbia@mvc.dps.mo.gov"
     }
   ],
   "service_locations": [
@@ -622,16 +622,6 @@
       "organization_id": "org-cmca",
       "location_name": "CMCA Boone County Resource Center / Energy Office",
       "physical_address": "800 N. Providence Rd., Columbia, MO 65203",
-      "county": "Boone",
-      "hours_of_operation": null,
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
-      "id": "loc-cmca-hq",
-      "organization_id": "org-cmca",
-      "location_name": "CMCA Central Office",
-      "physical_address": "807 N. Providence Rd., Columbia, MO 65203",
       "county": "Boone",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -868,16 +858,6 @@
       "transportation_considerations": "DAV vans and Veterans Transportation Service (573-814-6002); beneficiary travel (573-814-6215)"
     },
     {
-      "id": "loc-mvc",
-      "organization_id": "org-mvc",
-      "location_name": "Columbia Veteran Service Office",
-      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO",
-      "county": "Boone",
-      "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
-      "accessibility_accommodations": null,
-      "transportation_considerations": null
-    },
-    {
       "id": "loc-cor",
       "organization_id": "org-cor",
       "location_name": "City of Refuge",
@@ -1054,6 +1034,16 @@
       "physical_address": "210 W Patton, Sturgeon, MO 65284",
       "county": "Boone",
       "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-mvc-columbia",
+      "organization_id": "org-mvc-columbia",
+      "location_name": "Missouri Veterans Commission \u2013 Columbia Veteran Service Office",
+      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO 65203",
+      "county": "Boone",
+      "hours_of_operation": "Mon\u2013Thu 8:00 AM\u20134:00 PM; Fri 8:00 AM\u201312:00 PM",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     }
@@ -2918,8 +2908,8 @@
         ],
         "description": "MMLS serves 11 central Missouri counties including Boone (main office in Columbia)."
       },
-      "organization_name": "Mid-Missouri Legal Services (MMLS)",
-      "program_name": "Free Civil Legal Services, Record Sealing & Veterans Law Project",
+      "organization_name": "Mid-Missouri Legal Services",
+      "program_name": "Free Civil Legal Services",
       "resource_description": "Free civil legal help for low-income people and domestic/sexual violence survivors: family law, housing, consumer, estate planning, sealing criminal records/expungement, public benefits and education. Veterans Law Project (with the Boone County Bar Association) offers legal information events for Missouri veterans. No criminal cases or traffic tickets.",
       "primary_category": "Work & Finance",
       "primary_subcategory": "Legal",
@@ -2933,7 +2923,7 @@
       "physical_address": "117 North Garth Avenue, Columbia, MO 65203",
       "county": "Boone",
       "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage, Randolph counties. MMLS serves 11 central Missouri counties including Boone (main office in Columbia).",
-      "telephone_number": "(573) 442-0116; toll-free 800-568-4931; TTY (800) 735-2966",
+      "telephone_number": "(573) 442-0116; toll-free (800) 568-4931; TTY (800) 735-2966",
       "email_address": null,
       "official_website": "https://mmls.org/",
       "hours_of_operation": null,
@@ -2950,7 +2940,7 @@
       "accessibility_accommodations": "TTY (800) 735-2966; interpretation for non-English speakers and ASL users on request",
       "languages_available": "Interpretation for non-English speakers and ASL users on request",
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://mmls.org/get-legal-help/",
@@ -2961,7 +2951,7 @@
         "https://mmls.org/veterans-law-project/",
         "https://mmls.org/sealing-criminal-records-expungement/"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -5190,9 +5180,9 @@
     },
     {
       "id": "prg-mvc",
-      "organization_id": "org-mvc",
+      "organization_id": "org-mvc-columbia",
       "location_ids": [
-        "loc-mvc"
+        "loc-mvc-columbia"
       ],
       "primary_classification": {
         "category": "Special Populations",
@@ -5214,14 +5204,14 @@
         "description": "Columbia VSO office serves Boone, Callaway and Howard counties."
       },
       "organization_name": "Missouri Veterans Commission \u2013 Columbia Veteran Service Office",
-      "program_name": "Veteran Service Officer \u2013 Benefits Claims Assistance",
+      "program_name": "Veterans Service Officer (VA Claims Assistance)",
       "resource_description": "Missouri Veterans Commission Veteran Service Officers help Veterans and families file VA benefit claims and appeals.",
       "primary_category": "Special Populations",
       "primary_subcategory": "Veterans Services",
       "additional_service_classifications": [
         "Work & Finance > Benefits Navigation & Free Tax Help"
       ],
-      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO",
+      "physical_address": "1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO 65203",
       "county": "Boone",
       "geographic_service_coverage_text": "Physical: Boone County. Coverage (regional): Boone, Callaway, Howard counties. Columbia VSO office serves Boone, Callaway and Howard counties.",
       "telephone_number": "573-817-4273; 573-817-4272",
@@ -5241,14 +5231,15 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-11",
+      "date_of_last_verification": "2026-12-16",
       "current_resource_status": "verified",
       "urgent_same_day": false,
       "source_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Boone%25%27&outFields=*&f=html",
       "source_urls": [
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Boone%25%27&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Boone%25%27&outFields=*&f=html",
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-16",
       "verification_status": "verified"
     },
     {
@@ -6613,6 +6604,15 @@
       "reason": "Compass lists a toll-free behavioral health crisis centers number but no Boone County crisis center location; Burrell's Columbia Behavioral Crisis Center is the verified local walk-in site.",
       "partial_contact": "833-356-2427",
       "partial_url": "https://compasshealthnetwork.org/"
+    },
+    {
+      "organization_name": "Missouri Veterans Commission \u2013 Columbia Veteran Service Office",
+      "program_name": "Office address",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "The MVC service-officer locator (checked 2026-12-16) lists two addresses for this office with the same phone: 1121 Business Loop 70 E, 2nd Floor, Room 2D, Columbia, MO 65203 and 900 West Nifong Blvd., Room 215A/215B, Columbia, MO 65203. The listing keeps the first; confirm which one is current.",
+      "partial_contact": "573-817-4273; 573-817-4272",
+      "partial_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
     }
   ]
 }
