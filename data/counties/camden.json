@@ -109,7 +109,7 @@
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       }
     ],
-    "needs_manual_check_count": 8,
+    "needs_manual_check_count": 6,
     "urgent_same_day_program_count": 1,
     "v0_lead_audit": {
       "v0_leads_checked": [
@@ -2657,7 +2657,9 @@
       "source_urls": [
         "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=USER_Counties_Served+LIKE+%27%25Camden%25%27&outFields=*&f=html",
         "https://gis.mo.gov/arcgis/rest/services/DPS/VeteranService/MapServer/8",
-        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
+        "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html",
+        "https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf",
+        "https://www.osagebeach-mo.gov/2321"
       ],
       "last_verified": "2026-12-16",
       "verification_status": "verified"
@@ -3397,15 +3399,6 @@
   ],
   "needs_manual_check": [
     {
-      "organization_name": "Missouri Veterans Commission – Camden VSO address discrepancy",
-      "program_name": "Veteran Service Office location",
-      "primary_category": "Special Populations",
-      "primary_subcategory": "Veterans Services",
-      "reason": "MVC's ArcGIS layer has two records for the same officer/phone (573-348-2641): 146 Rodeo Road, Camdenton and 1000 City Parkway, Osage Beach; the gis.mo.gov DPS layer agrees on Osage Beach City Hall (used).",
-      "partial_contact": "573-348-2641",
-      "partial_url": null
-    },
-    {
       "organization_name": "Lighthouse Mission (Camdenton)",
       "program_name": "Mission services at 20 Show Me Ln",
       "primary_category": "Basic Need",
@@ -3458,15 +3451,6 @@
       "reason": "MOCA's Camden County resource guide is dated 8/11/2023; not used as a verification source.",
       "partial_contact": null,
       "partial_url": "https://www.mocaonline.org/Community%20Services/Resource%20Guide/Camden%20County%20.pdf"
-    },
-    {
-      "organization_name": "Missouri Veterans Commission – Osage Beach Veteran Service Office",
-      "program_name": "Office address",
-      "primary_category": "Special Populations",
-      "primary_subcategory": "Veterans Services",
-      "reason": "The MVC service-officer locator (checked 2026-12-16) lists two addresses for this office with the same phone: 1000 City Parkway, Osage Beach, MO 65065 and 146 Rodeo Road, Camdenton, MO 65020. The listing keeps the first; confirm which one is current.",
-      "partial_contact": "573-348-2641",
-      "partial_url": "https://services6.arcgis.com/r9ddpXHABk7voAmS/arcgis/rest/services/Veteran_Service_Officer_Location/FeatureServer/0/query?where=1%3D1&outFields=*&f=html"
     }
   ]
 }
