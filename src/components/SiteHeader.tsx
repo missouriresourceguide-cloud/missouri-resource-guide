@@ -55,6 +55,8 @@ export function SiteFooter() {
           <Link href="/" className="inline-flex min-h-11 items-center font-bold underline">Home</Link>
           <Link href="/resources" className="inline-flex min-h-11 items-center font-bold underline">Find Resources</Link>
           <Link href="/about" className="inline-flex min-h-11 items-center font-bold underline">About</Link>
+          <Link href="/privacy" className="inline-flex min-h-11 items-center font-bold underline">Privacy</Link>
+          <Link href="/disclaimer" className="inline-flex min-h-11 items-center font-bold underline">Disclaimer</Link>
           <a className="inline-flex min-h-11 items-center font-bold underline" href={generalCorrectionMailto()}>Suggest a correction</a>
           <a className="inline-flex min-h-11 items-center font-bold underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </nav>

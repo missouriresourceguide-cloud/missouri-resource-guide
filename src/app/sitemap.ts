@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/coverage"), changeFrequency: "weekly", priority: 0.5 },
     { url: url("/suggest"), changeFrequency: "monthly", priority: 0.3 },
     { url: url("/referral"), changeFrequency: "monthly", priority: 0.3 },
+    { url: url("/privacy"), changeFrequency: "yearly", priority: 0.2 },
+    { url: url("/disclaimer"), changeFrequency: "yearly", priority: 0.2 },
     ...getCategories().map((category) => ({
       url: url(`/categories/${category.id}`),
       changeFrequency: "weekly" as const,

@@ -60,7 +60,7 @@ export function ReferralSheet({
       ) : (
         <ol className="mt-6 grid gap-4">
           {selected.map((profile, index) => (
-            <li key={profile.id} className="rounded-3xl border border-line bg-card p-5">
+            <li key={profile.id} className="min-w-0 rounded-3xl border border-line bg-card p-5">
               <p className="text-sm font-bold text-muted">Referral {index + 1}</p>
               <h2 className="font-serif text-2xl">{profile.programName}</h2>
               <p className="text-sm">{profile.organizationName}</p>
@@ -72,7 +72,7 @@ export function ReferralSheet({
               {profile.eligibility ? <p className="mt-2 text-sm">Eligibility: {profile.eligibility}</p> : null}
               {profile.applicationProcedures ? <p className="mt-2 text-sm">How to apply: {profile.applicationProcedures}</p> : null}
               {profile.referralRequirements ? <p className="mt-2 text-sm">Referral: {profile.referralRequirements}</p> : null}
-              <p className="mt-2 text-xs text-muted">{profile.badges.verifiedLabel ?? profile.badges.statusLabel} · {profile.sourceUrl}</p>
+              <p className="mt-2 text-xs text-muted [overflow-wrap:anywhere]">{profile.badges.verifiedLabel ?? profile.badges.statusLabel} · {profile.sourceUrl}</p>
               {!presetIds ? (
                 <button type="button" className="no-print mt-3 text-sm font-bold underline" onClick={() => stored.remove(profile.id)}>
                   Remove
