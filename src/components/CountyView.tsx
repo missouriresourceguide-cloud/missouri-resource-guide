@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CategoryBoard } from "@/components/CategoryBoard";
-import { ResourceCard } from "@/components/ResourceCard";
+import { ResourceList } from "@/components/ResourceList";
 import { getCategories, getCounties, getProfiles } from "@/lib/catalog";
 import { searchDirectory } from "@/lib/filters";
 import { countyLabel } from "@/lib/site";
@@ -85,10 +85,8 @@ export function CountyView({ county, scope }: { county: County; scope: CountySco
           <Link href="/suggest" className="mt-3 inline-flex font-bold underline">Suggest a resource</Link>
         </div>
       ) : null}
-      <div className="mt-6 grid gap-4">
-        {result.matches.map((profile) => (
-          <ResourceCard key={profile.id} profile={profile} countyName={countyLabel(county.name)} />
-        ))}
+      <div className="mt-6">
+        <ResourceList profiles={result.matches} countyName={countyLabel(county.name)} label={county.name + " resources"} />
       </div>
       <p className="mt-6">
         <Link className="font-bold underline" href={`/resources?county=${county.id}`}>Open this county in the full filter</Link>

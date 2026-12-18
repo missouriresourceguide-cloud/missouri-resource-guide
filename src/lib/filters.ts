@@ -177,6 +177,20 @@ function facetMatch(profile: ResourceProfile, filters: DirectoryFilters, categor
   return true;
 }
 
+/** Name used for alphabetical ordering: the program name shown as the listing title. */
+function sortKey(profile: ResourceProfile): string {
+  return (profile.programName || profile.organizationName || "").trim();
+}
+
+/** Case-insensitive A–Z comparison by listing name, then organization name, then id for a stable order. */
+export function compareProfilesByName(a: ResourceProfile, b: ResourceProfile): number {
+  return (
+    sortKey(a).localeCompare(sortKey(b), "en", { sensitivity: "base" }) ||
+    a.organizationName.trim().localeCompare(b.organizationName.trim(), "en", { sensitivity: "base" }) ||
+    a.id.localeCompare(b.id)
+  );
+}
+
 export type DirectoryResult = {
   matches: ResourceProfile[];
   confirmCoverage: ResourceProfile[];
@@ -199,17 +213,9 @@ export function searchDirectory(
     if (place === "match") matches.push(profile);
     if (place === "confirm") confirmCoverage.push(profile);
   }
-  const rank = (profile: ResourceProfile) => {
-    if (!filters.county) return profile.coverageScope === "local" ? 0 : 2;
-    if (profile.coverageCountyIds.includes(filters.county)) {
-      return profile.coverageScope === "local" ? 0 : 1;
-    }
-    if (profile.coverageScope === "federal") return 2;
-    return 3;
-  };
-  matches.sort(
-    (a, b) => rank(a) - rank(b) || a.organizationName.localeCompare(b.organizationName) || a.programName.localeCompare(b.programName),
-  );
+  // Every listing is shown A–Z by the resource name people see (program name), ignoring case and leading spaces.
+  matches.sort(compareProfilesByName);
+  confirmCoverage.sort(compareProfilesByName);
   const localCount = filters.county
     ? matches.filter((profile) => profile.coverageCountyIds.includes(filters.county)).length
     : matches.filter((profile) => profile.coverageScope === "local" || profile.coverageScope === "regional").length;

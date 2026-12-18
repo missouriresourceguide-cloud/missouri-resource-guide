@@ -10,7 +10,7 @@ import type { Category, County } from "@/lib/types";
 import { CategoryBoard } from "./CategoryBoard";
 import { FilterBar } from "./FilterBar";
 import { QuickExit } from "./QuickExit";
-import { ResourceCard } from "./ResourceCard";
+import { ResourceList } from "./ResourceList";
 
 const SITE_SUFFIX = " · Missouri Resource Guide";
 
@@ -124,21 +124,25 @@ export function ResourcesBrowser({
           <Link href="/" className="mt-3 inline-flex font-bold text-[#0c4da2] underline">Select a different location</Link>
         </div>
       ) : null}
-      <ul className="mt-6 flex list-none flex-col gap-4 p-0">
-        {result.matches.map((profile) => (
-          <li key={profile.id}>
-            <ResourceCard profile={profile} countyName={county ? countyLabel(county.name) : undefined} />
-          </li>
-        ))}
-      </ul>
+      {result.matches.length ? (
+        <div className="mt-4">
+          <ResourceList
+            profiles={result.matches}
+            countyName={county ? countyLabel(county.name) : undefined}
+            label={"Resources in " + place}
+          />
+        </div>
+      ) : null}
       {result.confirmCoverage.length ? (
         <section className="mt-8">
           <h2 className="font-serif text-2xl">Confirm county coverage</h2>
-          <ul className="mt-4 flex list-none flex-col gap-4 p-0">
-            {result.confirmCoverage.map((profile) => (
-              <li key={profile.id}><ResourceCard profile={profile} countyName={county ? countyLabel(county.name) : undefined} /></li>
-            ))}
-          </ul>
+          <div className="mt-4">
+            <ResourceList
+              profiles={result.confirmCoverage}
+              countyName={county ? countyLabel(county.name) : undefined}
+              label="Resources to confirm county coverage"
+            />
+          </div>
         </section>
       ) : null}
       {result.matches.length ? (

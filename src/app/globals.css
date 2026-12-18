@@ -77,3 +77,13 @@ h3,
     background: white;
   }
 }
+
+/* Collapsible resource lists: print every resource with its details open. */
+@media print {
+  .resource-details[hidden] {
+    display: block !important;
+  }
+  .resource-row-toggle svg {
+    display: none;
+  }
+}
