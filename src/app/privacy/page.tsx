@@ -15,7 +15,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-8">
       <h1 className="font-serif text-4xl text-[#083a7d]">Privacy</h1>
-      <p className="mt-3 text-muted">Last updated December 17, 2026</p>
+      <p className="mt-3 text-muted">Last updated December 19, 2026</p>
       <div className="mt-6 space-y-4">
         <p>
           The Missouri Resource Guide is a free directory. You do not need an account to use it, and the site has no sign-up.
@@ -31,7 +31,8 @@ export default function PrivacyPage() {
 
         <h2 className="pt-2 font-serif text-2xl text-[#0c4da2]">Suggestions and corrections</h2>
         <p>
-          The Add a resource form on the <Link className={linkClass} href="/suggest">Add a resource</Link> page and in the Add Resource window sends what you enter to this website&apos;s server so it can be reviewed. That can include the program or organization name, county, categories, street address, city, phone, website, email, contact person, notes, and description.
+          The Add a resource form on the <Link className={linkClass} href="/suggest">Add a resource</Link> page and in the Add Resource window does not send what you enter to our servers. Instead, it prepares a pre-filled email to{" "}
+          <a className={linkClass} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> in your own email app, containing the details you typed, such as the program or organization name, county, categories, street address, city, phone, website, email, contact person, notes, and description. You can also copy those details to paste into an email yourself. A suggestion reaches us only if you send that email, and it is not stored on this website&apos;s servers.
         </p>
         <p>
           &quot;Suggest a correction&quot; links on the site open your own email app, addressed to{" "}
