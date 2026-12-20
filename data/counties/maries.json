@@ -4,11 +4,11 @@
     "state": "MO",
     "generated_date": "2026-12-13",
     "taxonomy_version": "7 categories / 44 subcategories",
-    "total_organizations": 24,
-    "total_programs": 36,
-    "total_service_locations": 24,
+    "total_organizations": 25,
+    "total_programs": 37,
+    "total_service_locations": 25,
     "programs_physically_in_county": 4,
-    "programs_regional_or_out_of_county": 32,
+    "programs_regional_or_out_of_county": 33,
     "categories_covered_count": 7,
     "subcategories_covered_count": 34,
     "subcategories_total": 44,
@@ -306,6 +306,13 @@
       "official_website": null,
       "telephone_number": "(573) 859-3800",
       "email_address": null
+    },
+    {
+      "id": "org-ph-tcprolla",
+      "organization_name": "The Community Partnership",
+      "official_website": "https://thecommunitypartnership.org/",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org"
     }
   ],
   "service_locations": [
@@ -545,6 +552,16 @@
       "location_name": "Maries County R-II – liaison office",
       "physical_address": "503 W Third St, Belle, MO 65013",
       "county": "Maries",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-tcprolla",
+      "organization_id": "org-ph-tcprolla",
+      "location_name": "The Community Partnership – Main Office",
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
+      "county": "Phelps",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
@@ -3157,6 +3174,72 @@
         "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
       ],
       "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-tcprolla-chafee",
+      "organization_id": "org-ph-tcprolla",
+      "location_ids": [
+        "loc-ph-tcprolla"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Maries",
+          "Phelps",
+          "Pulaski",
+          "Texas"
+        ],
+        "description": "25th Judicial Circuit: Phelps, Pulaski, Texas, or Maries County."
+      },
+      "organization_name": "The Community Partnership",
+      "program_name": "Chafee Independent Living Program",
+      "resource_description": "Life skills training, support, and resources for youth in state custody, delivered through individual or group sessions to help them transition to independent adulthood. Focus areas include daily living skills, housing, money management, self-care, relationships, employment readiness, and education.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Maries, Phelps, Pulaski, Texas counties. 25th Judicial Circuit: Phelps, Pulaski, Texas, or Maries County.",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org",
+      "official_website": "https://thecommunitypartnership.org/chafee-independent-living-program/",
+      "hours_of_operation": null,
+      "services_provided": "Life skills training and supportive resources (communication skills, personal growth and development, daily living skills, housing, financial/money management, self-care, building relationships, employment readiness, education); individual or group sessions",
+      "populations_served": "Youth in state custody; youth adopted or placed under guardianship after age 16; youth who aged out of care after age 18",
+      "age_requirements": "Ages 14–21",
+      "eligibility_criteria": "Ages 14–21; resides in the 25th Judicial Circuit (Phelps, Pulaski, Texas, or Maries County); currently in state custody, adopted or placed under guardianship after age 16, or aged out of care after age 18.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referral made by an Older Youth Specialist and submitted by the assigned Case Worker.",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-20",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://thecommunitypartnership.org/chafee-independent-living-program/",
+      "source_urls": [
+        "https://thecommunitypartnership.org/chafee-independent-living-program/",
+        "https://thecommunitypartnership.org/youth-development/",
+        "https://thecommunitypartnership.org/contact/"
+      ],
+      "last_verified": "2026-12-20",
       "verification_status": "verified"
     }
   ],

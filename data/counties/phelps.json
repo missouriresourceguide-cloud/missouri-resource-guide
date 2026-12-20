@@ -4,13 +4,13 @@
     "state": "MO",
     "generated_date": "2026-12-13",
     "taxonomy_version": "7 categories / 44 subcategories",
-    "total_organizations": 31,
-    "total_programs": 45,
-    "total_service_locations": 38,
-    "programs_physically_in_county": 23,
+    "total_organizations": 32,
+    "total_programs": 49,
+    "total_service_locations": 39,
+    "programs_physically_in_county": 27,
     "programs_regional_or_out_of_county": 22,
     "categories_covered_count": 7,
-    "subcategories_covered_count": 33,
+    "subcategories_covered_count": 35,
     "subcategories_total": 44,
     "subcategories_covered": [
       "Food",
@@ -21,6 +21,7 @@
       "Hygiene, Diapers & Household Essentials",
       "Emergency & Safety Services",
       "Child Care",
+      "Parenting Assistance",
       "Vital Records",
       "Volunteer & Civic Engagement",
       "Domestic Violence Services",
@@ -41,6 +42,7 @@
       "Benefits Navigation & Free Tax Help",
       "Education",
       "Youth Homelessness",
+      "Youth Services",
       "Foster Youth & Independent Living (Chafee)",
       "Senior Living",
       "Medicare Help",
@@ -49,11 +51,11 @@
     ],
     "subcategories_covered_by_category": {
       "Basic Need": "6/8",
-      "Family & Community": "7/10",
+      "Family & Community": "8/10",
       "Health & Wellbeing": "7/8",
       "Special Populations": "1/3",
       "Work & Finance": "5/7",
-      "Youth & Education": "3/4",
+      "Youth & Education": "4/4",
       "Senior Resources": "4/4"
     },
     "subcategories_covered_only_as_additional": [
@@ -84,11 +86,6 @@
       },
       {
         "category": "Family & Community",
-        "subcategory": "Parenting Assistance",
-        "note": "No verified local/regional provider found; relies on statewide/federal programs."
-      },
-      {
-        "category": "Family & Community",
         "subcategory": "Immigration & Multicultural Services",
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       },
@@ -115,11 +112,6 @@
       {
         "category": "Work & Finance",
         "subcategory": "Unemployment",
-        "note": "No verified local/regional provider found; relies on statewide/federal programs."
-      },
-      {
-        "category": "Youth & Education",
-        "subcategory": "Youth Services",
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       }
     ],
@@ -360,6 +352,13 @@
       "official_website": null,
       "telephone_number": "(573) 265-2300",
       "email_address": null
+    },
+    {
+      "id": "org-ph-tcprolla",
+      "organization_name": "The Community Partnership",
+      "official_website": "https://thecommunitypartnership.org/",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org"
     }
   ],
   "service_locations": [
@@ -738,6 +737,16 @@
       "organization_id": "org-sd-081094",
       "location_name": "St. James R-I – liaison office",
       "physical_address": "122 E Scioto St, St James, MO 65559",
+      "county": "Phelps",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ph-tcprolla",
+      "organization_id": "org-ph-tcprolla",
+      "location_name": "The Community Partnership – Main Office",
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
       "county": "Phelps",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -3759,6 +3768,258 @@
         "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
       ],
       "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-tcprolla-ckf",
+      "organization_id": "org-ph-tcprolla",
+      "location_ids": [
+        "loc-ph-tcprolla"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Disability"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Parenting Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Phelps County children with developmental delays and disabilities; services are provided through grant funding, and each grant has specific eligibility requirements."
+      },
+      "organization_name": "The Community Partnership",
+      "program_name": "Capable Kids and Families® (CKF)",
+      "resource_description": "Support for families of children with developmental delays and disabilities, including home visits, a developmental therapy equipment loan program, a sensory playroom, facilitated play, Sibshops for siblings, Friendship Circles (school-based), Camp Capable, family networking and events, resource materials, and referrals to other community services.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Disability",
+      "additional_service_classifications": [
+        "Family & Community > Parenting Assistance"
+      ],
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Phelps County children with developmental delays and disabilities; services are provided through grant funding, and each grant has specific eligibility requirements.",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org",
+      "official_website": "https://thecommunitypartnership.org/capable-kids/",
+      "hours_of_operation": null,
+      "services_provided": "Home visits; developmental therapy equipment loan; sensory playroom; facilitated play; Sibshops; networking opportunities; family events; Friendship Circles (school-based program); Camp Capable; resource materials; referrals and connections to other community services",
+      "populations_served": "Families of children with developmental delays and disabilities",
+      "age_requirements": "Children up to the age of 12",
+      "eligibility_criteria": "Phelps County, Missouri children with developmental delays and disabilities up to the age of 12. Services are provided through grant funding, and each grant has specific eligibility requirements.",
+      "income_requirements": null,
+      "cost_of_services": "Enrolled families receive professional therapy equipment on loan at no cost",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-20",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://thecommunitypartnership.org/capable-kids/",
+      "source_urls": [
+        "https://thecommunitypartnership.org/capable-kids/",
+        "https://thecommunitypartnership.org/contact/"
+      ],
+      "last_verified": "2026-12-20",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-tcprolla-plus1",
+      "organization_id": "org-ph-tcprolla",
+      "location_ids": [
+        "loc-ph-tcprolla"
+      ],
+      "primary_classification": {
+        "category": "Family & Community",
+        "subcategory": "Parenting Assistance"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Office in Rolla; the program page does not list the counties served."
+      },
+      "organization_name": "The Community Partnership",
+      "program_name": "PLUS 1 (Pregnant & Parenting Teens and Young Adults) & PLUS 1 Mentoring",
+      "resource_description": "Education and support for pregnant and parenting teens and young adults, including home visits, parenting education, education support, Baby Bucks and special activities and events. PLUS 1 Mentoring matches each participant with a community volunteer mentor.",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Parenting Assistance",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Office in Rolla; the program page does not list the counties served.",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org",
+      "official_website": "https://thecommunitypartnership.org/youth-development/",
+      "hours_of_operation": null,
+      "services_provided": "Home visits; parenting education; community mentor; education support; Baby Bucks and other special activities and events",
+      "populations_served": "Pregnant and parenting teens and young adults",
+      "age_requirements": "Parents under the age of 22",
+      "eligibility_criteria": "Pregnant or currently parenting; under 22 years old; open to support and connection with other parents; committed to being the best parent you can be.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": "To make a referral, complete the referral form and email it to the team or drop it off at the office.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-20",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://thecommunitypartnership.org/youth-development/",
+      "source_urls": [
+        "https://thecommunitypartnership.org/youth-development/",
+        "https://thecommunitypartnership.org/contact/"
+      ],
+      "last_verified": "2026-12-20",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-tcprolla-prep",
+      "organization_id": "org-ph-tcprolla",
+      "location_ids": [
+        "loc-ph-tcprolla"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Youth Services"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Foster Youth & Independent Living (Chafee)"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Phelps"
+        ],
+        "description": "Office in Rolla; the program page does not list the counties served."
+      },
+      "organization_name": "The Community Partnership",
+      "program_name": "Personal Responsibility Education Program (PREP)",
+      "resource_description": "A comprehensive, evidence-based sex education class (Making Proud Choices) for youth in state care, focused on healthy sexual behaviors and preventing pregnancy and sexually transmitted diseases.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Youth Services",
+      "additional_service_classifications": [
+        "Youth & Education > Foster Youth & Independent Living (Chafee)"
+      ],
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (county): Phelps County. Office in Rolla; the program page does not list the counties served.",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org",
+      "official_website": "https://thecommunitypartnership.org/youth-development/",
+      "hours_of_operation": null,
+      "services_provided": "Evidence-based sex education class (Making Proud Choices)",
+      "populations_served": "Youth in state care",
+      "age_requirements": "Ages 14–20",
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-20",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://thecommunitypartnership.org/youth-development/",
+      "source_urls": [
+        "https://thecommunitypartnership.org/youth-development/",
+        "https://thecommunitypartnership.org/contact/"
+      ],
+      "last_verified": "2026-12-20",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-ph-tcprolla-chafee",
+      "organization_id": "org-ph-tcprolla",
+      "location_ids": [
+        "loc-ph-tcprolla"
+      ],
+      "primary_classification": {
+        "category": "Youth & Education",
+        "subcategory": "Foster Youth & Independent Living (Chafee)"
+      },
+      "additional_classifications": [
+        {
+          "category": "Youth & Education",
+          "subcategory": "Youth Services"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Maries",
+          "Phelps",
+          "Pulaski",
+          "Texas"
+        ],
+        "description": "25th Judicial Circuit: Phelps, Pulaski, Texas, or Maries County."
+      },
+      "organization_name": "The Community Partnership",
+      "program_name": "Chafee Independent Living Program",
+      "resource_description": "Life skills training, support, and resources for youth in state custody, delivered through individual or group sessions to help them transition to independent adulthood. Focus areas include daily living skills, housing, money management, self-care, relationships, employment readiness, and education.",
+      "primary_category": "Youth & Education",
+      "primary_subcategory": "Foster Youth & Independent Living (Chafee)",
+      "additional_service_classifications": [
+        "Youth & Education > Youth Services"
+      ],
+      "physical_address": "1101 Hauck Drive, Rolla, MO 65401",
+      "county": "Phelps",
+      "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Maries, Phelps, Pulaski, Texas counties. 25th Judicial Circuit: Phelps, Pulaski, Texas, or Maries County.",
+      "telephone_number": "573-368-2849",
+      "email_address": "info@thecommunitypartnership.org",
+      "official_website": "https://thecommunitypartnership.org/chafee-independent-living-program/",
+      "hours_of_operation": null,
+      "services_provided": "Life skills training and supportive resources (communication skills, personal growth and development, daily living skills, housing, financial/money management, self-care, building relationships, employment readiness, education); individual or group sessions",
+      "populations_served": "Youth in state custody; youth adopted or placed under guardianship after age 16; youth who aged out of care after age 18",
+      "age_requirements": "Ages 14–21",
+      "eligibility_criteria": "Ages 14–21; resides in the 25th Judicial Circuit (Phelps, Pulaski, Texas, or Maries County); currently in state custody, adopted or placed under guardianship after age 16, or aged out of care after age 18.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referral made by an Older Youth Specialist and submitted by the assigned Case Worker.",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-20",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://thecommunitypartnership.org/chafee-independent-living-program/",
+      "source_urls": [
+        "https://thecommunitypartnership.org/chafee-independent-living-program/",
+        "https://thecommunitypartnership.org/youth-development/",
+        "https://thecommunitypartnership.org/contact/"
+      ],
+      "last_verified": "2026-12-20",
       "verification_status": "verified"
     }
   ],
