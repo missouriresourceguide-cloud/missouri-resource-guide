@@ -4,13 +4,13 @@
     "state": "MO",
     "generated_date": "2026-12-13",
     "taxonomy_version": "7 categories / 44 subcategories",
-    "total_organizations": 103,
-    "total_programs": 117,
-    "total_service_locations": 96,
-    "programs_physically_in_county": 77,
+    "total_organizations": 106,
+    "total_programs": 120,
+    "total_service_locations": 99,
+    "programs_physically_in_county": 80,
     "programs_regional_or_out_of_county": 40,
     "categories_covered_count": 7,
-    "subcategories_covered_count": 38,
+    "subcategories_covered_count": 39,
     "subcategories_total": 44,
     "subcategories_covered": [
       "Food",
@@ -35,6 +35,7 @@
       "Mental Health",
       "Rehabilitation",
       "Substance Use Support",
+      "Prescription & Medication Assistance",
       "Maternal & Prenatal Care",
       "Criminal Re-Entry",
       "Veterans Services",
@@ -55,7 +56,7 @@
     "subcategories_covered_by_category": {
       "Basic Need": "8/8",
       "Family & Community": "9/10",
-      "Health & Wellbeing": "6/8",
+      "Health & Wellbeing": "7/8",
       "Special Populations": "2/3",
       "Work & Finance": "7/7",
       "Youth & Education": "4/4",
@@ -65,6 +66,7 @@
       "Meal Services",
       "Hygiene, Diapers & Household Essentials",
       "Emergency & Safety Services",
+      "Prescription & Medication Assistance",
       "Financial",
       "Small Business/Entrepreneurship",
       "Education",
@@ -79,11 +81,6 @@
       {
         "category": "Health & Wellbeing",
         "subcategory": "Dental/Vision",
-        "note": "No verified local/regional provider found; relies on statewide/federal programs."
-      },
-      {
-        "category": "Health & Wellbeing",
-        "subcategory": "Prescription & Medication Assistance",
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       },
       {
@@ -102,7 +99,7 @@
         "note": "No verified local/regional provider found; relies on statewide/federal programs."
       }
     ],
-    "needs_manual_check_count": 6,
+    "needs_manual_check_count": 10,
     "urgent_same_day_program_count": 14,
     "v0_lead_audit": {
       "v0_leads_checked": [
@@ -853,6 +850,27 @@
       "official_website": null,
       "telephone_number": "(314) 918-4378",
       "email_address": null
+    },
+    {
+      "id": "org-63129-slcl-cliff-cave",
+      "organization_name": "St. Louis County Library – Cliff Cave Branch",
+      "official_website": "https://www.slcl.org/hours-and-locations/cliff-cave-branch",
+      "telephone_number": "314-994-3300",
+      "email_address": null
+    },
+    {
+      "id": "org-63129-qas-svdp",
+      "organization_name": "Queen of All Saints Parish – St. Vincent de Paul Conference",
+      "official_website": "https://qasstl.org/serve/serve-qas/",
+      "telephone_number": "314-846-8207",
+      "email_address": "queenparish@qasstl.org"
+    },
+    {
+      "id": "org-63129-sfa-svdp",
+      "organization_name": "St. Francis of Assisi Parish – St. Vincent de Paul Conference",
+      "official_website": "https://www.sfastl.org/o/sfas/",
+      "telephone_number": "314-289-6101 ext. 2232",
+      "email_address": "parishoffice@sfastl.org"
     }
   ],
   "service_locations": [
@@ -1811,6 +1829,36 @@
       "organization_id": "org-sd-096114",
       "location_name": "Webster Groves – liaison office",
       "physical_address": "400 E Lockwood Ave, Webster Groves, MO 63119",
+      "county": "St. Louis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-63129-slcl-cliff-cave",
+      "organization_id": "org-63129-slcl-cliff-cave",
+      "location_name": "St. Louis County Library – Cliff Cave Branch",
+      "physical_address": "5430 Telegraph Rd., St. Louis, MO 63129-3556",
+      "county": "St. Louis",
+      "hours_of_operation": "Sunday: Closed; Monday-Thursday: 9:00 a.m.-8:00 p.m.; Friday-Saturday: 9:00 a.m.-5:00 p.m.",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-63129-qas-svdp",
+      "organization_id": "org-63129-qas-svdp",
+      "location_name": "Queen of All Saints Parish",
+      "physical_address": "6603 Christopher Dr., St. Louis, MO 63129",
+      "county": "St. Louis",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-63129-sfa-svdp",
+      "organization_id": "org-63129-sfa-svdp",
+      "location_name": "St. Francis of Assisi Parish",
+      "physical_address": "4556 Telegraph Road, St. Louis, MO 63129",
       "county": "St. Louis",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -8876,6 +8924,222 @@
       ],
       "last_verified": "2026-12-13",
       "verification_status": "verified"
+    },
+    {
+      "id": "prg-63129-slcl-cliff-cave",
+      "organization_id": "org-63129-slcl-cliff-cave",
+      "location_ids": [
+        "loc-63129-slcl-cliff-cave"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Phone & Internet Access"
+      },
+      "additional_classifications": [
+        {
+          "category": "Family & Community",
+          "subcategory": "Community Resources"
+        },
+        {
+          "category": "Youth & Education",
+          "subcategory": "Education"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Louis"
+        ],
+        "description": "Public library branch in Oakville offering computers, internet, notary service, meeting rooms and community information."
+      },
+      "organization_name": "St. Louis County Library – Cliff Cave Branch",
+      "program_name": "Cliff Cave Branch Library Services",
+      "resource_description": "Public library branch in Oakville with public computers, Wi-Fi, a computer training lab, fax, document scanning, meeting rooms and notary service.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Phone & Internet Access",
+      "additional_service_classifications": [
+        "Family & Community > Community Resources",
+        "Youth & Education > Education"
+      ],
+      "physical_address": "5430 Telegraph Rd., St. Louis, MO 63129-3556",
+      "county": "St. Louis",
+      "geographic_service_coverage_text": "Physical: St. Louis County, ZIP 63129. Coverage (county): St. Louis. Public library branch in Oakville offering computers, internet, notary service, meeting rooms and community information.",
+      "telephone_number": "314-994-3300",
+      "email_address": null,
+      "official_website": "https://www.slcl.org/hours-and-locations/cliff-cave-branch",
+      "hours_of_operation": "Sunday: Closed; Monday-Thursday: 9:00 a.m.-8:00 p.m.; Friday-Saturday: 9:00 a.m.-5:00 p.m.",
+      "services_provided": "Public computers; Wi-Fi; computer training lab; fax; document scanning; meeting rooms; notary service",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-21",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.slcl.org/hours-and-locations/cliff-cave-branch",
+      "source_urls": [
+        "https://www.slcl.org/hours-and-locations/cliff-cave-branch"
+      ],
+      "last_verified": "2026-12-21",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-63129-qas-svdp",
+      "organization_id": "org-63129-qas-svdp",
+      "location_ids": [
+        "loc-63129-qas-svdp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Louis"
+        ],
+        "description": "Neighbors in need in South County and South St. Louis; assistance is often arranged through home visits after referral."
+      },
+      "organization_name": "Queen of All Saints Parish – St. Vincent de Paul Conference",
+      "program_name": "St. Vincent de Paul Neighbor Assistance",
+      "resource_description": "Parish St. Vincent de Paul conference that visits neighbors in need and helps with groceries, utility bills, rent, furniture, clothing and referrals.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Clothing"
+      ],
+      "physical_address": "6603 Christopher Dr., St. Louis, MO 63129",
+      "county": "St. Louis",
+      "geographic_service_coverage_text": "Physical: St. Louis County, ZIP 63129. Coverage (county): St. Louis. Neighbors in need in South County and South St. Louis; assistance is often arranged through home visits after referral.",
+      "telephone_number": "314-846-8207",
+      "email_address": "queenparish@qasstl.org",
+      "official_website": "https://qasstl.org/serve/serve-qas/",
+      "hours_of_operation": null,
+      "services_provided": "Home visits; grocery assistance; utility, rent, furniture and clothing help; referrals",
+      "populations_served": "Neighbors in need in South County and South St. Louis",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Assistance is often arranged through home visits after referral",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-21",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://qasstl.org/serve/serve-qas/",
+      "source_urls": [
+        "https://qasstl.org/serve/serve-qas/",
+        "https://qasstl.org/"
+      ],
+      "last_verified": "2026-12-21",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-63129-sfa-svdp",
+      "organization_id": "org-63129-sfa-svdp",
+      "location_ids": [
+        "loc-63129-sfa-svdp"
+      ],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Food"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Clothing"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Louis"
+        ],
+        "description": "Neighbors in need seeking help from the parish St. Vincent de Paul conference."
+      },
+      "organization_name": "St. Francis of Assisi Parish – St. Vincent de Paul Conference",
+      "program_name": "St. Vincent de Paul Neighbor Assistance",
+      "resource_description": "Parish St. Vincent de Paul conference that helps neighbors in need with food, clothing, furniture, rent, utilities or prescription medications.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Basic Need > Housing & Homeless Support",
+        "Basic Need > Clothing",
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "4556 Telegraph Road, St. Louis, MO 63129",
+      "county": "St. Louis",
+      "geographic_service_coverage_text": "Physical: St. Louis County, ZIP 63129. Coverage (county): St. Louis. Neighbors in need seeking help from the parish St. Vincent de Paul conference.",
+      "telephone_number": "314-289-6101 ext. 2232",
+      "email_address": "parishoffice@sfastl.org",
+      "official_website": "https://www.sfastl.org/o/sfas/",
+      "hours_of_operation": null,
+      "services_provided": "Food, clothing, furniture, rent, utility and prescription medication assistance",
+      "populations_served": "Neighbors in need",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free",
+      "required_documentation": null,
+      "application_procedures": "For assistance, call (314) 289-6101 ext. 2232.",
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-21",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://container.parishesonline.com/bulletins/01/1643/20250713B.pdf",
+      "source_urls": [
+        "https://container.parishesonline.com/bulletins/01/1643/20250713B.pdf",
+        "https://www.sfastl.org/o/sfas/page/ministry-list",
+        "https://www.archstl.org/parish/st-francis-of-assisi-oakville/"
+      ],
+      "last_verified": "2026-12-21",
+      "verification_status": "verified"
     }
   ],
   "needs_manual_check": [
@@ -8932,6 +9196,42 @@
       "reason": "Pantry locator is an interactive map; individual county pantries published only where verified on their own pages.",
       "partial_contact": "314-292-6262",
       "partial_url": "https://stlfoodbank.org/find-food/pantry-locations/"
+    },
+    {
+      "organization_name": "St. Margaret Mary Alacoque Parish – St. Vincent de Paul",
+      "program_name": "St. Vincent de Paul assistance",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Food",
+      "reason": "The parish online ministry directory lists St. Vincent de Paul and gives the parish office contact at 4900 Ringer Road, St. Louis, MO 63129, (314) 487-2522 ext. 13, but the current official pages reviewed today do not describe the assistance services offered. Confirm services on a current parish bulletin or ministry page before publishing.",
+      "partial_contact": "Parish Office (314) 487-2522, Ext. 13",
+      "partial_url": "https://www.smmaparish.org/online-ministry-directory"
+    },
+    {
+      "organization_name": "Oakville Elks Lodge No. 2726",
+      "program_name": "Community and veterans programs",
+      "primary_category": "Family & Community",
+      "primary_subcategory": "Volunteer & Civic Engagement",
+      "reason": "The official Elks lodge contact page confirms 2726 Oakville Elks Ln, Saint Louis, MO 63129-3239 and (314) 894-9550, but it does not describe a public assistance program open to the community. Do not publish as a social-service listing until a current official page states services and eligibility.",
+      "partial_contact": "(314) 894-9550",
+      "partial_url": "https://www.elks.org/lodges/contactUs.cfm?lodgenumber=2726"
+    },
+    {
+      "organization_name": "VFW Post 2184 (Mehlville/Oakville)",
+      "program_name": "Veterans services",
+      "primary_category": "Special Populations",
+      "primary_subcategory": "Veterans Services",
+      "reason": "Third-party listings show 6327 Lemay Ferry Rd, Saint Louis, MO 63129-2807, but an official VFW or post page describing current veteran assistance services was not live-verified today.",
+      "partial_contact": null,
+      "partial_url": "https://movfw.org/di/vfw/v2/postroster.asp"
+    },
+    {
+      "organization_name": "St. Margaret Mary Alacoque Parish – Needs and Services",
+      "program_name": "Caregiver relief, meals, transportation and home help",
+      "primary_category": "Senior Resources",
+      "primary_subcategory": "In-Home Care & Caregiver Support",
+      "reason": "An older St. Louis Review article describes parishioner-to-parishioner help, but a current official parish page confirming public availability and services was not verified today.",
+      "partial_contact": "Parish Office (314) 487-2522",
+      "partial_url": "https://www.smmaparish.org/online-ministry-directory"
     }
   ]
 }
