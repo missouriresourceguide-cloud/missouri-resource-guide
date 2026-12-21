@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { searchParamsToRecord, useDirectoryProfiles } from "@/lib/client-directory";
+import { searchParamsToRecord, useDirectoryProfiles, useZipIndex } from "@/lib/client-directory";
 import { parseFilters, searchDirectory } from "@/lib/filters";
 import type { Category, County } from "@/lib/types";
 import { ReferralSheet } from "./ReferralSheet";
@@ -14,13 +14,14 @@ export function ReferralBrowser({ counties, categories }: { counties: County[]; 
   const idParam = typeof params.ids === "string" ? params.ids : "";
   const presetIds = idParam ? idParam.split(",").map((id) => id.trim()).filter(Boolean) : undefined;
   const filters = parseFilters(params);
+  const { index: zipIndex } = useZipIndex(Boolean(filters.zip));
   const wantsFiltered = Boolean(
-    !presetIds && (filters.q || filters.county || filters.category || filters.subcategory || filters.urgent),
+    !presetIds && (filters.q || filters.county || filters.zip || filters.category || filters.subcategory || filters.urgent),
   );
 
   const intro = (text: string) => <p className="mt-3 text-muted">{text}</p>;
 
-  if (!profiles) {
+  if (!profiles || (filters.zip && !zipIndex)) {
     return (
       <>
         {intro(
@@ -38,7 +39,7 @@ export function ReferralBrowser({ counties, categories }: { counties: County[]; 
   }
 
   const filtered = wantsFiltered
-    ? searchDirectory(profiles, filters, counties, categories).matches.map((profile) => profile.id)
+    ? searchDirectory(profiles, filters, counties, categories, zipIndex).matches.map((profile) => profile.id)
     : undefined;
   return (
     <>

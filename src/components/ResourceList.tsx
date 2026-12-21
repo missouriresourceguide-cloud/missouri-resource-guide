@@ -12,10 +12,14 @@ export function ResourceList({
   profiles,
   countyName,
   label = "Resources",
+  distanceLabels,
+  nearestFirst = false,
 }: {
   profiles: ResourceProfile[];
   countyName?: string;
   label?: string;
+  distanceLabels?: Record<string, string>;
+  nearestFirst?: boolean;
 }) {
   const [openIds, setOpenIds] = useState<ReadonlySet<string>>(() => new Set());
   const allOpen = profiles.length > 0 && profiles.every((profile) => openIds.has(profile.id));
@@ -37,7 +41,9 @@ export function ResourceList({
     <div className="resource-list min-w-0">
       {profiles.length > 1 ? (
         <div className="no-print mb-2 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-sm text-muted">Listed A–Z. Tap a resource to see its details.</p>
+          <p className="text-sm text-muted">
+            {nearestFirst ? "Nearest physical locations first. Tap a resource to see its details." : "Listed A–Z. Tap a resource to see its details."}
+          </p>
           <button
             type="button"
             onClick={toggleAll}
@@ -53,6 +59,7 @@ export function ResourceList({
             <ResourceCard
               profile={profile}
               countyName={countyName}
+              distanceLabel={distanceLabels?.[profile.id]}
               expanded={openIds.has(profile.id)}
               onToggle={() => toggle(profile.id)}
             />

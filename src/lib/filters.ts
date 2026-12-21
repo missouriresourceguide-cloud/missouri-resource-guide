@@ -1,6 +1,13 @@
 import synonymGroups from "../../data/synonyms.json";
 import { normalizeText } from "./format";
 import type { Category, County, DirectoryFilters, ResourceProfile, ScopeFilter } from "./types";
+import {
+  compareZipResults,
+  isZipRadius,
+  normalizeZip,
+  zipIncludes,
+  type ZipIndex,
+} from "./zip-search";
 
 type SynonymGroup = { terms: string[]; subcategories: string[]; label: string };
 
@@ -9,6 +16,8 @@ const GROUPS = synonymGroups as SynonymGroup[];
 export const EMPTY_FILTERS: DirectoryFilters = {
   q: "",
   county: "",
+  zip: "",
+  radius: "near",
   category: "",
   subcategory: "",
   scope: "all",
@@ -30,9 +39,13 @@ export function parseFilters(
 ): DirectoryFilters {
   const scope = one(params.scope);
   const allowed: ScopeFilter[] = ["all", "local", "statewide", "federal"];
+  const radius = one(params.radius);
+  const zip = normalizeZip(one(params.zip) || one(params.place));
   return {
     q: one(params.q),
     county: one(params.county),
+    zip,
+    radius: isZipRadius(radius) ? radius : "near",
     category: one(params.category),
     subcategory: one(params.subcategory),
     scope: allowed.includes(scope as ScopeFilter) ? (scope as ScopeFilter) : "all",
@@ -49,7 +62,9 @@ export function filtersToQuery(filters: DirectoryFilters, overrides: Partial<Dir
   const next = { ...filters, ...overrides };
   const params = new URLSearchParams();
   if (next.q) params.set("q", next.q);
-  if (next.county) params.set("county", next.county);
+  if (next.zip) params.set("zip", next.zip);
+  else if (next.county) params.set("county", next.county);
+  if (next.zip && next.radius !== "near") params.set("radius", next.radius);
   if (next.category) params.set("category", next.category);
   if (next.subcategory) params.set("subcategory", next.subcategory);
   if (next.scope !== "all") params.set("scope", next.scope);
@@ -203,22 +218,43 @@ export function searchDirectory(
   filters: DirectoryFilters,
   counties: County[],
   categories: Category[],
+  zipIndex?: ZipIndex | null,
 ): DirectoryResult {
   const synonyms = filters.q ? synonymMatches(filters.q).labels : [];
   const matches: ResourceProfile[] = [];
   const confirmCoverage: ResourceProfile[] = [];
+  const zipRecord = filters.zip && zipIndex ? zipIndex.zips[filters.zip] : undefined;
+  const homeCounties = new Set(zipRecord?.counties ?? []);
   for (const profile of profiles) {
     if (!facetMatch(profile, filters, categories) || !queryMatches(profile, filters, counties)) continue;
+    if (zipRecord && zipIndex) {
+      if (filters.county && profile.suppressedCountyIds.includes(filters.county)) continue;
+      if (filters.scope === "statewide" && profile.coverageScope !== "statewide") continue;
+      if (filters.scope === "federal" && profile.coverageScope !== "federal") continue;
+      const included = zipIncludes(profile, zipRecord, filters.radius, zipIndex, filters.zip);
+      const shared = profile.coverageScope === "statewide" || profile.coverageScope === "federal";
+      if (filters.scope === "local" && shared) continue;
+      if (included) matches.push(profile);
+      else if (profile.unlistedRegional) confirmCoverage.push(profile);
+      continue;
+    }
     const place = geography(profile, filters);
     if (place === "match") matches.push(profile);
     if (place === "confirm") confirmCoverage.push(profile);
   }
-  // Every listing is shown A–Z by the resource name people see (program name), ignoring case and leading spaces.
-  matches.sort(compareProfilesByName);
-  confirmCoverage.sort(compareProfilesByName);
-  const localCount = filters.county
-    ? matches.filter((profile) => profile.coverageCountyIds.includes(filters.county)).length
-    : matches.filter((profile) => profile.coverageScope === "local" || profile.coverageScope === "regional").length;
+  if (zipRecord && zipIndex) {
+    matches.sort((a, b) => compareZipResults(a, b, filters.zip, zipIndex, homeCounties));
+    confirmCoverage.sort(compareProfilesByName);
+  } else {
+    // County and keyword results stay A–Z by the resource name people see.
+    matches.sort(compareProfilesByName);
+    confirmCoverage.sort(compareProfilesByName);
+  }
+  const localCount = zipRecord
+    ? matches.filter((profile) => profile.coverageCountyIds.some((id) => homeCounties.has(id))).length
+    : filters.county
+      ? matches.filter((profile) => profile.coverageCountyIds.includes(filters.county)).length
+      : matches.filter((profile) => profile.coverageScope === "local" || profile.coverageScope === "regional").length;
   return { matches, confirmCoverage, synonymLabels: synonyms, localCount };
 }
 

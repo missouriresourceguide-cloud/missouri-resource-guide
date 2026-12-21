@@ -18,11 +18,13 @@ import { SuggestCorrection } from "./SuggestCorrection";
 export function ResourceCard({
   profile,
   countyName,
+  distanceLabel,
   expanded,
   onToggle,
 }: {
   profile: ResourceProfile;
   countyName?: string;
+  distanceLabel?: string;
   expanded: boolean;
   onToggle: () => void;
 }) {
@@ -69,6 +71,7 @@ export function ResourceCard({
               {" · "}
               {profile.primarySubcategoryName}
               {profile.badges.coverage ? ` · ${profile.badges.coverage}` : ""}
+              {distanceLabel ? ` · ${distanceLabel}` : ""}
             </span>
           </span>
           <svg

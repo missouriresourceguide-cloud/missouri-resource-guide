@@ -21,6 +21,8 @@ export function CountyView({ county, scope }: { county: County; scope: CountySco
   const filters = {
     q: "",
     county: county.id,
+    zip: "",
+    radius: "near",
     category: "",
     subcategory: "",
     scope,
@@ -50,6 +52,8 @@ export function CountyView({ county, scope }: { county: County; scope: CountySco
           filters={{
             q: "",
             county: county.id,
+            zip: "",
+            radius: "near",
             category: "",
             subcategory: "",
             scope,

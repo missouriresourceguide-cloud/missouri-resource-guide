@@ -25,7 +25,7 @@ function ResourcesStart() {
         <div>
           <h1 className="font-serif text-3xl text-[#083a7d] md:text-4xl">Find resources</h1>
           <p className="mt-1 hidden max-w-2xl text-sm text-muted md:block">
-            Pick a county to see color-coded needs and the list for that place.
+            Pick a county or enter a Missouri ZIP code to see the list for that place.
           </p>
         </div>
       </div>
@@ -38,7 +38,7 @@ function ResourcesStart() {
       <div className="mt-6 rounded-3xl border border-line bg-white p-5">
         <h2 className="font-serif text-2xl">Choose a county or search to see resources</h2>
         <p className="mt-2 text-sm">
-          Pick a county or St. Louis City in the filters above, type a keyword, or choose a category.
+          Pick a county, enter a Missouri ZIP code, type a keyword, or choose a category.
           You can also{" "}
           <Link href="/counties" className="font-bold text-[#0c4da2] underline">browse all counties and St. Louis City</Link>.
         </p>

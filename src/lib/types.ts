@@ -113,9 +113,13 @@ export type Program = {
 
 export type ScopeFilter = "all" | "local" | "statewide" | "federal";
 
+export type ZipRadius = "county" | "near" | "15" | "25" | "neighbors";
+
 export type DirectoryFilters = {
   q: string;
   county: string;
+  zip: string;
+  radius: ZipRadius;
   category: string;
   subcategory: string;
   scope: ScopeFilter;

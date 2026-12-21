@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect } from "react";
-import { searchParamsToRecord, useDirectoryProfiles } from "@/lib/client-directory";
+import { searchParamsToRecord, useDirectoryProfiles, useZipIndex } from "@/lib/client-directory";
 import { filtersToQuery, parseFilters, searchDirectory, sensitiveView } from "@/lib/filters";
 import { countyLabel } from "@/lib/site";
+import { countyNames, listingDistance, matchCountyName } from "@/lib/zip-search";
 import type { Category, County } from "@/lib/types";
 import { CategoryBoard } from "./CategoryBoard";
 import { FilterBar } from "./FilterBar";
@@ -29,10 +30,18 @@ export function ResourcesBrowser({
   initial: React.ReactNode;
 }) {
   const searchParams = useSearchParams();
-  const filters = parseFilters(searchParamsToRecord(new URLSearchParams(searchParams.toString())));
-  const county = filters.county ? counties.find((item) => item.id === filters.county) : undefined;
+  const params = searchParamsToRecord(new URLSearchParams(searchParams.toString()));
+  const parsed = parseFilters(params);
+  const placeCounty = !parsed.zip && params.place ? matchCountyName(params.place, counties) : undefined;
+  const filters = placeCounty ? { ...parsed, county: placeCounty.id } : parsed;
+  const { index: zipIndex, failed: zipFailed } = useZipIndex(Boolean(filters.zip));
+  const zipRecord = filters.zip && zipIndex ? zipIndex.zips[filters.zip] : undefined;
+  const zipCountyIds = zipRecord?.counties ?? [];
+  const countyId = filters.zip ? zipCountyIds[0] ?? "" : filters.county;
+  const county = countyId ? counties.find((item) => item.id === countyId) : undefined;
+  const searchFilters = filters.zip ? { ...filters, county: countyId } : filters;
   const hasSelection = Boolean(
-    filters.q || filters.county || filters.category || filters.subcategory || filters.urgent || filters.scope !== "all",
+    filters.q || filters.county || filters.zip || params.place || filters.category || filters.subcategory || filters.urgent || filters.scope !== "all",
   );
   const { profiles, failed } = useDirectoryProfiles();
 
@@ -58,6 +67,35 @@ export function ResourcesBrowser({
 
   if (!hasSelection) return <>{initial}</>;
 
+  if (filters.zip && zipIndex && !zipRecord) {
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-5">
+        <h1 className="font-serif text-3xl text-[#083a7d] md:text-4xl">Find resources</h1>
+        <div className="mt-3">
+          <FilterBar filters={filters} counties={counties} />
+        </div>
+        <div className="mt-6 rounded-3xl border border-dashed border-[#d4af37] bg-white p-5">
+          <h2 className="font-serif text-2xl">That ZIP code is not in Missouri</h2>
+          <p className="mt-2 text-sm">
+            This guide only covers Missouri ZIP codes. Check the number, or search by county name instead.
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (params.place && !filters.zip && !placeCounty && !filters.county) {
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-5">
+        <h1 className="font-serif text-3xl text-[#083a7d] md:text-4xl">Find resources</h1>
+        <div className="mt-3">
+          <FilterBar filters={filters} counties={counties} />
+        </div>
+        <p className="mt-6 text-sm font-bold">Enter a Missouri county, St. Louis City, or a 5-digit Missouri ZIP code.</p>
+      </div>
+    );
+  }
+
   const header = (
     <div className="flex flex-wrap items-start justify-between gap-3">
       <div>
@@ -71,7 +109,7 @@ export function ResourcesBrowser({
     </div>
   );
 
-  if (!profiles) {
+  if (!profiles || (filters.zip && !zipIndex)) {
     return (
       <div className="mx-auto max-w-6xl px-4 py-5">
         {header}
@@ -79,14 +117,24 @@ export function ResourcesBrowser({
           <FilterBar filters={filters} counties={counties} />
         </div>
         <p className="mt-6 text-sm font-bold" role="status" aria-live="polite">
-          {failed ? "The resource list could not be loaded. Check your connection and reload the page." : "Loading resources…"}
+          {failed || zipFailed ? "The resource list could not be loaded. Check your connection and reload the page." : "Loading resources…"}
         </p>
       </div>
     );
   }
 
-  const result = searchDirectory(profiles, filters, counties, categories);
-  const counted = searchDirectory(profiles, { ...filters, category: "", subcategory: "" }, counties, categories);
+  const result = searchDirectory(profiles, searchFilters, counties, categories, zipIndex);
+  const counted = searchDirectory(profiles, { ...searchFilters, category: "", subcategory: "" }, counties, categories, zipIndex);
+  const distanceLabels: Record<string, string> = {};
+  if (filters.zip && zipIndex) {
+    for (const profile of [...result.matches, ...result.confirmCoverage]) {
+      const distance = listingDistance(profile, filters.zip, zipIndex);
+      if (distance) distanceLabels[profile.id] = distance.label;
+    }
+  }
+  const zipPlace = zipRecord
+    ? `${filters.zip} · ${zipRecord.city} · ${countyNames(zipRecord.counties, counties).join(" and ")}`
+    : "";
   const showExit = sensitiveView(filters, result.matches);
   const place = county ? county.name : "Missouri";
 
@@ -94,20 +142,24 @@ export function ResourcesBrowser({
     <div className="mx-auto max-w-6xl px-4 py-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="font-serif text-3xl text-[#083a7d] md:text-4xl">{county ? `${county.name} resources` : "Find resources"}</h1>
+          <h1 className="font-serif text-3xl text-[#083a7d] md:text-4xl">
+            {filters.zip ? `Resources near ${filters.zip}` : county ? `${county.name} resources` : "Find resources"}
+          </h1>
           <p className="mt-1 hidden max-w-2xl text-sm text-muted md:block">
-            {county
-              ? `Local and regional programs that include ${county.name} are listed with statewide and federal programs.`
-              : "Pick a county to see color-coded needs and the list for that place."}
+            {filters.zip && zipRecord
+              ? `${zipPlace}. Nearest physical locations are listed first.`
+              : county
+                ? `Local and regional programs that include ${county.name} are listed with statewide and federal programs.`
+                : "Pick a county to see color-coded needs and the list for that place."}
           </p>
         </div>
         {showExit ? <QuickExit /> : null}
       </div>
       <div className="mt-3">
-        <FilterBar filters={filters} counties={counties} />
+          <FilterBar filters={searchFilters} counties={counties} />
       </div>
       <div className="mt-3">
-        <CategoryBoard categories={categories} profiles={counted.matches} filters={filters} />
+        <CategoryBoard categories={categories} profiles={counted.matches} filters={searchFilters} />
       </div>
       {result.synonymLabels.length ? (
         <p className="mt-4 rounded-2xl bg-[#f7f1d7] px-4 py-3 text-sm" role="status">
@@ -115,7 +167,8 @@ export function ResourcesBrowser({
         </p>
       ) : null}
       <p className="mt-4 text-sm font-bold" aria-live="polite">
-        {result.matches.length} listed {result.matches.length === 1 ? "resource" : "resources"} in {place}.
+        {result.matches.length} listed {result.matches.length === 1 ? "resource" : "resources"}
+        {filters.zip ? ` near ${filters.zip}` : ` in ${place}`}.
       </p>
       {county && result.localCount === 0 ? (
         <div className="mt-4 rounded-3xl border border-dashed border-[#d4af37] bg-white p-5">
@@ -126,10 +179,12 @@ export function ResourcesBrowser({
       ) : null}
       {result.matches.length ? (
         <div className="mt-4">
-          <ResourceList
+            <ResourceList
             profiles={result.matches}
             countyName={county ? countyLabel(county.name) : undefined}
             label={"Resources in " + place}
+            distanceLabels={distanceLabels}
+            nearestFirst={Boolean(filters.zip)}
           />
         </div>
       ) : null}
@@ -147,7 +202,7 @@ export function ResourcesBrowser({
       ) : null}
       {result.matches.length ? (
         <p className="no-print mt-6">
-          <Link className="font-bold text-[#0c4da2] underline" href={`/referral${filtersToQuery(filters)}`}>Open a printable list of these results</Link>
+              <Link className="font-bold text-[#0c4da2] underline" href={`/referral${filtersToQuery(searchFilters)}`}>Open a printable list of these results</Link>
         </p>
       ) : null}
     </div>
