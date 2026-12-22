@@ -7855,12 +7855,16 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -7872,9 +7876,10 @@
       "program_name": "Missouri Ryan White Part B Program",
       "resource_description": "The Missouri Ryan White Part B program helps people with HIV in Missouri access medical care, medications and essential support services. It is administered by the Missouri Department of Health and Senior Services.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Prescription & Medication Assistance"
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": null,
       "county": null,
@@ -7918,6 +7923,10 @@
         {
           "category": "Health & Wellbeing",
           "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
         }
       ],
       "geographic_service_coverage": {
@@ -7931,7 +7940,8 @@
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Prescription & Medication Assistance",
       "additional_service_classifications": [
-        "Health & Wellbeing > Healthcare"
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > HIV & Sexual Health"
       ],
       "physical_address": null,
       "county": null,
@@ -7970,12 +7980,16 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -7987,9 +8001,10 @@
       "program_name": "Missouri HIV Case Management Program (Ryan White Case Management)",
       "resource_description": "The Missouri HIV Case Management Program provides assistance to locate, coordinate, assess and refer for medical and supportive services for individuals with HIV or AIDS, based on assessed need. Case managers are located in local health departments and community-based organizations across the state, and each region has an intake agency. The program is available statewide, free of charge, regardless of insurance status.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Prescription & Medication Assistance"
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": null,
       "county": null,
@@ -8029,9 +8044,14 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "statewide",
         "counties_served": [],
@@ -8041,8 +8061,10 @@
       "program_name": "Missouri HIV Testing Program (Rapid HIV Testing)",
       "resource_description": "The Missouri Department of Health and Senior Services contracts with six lead agencies and their contractors to provide HIV testing services in designated regions of Missouri. HIV testing services are provided at no charge to clients, including in-house and outreach testing using standard and rapid testing methods. DHSS links to the CDC GetTested locator to find testing locations.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "primary_subcategory": "HIV & Sexual Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
       "physical_address": null,
       "county": null,
       "geographic_service_coverage_text": "Coverage (statewide): Available statewide in Missouri (all 114 counties and the City of St. Louis).",

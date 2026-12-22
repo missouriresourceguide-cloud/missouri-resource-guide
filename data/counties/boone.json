@@ -2445,6 +2445,10 @@
         {
           "category": "Health & Wellbeing",
           "subcategory": "Maternal & Prenatal Care"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
         }
       ],
       "geographic_service_coverage": {
@@ -2460,7 +2464,8 @@
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
       "additional_service_classifications": [
-        "Health & Wellbeing > Maternal & Prenatal Care"
+        "Health & Wellbeing > Maternal & Prenatal Care",
+        "Health & Wellbeing > HIV & Sexual Health"
       ],
       "physical_address": "1005 W. Worley St., Columbia, MO 65203",
       "county": "Boone",
@@ -6502,12 +6507,16 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -6557,9 +6566,10 @@
       "program_name": "HIV Care Coordination (Case Management) – Central & Northeast Region",
       "resource_description": "PHHS case coordinators (case managers) work with individuals who test positive for HIV to assist with a wide variety of needs, often over a period of time. Ryan White funding enables case coordinators to assist with medication adherence and various wraparound services. PHHS is the intake agency for HIV case management in Missouri's Central and Northeast region.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Prescription & Medication Assistance"
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "1005 W. Worley Street, Columbia, MO 65203",
       "county": "Boone",
@@ -6599,9 +6609,14 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -6613,8 +6628,10 @@
       "program_name": "Free HIV Testing & PrEP Information",
       "resource_description": "Columbia/Boone County Public Health and Human Services offers free rapid HIV testing and free HIV blood draw tests at its clinic at 1005 W. Worley St. Tests can be anonymous or confidential, and there is no charge for HIV testing. PHHS also offers free condoms and at-home HIV testing kits, and information about PrEP.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "primary_subcategory": "HIV & Sexual Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
       "physical_address": "1005 W. Worley St., Columbia, MO",
       "county": "Boone",
       "geographic_service_coverage_text": "Physical: Boone County. Coverage (county): Boone County. Clinic located in Boone County.",
@@ -6654,12 +6671,16 @@
       ],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -6673,9 +6694,10 @@
       "program_name": "Spectrum Health Care – HIV Specialty Care, Testing, PrEP & PEP",
       "resource_description": "Spectrum Health Care in Columbia offers HIV specialty care following CDC guidelines, including treatment plans that fit your daily life, plus STI and HIV education, screening, testing and treatment. Spectrum offers both pre- and post-exposure prophylaxis (PrEP and PEP) for HIV prevention, with guidance on insurance and assistance programs. Spectrum After Dark is a donation-based, walk-in STI and Hepatitis C testing clinic on Tuesdays and Thursdays from 4:00-7:30pm; HIV testing is available.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Prescription & Medication Assistance"
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "3890 Rangeline Street #101, Columbia, MO 65202",
       "county": "Boone",

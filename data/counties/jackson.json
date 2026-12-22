@@ -3480,7 +3480,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -3493,7 +3498,9 @@
       "resource_description": "County health department in Lee's Summit offering low-cost clinic services in English and Spanish, including childhood immunizations, STI tests and physicals, plus birth and death certificates.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "3651 NE Ralph Powell Road, Lee's Summit, MO 64064",
       "county": "Jackson",
       "geographic_service_coverage_text": "Physical: Jackson County. Coverage (county): Jackson County. DHSS Local Public Health Agency Directory lists this agency for Jackson County. Specific services vary by agency (not itemized in the directory).",
@@ -9010,7 +9017,7 @@
       ],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
@@ -9024,6 +9031,10 @@
         {
           "category": "Basic Need",
           "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -9043,11 +9054,12 @@
       "program_name": "Vivent Health – Kansas City: HIV Care, Testing, PrEP & Support Services",
       "resource_description": "Vivent Health's Kansas City clinic offers HIV care, primary care, pharmacy, behavioral healthcare, HIV, STI and Hepatitis C testing, PrEP, case management, food and nutrition services, housing assistance and insurance support. Vivent Health offers on-site housing programs in Kansas City, and housing specialists can help with information, referrals, and finding, applying for and maintaining housing.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
         "Health & Wellbeing > Prescription & Medication Assistance",
         "Basic Need > Food",
-        "Basic Need > Housing & Homeless Support"
+        "Basic Need > Housing & Homeless Support",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "4309 E 50th Terrace, Suite 100 & 200, Kansas City, MO 64130",
       "county": "Jackson",
@@ -9088,12 +9100,16 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -9113,9 +9129,10 @@
       "program_name": "KC CARE Health Center – HIV Services, PrEP/PEP & HIV Case Management",
       "resource_description": "KC CARE Health Center provides HIV diagnosis and treatment, community outreach and screening, prevention and education, and clinical trials. HIV case managers support eligible patients with HIV by managing their care, enrolling in insurance, accessing medications, connecting to community resources, overcoming barriers and remaining adherent to treatment. Linkage to Care offers focused case management for people who are newly diagnosed, new to the area, or have fallen out of care. PrEP and PEP are available to reduce the risk of HIV.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Prescription & Medication Assistance"
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "Counseling & Testing Services: Midtown South, 3515 Broadway, Kansas City, MO 64111",
       "county": "Jackson",
@@ -9157,12 +9174,16 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -9176,9 +9197,10 @@
       "program_name": "University Health Infectious Disease Clinic – HIV Services",
       "resource_description": "University Health provides comprehensive HIV care at its Infectious Disease Clinic, including access to HIV doctors, specialists for other conditions, medications, case management, treatment adherence and other services. A social worker can help with needs like transportation, paying for medication or getting insurance.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Prescription & Medication Assistance"
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "2301 Holmes Street, Kansas City, MO 64108",
       "county": "Jackson",

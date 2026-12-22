@@ -2485,7 +2485,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -2498,7 +2503,9 @@
       "resource_description": "Pettis County Health Center in Sedalia provides immunizations, WIC, birth and death certificates, public health nursing (women's cancer screenings, lead, TB, blood pressure and STI services), mental health referrals, child care health consultation and environmental health.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "911 East 16th Street, Sedalia, MO 65301",
       "county": "Pettis",
       "geographic_service_coverage_text": "Physical: Pettis County. Coverage (county): Pettis County. DHSS Local Public Health Agency Directory lists this agency for Pettis County. Specific services vary by agency (not itemized in the directory).",
@@ -2719,6 +2726,10 @@
         {
           "category": "Health & Wellbeing",
           "subcategory": "Maternal & Prenatal Care"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
         }
       ],
       "geographic_service_coverage": {
@@ -2734,7 +2745,8 @@
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
       "additional_service_classifications": [
-        "Health & Wellbeing > Maternal & Prenatal Care"
+        "Health & Wellbeing > Maternal & Prenatal Care",
+        "Health & Wellbeing > HIV & Sexual Health"
       ],
       "physical_address": "911 East 16th Street, Sedalia, MO 65301",
       "county": "Pettis",

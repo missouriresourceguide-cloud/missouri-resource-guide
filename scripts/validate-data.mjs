@@ -88,7 +88,7 @@ for (const name of fs.readdirSync(path.join(root, "counties")).filter((file) => 
 const expectedCounts = {
   "basic-need": 8,
   "family-community": 10,
-  "health-wellbeing": 8,
+  "health-wellbeing": 9,
   "special-populations": 3,
   "work-finance": 7,
   "youth-education": 4,
@@ -109,7 +109,7 @@ for (const category of taxonomy.categories) {
     subIds.add(sub.id);
   }
 }
-if (subCount !== 44) fail(`Expected 44 subcategories, found ${subCount}`);
+if (subCount !== 45) fail(`Expected 45 subcategories, found ${subCount}`);
 
 if (counties.length !== 115) fail(`Expected 115 jurisdictions, found ${counties.length}`);
 const countyIds = new Set();

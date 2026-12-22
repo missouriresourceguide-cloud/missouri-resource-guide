@@ -2356,7 +2356,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -2369,7 +2374,9 @@
       "resource_description": "Full-time nurse clinic: lab draws, blood pressure screening (free), PT/INR checks, medication planner setup, injections, wound care, suture removal, IV care, pregnancy tests, STD testing, lead testing, TB skin tests and hepatitis C testing.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "400 Salisbury Street, Montgomery City, MO 63361",
       "county": "Montgomery",
       "geographic_service_coverage_text": "Physical: Montgomery County. Coverage (county): Montgomery County. Montgomery County.",

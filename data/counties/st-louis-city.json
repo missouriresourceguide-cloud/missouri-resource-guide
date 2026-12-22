@@ -4036,7 +4036,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -4049,7 +4054,9 @@
       "resource_description": "City health department: communicable disease control, STD/hepatitis prevention and HIV linkage to care, TB control, immunization and lead records, environmental health and domestic/family violence resources.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "1520 Market Street, Room 4051, St. Louis, MO 63103-1666",
       "county": "St. Louis City",
       "geographic_service_coverage_text": "Physical: St. Louis City County. Coverage (county): St. Louis City County. DHSS Local Public Health Agency Directory lists this agency for St. Louis City. Specific services vary by agency (not itemized in the directory).",
@@ -4094,7 +4101,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -4107,7 +4119,9 @@
       "resource_description": "Communicable disease hotline, STD testing referral (1-888-291-2437), HIV/AIDS care (314-657-1532), linkage to care (314-356-0200) and hepatitis A vaccinations through Affinia Healthcare.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "1520 Market St., Room 4027, St. Louis, MO 63103",
       "county": "St. Louis City",
       "geographic_service_coverage_text": "Physical: St. Louis City County. Coverage (county): St. Louis City County. City of St. Louis residents.",
@@ -6391,6 +6405,10 @@
         {
           "category": "Health & Wellbeing",
           "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
         }
       ],
       "geographic_service_coverage": {
@@ -6406,7 +6424,8 @@
       "primary_category": "Basic Need",
       "primary_subcategory": "Housing & Homeless Support",
       "additional_service_classifications": [
-        "Health & Wellbeing > Healthcare"
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > HIV & Sexual Health"
       ],
       "physical_address": "1101 North Jefferson Avenue, St. Louis, MO 63106",
       "county": "St. Louis City",
@@ -12379,7 +12398,7 @@
       ],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
@@ -12397,6 +12416,10 @@
         {
           "category": "Work & Finance",
           "subcategory": "Legal"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -12416,12 +12439,13 @@
       "program_name": "Vivent Health – St. Louis: HIV Care, Testing, PrEP & Support Services",
       "resource_description": "Vivent Health's St. Louis clinic on Locust Street offers HIV medical care, primary care, pharmacy, behavioral healthcare, dental care, free and confidential HIV testing, PrEP, harm reduction, case management, food and nutrition services, housing assistance, legal assistance and insurance support. Missouri DHSS lists Vivent Health as the intake agency for HIV case management in the St. Louis region.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
         "Health & Wellbeing > Prescription & Medication Assistance",
         "Basic Need > Food",
         "Basic Need > Housing & Homeless Support",
-        "Work & Finance > Legal"
+        "Work & Finance > Legal",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "2653 Locust St, St. Louis, MO 63103; pharmacy: 3915 Watson Rd, Suite 200, St. Louis, MO 63109",
       "county": "St. Louis City",
@@ -12473,6 +12497,10 @@
         {
           "category": "Health & Wellbeing",
           "subcategory": "Healthcare"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
         }
       ],
       "geographic_service_coverage": {
@@ -12554,7 +12582,8 @@
       "primary_subcategory": "Housing & Homeless Support",
       "additional_service_classifications": [
         "Basic Need > Utility Assistance",
-        "Health & Wellbeing > Healthcare"
+        "Health & Wellbeing > Healthcare",
+        "Health & Wellbeing > HIV & Sexual Health"
       ],
       "physical_address": null,
       "county": null,
@@ -12594,12 +12623,16 @@
       ],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
       "additional_classifications": [
         {
           "category": "Health & Wellbeing",
           "subcategory": "Mental Health"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
         }
       ],
       "geographic_service_coverage": {
@@ -12613,9 +12646,10 @@
       "program_name": "WU ID Clinic HIV Care, PrEP & Project ARK Ryan White Case Management",
       "resource_description": "The Washington University Infectious Diseases (WU ID) Clinic is the largest provider of HIV primary care services in the St. Louis region and the Ryan White Part C grantee, with a program devoted to women and children with HIV/AIDS. Project ARK, WashU's Ryan White Part D program, provides on-site Ryan White case management, linkage to care, mental health services and support groups, retention services and treatment adherence coaching. The clinic also offers PrEP.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
+      "primary_subcategory": "HIV & Sexual Health",
       "additional_service_classifications": [
-        "Health & Wellbeing > Mental Health"
+        "Health & Wellbeing > Mental Health",
+        "Health & Wellbeing > Healthcare"
       ],
       "physical_address": "620 South Taylor Avenue, Suite 100, St. Louis, MO 63110",
       "county": "St. Louis City",
@@ -12655,9 +12689,14 @@
       "location_ids": [],
       "primary_classification": {
         "category": "Health & Wellbeing",
-        "subcategory": "Healthcare"
+        "subcategory": "HIV & Sexual Health"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -12669,8 +12708,10 @@
       "program_name": "Affinia Healthcare – HIV Prevention & Care",
       "resource_description": "Affinia Healthcare offers free, confidential rapid HIV testing for everyone, and at-home HIV testing kits. HIV patient navigators can help schedule an appointment, provide resources and coordinate care. Affinia also offers a Rapid Start PrEP program.",
       "primary_category": "Health & Wellbeing",
-      "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "primary_subcategory": "HIV & Sexual Health",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Healthcare"
+      ],
       "physical_address": null,
       "county": "St. Louis City",
       "geographic_service_coverage_text": "Physical: St. Louis City. Coverage (county): St. Louis City. Affinia Healthcare health centers in St. Louis.",

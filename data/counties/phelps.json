@@ -998,7 +998,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "regional",
         "counties_served": [
@@ -1012,7 +1017,9 @@
       "resource_description": "Walk-in TB skin testing, confidential chlamydia/gonorrhea/syphilis/HIV testing with free condoms, walk-in blood pressure screening and appointment lab draws (some by medical-director standing order; others need a physician's order; not billed to insurance).",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "200 N Main Street, Rolla, MO 65401",
       "county": "Phelps",
       "geographic_service_coverage_text": "Physical: Phelps County. Coverage (regional): Phelps, Maries counties. Phelps and Maries counties (office in Rolla).",

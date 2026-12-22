@@ -2238,7 +2238,12 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "HIV & Sexual Health"
+        }
+      ],
       "geographic_service_coverage": {
         "scope_type": "county",
         "counties_served": [
@@ -2251,7 +2256,9 @@
       "resource_description": "Blood pressure, blood sugar, lead, hemoglobin, TB, STD, HIV and pregnancy screenings at minimal charge, and physician-ordered lab tests paid on the date of service.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > HIV & Sexual Health"
+      ],
       "physical_address": "18018 Grey Jones Drive, Eminence, MO 65466",
       "county": "Shannon",
       "geographic_service_coverage_text": "Physical: Shannon County. Coverage (county): Shannon County. Residents; lab tests for uninsured or underinsured with a physician's order.",
