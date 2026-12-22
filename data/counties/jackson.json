@@ -1840,6 +1840,16 @@
       "hours_of_operation": null,
       "accessibility_accommodations": null,
       "transportation_considerations": null
+    },
+    {
+      "id": "loc-vivent-kc",
+      "organization_id": "org-vivent-health",
+      "location_name": "Vivent Health – Kansas City",
+      "physical_address": "4309 E 50th Terrace, Suite 100 & 200, Kansas City, MO 64130",
+      "county": "Jackson",
+      "hours_of_operation": "Clinic: Monday 8:30-5:00; Tuesday 12:00-5:00; Wednesday 8:30-5:00; Thursday 8:30-5:00; Friday 8:30-5:00",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
     }
   ],
   "programs": [
@@ -8990,6 +9000,215 @@
         "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
       ],
       "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vivent-kc",
+      "organization_id": "org-vivent-health",
+      "location_ids": [
+        "loc-vivent-kc"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Jackson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Kansas City region HIV case management area (DHSS): Cass, Clay, Clinton, Jackson, Lafayette, Platte and Ray counties. DHSS lists the Kansas City Health Department AIDS Hotline as the Kansas City region intake."
+      },
+      "organization_name": "Vivent Health",
+      "program_name": "Vivent Health – Kansas City: HIV Care, Testing, PrEP & Support Services",
+      "resource_description": "Vivent Health's Kansas City clinic offers HIV care, primary care, pharmacy, behavioral healthcare, HIV, STI and Hepatitis C testing, PrEP, case management, food and nutrition services, housing assistance and insurance support. Vivent Health offers on-site housing programs in Kansas City, and housing specialists can help with information, referrals, and finding, applying for and maintaining housing.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Basic Need > Food",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "4309 E 50th Terrace, Suite 100 & 200, Kansas City, MO 64130",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Cass, Clay, Clinton, Jackson, Lafayette, Platte, Ray counties. Kansas City region HIV case management area (DHSS): Cass, Clay, Clinton, Jackson, Lafayette, Platte and Ray counties. DHSS lists the Kansas City Health Department AIDS Hotline as the Kansas City region intake.",
+      "telephone_number": "(816) 561-8784; pharmacy 866-454-8029",
+      "email_address": null,
+      "official_website": "https://viventhealth.org/",
+      "hours_of_operation": "Clinic: Monday 8:30-5:00; Tuesday 12:00-5:00; Wednesday 8:30-5:00; Thursday 8:30-5:00; Friday 8:30-5:00. Prevention walk-in: Monday 11:00-5:00; Tuesday 12:00-5:00; Wednesday 11:00-5:00; Thursday 11:00-6:30; Friday 11:00-5:00. Pharmacy: Monday–Friday 8:30-5:00",
+      "services_provided": "HIV care; primary care; pharmacy; behavioral healthcare; HIV, STI and Hepatitis C testing; PrEP; case management; food and nutrition services; housing assistance; insurance support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://viventhealth.org/locations/kansas-city/",
+      "source_urls": [
+        "https://viventhealth.org/locations/kansas-city/",
+        "https://viventhealth.org/locations/",
+        "https://viventhealth.org/services/housing/",
+        "https://health.mo.gov/sites/health/files/media/pdf/2026/05/case-management-map-contact-list.pdf"
+      ],
+      "last_verified": "2026-12-22",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-kccare-hiv",
+      "organization_id": "org-bb-kansas-city-care-clinic",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Cass",
+          "Clay",
+          "Clinton",
+          "Jackson",
+          "Lafayette",
+          "Platte",
+          "Ray"
+        ],
+        "description": "Kansas City region HIV case management area (DHSS): Cass, Clay, Clinton, Jackson, Lafayette, Platte and Ray counties."
+      },
+      "organization_name": "KANSAS CITY CARE CLINIC",
+      "program_name": "KC CARE Health Center – HIV Services, PrEP/PEP & HIV Case Management",
+      "resource_description": "KC CARE Health Center provides HIV diagnosis and treatment, community outreach and screening, prevention and education, and clinical trials. HIV case managers support eligible patients with HIV by managing their care, enrolling in insurance, accessing medications, connecting to community resources, overcoming barriers and remaining adherent to treatment. Linkage to Care offers focused case management for people who are newly diagnosed, new to the area, or have fallen out of care. PrEP and PEP are available to reduce the risk of HIV.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "Counseling & Testing Services: Midtown South, 3515 Broadway, Kansas City, MO 64111",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (regional): Cass, Clay, Clinton, Jackson, Lafayette, Platte, Ray counties. Kansas City region HIV case management area (DHSS): Cass, Clay, Clinton, Jackson, Lafayette, Platte and Ray counties.",
+      "telephone_number": "816.753.5144 (HIV Case Management: ask for the Case Manager of the Day); Linkage to Care pager 816-990-2411",
+      "email_address": null,
+      "official_website": "https://kccare.org/",
+      "hours_of_operation": null,
+      "services_provided": "HIV diagnosis and treatment; outreach and screening; HIV case management; linkage to care; peer education; PrEP; PEP; confidential testing and treatment",
+      "populations_served": "People living with HIV; people seeking HIV prevention",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://kccare.org/services/support-services/",
+      "source_urls": [
+        "https://kccare.org/services/support-services/",
+        "https://kccare.org/services/hiv-services/",
+        "https://kccare.org/services/prep-pep/",
+        "https://kccare.org/locate-us/",
+        "https://health.mo.gov/sites/health/files/media/pdf/2026/05/case-management-map-contact-list.pdf"
+      ],
+      "last_verified": "2026-12-22",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-uh-hiv",
+      "organization_id": "org-uh",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "Jackson"
+        ],
+        "description": "Clinic located in Jackson County."
+      },
+      "organization_name": "University Health (Truman Medical Center)",
+      "program_name": "University Health Infectious Disease Clinic – HIV Services",
+      "resource_description": "University Health provides comprehensive HIV care at its Infectious Disease Clinic, including access to HIV doctors, specialists for other conditions, medications, case management, treatment adherence and other services. A social worker can help with needs like transportation, paying for medication or getting insurance.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "2301 Holmes Street, Kansas City, MO 64108",
+      "county": "Jackson",
+      "geographic_service_coverage_text": "Physical: Jackson County. Coverage (county): Jackson County. Clinic located in Jackson County.",
+      "telephone_number": "816-404-1885",
+      "email_address": null,
+      "official_website": "https://www.universityhealthkc.org/",
+      "hours_of_operation": null,
+      "services_provided": "HIV medical care; medications; case management; treatment adherence; social work help with transportation, medication costs and insurance",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Referral needed for the infectious diseases clinic (talk to your primary care provider)",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://www.universityhealthkc.org/services/i-f/hiv-services/",
+      "source_urls": [
+        "https://www.universityhealthkc.org/services/i-f/hiv-services/",
+        "https://www.universityhealthkc.org/services/infectious-disease/"
+      ],
+      "last_verified": "2026-12-22",
       "verification_status": "verified"
     }
   ],

@@ -212,7 +212,7 @@
       "id": "org-bb-aids-project-of-the-ozarks",
       "organization_name": "AIDS Project of the Ozarks",
       "official_website": "https://apo-ozarks.org",
-      "telephone_number": null,
+      "telephone_number": "417-881-1900",
       "email_address": null
     },
     {
@@ -738,7 +738,7 @@
       "location_name": "AIDS Project of the Ozarks",
       "physical_address": "1636 S Glenstone Ave, Suite 100, Springfield, MO 65804",
       "county": "Greene",
-      "hours_of_operation": "48 hours per week (HRSA-reported)",
+      "hours_of_operation": "Monday through Thursday 9:00am to 5:00pm; Friday 8:30am to 4:30pm",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -748,7 +748,7 @@
       "location_name": "APO Downtown",
       "physical_address": "303 Park Central W, Springfield, MO 65806",
       "county": "Greene",
-      "hours_of_operation": "27 hours per week (HRSA-reported)",
+      "hours_of_operation": "Tuesday through Thursday 9am-11:15am/1pm-4pm; Friday 1pm-3:30pm/5pm-7pm (walk-in testing hours)",
       "accessibility_accommodations": null,
       "transportation_considerations": null
     },
@@ -2912,28 +2912,63 @@
         "category": "Health & Wellbeing",
         "subcategory": "Healthcare"
       },
-      "additional_classifications": [],
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
       "geographic_service_coverage": {
-        "scope_type": "county",
+        "scope_type": "regional",
         "counties_served": [
-          "Greene"
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Shannon",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
         ],
-        "description": "Site county per HRSA data (Greene). HRSA site data does not state a service area; mapped to the county of the physical site(s) only."
+        "description": "APO serves 29 counties in southwest Missouri."
       },
       "organization_name": "AIDS Project of the Ozarks",
-      "program_name": "Health Center Sites – Greene County",
-      "resource_description": "Federally Qualified Health Center site in Springfield.",
+      "program_name": "AIDS Project of the Ozarks (APO) – HIV Services, Medical Care & Community Health",
+      "resource_description": "APO is a non-profit community-based healthcare organization serving a 29 county region in southwest Missouri. Services include primary medical care, HIV medical care, HIV/STI testing and treatment, HIV case management, prevention, education, an on-site pharmacy, and wrap-around services for people with HIV. APO also offers primary medical care to people who are not living with HIV.",
       "primary_category": "Health & Wellbeing",
       "primary_subcategory": "Healthcare",
-      "additional_service_classifications": [],
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
       "physical_address": "1636 S Glenstone Ave, Suite 100, Springfield, MO 65804; 303 Park Central W, Springfield, MO 65806",
       "county": "Greene",
       "geographic_service_coverage_text": "Physical: Greene County. Coverage (county): Greene County. Site county per HRSA data (Greene). HRSA site data does not state a service area; mapped to the county of the physical site(s) only.",
-      "telephone_number": null,
+      "telephone_number": "417-881-1900; toll-free 800-743-5767",
       "email_address": null,
-      "official_website": "https://apo-ozarks.org",
-      "hours_of_operation": "AIDS Project of the Ozarks: 48 hours per week (HRSA-reported); APO Downtown: 27 hours per week (HRSA-reported)",
-      "services_provided": "Primary medical care; sliding-fee community health center services",
+      "official_website": "https://apo-ozarks.org/",
+      "hours_of_operation": "South Glenstone Office: Monday through Thursday 9:00am to 5:00pm; Friday 8:30am to 4:30pm",
+      "services_provided": "Primary medical care; HIV specialty medical care; HIV/STI/Hepatitis C testing and treatment; HIV case management; linkage to care; PrEP and PEP; PrEP navigation; on-site pharmacy; client hygiene pantry; behavioral health; Medicaid application assistance",
       "populations_served": null,
       "age_requirements": null,
       "eligibility_criteria": null,
@@ -2946,15 +2981,17 @@
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-22",
       "current_resource_status": "verified",
       "urgent_same_day": false,
-      "source_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+      "source_url": "https://apo-ozarks.org/",
       "source_urls": [
-        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
-        "https://findahealthcenter.hrsa.gov/"
+        "https://apo-ozarks.org/",
+        "https://apo-ozarks.org/services/service-area/",
+        "https://apo-ozarks.org/contact-us/",
+        "https://apo-ozarks.org/healthcare-services/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-22",
       "verification_status": "verified"
     },
     {
@@ -6751,6 +6788,191 @@
         "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
       ],
       "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-apo-hiv-cm",
+      "organization_id": "org-bb-aids-project-of-the-ozarks",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Shannon",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "APO serves 29 counties in southwest Missouri."
+      },
+      "organization_name": "AIDS Project of the Ozarks",
+      "program_name": "HIV Case Management & Linkage to Care",
+      "resource_description": "APO provides case management to individuals with HIV who meet income and residency requirements. Case managers provide education, support and community referrals, and assess eligibility for other Ryan White financial services such as ADAP, medical transportation, housing and copay assistance. Linkage to Care is an intensive short-term case management program for people newly diagnosed with HIV.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Basic Need > Housing & Homeless Support"
+      ],
+      "physical_address": "1636 S Glenstone Ave, Suite 100, Springfield, MO 65804",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Phelps, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. APO serves 29 counties in southwest Missouri.",
+      "telephone_number": "417-881-1900; toll-free 1-800-743-5767",
+      "email_address": null,
+      "official_website": "https://apo-ozarks.org/",
+      "hours_of_operation": null,
+      "services_provided": "HIV case management; Linkage to Care for newly diagnosed; eligibility assessment for ADAP, medical transportation, housing and copay assistance; housing and utility assistance (limited); transportation; peer support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": "Living with HIV, live in one of APO's 29 counties, and meet income guidelines.",
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://apo-ozarks.org/services/case-management/",
+      "source_urls": [
+        "https://apo-ozarks.org/services/case-management/",
+        "https://apo-ozarks.org/hiv-services/",
+        "https://apo-ozarks.org/services/linkage-to-care/",
+        "https://apo-ozarks.org/services/service-area/"
+      ],
+      "last_verified": "2026-12-22",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-apo-testing-prep",
+      "organization_id": "org-bb-aids-project-of-the-ozarks",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Barry",
+          "Barton",
+          "Cedar",
+          "Christian",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Greene",
+          "Hickory",
+          "Howell",
+          "Jasper",
+          "Laclede",
+          "Lawrence",
+          "McDonald",
+          "Newton",
+          "Oregon",
+          "Ozark",
+          "Phelps",
+          "Polk",
+          "Pulaski",
+          "Shannon",
+          "St. Clair",
+          "Stone",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "APO serves 29 counties in southwest Missouri."
+      },
+      "organization_name": "AIDS Project of the Ozarks",
+      "program_name": "Free HIV/STI Testing, PrEP & PEP",
+      "resource_description": "APO offers free testing for HIV, Gonorrhea, Chlamydia, Syphilis and Hepatitis C on a first come, first served basis, plus free or low cost treatment by appointment for Gonorrhea, Chlamydia and Syphilis. APO offers PrEP and PEP for HIV prevention, and free PrEP Navigation to help people learn about PrEP, check insurance coverage and apply for assistance programs. APO also offers outreach testing through its mobile medical unit.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance"
+      ],
+      "physical_address": "Downtown Office: 303 Park Central West, Springfield, MO 65806; South Glenstone Office: 1636 S Glenstone, Suite 100, Springfield, MO 65804",
+      "county": "Greene",
+      "geographic_service_coverage_text": "Physical: Greene County. Coverage (regional): Barry, Barton, Cedar, Christian, Dade, Dallas, Dent, Douglas, Greene, Hickory, Howell, Jasper, Laclede, Lawrence, McDonald, Newton, Oregon, Ozark, Phelps, Polk, Pulaski, Shannon, St. Clair, Stone, Taney, Texas, Vernon, Webster, Wright counties. APO serves 29 counties in southwest Missouri.",
+      "telephone_number": "417-881-1900; toll-free 800-743-5767; PrEP Navigator 417-818-0077 (text or call)",
+      "email_address": null,
+      "official_website": "https://apo-ozarks.org/",
+      "hours_of_operation": "Testing – Downtown Office: Tuesday through Thursday 9am-11:15am/1pm-4pm, Friday 1pm-3:30pm/5pm-7pm. South Glenstone Office: Monday through Thursday 9am-11:15am/1pm-4pm, Friday 9am-11:15am (testing not available on the last Monday of each month)",
+      "services_provided": "Free HIV, gonorrhea, chlamydia, syphilis and Hepatitis C testing; STI treatment; PrEP; PEP; PrEP navigation; mobile testing; free condoms",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free HIV/STI/Hepatitis C testing",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": "Testing is first come, first served",
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://apo-ozarks.org/services/prevention-testing/",
+      "source_urls": [
+        "https://apo-ozarks.org/services/prevention-testing/",
+        "https://apo-ozarks.org/prep/",
+        "https://apo-ozarks.org/healthcare-services/",
+        "https://apo-ozarks.org/services/service-area/"
+      ],
+      "last_verified": "2026-12-22",
       "verification_status": "verified"
     }
   ],

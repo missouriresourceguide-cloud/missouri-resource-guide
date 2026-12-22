@@ -562,7 +562,7 @@
     {
       "id": "org-ci-door",
       "organization_name": "Doorways",
-      "official_website": null,
+      "official_website": "https://doorwayshousing.org/",
       "telephone_number": "314-535-1919",
       "email_address": null
     },
@@ -1243,6 +1243,20 @@
       "organization_name": "The Soulard School",
       "official_website": null,
       "telephone_number": "(314) 865-2799",
+      "email_address": null
+    },
+    {
+      "id": "org-vivent-health",
+      "organization_name": "Vivent Health",
+      "official_website": "https://viventhealth.org/",
+      "telephone_number": null,
+      "email_address": null
+    },
+    {
+      "id": "org-washu-id-clinic",
+      "organization_name": "Washington University Infectious Diseases (WU ID) Clinic / Project ARK",
+      "official_website": "https://hiv.wustl.edu/",
+      "telephone_number": "314-362-9098",
       "email_address": null
     }
   ],
@@ -2082,6 +2096,46 @@
       "organization_id": "org-sd-115932",
       "location_name": "The Soulard School – liaison office",
       "physical_address": "1110 Victor St., Saint Louis, MO 63104",
+      "county": "St. Louis City",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vivent-stl-locust",
+      "organization_id": "org-vivent-health",
+      "location_name": "Vivent Health – St. Louis, Locust Street",
+      "physical_address": "2653 Locust St, St. Louis, MO 63103",
+      "county": "St. Louis City",
+      "hours_of_operation": "Clinic: Monday 8:00-5:00; Tuesday 12:00-5:00; Wednesday 8:00-6:00; Thursday 8:00-5:00; Friday 8:00-5:00",
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-vivent-stl-watson",
+      "organization_id": "org-vivent-health",
+      "location_name": "Vivent Health – St. Louis, Watson Road (pharmacy only)",
+      "physical_address": "3915 Watson Rd, Suite 200, St. Louis, MO 63109",
+      "county": "St. Louis City",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-ci-door",
+      "organization_id": "org-ci-door",
+      "location_name": "DOORWAYS Headquarters – Jefferson Avenue Campus",
+      "physical_address": "1101 North Jefferson Avenue, St. Louis, MO 63106",
+      "county": "St. Louis City",
+      "hours_of_operation": null,
+      "accessibility_accommodations": null,
+      "transportation_considerations": null
+    },
+    {
+      "id": "loc-washu-id-clinic",
+      "organization_id": "org-washu-id-clinic",
+      "location_name": "Washington University Infectious Diseases Clinic",
+      "physical_address": "620 South Taylor Avenue, Suite 100, St. Louis, MO 63110",
       "county": "St. Louis City",
       "hours_of_operation": null,
       "accessibility_accommodations": null,
@@ -6326,7 +6380,9 @@
     {
       "id": "prg-ci-door",
       "organization_id": "org-ci-door",
-      "location_ids": [],
+      "location_ids": [
+        "loc-ci-door"
+      ],
       "primary_classification": {
         "category": "Basic Need",
         "subcategory": "Housing & Homeless Support"
@@ -6346,40 +6402,44 @@
       },
       "organization_name": "Doorways",
       "program_name": "Doorways HIV/AIDS Housing",
-      "resource_description": "Emergency (30–60 day), family and residential housing plus housing financial assistance for people affected by HIV/AIDS.",
+      "resource_description": "DOORWAYS provides housing and empowerment services to people battling HIV and other chronic conditions, limited financial resources, and housing instability. Housing programs include a 36-bed assistive living facility (Cooper House), flexible and permanent housing on the Jefferson Avenue Campus, emergency housing with 60- to 90-day stays, a residential program with permanent apartments for individuals and families, the Own Home Subsidy Program for temporary rent, utility, mortgage or deposit help in the St. Louis metropolitan area, and outstate subsidies. Most clients are referred by their Ryan White medical case manager.",
       "primary_category": "Basic Need",
       "primary_subcategory": "Housing & Homeless Support",
       "additional_service_classifications": [
         "Health & Wellbeing > Healthcare"
       ],
-      "physical_address": null,
-      "county": null,
+      "physical_address": "1101 North Jefferson Avenue, St. Louis, MO 63106",
+      "county": "St. Louis City",
       "geographic_service_coverage_text": "Coverage (regional): St. Louis City County. People affected by HIV/AIDS.",
       "telephone_number": "314-535-1919",
       "email_address": null,
-      "official_website": null,
+      "official_website": "https://doorwayshousing.org/",
       "hours_of_operation": null,
-      "services_provided": "HIV housing; housing assistance",
-      "populations_served": null,
+      "services_provided": "HIV/AIDS housing: assistive living (Cooper House); flex and permanent housing; emergency housing; residential program; Own Home subsidies (rent, utilities, mortgage, move-in deposit); outstate subsidies; care coordination",
+      "populations_served": "People living with HIV and other chronic conditions who are homeless or unstably housed",
       "age_requirements": null,
       "eligibility_criteria": null,
       "income_requirements": null,
       "cost_of_services": null,
       "required_documentation": null,
       "application_procedures": null,
-      "referral_requirements": null,
+      "referral_requirements": "Most clients are referred by their Ryan White medical case manager; staff help those without a referral enroll in the Ryan White Program to receive a referral.",
       "appointment_or_walk_in_availability": null,
       "accessibility_accommodations": null,
       "languages_available": null,
       "transportation_considerations": null,
-      "date_of_last_verification": "2026-12-13",
+      "date_of_last_verification": "2026-12-22",
       "current_resource_status": "verified",
       "urgent_same_day": false,
-      "source_url": "https://www.stlouis-mo.gov/live-work/community/help/housing.cfm",
+      "source_url": "https://doorwayshousing.org/programs/housing/",
       "source_urls": [
-        "https://www.stlouis-mo.gov/live-work/community/help/housing.cfm"
+        "https://doorwayshousing.org/programs/housing/",
+        "https://doorwayshousing.org/programs/housing/emergency-housing2/",
+        "https://doorwayshousing.org/programs/housing/metro-subsidies/",
+        "https://doorwayshousing.org/clients/",
+        "https://doorwayshousing.org/"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-22",
       "verification_status": "verified"
     },
     {
@@ -12308,6 +12368,337 @@
         "https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/09/2026-27%20Homeless%20Liaisons.pdf"
       ],
       "last_verified": "2026-12-13",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-vivent-stl",
+      "organization_id": "org-vivent-health",
+      "location_ids": [
+        "loc-vivent-stl-locust",
+        "loc-vivent-stl-watson"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Prescription & Medication Assistance"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Food"
+        },
+        {
+          "category": "Basic Need",
+          "subcategory": "Housing & Homeless Support"
+        },
+        {
+          "category": "Work & Finance",
+          "subcategory": "Legal"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Franklin",
+          "Jefferson",
+          "Lincoln",
+          "St. Charles",
+          "St. Louis",
+          "St. Louis City",
+          "Warren"
+        ],
+        "description": "St. Louis region HIV case management intake area (DHSS): Franklin, Jefferson, Lincoln, St. Charles, St. Louis County, St. Louis City and Warren counties."
+      },
+      "organization_name": "Vivent Health",
+      "program_name": "Vivent Health – St. Louis: HIV Care, Testing, PrEP & Support Services",
+      "resource_description": "Vivent Health's St. Louis clinic on Locust Street offers HIV medical care, primary care, pharmacy, behavioral healthcare, dental care, free and confidential HIV testing, PrEP, harm reduction, case management, food and nutrition services, housing assistance, legal assistance and insurance support. Missouri DHSS lists Vivent Health as the intake agency for HIV case management in the St. Louis region.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Prescription & Medication Assistance",
+        "Basic Need > Food",
+        "Basic Need > Housing & Homeless Support",
+        "Work & Finance > Legal"
+      ],
+      "physical_address": "2653 Locust St, St. Louis, MO 63103; pharmacy: 3915 Watson Rd, Suite 200, St. Louis, MO 63109",
+      "county": "St. Louis City",
+      "geographic_service_coverage_text": "Physical: St. Louis City. Coverage (regional): Franklin, Jefferson, Lincoln, St. Charles, St. Louis, St. Louis City, Warren counties. St. Louis region HIV case management intake area (DHSS): Franklin, Jefferson, Lincoln, St. Charles, St. Louis County, St. Louis City and Warren counties.",
+      "telephone_number": "(314) 645-6451; case management intake 314-356-0200; pharmacy 314-244-3000 or toll free 855-751-8878",
+      "email_address": null,
+      "official_website": "https://viventhealth.org/",
+      "hours_of_operation": "Clinic: Monday 8:00-5:00; Tuesday 12:00-5:00; Wednesday 8:00-6:00; Thursday 8:00-5:00; Friday 8:00-5:00. Prevention walk-in: Monday 8:30-4:30; Tuesday 12:00-4:30; Wednesday 8:30-7:00; Thursday 8:30-4:30; Friday 8:30-4:30. Pharmacy: Monday–Friday 8:00-5:30",
+      "services_provided": "HIV medical care; primary care; pharmacy; behavioral healthcare; dental care; free confidential HIV testing; HIV, STI and Hepatitis C testing; PrEP; harm reduction; case management; food pantry; housing assistance; legal assistance; insurance support",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free and confidential HIV testing",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://viventhealth.org/locations/st-louis-locust-street/",
+      "source_urls": [
+        "https://viventhealth.org/locations/st-louis-locust-street/",
+        "https://viventhealth.org/locations/",
+        "https://viventhealth.org/services/hiv-prevention-testing/",
+        "https://health.mo.gov/conditions-diseases/communicable-diseases/hiv-aids/care-case-management",
+        "https://health.mo.gov/sites/health/files/media/pdf/2026/05/case-management-map-contact-list.pdf"
+      ],
+      "last_verified": "2026-12-22",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-doorways-outstate",
+      "organization_id": "org-ci-door",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Basic Need",
+        "subcategory": "Housing & Homeless Support"
+      },
+      "additional_classifications": [
+        {
+          "category": "Basic Need",
+          "subcategory": "Utility Assistance"
+        },
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Healthcare"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "regional",
+        "counties_served": [
+          "Adair",
+          "Audrain",
+          "Barry",
+          "Barton",
+          "Bates",
+          "Benton",
+          "Boone",
+          "Callaway",
+          "Camden",
+          "Cedar",
+          "Chariton",
+          "Christian",
+          "Clark",
+          "Cole",
+          "Cooper",
+          "Dade",
+          "Dallas",
+          "Dent",
+          "Douglas",
+          "Gasconade",
+          "Greene",
+          "Henry",
+          "Hickory",
+          "Howard",
+          "Howell",
+          "Jasper",
+          "Johnson",
+          "Knox",
+          "Laclede",
+          "Lawrence",
+          "Lewis",
+          "Linn",
+          "Macon",
+          "Maries",
+          "Marion",
+          "McDonald",
+          "Miller",
+          "Moniteau",
+          "Monroe",
+          "Montgomery",
+          "Morgan",
+          "Newton",
+          "Oregon",
+          "Osage",
+          "Ozark",
+          "Pettis",
+          "Phelps",
+          "Pike",
+          "Polk",
+          "Pulaski",
+          "Putnam",
+          "Ralls",
+          "Randolph",
+          "Saline",
+          "Schuyler",
+          "Scotland",
+          "Shannon",
+          "Shelby",
+          "St. Clair",
+          "Stone",
+          "Sullivan",
+          "Taney",
+          "Texas",
+          "Vernon",
+          "Webster",
+          "Wright"
+        ],
+        "description": "66 outstate Missouri counties served by DOORWAYS HOPWA staff in Columbia (37 north central counties) and Springfield (29 southwest counties)."
+      },
+      "organization_name": "Doorways",
+      "program_name": "DOORWAYS Outstate Subsidy Program (HOPWA Housing Assistance)",
+      "resource_description": "Outstate Subsidies provides rent, utility, and financial assistance, as well as limited emergency housing, to people living with HIV in outstate Missouri. Services are funded through a HUD Housing Opportunities for Persons With AIDS (HOPWA) grant secured by DOORWAYS. DOORWAYS staff in Columbia serve 37 counties in north central Missouri, and staff in Springfield serve 29 counties in southwest Missouri.",
+      "primary_category": "Basic Need",
+      "primary_subcategory": "Housing & Homeless Support",
+      "additional_service_classifications": [
+        "Basic Need > Utility Assistance",
+        "Health & Wellbeing > Healthcare"
+      ],
+      "physical_address": null,
+      "county": null,
+      "geographic_service_coverage_text": "Coverage (regional): Adair, Audrain, Barry, Barton, Bates, Benton, Boone, Callaway, Camden, Cedar, Chariton, Christian, Clark, Cole, Cooper, Dade, Dallas, Dent, Douglas, Gasconade, Greene, Henry, Hickory, Howard, Howell, Jasper, Johnson, Knox, Laclede, Lawrence, Lewis, Linn, Macon, Maries, Marion, McDonald, Miller, Moniteau, Monroe, Montgomery, Morgan, Newton, Oregon, Osage, Ozark, Pettis, Phelps, Pike, Polk, Pulaski, Putnam, Ralls, Randolph, Saline, Schuyler, Scotland, Shannon, Shelby, St. Clair, Stone, Sullivan, Taney, Texas, Vernon, Webster, Wright counties. 66 outstate Missouri counties served by DOORWAYS HOPWA staff in Columbia (37 north central counties) and Springfield (29 southwest counties).",
+      "telephone_number": "North Central MO: 573-409-0150; Southwest MO: 417-238-2789",
+      "email_address": "North Central: kking@doorwayshousing.org; Southwest: jhanson@doorwayshousing.org",
+      "official_website": "https://doorwayshousing.org/",
+      "hours_of_operation": "Office hours Monday-Friday 8:30 a.m. to 5:00 p.m.",
+      "services_provided": "Rent, utility and financial assistance; limited emergency housing",
+      "populations_served": "People living with HIV in outstate Missouri",
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://doorwayshousing.org/programs/housing/outstate-subsidies/",
+      "source_urls": [
+        "https://doorwayshousing.org/programs/housing/outstate-subsidies/"
+      ],
+      "last_verified": "2026-12-22",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-washu-hiv",
+      "organization_id": "org-washu-id-clinic",
+      "location_ids": [
+        "loc-washu-id-clinic"
+      ],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [
+        {
+          "category": "Health & Wellbeing",
+          "subcategory": "Mental Health"
+        }
+      ],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Louis City"
+        ],
+        "description": "Clinic located in St. Louis City."
+      },
+      "organization_name": "Washington University Infectious Diseases (WU ID) Clinic / Project ARK",
+      "program_name": "WU ID Clinic HIV Care, PrEP & Project ARK Ryan White Case Management",
+      "resource_description": "The Washington University Infectious Diseases (WU ID) Clinic is the largest provider of HIV primary care services in the St. Louis region and the Ryan White Part C grantee, with a program devoted to women and children with HIV/AIDS. Project ARK, WashU's Ryan White Part D program, provides on-site Ryan White case management, linkage to care, mental health services and support groups, retention services and treatment adherence coaching. The clinic also offers PrEP.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [
+        "Health & Wellbeing > Mental Health"
+      ],
+      "physical_address": "620 South Taylor Avenue, Suite 100, St. Louis, MO 63110",
+      "county": "St. Louis City",
+      "geographic_service_coverage_text": "Physical: St. Louis City. Coverage (county): St. Louis City. Clinic located in St. Louis City.",
+      "telephone_number": "314-362-9098 (appointments)",
+      "email_address": null,
+      "official_website": "https://hiv.wustl.edu/",
+      "hours_of_operation": null,
+      "services_provided": "HIV primary care; care for women and children with HIV; Ryan White case management; linkage to care; mental health services and support groups; retention services; adherence coaching; PrEP",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": null,
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": "Provider referrals: fax referral form and records to 888-869-4437",
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://infectiousdiseases.wustl.edu/patient-care/hiv/",
+      "source_urls": [
+        "https://infectiousdiseases.wustl.edu/patient-care/hiv/",
+        "https://hiv.wustl.edu/about-us/project-ark/",
+        "https://hiv.wustl.edu/services/prep/"
+      ],
+      "last_verified": "2026-12-22",
+      "verification_status": "verified"
+    },
+    {
+      "id": "prg-affinia-hiv",
+      "organization_id": "org-bb-affinia-healthcare",
+      "location_ids": [],
+      "primary_classification": {
+        "category": "Health & Wellbeing",
+        "subcategory": "Healthcare"
+      },
+      "additional_classifications": [],
+      "geographic_service_coverage": {
+        "scope_type": "county",
+        "counties_served": [
+          "St. Louis City"
+        ],
+        "description": "Affinia Healthcare health centers in St. Louis."
+      },
+      "organization_name": "AFFINIA HEALTHCARE",
+      "program_name": "Affinia Healthcare – HIV Prevention & Care",
+      "resource_description": "Affinia Healthcare offers free, confidential rapid HIV testing for everyone, and at-home HIV testing kits. HIV patient navigators can help schedule an appointment, provide resources and coordinate care. Affinia also offers a Rapid Start PrEP program.",
+      "primary_category": "Health & Wellbeing",
+      "primary_subcategory": "Healthcare",
+      "additional_service_classifications": [],
+      "physical_address": null,
+      "county": "St. Louis City",
+      "geographic_service_coverage_text": "Physical: St. Louis City. Coverage (county): St. Louis City. Affinia Healthcare health centers in St. Louis.",
+      "telephone_number": "HIV Patient Navigator (314) 399-1331; 314-814-8700",
+      "email_address": null,
+      "official_website": "https://www.affiniahealthcare.org",
+      "hours_of_operation": null,
+      "services_provided": "Free confidential rapid HIV testing; at-home HIV test kits; HIV patient navigation; Rapid Start PrEP",
+      "populations_served": null,
+      "age_requirements": null,
+      "eligibility_criteria": null,
+      "income_requirements": null,
+      "cost_of_services": "Free HIV testing",
+      "required_documentation": null,
+      "application_procedures": null,
+      "referral_requirements": null,
+      "appointment_or_walk_in_availability": null,
+      "accessibility_accommodations": null,
+      "languages_available": null,
+      "transportation_considerations": null,
+      "date_of_last_verification": "2026-12-22",
+      "current_resource_status": "verified",
+      "urgent_same_day": false,
+      "source_url": "https://affiniahealthcare.org/department/hiv-prevention-care/",
+      "source_urls": [
+        "https://affiniahealthcare.org/department/hiv-prevention-care/"
+      ],
+      "last_verified": "2026-12-22",
       "verification_status": "verified"
     }
   ],
